@@ -1,10 +1,18 @@
 import { googleIndexingDailyLimit, isGoogleIndexingConfigured } from "@/lib/seo/google-indexing";
+import {
+  countOkLast24h,
+  countPending,
+  listRecentLogs,
+  tierBreakdown7d,
+  usesDedicatedTables,
+} from "@/lib/seo/google-indexing-store";
 import { createServiceRoleClient } from "@/lib/supabase/admin";
 
 export type GoogleIndexingDashboard = {
   configured: boolean;
   dailyLimit: number;
   schemaReady: boolean;
+  storageMode: "dedicated" | "audit_log";
   ok24h: number;
   pendingCount: number;
   tier7d: { tier: number; count: number }[];
@@ -25,6 +33,7 @@ export async function getGoogleIndexingDashboard(): Promise<GoogleIndexingDashbo
     configured: isGoogleIndexingConfigured(),
     dailyLimit: googleIndexingDailyLimit(),
     schemaReady: false,
+    storageMode: "audit_log",
     ok24h: 0,
     pendingCount: 0,
     tier7d: [],
@@ -32,44 +41,21 @@ export async function getGoogleIndexingDashboard(): Promise<GoogleIndexingDashbo
   };
   if (!admin) return empty;
 
-  const since24 = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
-  const since7d = new Date(Date.now() - 7 * 24 * 60 * 60 * 1000).toISOString();
-
-  const logProbe = await admin.from("seo_google_indexing_log").select("id").limit(1);
-  if (logProbe.error) return empty;
+  const dedicated = await usesDedicatedTables(admin);
   empty.schemaReady = true;
+  empty.storageMode = dedicated ? "dedicated" : "audit_log";
 
-  const [ok24, pending, recent, tierRows] = await Promise.all([
-    admin
-      .from("seo_google_indexing_log")
-      .select("id", { count: "exact", head: true })
-      .eq("ok", true)
-      .gte("notified_at", since24),
-    admin.from("seo_google_indexing_pending").select("url", { count: "exact", head: true }),
-    admin
-      .from("seo_google_indexing_log")
-      .select("id, url, ok, http_status, tier, notified_at, error_message")
-      .order("notified_at", { ascending: false })
-      .limit(40),
-    admin
-      .from("seo_google_indexing_log")
-      .select("tier")
-      .eq("ok", true)
-      .gte("notified_at", since7d),
+  const [{ rows }, ok24h, pendingCount, tier7d] = await Promise.all([
+    listRecentLogs(40),
+    countOkLast24h(admin, dedicated),
+    countPending(admin, dedicated),
+    tierBreakdown7d(),
   ]);
 
-  empty.ok24h = ok24.count ?? 0;
-  empty.pendingCount = pending.count ?? 0;
-  empty.recent = (recent.data ?? []) as GoogleIndexingDashboard["recent"];
-
-  const byTier = new Map<number, number>();
-  for (const row of tierRows.data ?? []) {
-    const t = Number(row.tier ?? 3);
-    byTier.set(t, (byTier.get(t) ?? 0) + 1);
-  }
-  empty.tier7d = [...byTier.entries()]
-    .map(([tier, count]) => ({ tier, count }))
-    .sort((a, b) => a.tier - b.tier);
+  empty.ok24h = ok24h;
+  empty.pendingCount = pendingCount;
+  empty.tier7d = tier7d;
+  empty.recent = rows;
 
   return empty;
 }

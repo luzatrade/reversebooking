@@ -1165,7 +1165,10 @@ export const translations = {
           description:
             "Monitoraggio notifiche Indexing API: quota 24h, coda prioritaria e mix entity/hub/hotel. Bing resta su IndexNow.",
           statConfigured: "Service account (Vercel)",
-          statSchema: "Tabelle DB",
+          statSchema: "Storage log",
+          auditFallback: "Audit log",
+          auditNote:
+            "Log su admin_audit_log (nessuna migration obbligatoria). Opzionale: Applica schema DB per tabelle dedicate.",
           statOk24h: "OK ultime 24h",
           statPending: "Coda prioritaria",
           actions: "Azioni manuali",
@@ -2571,7 +2574,10 @@ export const translations = {
           description:
             "Indexing API notifications: 24h quota, priority queue, entity/hub/hotel mix. Bing stays on IndexNow.",
           statConfigured: "Service account (Vercel)",
-          statSchema: "DB tables",
+          statSchema: "Log storage",
+          auditFallback: "Audit log",
+          auditNote:
+            "Logs in admin_audit_log (no migration required). Optional: Apply DB schema for dedicated tables.",
           statOk24h: "OK last 24h",
           statPending: "Priority queue",
           actions: "Manual actions",

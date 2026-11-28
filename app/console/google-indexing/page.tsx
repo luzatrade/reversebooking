@@ -31,7 +31,9 @@ export default async function ConsoleGoogleIndexingPage() {
         </div>
         <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm">
           <p className="text-sm text-zinc-500">{p.statSchema}</p>
-          <p className="mt-2 text-2xl font-bold text-zinc-900">{data.schemaReady ? p.yes : p.no}</p>
+          <p className="mt-2 text-2xl font-bold text-zinc-900">
+            {data.storageMode === "dedicated" ? p.yes : p.auditFallback}
+          </p>
         </div>
         <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm">
           <p className="text-sm text-zinc-500">{p.statOk24h}</p>
@@ -54,10 +56,8 @@ export default async function ConsoleGoogleIndexingPage() {
             Audit log
           </Link>
         </p>
-        {!data.schemaReady ? (
-          <p className="rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
-            {p.schemaMissing}
-          </p>
+        {data.storageMode === "audit_log" ? (
+          <p className="rounded-2xl border border-sky-200 bg-sky-50 px-4 py-3 text-sm text-sky-900">{p.auditNote}</p>
         ) : null}
         {data.configured === false ? (
           <p className="rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
