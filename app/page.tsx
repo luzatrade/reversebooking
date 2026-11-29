@@ -75,11 +75,7 @@ export default async function HomePage() {
       <PublicShowcaseClient
         initialData={initialData}
         heroHeadings={<HomeHeroHeadings />}
-        afterHero={
-          <CitationBlock
-            locale={locale}
-          />
-        }
+        afterSearch={<CitationBlock locale={locale} compact />}
       />
       <HomeMarketingSections />
       <HomeComparisonSection />

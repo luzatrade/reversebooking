@@ -216,9 +216,11 @@ type PublicShowcaseClientProps = {
   heroHeadings?: ReactNode;
   /** SSR slot directly under the home hero (AEO citation block, etc.). */
   afterHero?: ReactNode;
+  /** Blocco sotto la barra città/struttura (es. CitationBlock compatto). */
+  afterSearch?: ReactNode;
 };
 
-export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHero }: PublicShowcaseClientProps) {
+export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHero, afterSearch }: PublicShowcaseClientProps) {
   const { locale, t: baseT } = useLanguage();
   const t = useMemo(() => mergeHubHomepageTranslations(baseT, locale), [baseT, locale]);
   const structureTypeLabels = getStructureTypeLabels(locale);
@@ -903,6 +905,7 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
               includeCatalogStructures
               onPickStructure={handlePickStructure}
             />
+            {afterSearch ? <div className="mt-1">{afterSearch}</div> : null}
             <Link href={createRequestHref} className="hd-cta-orange hd-cta-drop-main w-full text-center">
               {t.showcase.dropYourRequest}
             </Link>
