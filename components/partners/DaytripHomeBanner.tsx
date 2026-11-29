@@ -27,22 +27,22 @@ export function DaytripHomeBanner() {
         rel="noopener noreferrer sponsored"
         className="group flex items-center gap-3 sm:gap-4"
       >
-        <div className="flex h-12 w-[5.25rem] shrink-0 items-center justify-center rounded-2xl border border-[#0f4c81]/10 bg-white px-2 sm:h-14 sm:w-28">
-          {/* Wordmark su desktop; icona ufficiale su mobile */}
+        <div className="flex w-12 shrink-0 items-center justify-center overflow-visible sm:w-[6.25rem]">
+          {/* Mobile: icona app; desktop: wordmark orizzontale (no box quadrato) */}
+          <Image
+            src={DAYTRIP_LOGO_ICON_SRC}
+            alt={copy.logoAlt}
+            width={36}
+            height={36}
+            className="h-9 w-9 object-contain sm:hidden"
+          />
           {/* eslint-disable-next-line @next/next/no-img-element -- SVG wordmark locale */}
           <img
             src={DAYTRIP_LOGO_WORDMARK_SRC}
             alt={copy.logoAlt}
-            width={92}
-            height={26}
-            className="hidden h-[1.35rem] w-auto max-w-[6.5rem] object-contain sm:block sm:h-[1.55rem]"
-          />
-          <Image
-            src={DAYTRIP_LOGO_ICON_SRC}
-            alt={copy.logoAlt}
-            width={40}
-            height={40}
-            className="h-9 w-9 rounded-lg object-contain sm:hidden"
+            width={447}
+            height={128}
+            className="hidden h-[22px] w-auto max-w-[6rem] object-contain object-left sm:block sm:h-6 sm:max-w-[5.75rem]"
           />
         </div>
 
