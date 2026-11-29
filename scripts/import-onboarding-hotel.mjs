@@ -34,9 +34,12 @@ const googlePhotosKey =
   process.env.GOOGLE_PLACES_API_KEY;
 
 const previewOnly = process.argv.includes("--preview-only");
+const manualOnly = process.argv.includes("--manual");
 
-if (!googleSearchKey) {
-  console.error("Manca chiave Google search (GOOGLE_PLACES_API_KEY_TEMP o GOOGLE_PLACES_API_KEY)");
+if (!googleSearchKey && !previewOnly && !manualOnly) {
+  console.error(
+    "Manca chiave Google search (GOOGLE_PLACES_API_KEY_TEMP o GOOGLE_PLACES_API_KEY). Usa --manual se i dati sono nel JSON/CLI.",
+  );
   process.exit(1);
 }
 
@@ -114,6 +117,8 @@ function parseArgs() {
       languageCode: raw.language_code ?? baseCli.languageCode,
       maxTotalPhotos: raw.max_total_photos ?? baseCli.maxTotalPhotos,
       zone: raw.zone ?? baseCli.zone,
+      description: raw.description ?? null,
+      description_en: raw.description_en ?? null,
     };
   }
 
@@ -128,6 +133,8 @@ function parseArgs() {
     lng: get("--lng") ? Number(get("--lng")) : null,
     website: get("--website"),
     placeId: get("--place-id"),
+    description: get("--description"),
+    description_en: get("--description-en"),
   };
 }
 
@@ -463,6 +470,8 @@ async function importManual(input) {
     website: input.website,
     phone: input.phone,
     email,
+    description: input.description ?? null,
+    description_en: input.description_en ?? null,
     main_photo_url: null,
     status: "unclaimed",
   };

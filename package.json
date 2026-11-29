@@ -23,6 +23,7 @@
     "import:us-pilot:preview": "node scripts/import-onboarding-hotels-batch.mjs --file data/us-top5-pilot-hotels.json --preview-places",
     "import:us-pilot": "node scripts/import-onboarding-hotels-batch.mjs --file data/us-top5-pilot-hotels.json --delay-ms 600",
     "import:us-pilot:descriptions": "node scripts/generate-us-pilot-descriptions-gemini.mjs --file data/us-top5-pilot-hotels.json --import",
+    "import:us-pilot:manual": "node scripts/import-us-pilot-manual.mjs",
     "translate:onboarding:list": "node scripts/translate-onboarding-descriptions.mjs list",
     "translate:onboarding:apply": "node scripts/translate-onboarding-descriptions.mjs apply",
     "backfill:hotel-coords": "npx tsx scripts/backfill-hotel-coords-from-maps.ts",

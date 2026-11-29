@@ -1,0 +1,130 @@
+{
+  "defaults": {
+    "country": "United States",
+    "country_code": "US",
+    "language_code": "en",
+    "import_source": "manual_public_verified_v1"
+  },
+  "hotels": [
+    {
+      "name": "The Plaza",
+      "city": "New York",
+      "city_id": "US-NYC",
+      "address": "768 Fifth Avenue, New York, NY 10019, United States",
+      "phone": "+1 212-759-3000",
+      "website": "https://www.theplazany.com/",
+      "lat": 40.764464,
+      "lng": -73.974605,
+      "place_id": "manual:the-plaza-new-york",
+      "description_en": "The Plaza stands on Fifth Avenue at the southeast corner of Central Park, facing Grand Army Plaza and Pulitzer Fountain. Guests are steps from Central Park, the Museum of Modern Art corridor, and Midtown shopping along Fifth and Madison Avenues.\n\nThe landmark opened in 1907 and remains one of New York's signature full-service hotels, with formal public rooms, concierge service, and suites that overlook the park. Rooms and suites typically offer premium bedding, marble bathrooms, and in-room technology suited to leisure and business stays in Manhattan."
+    },
+    {
+      "name": "PUBLIC Hotel",
+      "city": "New York",
+      "city_id": "US-NYC",
+      "address": "215 Chrystie Street, New York, NY 10002, United States",
+      "phone": "+1 212-817-4470",
+      "website": "https://publichotels.com/new-york",
+      "lat": 40.72275,
+      "lng": -73.99275,
+      "place_id": "manual:public-hotel-new-york",
+      "description_en": "PUBLIC Hotel occupies a tower on Chrystie Street on the Lower East Side, between NoLita and the Bowery, with quick access to SoHo galleries, Chinatown dining, and the Manhattan Bridge.\n\nThe Ian Schrager-designed property targets style-conscious travelers with compact luxury rooms, floor-to-ceiling windows, and a rooftop bar with downtown skyline views. Expect fast Wi-Fi, rain showers, and a social lobby scene geared to creative professionals and weekend visitors exploring lower Manhattan."
+    },
+    {
+      "name": "The Beverly Hills Hotel",
+      "city": "Los Angeles",
+      "city_id": "US-LAX",
+      "address": "9640 Sunset Boulevard, Beverly Hills, CA 90210, United States",
+      "phone": "+1 310-276-2251",
+      "website": "https://www.dorchestercollection.com/beverly-hills",
+      "lat": 34.08189,
+      "lng": -118.41352,
+      "place_id": "manual:beverly-hills-hotel-los-angeles",
+      "description_en": "The Beverly Hills Hotel sits on Sunset Boulevard in Beverly Hills, known for its pink facade, palm-lined drive, and proximity to Rodeo Drive shopping and the foothills of the Santa Monica Mountains.\n\nSince 1912 the Dorchester Collection icon has welcomed film and leisure guests to bungalow and room accommodations with cabana pool culture, fine dining at the Polo Lounge, and discreet service. Interiors blend classic Hollywood glamour with private outdoor space where available."
+    },
+    {
+      "name": "Hotel Figueroa",
+      "city": "Los Angeles",
+      "city_id": "US-LAX",
+      "address": "939 South Figueroa Street, Los Angeles, CA 90015, United States",
+      "phone": "+1 213-627-8971",
+      "website": "https://www.hotelfigueroa.com/",
+      "lat": 34.04495,
+      "lng": -118.26835,
+      "place_id": "manual:hotel-figueroa-los-angeles",
+      "description_en": "Hotel Figueroa rises on South Figueroa Street in Downtown Los Angeles, walking distance from LA Live, the Convention Center, and Crypto.com Arena events.\n\nOriginally opened in 1926 as a YWCA hostel, the restored Unbound Collection property pairs Spanish Colonial interiors with a lobby bar, pool terrace, and neighborhood dining. Rooms offer boutique styling, rainfall showers, and a base for sports, conferences, and cultural visits in the DTLA core."
+    },
+    {
+      "name": "The Langham, Chicago",
+      "city": "Chicago",
+      "city_id": "US-CHI",
+      "address": "330 North Wabash Avenue, Chicago, IL 60611, United States",
+      "phone": "+1 312-923-9988",
+      "website": "https://www.langhamhotels.com/en/the-langham/chicago/",
+      "lat": 41.88864,
+      "lng": -87.62663,
+      "place_id": "manual:langham-chicago",
+      "description_en": "The Langham, Chicago occupies the landmark riverside Mies van der Rohe IBM Building along the Chicago Riverwalk, with Michigan Avenue and Millennium Park a short walk north.\n\nFloor-to-ceiling windows frame river and skyline views across refined rooms and suites. The Chuan Spa, afternoon tea in The Pavilion, and Cantonese-inspired dining reflect Langham's Hong Kong heritage within the Loop and Near North Side business and theatre district."
+    },
+    {
+      "name": "LondonHouse Chicago, Curio Collection by Hilton",
+      "city": "Chicago",
+      "city_id": "US-CHI",
+      "address": "85 East Wacker Drive, Chicago, IL 60601, United States",
+      "phone": "+1 312-357-1200",
+      "website": "https://www.hilton.com/en/hotels/chilhqq-londonhouse-chicago/",
+      "lat": 41.88768,
+      "lng": -87.62492,
+      "place_id": "manual:londonhouse-chicago",
+      "description_en": "LondonHouse Chicago sits atop the London Guarantee Building at the bend of the Chicago River, beside the Michigan Avenue bridge and the Loop theatre district.\n\nThe Curio Collection hotel pairs historic 1923 architecture with a tri-level rooftop bar and modern guest rooms overlooking the river. Guests use the central location for Magnificent Mile shopping, the Riverwalk path, and business towers along Wacker Drive."
+    },
+    {
+      "name": "Hotel ZaZa Houston Museum District",
+      "city": "Houston",
+      "city_id": "US-HOU",
+      "address": "5701 Main Street, Houston, TX 77005, United States",
+      "phone": "+1 713-526-1991",
+      "website": "https://www.hotelzaza.com/houston/museum-district",
+      "lat": 29.72345,
+      "lng": -95.40888,
+      "place_id": "manual:hotel-zaza-houston",
+      "description_en": "Hotel ZaZa Museum District anchors Main Street in Houston's Museum District, near Hermann Park, the Houston Museum of Natural Science, and the Texas Medical Center corridor.\n\nEach concept suite and room carries a distinct decorative theme alongside a spa, pool courtyard, and Bella Riva dining. The property suits guests combining medical appointments, museum weekends, and Rice University campus visits south of downtown."
+    },
+    {
+      "name": "The Post Oak Hotel at Uptown Houston",
+      "city": "Houston",
+      "city_id": "US-HOU",
+      "address": "1600 West Loop South, Houston, TX 77027, United States",
+      "phone": "+1 713-600-0000",
+      "website": "https://www.thepostoakhotel.com/",
+      "lat": 29.74095,
+      "lng": -95.46215,
+      "place_id": "manual:post-oak-hotel-houston",
+      "description_en": "The Post Oak Hotel stands on the West Loop in Uptown Houston, adjacent to the Galleria mall and the Williams Tower skyline cluster west of downtown.\n\nThe Forbes Five-Star property combines high-rise rooms and suites with a noted spa, indoor pool, and steakhouses led by local chefs. Business travelers and luxury shoppers use the address for Galleria access and the Energy Corridor link via I-610."
+    },
+    {
+      "name": "Arizona Biltmore, LXR Hotels & Resorts",
+      "city": "Phoenix",
+      "city_id": "US-PHX",
+      "address": "2400 East Missouri Avenue, Phoenix, AZ 85016, United States",
+      "phone": "+1 602-955-6600",
+      "website": "https://www.arizonabiltmore.com/",
+      "lat": 33.50835,
+      "lng": -112.02975,
+      "place_id": "manual:arizona-biltmore-phoenix",
+      "description_en": "The Arizona Biltmore spreads across 39 acres in the Biltmore Estates area of Phoenix, framed by palm gardens and Frank Lloyd Wright-influenced architecture north of Camelback Corridor offices.\n\nLXR-operated wings surround multiple pools, a spa, and the historic Catalina Pool linked to Irving Berlin. Suites and cottages suit winter sun seekers exploring nearby hiking on Camelback Mountain and Scottsdale dining east of the resort."
+    },
+    {
+      "name": "FOUND:RE Phoenix",
+      "city": "Phoenix",
+      "city_id": "US-PHX",
+      "address": "1100 North Central Avenue, Phoenix, AZ 85004, United States",
+      "phone": "+1 602-875-8000",
+      "website": "https://foundrehotels.com/",
+      "lat": 33.45535,
+      "lng": -112.07265,
+      "place_id": "manual:foundre-phoenix",
+      "description_en": "FOUND:RE Phoenix Hotel sits on North Central Avenue in downtown Roosevelt Row, Phoenix's mural and gallery quarter, with the Phoenix Art Museum and light-rail stops nearby.\n\nThe boutique hotel commissions local artists for rooms filled with contemporary works, a pool patio, and MATCH restaurant at street level. Guests walk to First Friday art walks, Chase Field events, and the convention campus edging the warehouse district."
+    }
+  ]
+}
