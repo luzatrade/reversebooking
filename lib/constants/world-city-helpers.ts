@@ -201,6 +201,9 @@ const CITY_NAME_ALIASES: Record<string, string> = {
   phuket: "TH-HKT",
   bangkok: "TH-BKK",
   "new york": "US-NYC",
+  chicago: "US-CHI",
+  houston: "US-HOU",
+  phoenix: "US-PHX",
 };
 
 /** Lightweight city id resolver (no photo/slider deps — safe for forms). */

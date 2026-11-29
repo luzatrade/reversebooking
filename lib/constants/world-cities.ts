@@ -10,6 +10,9 @@ export const majorWorldCities: WorldCity[] = [
   { label: "New York, United States", country_code: "US", country_name: "United States", city_name: "New York", city_id: "US-NYC" },
   { label: "Los Angeles, United States", country_code: "US", country_name: "United States", city_name: "Los Angeles", city_id: "US-LAX" },
   { label: "Miami, United States", country_code: "US", country_name: "United States", city_name: "Miami", city_id: "US-MIA" },
+  { label: "Chicago, United States", country_code: "US", country_name: "United States", city_name: "Chicago", city_id: "US-CHI" },
+  { label: "Houston, United States", country_code: "US", country_name: "United States", city_name: "Houston", city_id: "US-HOU" },
+  { label: "Phoenix, United States", country_code: "US", country_name: "United States", city_name: "Phoenix", city_id: "US-PHX" },
   { label: "London, United Kingdom", country_code: "GB", country_name: "United Kingdom", city_name: "London", city_id: "GB-LON" },
   { label: "Paris, France", country_code: "FR", country_name: "France", city_name: "Paris", city_id: "FR-PAR" },
 
