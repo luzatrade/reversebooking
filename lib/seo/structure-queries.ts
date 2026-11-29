@@ -1,3 +1,4 @@
+import { resolveOnboardingLocationMeta } from "@/lib/onboarding/resolve-onboarding-location";
 import { createServiceRoleClient, withSupabaseFallback } from "@/lib/supabase/admin";
 
 export type StructureSeoRecord = {
@@ -10,6 +11,7 @@ export type StructureSeoRecord = {
   structureType: string | null;
   address: string | null;
   cityName: string;
+  countryCode: string;
   countryName: string;
   email: string | null;
   phone: string | null;
@@ -32,6 +34,10 @@ const HOTEL_SELECT =
   "id, slug, seo_indexable, onboarding_hotel_id, property_name, description, description_en, structure_type, full_address, country_name, city_name, public_email, public_phone, google_maps_url, main_photo_url, gallery_photo_urls, latitude, longitude, account_status, subscription_active, provider_kind";
 
 function mapOnboarding(row: Record<string, unknown>): StructureSeoRecord {
+  const location = resolveOnboardingLocationMeta(
+    String(row.city_name),
+    (row.indirizzo as string | null) ?? null,
+  );
   return {
     source: "onboarding",
     id: String(row.id),
@@ -42,7 +48,8 @@ function mapOnboarding(row: Record<string, unknown>): StructureSeoRecord {
     structureType: null,
     address: (row.indirizzo as string | null) ?? null,
     cityName: String(row.city_name),
-    countryName: "Italia",
+    countryCode: location.countryCode,
+    countryName: location.countryName,
     email: (row.email as string | null) ?? null,
     phone: (row.phone as string | null) ?? null,
     website: (row.website as string | null) ?? null,
@@ -69,6 +76,7 @@ function mapHotel(row: Record<string, unknown>): StructureSeoRecord {
     structureType: (row.structure_type as string | null) ?? null,
     address: (row.full_address as string | null) ?? null,
     cityName: String(row.city_name),
+    countryCode: String((row.country_code as string | null) ?? "IT"),
     countryName: (row.country_name as string | null) ?? "Italia",
     email: (row.public_email as string | null) ?? null,
     phone: (row.public_phone as string | null) ?? null,

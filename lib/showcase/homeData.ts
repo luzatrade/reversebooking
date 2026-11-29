@@ -1,6 +1,5 @@
 import type { CatalogOfferListItem } from "@/types/catalog-offers";
-import { resolveCanonicalCityId } from "@/lib/constants/world-city-helpers";
-import { majorWorldCities } from "@/lib/constants/world-cities";
+import { resolveOnboardingLocationMeta } from "@/lib/onboarding/resolve-onboarding-location";
 import {
   onboardingCitySearchNames,
   supabaseCityNameOrFilter,
@@ -84,13 +83,11 @@ function shuffleItems<T>(items: T[]): T[] {
   return copy;
 }
 
-function onboardingCityMeta(cityName: string) {
-  const cityId = resolveCanonicalCityId({ cityName });
-  const catalogCity = cityId ? majorWorldCities.find((city) => city.city_id === cityId) : undefined;
-  const countryCode = catalogCity?.country_code ?? (cityId?.includes("-") ? cityId.split("-")[0]! : "IT");
+function onboardingCityMeta(cityName: string, address?: string | null) {
+  const { cityId, countryCode } = resolveOnboardingLocationMeta(cityName, address);
   return {
     country_code: countryCode,
-    city_id: cityId ?? `${String(cityName || "").toLowerCase().replace(/ +/g, "-")}-it`,
+    city_id: cityId ?? `${countryCode}-${String(cityName || "").toLowerCase().replace(/ +/g, "-")}`,
   };
 }
 
@@ -108,7 +105,7 @@ function mapOnboardingRow(row: {
   lat: number | null;
   lng: number | null;
 }): ShowcaseHomeHotel {
-  const { country_code, city_id } = onboardingCityMeta(String(row.city_name ?? ""));
+  const { country_code, city_id } = onboardingCityMeta(String(row.city_name ?? ""), row.indirizzo);
   const coords = parseStoredCoords(row.lat, row.lng);
   return {
     id: String(row.id),

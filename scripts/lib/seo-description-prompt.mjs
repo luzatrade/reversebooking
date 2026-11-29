@@ -43,6 +43,25 @@ OUTPUT: solo JSON valido UTF-8:
   return { system, user };
 }
 
+/** EN standalone (no IT source) — pilota USA e listing internazionali. */
+export function buildEnglishSeoPromptStandalone(hotel) {
+  const system = `You are an SEO copywriter for HotelsDrop.com hospitality listings.
+Write a Property Overview in English: 2 paragraphs, 120-180 words, professional tone.
+Do NOT invent phone, email, or unverified amenities.
+Output only JSON: {"description_en": "paragraph1\\n\\nparagraph2"}`;
+
+  const user = [
+    `Property: ${hotel.nome}`,
+    `City: ${hotel.city_name}`,
+    `Address: ${hotel.indirizzo ?? ""}`,
+    hotel.website ? `Website: ${hotel.website}` : null,
+  ]
+    .filter(Boolean)
+    .join("\n");
+
+  return { system, user };
+}
+
 export function buildEnglishSeoPrompt(hotel, italianDescription) {
   const system = `You are an SEO copywriter for HotelsDrop.com hospitality listings.
 Write a Property Overview in English: 2 paragraphs, 120-180 words, professional tone.

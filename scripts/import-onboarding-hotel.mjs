@@ -33,14 +33,24 @@ const googlePhotosKey =
   process.env.GOOGLE_PLACES_API_KEY_TEMP?.trim() ||
   process.env.GOOGLE_PLACES_API_KEY;
 
-if (!url || !serviceKey || !googleSearchKey) {
-  console.error("Mancano NEXT_PUBLIC_SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY o chiave Google Places");
+const previewOnly = process.argv.includes("--preview-only");
+const manualOnly = process.argv.includes("--manual");
+
+if (!googleSearchKey && !previewOnly && !manualOnly) {
+  console.error(
+    "Manca chiave Google search (GOOGLE_PLACES_API_KEY_TEMP o GOOGLE_PLACES_API_KEY). Usa --manual se i dati sono nel JSON/CLI.",
+  );
   process.exit(1);
 }
 
-const sb = createClient(url, serviceKey, { auth: { persistSession: false } });
+if (!previewOnly && (!url || !serviceKey)) {
+  console.error("Mancano NEXT_PUBLIC_SUPABASE_URL e SUPABASE_SERVICE_ROLE_KEY (usa --preview-only solo per match Places)");
+  process.exit(1);
+}
+
+const sb = url && serviceKey ? createClient(url, serviceKey, { auth: { persistSession: false } }) : null;
 const BUCKET = "hotel-photos";
-const MAX_GALLERY_PHOTOS = 4;
+const DEFAULT_MAX_GALLERY_PHOTOS = 4;
 const PHOTO_DELAY_MS = 120;
 const HOTEL_TYPES = new Set(["hotel", "resort_hotel", "extended_stay_hotel", "motel"]);
 
@@ -77,11 +87,22 @@ function parseArgs() {
   const jsonPath = args.find((a, i) => args[i - 1] === "--json");
   const manual = args.includes("--manual");
   const placeholderPhoto = args.includes("--placeholder-photo");
+  const get = (flag) => args.find((a, i) => args[i - 1] === flag) ?? null;
+  const baseCli = {
+    manual,
+    placeholderPhoto,
+    previewOnly: args.includes("--preview-only"),
+    country: get("--country") ?? "Italy",
+    countryCode: (get("--country-code") ?? "IT").toUpperCase(),
+    languageCode: get("--language-code") ?? (get("--country-code")?.toUpperCase() === "US" ? "en" : "it"),
+    maxTotalPhotos: get("--max-total-photos") ? Number(get("--max-total-photos")) : null,
+    zone: get("--zone"),
+  };
+
   if (jsonPath) {
     const raw = JSON.parse(readFileSync(resolve(process.cwd(), jsonPath), "utf8"));
     return {
-      manual,
-      placeholderPhoto,
+      ...baseCli,
       name: raw.name,
       city: raw.city,
       address: raw.address ?? null,
@@ -91,12 +112,18 @@ function parseArgs() {
       lng: raw.longitude ?? raw.lng ?? null,
       website: raw.website ?? null,
       placeId: raw.place_id ?? null,
+      country: raw.country ?? baseCli.country,
+      countryCode: (raw.country_code ?? baseCli.countryCode).toUpperCase(),
+      languageCode: raw.language_code ?? baseCli.languageCode,
+      maxTotalPhotos: raw.max_total_photos ?? baseCli.maxTotalPhotos,
+      zone: raw.zone ?? baseCli.zone,
+      description: raw.description ?? null,
+      description_en: raw.description_en ?? null,
     };
   }
-  const get = (flag) => args.find((a, i) => args[i - 1] === flag) ?? null;
+
   return {
-    manual,
-    placeholderPhoto,
+    ...baseCli,
     name: get("--name"),
     city: get("--city"),
     address: get("--address"),
@@ -106,7 +133,17 @@ function parseArgs() {
     lng: get("--lng") ? Number(get("--lng")) : null,
     website: get("--website"),
     placeId: get("--place-id"),
+    description: get("--description"),
+    description_en: get("--description-en"),
   };
+}
+
+function maxGallerySlots(input) {
+  if (input.maxTotalPhotos == null || !Number.isFinite(input.maxTotalPhotos)) {
+    return DEFAULT_MAX_GALLERY_PHOTOS;
+  }
+  const total = Math.max(1, Math.min(6, Math.floor(input.maxTotalPhotos)));
+  return Math.max(0, total - 1);
 }
 
 function manualPlaceId(name, city) {
@@ -175,7 +212,7 @@ function scorePlace(place, input) {
   return score;
 }
 
-async function searchPlaces(textQuery) {
+async function searchPlaces(textQuery, locale) {
   const res = await fetch("https://places.googleapis.com/v1/places:searchText", {
     method: "POST",
     headers: {
@@ -185,8 +222,8 @@ async function searchPlaces(textQuery) {
     },
     body: JSON.stringify({
       textQuery,
-      languageCode: "it",
-      regionCode: "IT",
+      languageCode: locale.languageCode,
+      regionCode: locale.regionCode,
       maxResultCount: 10,
     }),
   });
@@ -233,26 +270,27 @@ async function uploadPhoto(cityName, placeName, buffer) {
   return data.publicUrl;
 }
 
-async function uploadGalleryPhotos(cityName, placeName, photoNames, existingGallery = []) {
-  if (!googlePhotosKey || !photoNames.length) return existingGallery;
+async function uploadGalleryPhotos(cityName, placeName, photoNames, existingGallery = [], maxGalleryPhotos = DEFAULT_MAX_GALLERY_PHOTOS) {
+  if (!googlePhotosKey || !photoNames.length || maxGalleryPhotos <= 0) return existingGallery;
 
   const gallery = [...existingGallery];
-  const namesToTry = photoNames.slice(1, 1 + MAX_GALLERY_PHOTOS - gallery.length);
+  const namesToTry = photoNames.slice(1, 1 + maxGalleryPhotos - gallery.length);
 
   for (const photoName of namesToTry) {
-    if (gallery.length >= MAX_GALLERY_PHOTOS) break;
+    if (gallery.length >= maxGalleryPhotos) break;
     const buf = await downloadPhoto(photoName);
     if (!buf) continue;
     const url = await uploadPhoto(cityName, placeName, buf);
     gallery.push(url);
-    console.log(`  Galleria foto ${gallery.length}/${MAX_GALLERY_PHOTOS}`);
+    console.log(`  Galleria foto ${gallery.length}/${maxGalleryPhotos}`);
     await sleep(PHOTO_DELAY_MS);
   }
 
   return gallery;
 }
 
-async function resolveCityIstat(cityName) {
+async function resolveCityIstat(cityName, countryCode) {
+  if (countryCode && countryCode !== "IT") return null;
   const variants = [cityName, cityName.replace(/^Reggio /, "Reggio di ")];
   for (const nome of variants) {
     const { data } = await sb
@@ -275,10 +313,11 @@ async function resolveCanonicalCityName(cityName) {
 }
 
 async function importFromGoogle(input) {
-  const query = [input.name, input.address, input.city, "Italy"].filter(Boolean).join(" ");
-  console.log(`Cerco su Google Places: "${query}"`);
+  const query = [input.name, input.zone, input.address, input.city, input.country].filter(Boolean).join(" ");
+  const locale = { regionCode: input.countryCode, languageCode: input.languageCode };
+  console.log(`Cerco su Google Places (${locale.regionCode}/${locale.languageCode}): "${query}"`);
 
-  const data = await searchPlaces(query);
+  const data = await searchPlaces(query, locale);
   const places = data.places ?? [];
   if (!places.length) {
     throw new Error("Nessun risultato Google Places");
@@ -313,11 +352,35 @@ async function importFromGoogle(input) {
 
   console.log(`\nSelezionato: ${place.displayName?.text} (score ${best.score})`);
 
-  const { data: existing } = await sb
-    .from("onboarding_hotels")
-    .select("id, main_photo_url, gallery_photo_urls, email, description")
-    .eq("place_id", place.id)
-    .maybeSingle();
+  if (input.previewOnly) {
+    const cityName = input.countryCode === "IT" ? await resolveCanonicalCityName(input.city) : input.city.trim();
+    return {
+      place_id: place.id,
+      nome: place.displayName?.text ?? input.name,
+      indirizzo: place.formattedAddress ?? input.address,
+      city_name: cityName,
+      city_istat: null,
+      lat: place.location?.latitude ?? input.lat,
+      lng: place.location?.longitude ?? input.lng,
+      google_maps_url: place.googleMapsUri ?? null,
+      website: place.websiteUri ?? input.website,
+      phone: place.nationalPhoneNumber ?? place.internationalPhoneNumber ?? input.phone,
+      email: input.email ?? null,
+      description: editorialDescription(place) ?? null,
+      main_photo_url: null,
+      gallery_photo_urls: null,
+      status: "unclaimed",
+    };
+  }
+
+  const galleryCap = maxGallerySlots(input);
+  const { data: existing } = sb
+    ? await sb
+        .from("onboarding_hotels")
+        .select("id, main_photo_url, gallery_photo_urls, email, description")
+        .eq("place_id", place.id)
+        .maybeSingle()
+    : { data: null };
 
   const placeDetails = await fetchPlaceDetails(place.id);
   const photoNames = [
@@ -337,12 +400,13 @@ async function importFromGoogle(input) {
 
   const existingGallery = Array.isArray(existing?.gallery_photo_urls) ? existing.gallery_photo_urls : [];
   let galleryPhotoUrls = existingGallery;
-  if (googlePhotosKey && uniquePhotoNames.length > 1 && galleryPhotoUrls.length < MAX_GALLERY_PHOTOS) {
+  if (googlePhotosKey && uniquePhotoNames.length > 1 && galleryPhotoUrls.length < galleryCap) {
     galleryPhotoUrls = await uploadGalleryPhotos(
       input.city,
       place.displayName?.text ?? input.name,
       uniquePhotoNames,
       galleryPhotoUrls,
+      galleryCap,
     );
     if (galleryPhotoUrls.length > existingGallery.length) {
       console.log(`Galleria: ${galleryPhotoUrls.length} foto`);
@@ -360,8 +424,8 @@ async function importFromGoogle(input) {
     if (email) console.log(`Email dal sito: ${email}`);
   }
 
-  const cityName = await resolveCanonicalCityName(input.city);
-  const cityIstat = await resolveCityIstat(input.city);
+  const cityName = input.countryCode === "IT" ? await resolveCanonicalCityName(input.city) : input.city.trim();
+  const cityIstat = await resolveCityIstat(input.city, input.countryCode);
 
   return {
     place_id: place.id,
@@ -384,8 +448,8 @@ async function importFromGoogle(input) {
 
 async function importManual(input) {
   console.log("Import manuale (Google Places non disponibile o --manual attivo)");
-  const cityName = await resolveCanonicalCityName(input.city);
-  const cityIstat = await resolveCityIstat(input.city);
+  const cityName = input.countryCode === "IT" ? await resolveCanonicalCityName(input.city) : input.city.trim();
+  const cityIstat = await resolveCityIstat(input.city, input.countryCode);
   const placeId = input.placeId ?? manualPlaceId(input.name, cityName);
 
   let email = input.email ?? null;
@@ -406,6 +470,8 @@ async function importManual(input) {
     website: input.website,
     phone: input.phone,
     email,
+    description: input.description ?? null,
+    description_en: input.description_en ?? null,
     main_photo_url: null,
     status: "unclaimed",
   };
@@ -446,10 +512,38 @@ async function main() {
     try {
       row = await importFromGoogle(input);
     } catch (err) {
+      if (input.previewOnly) throw err;
       console.warn(`Google Places fallito: ${err.message}`);
       console.warn("Provo import manuale con i dati forniti...");
       row = await importManual(input);
     }
+  }
+
+  if (input.previewOnly) {
+    console.log("\n--- PREVIEW (nessuna scrittura su Supabase) ---");
+    console.log(
+      JSON.stringify(
+        {
+          place_id: row.place_id,
+          nome: row.nome,
+          indirizzo: row.indirizzo,
+          city_name: row.city_name,
+          phone: row.phone,
+          website: row.website,
+          google_maps_url: row.google_maps_url,
+          lat: row.lat,
+          lng: row.lng,
+        },
+        null,
+        2,
+      ),
+    );
+    return;
+  }
+
+  if (!sb) {
+    console.error("Client Supabase non disponibile");
+    process.exit(1);
   }
 
   const { data: upserted, error } = await sb

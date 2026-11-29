@@ -1,0 +1,70 @@
+{
+  "defaults": {
+    "country": "United States",
+    "country_code": "US",
+    "language_code": "en",
+    "max_total_photos": 2
+  },
+  "hotels": [
+    {
+      "name": "The Plaza",
+      "city": "New York",
+      "city_id": "US-NYC",
+      "zone": "Midtown Manhattan"
+    },
+    {
+      "name": "PUBLIC Hotel New York",
+      "city": "New York",
+      "city_id": "US-NYC",
+      "zone": "Lower East Side"
+    },
+    {
+      "name": "The Beverly Hills Hotel",
+      "city": "Los Angeles",
+      "city_id": "US-LAX",
+      "zone": "Beverly Hills"
+    },
+    {
+      "name": "Hotel Figueroa",
+      "city": "Los Angeles",
+      "city_id": "US-LAX",
+      "zone": "Downtown LA"
+    },
+    {
+      "name": "The Langham, Chicago",
+      "city": "Chicago",
+      "city_id": "US-CHI",
+      "zone": "River North"
+    },
+    {
+      "name": "LondonHouse Chicago, Curio Collection by Hilton",
+      "city": "Chicago",
+      "city_id": "US-CHI",
+      "zone": "The Loop"
+    },
+    {
+      "name": "Hotel ZaZa Houston Museum District",
+      "city": "Houston",
+      "city_id": "US-HOU",
+      "zone": "Museum District"
+    },
+    {
+      "name": "The Post Oak Hotel at Uptown Houston",
+      "city": "Houston",
+      "city_id": "US-HOU",
+      "zone": "Uptown"
+    },
+    {
+      "name": "Arizona Biltmore, LXR Hotels & Resorts",
+      "city": "Phoenix",
+      "city_id": "US-PHX",
+      "zone": "Biltmore"
+    },
+    {
+      "name": "FOUND:RE Phoenix",
+      "city": "Phoenix",
+      "city_id": "US-PHX",
+      "zone": "Downtown Phoenix"
+    }
+  ]
+}
