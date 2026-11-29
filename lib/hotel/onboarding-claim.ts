@@ -1,5 +1,6 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { PENDING_CITY_ID, resolveCanonicalCityId } from "@/lib/constants/world-city-helpers";
+import { PENDING_CITY_ID } from "@/lib/constants/world-city-helpers";
+import { resolveOnboardingLocationMeta } from "@/lib/onboarding/resolve-onboarding-location";
 import { normalizePhoneE164 } from "@/lib/phone/normalize";
 
 type AppSupabase = SupabaseClient;
@@ -169,9 +170,10 @@ export function buildHotelFromOnboarding(
   onboarding: OnboardingHotelRow,
   structureType: string,
 ) {
+  const location = resolveOnboardingLocationMeta(onboarding.city_name, onboarding.indirizzo);
   const cityId =
-    resolveCanonicalCityId({ cityName: onboarding.city_name, countryCode: "IT" }) ??
-    `${String(onboarding.city_name).toLowerCase().replace(/ +/g, "-")}-it`;
+    location.cityId ??
+    `${location.countryCode}-${String(onboarding.city_name).toLowerCase().replace(/ +/g, "-")}`;
 
   return {
     user_id: userId,
@@ -182,8 +184,8 @@ export function buildHotelFromOnboarding(
     description: onboarding.description ?? null,
     description_en: onboarding.description_en ?? null,
     full_address: onboarding.indirizzo || onboarding.city_name,
-    country_code: "IT",
-    country_name: "Italia",
+    country_code: location.countryCode,
+    country_name: location.countryName,
     city_name: onboarding.city_name,
     city_id: cityId,
     specific_area: onboarding.indirizzo,

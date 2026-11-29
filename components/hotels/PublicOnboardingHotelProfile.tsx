@@ -8,8 +8,10 @@ import { pickLocalizedDescription } from "@/lib/i18n/localized-description";
 import { useLanguage } from "@/components/i18n/LanguageProvider";
 import { localizedPath } from "@/lib/i18n/routing";
 import { formatMessage } from "@/lib/i18n/format";
-import { resolveCanonicalCityId } from "@/lib/constants/world-city-helpers";
-import { majorWorldCities } from "@/lib/constants/world-cities";
+import {
+  localizedCountryLabel,
+  resolveOnboardingLocationMeta,
+} from "@/lib/onboarding/resolve-onboarding-location";
 import {
   buildContactEmailHref,
   buildTelHref,
@@ -85,16 +87,19 @@ export function PublicOnboardingHotelProfile() {
   const websiteUrl = hotel ? normalizeWebsiteUrl(hotel.website) : null;
   const whatsAppHref = hotel?.phone ? buildWhatsAppHref(hotel.nome, hotel.phone) : null;
   const addressLine = hotel?.indirizzo?.trim() || hotel?.city_name || t.hotel.addressUnavailable;
-  const cityId = hotel ? resolveCanonicalCityId({ cityName: hotel.city_name }) : null;
-  const countryName =
-    (cityId ? majorWorldCities.find((city) => city.city_id === cityId)?.country_name : null) ??
-    (cityId?.startsWith("GB-") ? "United Kingdom" : "Italia");
+  const locationMeta = hotel ? resolveOnboardingLocationMeta(hotel.city_name, hotel.indirizzo) : null;
+  const cityId = locationMeta?.cityId ?? null;
+  const countryName = locationMeta ? localizedCountryLabel(locationMeta.countryCode, locale) : "";
   const isClaimed = hotel?.status === "claimed";
   const isPendingVerification = hotel?.status === "pending_verification";
   const mapBackHref = hotel
     ? exploreMapBackHref(
         searchParams,
-        { city_id: cityId, city_name: hotel.city_name, country_code: cityId?.split("-")[0] ?? "IT" },
+        {
+          city_id: cityId,
+          city_name: hotel.city_name,
+          country_code: locationMeta?.countryCode ?? cityId?.split("-")[0] ?? "IT",
+        },
         hotelId,
       )
     : null;

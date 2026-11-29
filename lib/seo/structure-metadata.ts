@@ -33,11 +33,13 @@ export function buildStructurePageDescription(record: StructureSeoRecord, locale
   return buildStructurePageParagraphs(record, locale);
 }
 
-function countryIsoCode(countryName: string) {
-  const normalized = countryName.trim().toLowerCase();
+function countryIsoCode(record: StructureSeoRecord) {
+  if (record.countryCode?.trim().length === 2) return record.countryCode.trim().toUpperCase();
+  const normalized = record.countryName.trim().toLowerCase();
   if (normalized === "italia" || normalized === "italy") return "IT";
-  if (normalized.length === 2) return normalized.toUpperCase();
-  return countryName;
+  if (normalized === "united states" || normalized === "stati uniti") return "US";
+  if (record.countryName.length === 2) return record.countryName.toUpperCase();
+  return record.countryName;
 }
 
 function lodgingSchemaType(record: StructureSeoRecord) {
@@ -94,7 +96,7 @@ export function buildStructureJsonLd(record: StructureSeoRecord, pageUrl: string
       "@type": "PostalAddress",
       streetAddress: address,
       addressLocality: record.cityName,
-      addressCountry: countryIsoCode(record.countryName),
+      addressCountry: countryIsoCode(record),
       ...(geo ? { addressRegion: geo.regionName } : {}),
     },
     ...(geo

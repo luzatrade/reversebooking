@@ -22,6 +22,7 @@ import { fetchDestinationHubBySlug, fetchDestinationStructures } from "@/lib/seo
 import { getHotelFaq, getMarketingLabels } from "@/lib/i18n/seo-marketing";
 import { buildFaqPageJsonLd } from "@/lib/seo/faq-jsonld";
 import { canonicalUrl } from "@/lib/seo/canonical";
+import { localizedCountryLabel } from "@/lib/onboarding/resolve-onboarding-location";
 import {
   buildStructureTravelRequestHref,
   type StructureSeoRecord,
@@ -60,6 +61,7 @@ export async function StructureSeoPage({ record }: Props) {
   };
 
   const seoParagraphs = buildStructurePageParagraphs(record, locale);
+  const displayCountry = localizedCountryLabel(record.countryCode, locale);
   const geoSubtitle = buildStructureGeoSubtitle(record.cityName, record.countryName, locale);
   const pageUrl = canonicalUrl(localizedPath(locale, `/hotel/${record.slug}`));
 
@@ -102,7 +104,7 @@ export async function StructureSeoPage({ record }: Props) {
               <p className="text-xs font-medium uppercase tracking-wide text-amber-700 sm:text-sm">{profileLabel}</p>
               <h1 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">{record.name}</h1>
               <p className="mt-2 text-zinc-600 dark:text-zinc-400">
-                {kindLabel} · {record.cityName}, {record.countryName}
+                {kindLabel} · {record.cityName}, {displayCountry}
               </p>
               {geoSubtitle ? (
                 <p className="mt-1 text-sm font-medium text-[#0f4c81]">{geoSubtitle}</p>
