@@ -347,7 +347,7 @@ async function importFromGoogle(input) {
 
   if (input.previewOnly) {
     const cityName = input.countryCode === "IT" ? await resolveCanonicalCityName(input.city) : input.city.trim();
-  return {
+    return {
       place_id: place.id,
       nome: place.displayName?.text ?? input.name,
       indirizzo: place.formattedAddress ?? input.address,
