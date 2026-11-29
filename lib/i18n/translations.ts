@@ -302,6 +302,12 @@ export const translations = {
       createRequest: "Crea richiesta",
       dropYourRequest: "Crea la tua richiesta",
       dropYourRequestHintCta: "Scopri come funziona HotelsDrop",
+      daytripBanner: {
+        partnerBadge: "Offerta partner",
+        title: "Taxi privato e trasferimenti con conducente",
+        subtitle: "Viaggia comodamente da porta a porta con autisti locali.",
+        cta: "Scopri Daytrip",
+      },
       dropYourRequestModal: {
         title: "Cos'è HotelsDrop?",
         p1Before: "HotelsDrop è la piattaforma che rivoluziona il modo di prenotare un soggiorno grazie al suo innovativo sistema di ",
@@ -1723,6 +1729,12 @@ export const translations = {
       createRequest: "Create request",
       dropYourRequest: "Create your request",
       dropYourRequestHintCta: "See how HotelsDrop works",
+      daytripBanner: {
+        partnerBadge: "Partner offer",
+        title: "Private Rides & Transfers",
+        subtitle: "Travel door-to-door with local drivers.",
+        cta: "Discover Daytrip",
+      },
       dropYourRequestModal: {
         title: "What is HotelsDrop?",
         p1Before: "HotelsDrop is the platform revolutionizing how you book a stay through its innovative ",

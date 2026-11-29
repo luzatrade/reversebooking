@@ -26,6 +26,7 @@ import { formatAdvertiserPublicName, oneAdvertiserProfile } from "@/lib/advertis
 import { formatMessage } from "@/lib/i18n/format";
 import { destinationPublicPath, localizedPath } from "@/lib/i18n/routing";
 import { POPULAR_DESTINATION_CITIES } from "@/lib/seo/popular-destinations";
+import { DaytripHomeBanner } from "@/components/partners/DaytripHomeBanner";
 import { defaultDestinationCities } from "@/data/defaultDestinationCities";
 import { getStructureTypeLabels } from "@/lib/i18n/labels";
 import { createBrowserSupabaseClient } from "@/lib/supabase/client";
@@ -946,6 +947,8 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
         >
           {t.showcase.dropYourRequestHintCta}
         </button>
+
+        <DaytripHomeBanner />
 
         <section className="hd-bento-card overflow-hidden p-0">
           <CityHeroSlider selectedCity={selectedCity} onSelectCity={setSelectedCity} />
