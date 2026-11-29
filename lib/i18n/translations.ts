@@ -307,6 +307,10 @@ export const translations = {
         title: "Taxi privato e trasferimenti con conducente",
         subtitle: "Viaggia comodamente da porta a porta con autisti locali.",
         cta: "Scopri Daytrip",
+        logoAlt: "Logo Daytrip",
+        asideLabel: "Partner trasferimenti consigliato",
+        partnerDisclaimer:
+          "Servizio di trasferimenti offerto da Daytrip, partner esterno. HotelsDrop non gestisce le prenotazioni Daytrip.",
       },
       dropYourRequestModal: {
         title: "Cos'è HotelsDrop?",
@@ -1734,6 +1738,10 @@ export const translations = {
         title: "Private Rides & Transfers",
         subtitle: "Travel door-to-door with local drivers.",
         cta: "Discover Daytrip",
+        logoAlt: "Daytrip logo",
+        asideLabel: "Recommended transfer partner",
+        partnerDisclaimer:
+          "Transfer service provided by Daytrip, an external partner. HotelsDrop does not manage Daytrip bookings.",
       },
       dropYourRequestModal: {
         title: "What is HotelsDrop?",
