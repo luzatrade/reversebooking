@@ -25,6 +25,7 @@
     "import:us-pilot:descriptions": "node scripts/generate-us-pilot-descriptions-gemini.mjs --file data/us-top5-pilot-hotels.json --import",
     "import:us-pilot:manual": "node scripts/import-us-pilot-manual.mjs",
     "import:miami-beach": "node scripts/import-catalog-verified-batch.mjs --file data/miami-beach-hotels-verified.json",
+    "import:miami-batch2": "node scripts/import-catalog-verified-batch.mjs --file data/miami-hotels-verified-batch2.json",
     "photos:main-only-miami": "node scripts/enforce-google-main-photo-only.mjs --miami",
     "photos:main-only-us-pilot": "node scripts/enforce-google-main-photo-only.mjs --us-pilot",
     "translate:onboarding:list": "node scripts/translate-onboarding-descriptions.mjs list",

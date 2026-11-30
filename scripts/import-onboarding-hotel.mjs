@@ -444,7 +444,7 @@ async function importFromGoogle(input) {
     description,
     description_en,
     main_photo_url: photoUrl,
-    gallery_photo_urls: galleryPhotoUrls.length ? galleryPhotoUrls : null,
+    gallery_photo_urls: galleryPhotoUrls.length ? galleryPhotoUrls : [],
     status: "unclaimed",
   };
 }

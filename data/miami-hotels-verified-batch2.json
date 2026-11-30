@@ -1,0 +1,108 @@
+{
+  "defaults": {
+    "country": "United States",
+    "country_code": "US",
+    "language_code": "en",
+    "max_total_photos": 1,
+    "country_name": "United States"
+  },
+  "hotels": [
+    {
+      "name": "The Setai, Miami Beach",
+      "city": "Miami Beach",
+      "address": "2001 Collins Avenue, Miami Beach, FL 33139, United States",
+      "phone": "+1 305-600-3099",
+      "email": "reservations@thesetaihotel.com",
+      "website": "https://www.thesetaihotel.com/",
+      "description": "Situato fronte oceano all'altezza di Collins Avenue e 20th Street a South Beach, The Setai unisce un edificio storico Art Déco restaurato a una torre moderna in vetro con vista sull'Atlantico.\n\nSuite in teak e pietra naturale, tre piscine a temperatura controllata fronte mare, spa Valmont for The Setai Spa, accesso spiaggia con lettini, ristoranti Jaya, Ocean Grill e Japón.",
+      "description_en": "Set oceanfront at Collins Avenue and 20th Street in South Beach, The Setai pairs a restored historic Art Deco landmark with a modern glass tower overlooking the Atlantic.\n\nTeak-furnished suites, three temperature-controlled oceanfront pools, Valmont for The Setai Spa, beach lounger service, and onsite dining at Jaya, Ocean Grill, and Japón."
+    },
+    {
+      "name": "Loews Miami Beach Hotel",
+      "city": "Miami Beach",
+      "address": "1601 Collins Avenue, Miami Beach, FL 33139, United States",
+      "phone": "+1 305-604-1601",
+      "email": "loewshotelsreservations@loewshotels.com",
+      "website": "https://www.loewshotels.com/miami-beach",
+      "description": "Affacciato direttamente sull'oceano nel cuore di South Beach a pochi passi da Lincoln Road, il Loews Miami Beach Hotel è un ampio resort contemporaneo con accesso diretto alla spiaggia e grande piscina esterna tra palme e cabanas.\n\nIdeale per famiglie e congressuali: Sea Spa, centro fitness, ristoranti e lounge Preston's Market, Bar Collins e Nautilus.",
+      "description_en": "Situated directly on the oceanfront in the heart of South Beach just steps from Lincoln Road, Loews Miami Beach Hotel is a contemporary beachfront resort with direct beach access and a large outdoor pool framed by palms and private cabanas.\n\nSuited for families and leisure or business travelers, with Sea Spa, a fitness center, and onsite dining at Preston's Market, Bar Collins, and Nautilus."
+    },
+    {
+      "name": "Hotel Victor South Beach",
+      "city": "Miami Beach",
+      "address": "1144 Ocean Drive, Miami Beach, FL 33139, United States",
+      "phone": "+1 305-779-8700",
+      "email": "info@hotelvictorsouthbeach.com",
+      "website": "https://hotelvictorsouthbeach.com/",
+      "description": "Nel tratto centrale di Ocean Drive di fronte a South Beach e Lummus Park, l'Hotel Victor South Beach occupa uno storico edificio Art Déco dal design rinnovato.\n\nCamere e suite moderne, piscina sopraelevata vista oceano, K'Alma Spa con hammam e sauna, Wi‑Fi gratuito, bar a bordo piscina e sale meeting.",
+      "description_en": "Along central Ocean Drive directly across from South Beach and Lummus Park, Hotel Victor South Beach occupies a historic Art Deco building with refreshed contemporary interiors.\n\nStylish rooms and suites, an elevated oceanview pool deck, K'Alma Spa with hammam and sauna, complimentary Wi-Fi, pool bar, and meeting rooms."
+    },
+    {
+      "name": "Eden Roc Miami Beach",
+      "city": "Miami Beach",
+      "address": "4525 Collins Avenue, Miami Beach, FL 33140, United States",
+      "phone": "+1 305-704-7605",
+      "email": "reservations@nobuedenroc.com",
+      "website": "https://www.edenrochotelmiami.com/",
+      "description": "Progettato da Morris Lapidus a Mid-Beach su Collins Avenue, l'Eden Roc Miami Beach è un'icona MiMo affacciata sull'Atlantico.\n\nTre piscine esterne, spiaggia attrezzata, Esencia Wellness Spa, centro fitness, ristoranti Ocean Social e Nobu Miami, sale eventi.",
+      "description_en": "Originally designed by architect Morris Lapidus along Collins Avenue in Mid-Beach, Eden Roc Miami Beach is an oceanfront Miami Modern landmark.\n\nThree outdoor pools, direct beach access, Esencia Wellness Spa, fitness center, dining at Ocean Social and Nobu Miami, and event spaces."
+    },
+    {
+      "name": "Faena Hotel Miami Beach",
+      "city": "Miami Beach",
+      "address": "3201 Collins Avenue, Miami Beach, FL 33140, United States",
+      "phone": "+1 305-535-4697",
+      "email": "reservations-miamibeach@faena.com",
+      "website": "https://www.faena.com/miami-beach",
+      "description": "Cuore del Faena District a Mid-Beach, il Faena Hotel Miami Beach è un resort 5 stelle con interni teatrali Art Déco curati da Baz Luhrmann e Catherine Martin e opere d'arte in loco.\n\nServizio maggiordomo, Faena Playa spiaggia privata, piscina, Tierra Santa Healing House, ristoranti Los Fuegos e Pao, valet parking.",
+      "description_en": "Anchoring the Faena District on Collins Avenue in Mid-Beach, Faena Hotel Miami Beach is a 5-star oceanfront resort renowned for theatrical Art Deco interiors by Baz Luhrmann and Catherine Martin and museum-grade art.\n\nButler service, private Faena Playa beach club, outdoor pool, Tierra Santa Healing House spa, and signature dining at Los Fuegos and Pao, plus valet parking."
+    },
+    {
+      "name": "The Miami Beach EDITION",
+      "city": "Miami Beach",
+      "address": "2901 Collins Avenue, Miami Beach, FL 33140, United States",
+      "phone": "+1 786-257-4500",
+      "email": "mb.membership@editionhotels.com",
+      "website": "https://www.editionhotels.com/miami-beach/",
+      "description": "Affacciato sull'oceano al 2901 Collins Avenue tra Mid-Beach e South Beach, The Miami Beach EDITION occupa un complesso ristrutturato in giardini tropicali fronte mare.\n\nDue piscine esterne, beach club privato, spa, Matador Room e Market at EDITION; Basement con bowling e pista di pattinaggio su ghiaccio.",
+      "description_en": "Set oceanfront at 2901 Collins Avenue between Mid-Beach and South Beach, The Miami Beach EDITION sits in restored tropical beachfront gardens.\n\nTwo outdoor pools, private beach club, spa, Matador Room and Market at EDITION; Basement venue with boutique bowling and an indoor ice-skating rink."
+    },
+    {
+      "name": "The Ritz-Carlton, South Beach",
+      "city": "Miami Beach",
+      "address": "1 Lincoln Road, Miami Beach, FL 33139, United States",
+      "phone": "+1 786-276-4000",
+      "website": "https://www.ritzcarlton.com/en/hotels/miami/south-beach",
+      "description": "All'incrocio tra Lincoln Road e Collins Avenue sull'oceano a South Beach, The Ritz-Carlton, South Beach occupa un Art Déco restaurato firmato Morris Lapidus.\n\nSpiaggia diretta, piscina esterna vista mare, The Ritz-Carlton Spa, fitness, Fuego y Mar, Lapidus Bar, DiLido Beach Club e Club Lounge.",
+      "description_en": "Where Lincoln Road meets the ocean in South Beach, The Ritz-Carlton, South Beach occupies a restored Art Deco landmark by Morris Lapidus.\n\nDirect beach access, elevated oceanfront pool, The Ritz-Carlton Spa, fitness center, Fuego y Mar, Lapidus Bar, DiLido Beach Club, and Club Lounge."
+    },
+    {
+      "name": "Four Seasons Hotel Miami",
+      "city": "Miami",
+      "address": "1435 Brickell Avenue, Miami, FL 33131, United States",
+      "phone": "+1 305-358-3535",
+      "website": "https://www.fourseasons.com/miami/",
+      "description": "Nel distretto finanziario di Brickell con vista su Biscayne Bay e Downtown (circa 10 minuti da PortMiami), il Four Seasons Hotel Miami offre una terrazza di due acri al settimo piano con piscina riscaldata, cabanas e amache sull'acqua.\n\nCamere spaziose, The Spa ed Equinox fitness, Edge Brasserie e Bahia, concierge con vista baia.",
+      "description_en": "In Miami's Brickell financial district with Biscayne Bay and Downtown skyline views (approx. 10 minutes from PortMiami), Four Seasons Hotel Miami features a two-acre seventh-floor terrace with a heated pool, cabanas, and over-water hammocks.\n\nSpacious rooms, The Spa and Equinox fitness, Edge Brasserie and Bahia, and bay-view concierge service."
+    },
+    {
+      "name": "EAST Miami",
+      "city": "Miami",
+      "address": "788 Brickell Plaza, Miami, FL 33131, United States",
+      "phone": "+1 305-712-7000",
+      "email": "info@east-miami.com",
+      "website": "https://www.easthotels.com/en/miami/",
+      "description": "Integrato nel Brickell City Centre, EAST Miami è un hotel lifestyle con camere con balcone e residence suite.\n\nThe Pool & Deck con quattro piscine, palestra BEAST 24h, Quinto, Domain, e rooftop Sugar al 40° piano.",
+      "description_en": "Integrated atop Brickell City Centre, EAST Miami is a contemporary lifestyle hotel with private balconies and residence suites.\n\nThe Pool & Deck with four pools, 24-hour BEAST fitness, Quinto and Domain dining, and the 40th-floor Sugar rooftop bar."
+    },
+    {
+      "name": "Novotel Miami Brickell",
+      "city": "Miami",
+      "address": "1500 SW 1st Avenue, Miami, FL 33129, United States",
+      "phone": "+1 786-600-2600",
+      "website": "https://www.novotelmiami.com/",
+      "description": "A pochi passi da Brickell Avenue e dalla Metrorail, il Novotel Miami Brickell è un hotel moderno per business e leisure.\n\nPiscina panoramica sul tetto, Vista Pool Bar, UVA Restaurant & Bar, centro fitness, Wi‑Fi, sale meeting e vista su Biscayne Bay.",
+      "description_en": "Steps from Brickell Avenue dining and the Metrorail, Novotel Miami Brickell is a modern hotel for business and leisure travelers.\n\nRooftop pool deck, Vista Pool Bar, UVA Restaurant & Bar, fitness center, Wi-Fi, meeting rooms, and Biscayne Bay skyline views."
+    }
+  ]
+}
