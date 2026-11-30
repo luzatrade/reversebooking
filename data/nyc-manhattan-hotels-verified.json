@@ -1,0 +1,111 @@
+{
+  "defaults": {
+    "country": "United States",
+    "country_code": "US",
+    "language_code": "en",
+    "max_total_photos": 1,
+    "city": "New York",
+    "city_id": "US-NYC"
+  },
+  "hotels": [
+    {
+      "name": "The Ludlow Hotel",
+      "address": "180 Ludlow Street, New York, NY 10002, United States",
+      "phone": "+1 212-432-1818",
+      "email": "reservations@ludlowhotel.com",
+      "website": "https://www.ludlowhotel.com/",
+      "zone": "Lower East Side",
+      "description": "Su Ludlow Street nel Lower East Side, a pochi passi da Katz's Delicatessen e dai locali del quartiere, The Ludlow Hotel occupa una torre in mattoni rossi ispirata all'architettura industriale newyorkese.\n\nCamere con arredi artigianali, parquet e finestre a tutta altezza sullo skyline; Dirty French, giardino interno con camino, palestra 24h, servizio in camera e Wi‑Fi.",
+      "description_en": "On Ludlow Street in the Lower East Side, steps from Katz's Delicatessen and neighborhood nightlife, The Ludlow Hotel occupies a red-brick tower inspired by New York's industrial heritage.\n\nArtisan furnishings, hardwood floors, and large casement windows with skyline views; onsite Dirty French, a trellis-covered garden, 24-hour fitness center, room service, and Wi-Fi."
+    },
+    {
+      "name": "The Wallace",
+      "address": "242 West 76th Street, New York, NY 10023, United States",
+      "phone": "+1 212-362-1006",
+      "email": "reservations@thewallace.com",
+      "website": "https://www.thewallace.com/",
+      "zone": "Upper West Side",
+      "description": "Su una strada alberata dell'Upper West Side tra Broadway e West End Avenue, vicino a Central Park e al Beacon Theatre, The Wallace è un boutique hotel in un edificio anni '20 rinnovato.\n\nCamere e suite ampie per Manhattan, The Wallace Lounge, fitness 24h, Wi‑Fi, concierge e sale meeting.",
+      "description_en": "On a tree-lined Upper West Side street between Broadway and West End Avenue, near Central Park and the Beacon Theatre, The Wallace is a boutique hotel in a renovated 1920s building.\n\nGenerously sized rooms and suites, The Wallace Lounge, 24-hour fitness, Wi-Fi, concierge, and meeting rooms."
+    },
+    {
+      "name": "Arthouse Hotel New York City",
+      "address": "2178 Broadway, New York, NY 10024, United States",
+      "phone": "+1 212-362-1100",
+      "email": "reservations@arthousehotelnyc.com",
+      "website": "https://www.arthousehotelnyc.com/",
+      "zone": "Upper West Side",
+      "description": "Su Broadway all'angolo con la 77th Street, a isolati dall'American Museum of Natural History e Central Park, l'Arthouse Hotel unisce fascino storico e dettagli artistici contemporanei.\n\nCamere moderne, terrazza al 16° piano, palestra 24h, Serafina, Arthouse Bar, Wi‑Fi; pet-friendly.",
+      "description_en": "On Broadway at 77th Street on the Upper West Side, blocks from the American Museum of Natural History and Central Park, Arthouse Hotel New York City blends historic charm with contemporary art.\n\nModern rooms, a 16th-floor rooftop terrace, 24-hour fitness, Serafina, a 1920s-inspired lobby bar, Wi-Fi; pet-friendly."
+    },
+    {
+      "name": "Pestana Park Avenue",
+      "address": "23 East 39th Street, New York, NY 10016, United States",
+      "phone": "+1 212-776-4090",
+      "email": "guest.parkavenue@pestana.com",
+      "website": "https://www.pestana.com/en/hotel/pestana-park-avenue",
+      "zone": "Murray Hill",
+      "description": "Sulla East 39th Street tra Madison e Park Avenue a Murray Hill, a pochi minuti da Grand Central, Bryant Park e la New York Public Library, Pestana Park Avenue è un boutique raccolto e moderno.\n\nCamere lineari, patio esterno, Wi‑Fi e reception 24h; base centrale per business e leisure.",
+      "description_en": "On East 39th Street between Madison and Park Avenues in Murray Hill, a short walk from Grand Central Terminal, Bryant Park, and the New York Public Library, Pestana Park Avenue is a sleek boutique hotel.\n\nStreamlined rooms, a small outdoor patio, Wi-Fi, and 24-hour reception; a well-connected Midtown base."
+    },
+    {
+      "name": "The Mercer",
+      "address": "147 Mercer Street, New York, NY 10012, United States",
+      "phone": "+1 212-966-6060",
+      "email": "reservations@mercerhotel.com",
+      "website": "https://www.mercerhotel.com/",
+      "zone": "SoHo",
+      "description": "In un Romanesque Revival tra Mercer e Prince Street nel cuore di SoHo, The Mercer è tra i boutique hotel più iconici di downtown Manhattan.\n\nSuite loft con soffitti alti e interni Christian Liaigre, Sartiano's, lobby bar, concierge 24h e palestre vicine; pet-friendly.",
+      "description_en": "In a historic Romanesque Revival building at Mercer and Prince Streets in SoHo, The Mercer is a signature downtown Manhattan boutique hotel.\n\nLoft-style rooms and suites with high ceilings and Christian Liaigre interiors, Sartiano's, a lobby bar, 24-hour concierge; pet-friendly."
+    },
+    {
+      "name": "The Dominick",
+      "address": "246 Spring Street, New York, NY 10013, United States",
+      "phone": "+1 212-842-5500",
+      "email": "reservations@thedominickhotel.com",
+      "website": "https://www.thedominickhotel.com/",
+      "zone": "SoHo",
+      "description": "Su Spring Street tra SoHo e Hudson Square, The Dominick è una torre di 46 piani con camere e suite a vetrate su Hudson e skyline.\n\nPiscina stagionale al 7° piano, Babor Signature Spa con hammam, fitness, Vestry, El Ta'koy e Mezzanine.",
+      "description_en": "Rising 46 stories on Spring Street where SoHo meets Hudson Square, The Dominick offers spacious rooms with floor-to-ceiling Hudson River and skyline views.\n\nSeasonal seventh-floor pool deck, Babor Signature Spa with hammam, fitness center, and dining at Vestry, El Ta'koy, and Mezzanine."
+    },
+    {
+      "name": "The New York EDITION",
+      "address": "5 Madison Avenue, New York, NY 10010, United States",
+      "phone": "+1 212-413-4200",
+      "email": "reservations.nyc@editionhotels.com",
+      "website": "https://www.editionhotels.com/new-york/",
+      "zone": "Flatiron",
+      "description": "Nella torre dell'orologio della Metropolitan Life su Madison Avenue di fronte a Madison Square Park, The New York EDITION domina viste a 360° sullo skyline.\n\nCamere minimaliste in rovere, spa, palestra 24h, The Clocktower con bar e sala biliardo; vista Empire State Building.",
+      "description_en": "Inside the Metropolitan Life clock tower on Madison Avenue across from Madison Square Park, The New York EDITION commands 360-degree Manhattan views.\n\nOak-finished minimalist rooms, intimate spa, 24-hour fitness, and The Clocktower restaurant and billiards bar; Empire State Building views."
+    },
+    {
+      "name": "The Greenwich Hotel",
+      "address": "377 Greenwich Street, New York, NY 10013, United States",
+      "phone": "+1 212-941-8900",
+      "email": "reservations@thegreenwichhotel.com",
+      "website": "https://www.thegreenwichhotel.com/",
+      "zone": "Tribeca",
+      "description": "Nel cuore di Tribeca su Greenwich Street, The Greenwich Hotel offre camere uniche con antiquariato, tessuti artigianali e bagni in marmo o piastrelle marocchine.\n\nShibui Spa con piscina coperta sotto il tetto di fattoria giapponese, Locanda Verde, cortile riservato, palestra e Wi‑Fi.",
+      "description_en": "In the heart of Tribeca on Greenwich Street, The Greenwich Hotel features individually designed rooms with antiques, hand-loomed textiles, and marble or Moroccan-tiled baths.\n\nShibui Spa with a lantern-lit indoor pool beneath a Japanese farmhouse roof, Locanda Verde, guests-only courtyard, fitness, and Wi-Fi."
+    },
+    {
+      "name": "Four Seasons Hotel New York Downtown",
+      "address": "27 Barclay Street, New York, NY 10007, United States",
+      "phone": "+1 646-880-1999",
+      "website": "https://www.fourseasons.com/newyorkdowntown/",
+      "zone": "Tribeca",
+      "description": "Su Barclay Street tra Tribeca e il Financial District, vicino al World Trade Center e all'Oculus, il Four Seasons New York Downtown è in una torre di Robert A.M. Stern.\n\nCamere ampie, spa, fitness 24h, piscina coperta riscalda da 75 piedi, CUT by Wolfgang Puck e concierge.",
+      "description_en": "On Barclay Street where Tribeca meets the Financial District, steps from the World Trade Center and the Oculus, Four Seasons Hotel New York Downtown occupies a Robert A.M. Stern tower.\n\nSpacious rooms, full-service spa, 24-hour fitness, a 75-foot heated indoor pool, CUT by Wolfgang Puck, and concierge."
+    },
+    {
+      "name": "Arlo NoMad",
+      "address": "11 East 31st Street, New York, NY 10016, United States",
+      "phone": "+1 212-806-7000",
+      "email": "info@arlohotels.com",
+      "website": "https://www.arlohotels.com/nomad/",
+      "zone": "NoMad",
+      "description": "Sulla East 31st Street tra Fifth e Madison nel NoMad, a isolati dall'Empire State Building e Madison Square Park, Arlo NoMad è un micro-boutique per viaggiatori urbani.\n\nCamere compatte a vetrate, coworking in lobby, NoMad Diner, rooftop A.R.T. NoMad al 31° piano con vista sull'Empire State, fitness e Wi‑Fi.",
+      "description_en": "On East 31st Street between Fifth and Madison in NoMad, blocks from the Empire State Building and Madison Square Park, Arlo NoMad is a modern micro-boutique for urban travelers.\n\nEfficient glass-walled rooms, lobby coworking, NoMad Diner, and the 31st-floor A.R.T. NoMad rooftop lounge facing the Empire State Building, plus fitness and Wi-Fi."
+    }
+  ]
+}
