@@ -15,6 +15,10 @@ import { createClient } from "@supabase/supabase-js";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 dotenv.config({ path: resolve(__dirname, "../.env.local"), override: true });
+if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.SUPABASE_SERVICE_ROLE_KEY) {
+  console.error("Mancano variabili Supabase");
+  process.exit(1);
+}
 
 const args = process.argv.slice(2);
 const modeMiami = args.includes("--miami");
@@ -37,21 +41,27 @@ function isRealStorageUrl(url) {
 }
 
 async function main() {
-  let q = sb
-    .from("onboarding_hotels")
-    .select("id, nome, city_name, main_photo_url, gallery_photo_urls, place_id")
-    .not("place_id", "like", "manual:%");
+  const select = "id, nome, city_name, main_photo_url, gallery_photo_urls, place_id";
+  let data = [];
 
-  const { data, error } = await q;
-  if (error) throw error;
+  if (modeMiami) {
+    const res = await sb.from("onboarding_hotels").select(select).eq("city_name", "Miami Beach");
+    if (res.error) throw res.error;
+    data = res.data ?? [];
+  } else if (modePilot) {
+    const res = await sb
+      .from("onboarding_hotels")
+      .select(select)
+      .in("city_name", [...US_PILOT_CITIES]);
+    if (res.error) throw res.error;
+    data = res.data ?? [];
+  } else {
+    const res = await sb.from("onboarding_hotels").select(select).not("place_id", "like", "manual:%").limit(5000);
+    if (res.error) throw res.error;
+    data = res.data ?? [];
+  }
 
-  const rows = (data ?? []).filter((row) => {
-    if (!row.place_id?.startsWith("ChIJ")) return false;
-    if (modeMiami) return row.city_name === "Miami Beach";
-    if (modePilot) return US_PILOT_CITIES.has(row.city_name);
-    if (modeAll) return true;
-    return false;
-  });
+  const rows = data.filter((row) => row.place_id?.startsWith("ChIJ"));
 
   let updated = 0;
   let skipped = 0;
