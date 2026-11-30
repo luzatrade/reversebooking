@@ -85,6 +85,9 @@ function runSingleImport(hotel, { manual, previewOnly }) {
     if (hotel.language_code) args.push("--language-code", hotel.language_code);
     if (hotel.max_total_photos != null) args.push("--max-total-photos", String(hotel.max_total_photos));
     if (hotel.zone) args.push("--zone", hotel.zone);
+    if (hotel.email) args.push("--email", hotel.email);
+    if (hotel.description) args.push("--description", hotel.description);
+    if (hotel.description_en) args.push("--description-en", hotel.description_en);
     if (manual) args.push("--manual");
     if (previewOnly) args.push("--preview-only");
 

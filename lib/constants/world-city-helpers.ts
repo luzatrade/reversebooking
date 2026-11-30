@@ -201,6 +201,8 @@ const CITY_NAME_ALIASES: Record<string, string> = {
   phuket: "TH-HKT",
   bangkok: "TH-BKK",
   "new york": "US-NYC",
+  "miami beach": "US-MIA",
+  miami: "US-MIA",
   chicago: "US-CHI",
   houston: "US-HOU",
   phoenix: "US-PHX",

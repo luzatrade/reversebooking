@@ -1,0 +1,57 @@
+{
+  "defaults": {
+    "country": "United States",
+    "country_code": "US",
+    "language_code": "en",
+    "max_total_photos": 2,
+    "city": "Miami Beach",
+    "city_id": "US-MIA"
+  },
+  "hotels": [
+    {
+      "name": "The Palms Hotel & Spa",
+      "address": "3025 Collins Avenue, Miami Beach, FL 33140, United States",
+      "phone": "+1 305-534-0505",
+      "email": "info@thepalmshotel.com",
+      "website": "https://www.thepalmshotel.com/",
+      "description": "Situato direttamente sull'oceano lungo Collins Avenue a Mid-Beach, The Palms Hotel & Spa è un boutique resort indipendente immerso in giardini tropicali con accesso diretto alla spiaggia e al Miami Beach Boardwalk, a circa 100 metri.\n\nLa struttura privilegia benessere olistico e sostenibilità: spa completa, lezioni di wellness, palestra, piscina esterna riscaldata e servizio spiaggia. L'offerta gastronomica ruota su Essensia con cucina stagionale e locale, Tiki Bar a bordo piscina, Wi‑Fi ad alta velocità, bar & lounge, servizio in camera e concierge.",
+      "description_en": "Located directly on the oceanfront along Collins Avenue in Mid-Beach, The Palms Hotel & Spa is an independent boutique resort set amidst lush tropical gardens with direct access to the beach and the Miami Beach Boardwalk, approximately 100 m away.\n\nThe property focuses on holistic wellness and sustainability, with a full-service spa, daily wellness classes, a fitness center, a heated outdoor pool, and full beach service. Dining centers on Essensia Restaurant with seasonal, locally sourced cuisine, a poolside Tiki Bar, high-speed Wi-Fi, bars & lounges, in-room dining, and concierge services."
+    },
+    {
+      "name": "The Betsy Hotel",
+      "address": "1440 Ocean Drive, Miami Beach, FL 33139, United States",
+      "phone": "+1 305-531-6100",
+      "email": "concierge@thebetsyhotel.com",
+      "website": "https://www.thebetsyhotel.com/",
+      "description": "Affacciato su Ocean Drive nel cuore dell'Art Deco District di South Beach, di fronte a Lummus Park (50 m) e a pochi passi dalla spiaggia (150 m), The Betsy Hotel unisce architettura georgiana tropicale e vocazione culturale.\n\nCollezioni d'arte curate, biblioteca aperta 24 ore su 24 e jazz dal vivo al Piano Bar completano due piscine (infinity sul tetto con vista oceano e skyline), terrazze solarium, palestra, yoga all'alba e ristorazione da LT Steak & Seafood e The Alley; struttura pet-friendly.",
+      "description_en": "Overlooking Ocean Drive in the heart of South Beach's Art Deco District, directly across from Lummus Park (50 m) and steps from South Beach (150 m), The Betsy Hotel blends tropical Georgian architecture with a strong arts and culture focus.\n\nCurated art exhibitions, a 24-hour library, and nightly live jazz at the Piano Bar complement two pools—including a rooftop infinity pool with panoramic ocean and skyline views—sundecks, a fitness center, daily sunrise yoga, and dining at LT Steak & Seafood and The Alley; pet-friendly."
+    },
+    {
+      "name": "Esmé Miami Beach",
+      "address": "1438 Washington Avenue, Miami Beach, FL 33139, United States",
+      "phone": "+1 305-615-4221",
+      "email": "info@esmehotel.com",
+      "website": "https://www.esmehotel.com/",
+      "description": "Tra Washington Avenue e la storica Española Way (50 m), nel cuore vibrante di South Beach, Esmé Miami Beach occupa un complesso degli anni '20 di edifici collegati da passaggi e cortili interni.\n\nAtmosfera boutique lifestyle con terrazza panoramica The Roof (piscina, cabanas, lettini, cocktail lounge), Sunshine Coffee, Sushi Bar, The Joyce, drink hour giornaliero gratuito per gli ospiti, dotazioni per l'accessibilità; la spiaggia di South Beach è a circa 640 metri.",
+      "description_en": "Tucked between Washington Avenue and historic Española Way (50 m away) in vibrant South Beach, Esmé Miami Beach occupies a restored 1920s village-style complex of interconnected buildings, paseos, and courtyards.\n\nAn intimate boutique lifestyle atmosphere culminates at The Roof rooftop oasis with pool, cabanas, daybeds, and a cocktail lounge, plus Sunshine Coffee, Sushi Bar, The Joyce, a complimentary daily guest drink hour, and accessibility features; South Beach is roughly 640 meters away."
+    },
+    {
+      "name": "The Savoy Hotel & Beach Club",
+      "address": "425 Ocean Drive, Miami Beach, FL 33139, United States",
+      "phone": "+1 305-532-0200",
+      "email": "reservations@savoymiami.com",
+      "website": "https://www.savoy-miami.com/",
+      "description": "All'estremità meridionale di Ocean Drive, nel quartiere South of Fifth (SoFi) a Miami Beach, The Savoy Hotel & Beach Club occupa due edifici Art Déco in un cortile privato con accesso diretto alla spiaggia e al boardwalk, a circa 50 metri.\n\nCamere e suite spaziose, due piscine esterne, beach club privato con lettini, ombrelloni e teli, ristorante e bar Sandbar, yoga in spiaggia, sala fitness, biblioteca in lobby, Wi‑Fi, pulizia giornaliera; pet-friendly su discrezione dell'hotel.",
+      "description_en": "At the southern end of Ocean Drive in Miami Beach's South of Fifth (SoFi) neighborhood, The Savoy Hotel & Beach Club spans two Art Deco buildings within a private courtyard with direct access to South Beach and the boardwalk, approximately 50 m away.\n\nSpacious rooms and suites, two outdoor pools, a private beach club with lounge chairs, umbrellas, and towels, plus the Sandbar restaurant and bar, beach yoga, a fitness room, lobby library, Wi-Fi, and daily housekeeping; pet-friendly at hotel discretion."
+    },
+    {
+      "name": "Carillon Miami Wellness Resort",
+      "address": "6801 Collins Avenue, Miami Beach, FL 33141, United States",
+      "phone": "+1 305-514-7000",
+      "email": "reservations@carillonhotel.com",
+      "website": "https://www.carillonhotel.com/",
+      "description": "Fronte oceano a North Beach lungo Collins Avenue, a circa 100 metri dal North Beach Oceanside Park & Boardwalk, il Carillon Miami Wellness Resort è un resort 5 stelle con appartamenti di lusso e cucine attrezzate.\n\nSpa di oltre 6.500 m² con circuito di idroterapia, trattamenti medici e olistici, centro fitness vista oceano con parete d'arrampicata indoor, corsi sportivi, quattro piscine esterne (inclusa zona adulti), ristorante The Strand Bar & Grill, Wi‑Fi, valet parking; pet-friendly.",
+      "description_en": "Oceanfront in North Beach along Collins Avenue, approximately 100 m from North Beach Oceanside Park & Boardwalk, Carillon Miami Wellness Resort is an all-suite 5-star resort with spacious luxury apartments and fully equipped kitchens.\n\nA 70,000-square-foot spa and thermal hydrotherapy circuit supports integrative medical and holistic wellness programs, alongside an oceanfront fitness center with a two-story indoor rock climbing wall, daily fitness classes, four outdoor pools (including adults-only), dining at The Strand Bar & Grill, free Wi-Fi, valet parking; pet-friendly."
+    }
+  ]
+}

@@ -413,8 +413,10 @@ async function importFromGoogle(input) {
     }
   }
 
-  const description = existing?.description ?? editorialDescription(place) ?? placeDetails.editorialSummary ?? null;
-  if (description && !existing?.description) {
+  const description =
+    input.description ?? existing?.description ?? editorialDescription(place) ?? placeDetails.editorialSummary ?? null;
+  const description_en = input.description_en ?? existing?.description_en ?? null;
+  if (description && !input.description && !existing?.description) {
     console.log(`Descrizione: ${description.slice(0, 80)}${description.length > 80 ? "…" : ""}`);
   }
 
@@ -440,6 +442,7 @@ async function importFromGoogle(input) {
     phone: place.nationalPhoneNumber ?? place.internationalPhoneNumber ?? input.phone,
     email,
     description,
+    description_en,
     main_photo_url: photoUrl,
     gallery_photo_urls: galleryPhotoUrls.length ? galleryPhotoUrls : null,
     status: "unclaimed",
