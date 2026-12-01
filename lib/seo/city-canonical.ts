@@ -30,6 +30,11 @@ const cityAliases: Record<string, string[]> = {
   reggio: ["reggio calabria", "reggio di calabria"],
   london: ["londra"],
   londra: ["london"],
+  miami: ["miami beach"],
+  "miami beach": ["miami"],
+  "new york": ["brooklyn", "williamsburg"],
+  brooklyn: ["new york", "williamsburg"],
+  williamsburg: ["new york", "brooklyn"],
   paris: ["parigi"],
   parigi: ["paris"],
   berlin: ["berlino"],
@@ -120,6 +125,11 @@ const preferredDestinationSlugKey: Record<string, string> = {
   cagliari: "cagliari",
   sardegna: "cagliari",
   sardinia: "cagliari",
+  miami: "miami",
+  "miami beach": "miami",
+  "new york": "new-york",
+  brooklyn: "new-york",
+  williamsburg: "new-york",
 };
 
 function normalize(value: string) {

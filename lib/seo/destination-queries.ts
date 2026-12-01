@@ -1,5 +1,6 @@
 import { createServiceRoleClient, withSupabaseFallback } from "@/lib/supabase/admin";
 import { cityHeroImages } from "@/data/cityHeroImages";
+import { majorWorldCities } from "@/lib/constants/world-cities";
 import { resolveCanonicalCityId } from "@/lib/constants/world-city-helpers";
 import { onboardingCitySearchNames, supabaseCityNameOrFilter } from "@/lib/onboarding/city-match";
 import { buildDestinationSlug, cityLookupNames } from "@/lib/seo/city-canonical";
@@ -15,6 +16,16 @@ import { POPULAR_DESTINATION_CITIES } from "@/lib/seo/popular-destinations";
 export const DESTINATION_MIN_STRUCTURES = 1;
 export const DESTINATION_PAGE_SIZE = 48;
 export const POPULAR_DESTINATIONS_LIMIT = 20;
+
+function destinationHubLabelForCityName(cityName: string): string {
+  const cityId = resolveCanonicalCityId({ cityName });
+  const catalog = cityId ? majorWorldCities.find((city) => city.city_id === cityId) : undefined;
+  return catalog?.city_name ?? cityName;
+}
+
+function destinationHubSlugForCityName(cityName: string): string {
+  return buildDestinationSlug(destinationHubLabelForCityName(cityName));
+}
 
 export type DestinationHub = {
   slug: string;
@@ -126,17 +137,18 @@ async function loadDestinationIndex(): Promise<DestinationIndex> {
   function addStructure(cityName: string, item: DestinationStructureItem) {
     if (!structureHasMainPhoto(item)) return;
 
-    // Merge by canonical destination slug so Rome/Roma (and IT/EN aliases) share one hub.
-    const hubSlug = buildDestinationSlug(cityName);
+    // Merge by canonical destination slug (Rome/Roma, Miami/Miami Beach, New York/Brooklyn, …).
+    const hubLabel = destinationHubLabelForCityName(cityName);
+    const hubSlug = buildDestinationSlug(hubLabel);
     if (!hubSlug) return;
     const hubKey = hubSlug;
     const bucket = structuresByHubKey.get(hubKey) ?? {
       slug: hubSlug,
-      displayName: cityName,
+      displayName: hubLabel,
       items: new Map<string, DestinationStructureItem>(),
     };
     bucket.slug = hubSlug;
-    bucket.displayName = pickDisplayName(bucket.displayName, cityName);
+    bucket.displayName = pickDisplayName(bucket.displayName, hubLabel);
     bucket.items.set(item.slug, item);
     structuresByHubKey.set(hubKey, bucket);
   }
@@ -291,7 +303,7 @@ async function loadSoftDestinationHubUnsafe(
       mainPhotoUrl: row.main_photo_url ?? null,
     };
     if (!structureHasMainPhoto(item)) continue;
-    if (buildDestinationSlug(String(row.city_name ?? "")) !== slug) continue;
+    if (destinationHubSlugForCityName(String(row.city_name ?? "")) !== slug) continue;
     itemsBySlug.set(itemSlug, item);
   }
 
@@ -306,7 +318,7 @@ async function loadSoftDestinationHubUnsafe(
       mainPhotoUrl: row.main_photo_url ?? null,
     };
     if (!structureHasMainPhoto(item)) continue;
-    if (buildDestinationSlug(String(row.city_name ?? "")) !== slug) continue;
+    if (destinationHubSlugForCityName(String(row.city_name ?? "")) !== slug) continue;
     itemsBySlug.set(itemSlug, item);
   }
 

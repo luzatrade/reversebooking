@@ -241,3 +241,26 @@ export function resolveCanonicalCityId(input: {
 
   return cityId || null;
 }
+
+/** Nomi `city_name` (catalogo + alias) da usare in query Supabase per un hub canonico. */
+export function cityNameVariantsForCanonicalId(cityId: string): string[] {
+  const normalizedId = cityId.trim();
+  if (!normalizedId) return [];
+
+  const names = new Set<string>();
+  const catalog = majorWorldCities.find((city) => city.city_id === normalizedId);
+  if (catalog?.city_name) names.add(catalog.city_name);
+
+  for (const [alias, id] of Object.entries(CITY_NAME_ALIASES)) {
+    if (id !== normalizedId) continue;
+    const title = alias
+      .split(" ")
+      .filter(Boolean)
+      .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+      .join(" ");
+    names.add(title);
+    names.add(alias);
+  }
+
+  return [...names];
+}

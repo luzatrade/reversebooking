@@ -1,4 +1,4 @@
-import { resolveCanonicalCityId } from "@/lib/constants/world-city-helpers";
+import { cityNameVariantsForCanonicalId, resolveCanonicalCityId } from "@/lib/constants/world-city-helpers";
 import { majorWorldCities } from "@/lib/constants/world-cities";
 
 const cityAliases: Record<string, string[]> = {
@@ -68,6 +68,11 @@ export function onboardingCitySearchNames(input: {
     ? majorWorldCities.find((city) => city.city_id === canonicalId)
     : undefined;
   const names = cityLookupNames(catalogCity?.city_name ?? input.cityName);
+  if (canonicalId) {
+    for (const variant of cityNameVariantsForCanonicalId(canonicalId)) {
+      for (const name of cityLookupNames(variant)) names.push(name);
+    }
+  }
   if (input.cityName.trim()) {
     for (const name of cityLookupNames(input.cityName)) names.push(name);
   }
