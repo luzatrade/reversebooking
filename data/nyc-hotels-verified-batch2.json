@@ -1,0 +1,130 @@
+{
+  "defaults": {
+    "country": "United States",
+    "country_code": "US",
+    "language_code": "en",
+    "max_total_photos": 1
+  },
+  "hotels": [
+    {
+      "name": "The High Line Hotel",
+      "city": "New York",
+      "city_id": "US-NYC",
+      "address": "180 Tenth Avenue, New York, NY 10011, United States",
+      "phone": "+1 212-929-3888",
+      "email": "reservations@thehighlinehotel.com",
+      "website": "https://www.thehighlinehotel.com/",
+      "zone": "Chelsea",
+      "description": "Su Tenth Avenue tra la 20th e la 21st Street a Chelsea, adiacente alla High Line e alle gallerie, The High Line Hotel occupa un Collegiate Gothic del 1895 (ex seminario).\n\nCamere vintage uniche, giardino interno, Intelligentsia Coffee, cocktail bar, biciclette gratuite, Wi‑Fi; pet-friendly.",
+      "description_en": "On Tenth Avenue between 20th and 21st Streets in Chelsea, adjacent to the High Line and galleries, The High Line Hotel occupies a landmark 1895 Collegiate Gothic building.\n\nIndividually appointed vintage rooms, a tree-lined courtyard, Intelligentsia coffee bar, cocktails, complimentary bicycles, and Wi-Fi; pet-friendly."
+    },
+    {
+      "name": "The Moore",
+      "city": "New York",
+      "city_id": "US-NYC",
+      "address": "300 West 22nd Street, New York, NY 10011, United States",
+      "phone": "+1 212-255-1500",
+      "email": "reservations@themoorenyc.com",
+      "website": "https://www.themoorenyc.com/",
+      "zone": "Chelsea",
+      "description": "All'angolo West 22nd Street e Eighth Avenue a Chelsea, vicino a High Line, Chelsea Market e metro, The Moore è un boutique contemporaneo essenziale.\n\nCamere luminose, caffetteria in lobby, palestra, terrazza sul tetto con vista skyline e Wi‑Fi.",
+      "description_en": "At West 22nd Street and Eighth Avenue in Chelsea, near the High Line, Chelsea Market, and subway lines, The Moore is a streamlined contemporary boutique hotel.\n\nBright modern rooms, lobby coffee shop, fitness center, rooftop terrace with Manhattan views, and Wi-Fi."
+    },
+    {
+      "name": "The Mark",
+      "city": "New York",
+      "city_id": "US-NYC",
+      "address": "25 East 77th Street, New York, NY 10075, United States",
+      "phone": "+1 212-744-4300",
+      "email": "reservations@themarkhotel.com",
+      "website": "https://www.themarkhotel.com/",
+      "zone": "Upper East Side",
+      "description": "Tra Madison Avenue e East 77th Street, a un isolato da Central Park e dal Met, The Mark è un landmark del 1927 reinterpretato da Jacques Grange.\n\nCamere e suite 5 stelle, The Mark Restaurant by Jean-Georges, The Mark Bar, salon Frédéric Fekkai, fitness 24h e concierge.",
+      "description_en": "At Madison Avenue and East 77th Street on the Upper East Side, one block from Central Park and the Met, The Mark is a 1927 landmark reimagined by Jacques Grange.\n\nLuxury rooms and suites, The Mark Restaurant by Jean-Georges, The Mark Bar, Frédéric Fekkai Salon, 24-hour fitness, and concierge."
+    },
+    {
+      "name": "The Pierre, A Taj Hotel, New York",
+      "city": "New York",
+      "city_id": "US-NYC",
+      "address": "2 East 61st Street, New York, NY 10065, United States",
+      "phone": "+1 212-838-8000",
+      "email": "thepierre.ny@tajhotels.com",
+      "website": "https://www.thepierreny.com/",
+      "zone": "Upper East Side",
+      "description": "Su Central Park tra Fifth Avenue e 61st Street, The Pierre è un grand hotel del 1930 con iconica mansarda in rame.\n\nCamere classiche con vista parco o skyline, Perrine, Two E Bar/Lounge, fitness 24h, auto di cortesia e concierge.",
+      "description_en": "Overlooking Central Park at Fifth Avenue and 61st Street, The Pierre is a historic 1930 grand hotel with a signature copper mansard roof.\n\nClassic rooms with park or city views, Perrine, Two E Bar/Lounge, 24-hour fitness, neighborhood car service, and concierge."
+    },
+    {
+      "name": "The Surrey, A Corinthia Hotel",
+      "city": "New York",
+      "city_id": "US-NYC",
+      "address": "20 East 76th Street, New York, NY 10021, United States",
+      "phone": "+1 212-288-3700",
+      "email": "reservations.newyork@corinthia.com",
+      "website": "https://www.corinthia.com/en-gb/new-york/",
+      "zone": "Upper East Side",
+      "description": "Su East 76th Street tra Fifth e Madison, vicino a Central Park, The Surrey, A Corinthia Hotel occupa un edificio del 1926 restaurato.\n\nSuite Martin Brudnizki, The Surrey Spa, fitness, terrazza privata, Casa Tua e maggiordomo.",
+      "description_en": "On East 76th Street between Fifth and Madison Avenues, steps from Central Park, The Surrey, A Corinthia Hotel occupies a restored 1926 building.\n\nMartin Brudnizki rooms and suites, The Surrey Spa, fitness, private terrace, Casa Tua dining, and butler service."
+    },
+    {
+      "name": "Mandarin Oriental, New York",
+      "city": "New York",
+      "city_id": "US-NYC",
+      "address": "80 Columbus Circle, New York, NY 10023, United States",
+      "phone": "+1 212-805-8800",
+      "email": "monyc-reservations@mohg.com",
+      "website": "https://www.mandarinoriental.com/en/new-york/manhattan",
+      "zone": "Columbus Circle",
+      "description": "Dal 35° al 54° piano del Deutsche Bank Center a Columbus Circle, Mandarin Oriental offre viste su Central Park, Hudson e skyline.\n\nSpa al 35° piano, piscina coperta da 75 piedi, MO Lounge, suite di lusso e fitness.",
+      "description_en": "From floors 35 to 54 of the Deutsche Bank Center at Columbus Circle, Mandarin Oriental, New York commands views of Central Park, the Hudson River, and the skyline.\n\nAcclaimed spa, 75-foot heated indoor pool, MO Lounge on the 35th floor, luxury suites, and fitness."
+    },
+    {
+      "name": "WestHouse Hotel New York",
+      "city": "New York",
+      "city_id": "US-NYC",
+      "address": "201 West 55th Street, New York, NY 10019, United States",
+      "phone": "+1 212-707-4888",
+      "email": "reservations@westhousehotelnewyork.com",
+      "website": "https://www.westhousehotelnewyork.com/",
+      "zone": "Midtown West",
+      "description": "Su West 55th Street tra Seventh e Broadway, vicino a Carnegie Hall e Times Square, WestHouse è una residenza Art Déco anni '20.\n\nSuite eleganti, fitness 24h, The Den, The Terrace al 23° piano e concierge.",
+      "description_en": "On West 55th Street between Seventh Avenue and Broadway, blocks from Carnegie Hall and Times Square, WestHouse Hotel New York is an Art Deco-inspired private residence.\n\nRefined suites, 24-hour fitness, The Den, The Terrace on the 23rd floor, and concierge."
+    },
+    {
+      "name": "1 Hotel Brooklyn Bridge",
+      "city": "Brooklyn",
+      "city_id": "US-NYC",
+      "address": "60 Furman Street, Brooklyn, NY 11201, United States",
+      "phone": "+1 347-696-2500",
+      "email": "1bkreservations@1hotels.com",
+      "website": "https://www.1hotels.com/brooklyn-bridge",
+      "zone": "DUMBO",
+      "description": "Lungo Brooklyn Bridge Park a DUMBO, con vista su East River, Ponte di Brooklyn e Lower Manhattan, 1 Hotel Brooklyn Bridge è un luxury hotel sostenibile.\n\nHarriet's Rooftop, Bamford Wellness Spa, The Osprey, fitness 24h e auto elettrica di cortesia.",
+      "description_en": "Along Brooklyn Bridge Park in DUMBO with views of the East River, Brooklyn Bridge, and Lower Manhattan, 1 Hotel Brooklyn Bridge is an eco-conscious luxury hotel.\n\nHarriet's Rooftop, Bamford Wellness Spa, The Osprey, 24-hour fitness, and neighborhood electric car service."
+    },
+    {
+      "name": "The William Vale",
+      "city": "Brooklyn",
+      "city_id": "US-NYC",
+      "address": "111 North 12th Street, Brooklyn, NY 11249, United States",
+      "phone": "+1 718-631-8400",
+      "email": "reservations@thewilliamvale.com",
+      "website": "https://www.thewilliamvale.com/",
+      "zone": "Williamsburg",
+      "description": "Nel cuore di Williamsburg, vicino a McCarren Park, The William Vale offre balconi privati con vista su Manhattan o Brooklyn.\n\nVale Pool, Vale Park, Leuca, Westlight al 22° piano e design contemporaneo.",
+      "description_en": "In the heart of Williamsburg near McCarren Park, The William Vale is a contemporary hotel where every room has a private balcony facing Manhattan or Brooklyn.\n\n60-foot outdoor Vale Pool, Vale Park, Leuca, and the 22nd-floor Westlight rooftop bar."
+    },
+    {
+      "name": "Wythe Hotel",
+      "city": "Brooklyn",
+      "city_id": "US-NYC",
+      "address": "80 Wythe Avenue, Brooklyn, NY 11249, United States",
+      "phone": "+1 718-460-8000",
+      "email": "reservations@wythehotel.com",
+      "website": "https://www.wythehotel.com/",
+      "zone": "Williamsburg",
+      "description": "In un'ex fabbrica del 1901 su Wythe Avenue sul waterfront di Williamsburg, Wythe Hotel conserva soffitti in legno, colonne in ghisa e mattoni a vista.\n\nViste su East River e Manhattan, Le Crocodile e rooftop Bar Blondeau.",
+      "description_en": "In a converted 1901 waterfront factory on Wythe Avenue in Williamsburg, Wythe Hotel preserves timber ceilings, cast-iron columns, and exposed brick.\n\nEast River and Manhattan views, ground-floor Le Crocodile, and sixth-floor Bar Blondeau rooftop lounge."
+    }
+  ]
+}
