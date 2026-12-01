@@ -11,8 +11,10 @@ export function slugifySeo(value: string | null | undefined, maxLength = 72) {
 }
 
 export function buildStructureSlugBase(name: string | null | undefined, cityName: string | null | undefined) {
-  const nameSlug = slugifySeo(name, 48);
+  const nameSlug = slugifySeo(name, 56);
   const citySlug = slugifySeo(cityName, 32);
+  if (!citySlug) return nameSlug;
+  if (nameSlug === citySlug || nameSlug.endsWith(`-${citySlug}`)) return nameSlug;
   return `${nameSlug}-${citySlug}`;
 }
 
