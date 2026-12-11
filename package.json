@@ -60,6 +60,7 @@
     "replay:new-request-notifications": "npx tsx scripts/replay-new-request-notifications.ts",
     "indexnow:submit-all": "npx tsx scripts/submit-indexnow-batch.ts",
     "indexnow:dry-run": "npx tsx scripts/submit-indexnow-batch.ts --dry-run",
+    "cj:booking-probe": "node scripts/cj-booking-probe.mjs --limit 100 --serviceable IT",
     "mrz:bench": "npx tsx scripts/mrz-bench/bench.ts --corpus --compact --engines G",
     "mrz:bench:verified": "npx tsx scripts/mrz-bench/bench.ts --corpus --compact --engines G --verified",
     "mrz:bench:dev": "npx tsx scripts/mrz-bench/bench.ts --corpus --compact --engines G --verified --split dev --json",

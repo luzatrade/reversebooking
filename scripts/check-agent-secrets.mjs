@@ -58,6 +58,21 @@ const RECOMMENDED = [
     why: "Webhook produzione n8n — agente avvia workflow scrape",
     optional: true,
   },
+  {
+    key: "CJ_ACCESS_TOKEN",
+    why: "CJ Affiliate API — probe catalogo Booking (scripts/cj-booking-probe.mjs)",
+    optional: true,
+  },
+  {
+    key: "CJ_PUBLISHER_COMPANY_ID",
+    why: "Publisher CID CJ (companyId nelle query GraphQL)",
+    optional: true,
+  },
+  {
+    key: "CJ_WEBSITE_PID",
+    why: "PID sito HotelsDrop su CJ — linkCode(pid) → clickUrl affiliato",
+    optional: true,
+  },
 ];
 
 function hasKey(key) {
