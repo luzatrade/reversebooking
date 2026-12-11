@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { Building2, MapPin } from "lucide-react";
 import { CityHeroPlaceholder } from "@/components/seo/CityHeroPlaceholder";
 import { SeoImage } from "@/components/seo/SeoImage";
 import { DestinationHowItWorksBlock } from "@/components/seo/DestinationHowItWorksBlock";
@@ -24,7 +23,8 @@ import {
   type DestinationHub,
   type DestinationStructureItem,
 } from "@/lib/seo/destination-queries";
-import { destinationPublicPath, homePath, localizedPath, structurePublicPath } from "@/lib/i18n/routing";
+import { DestinationStructureCard } from "@/components/seo/DestinationStructureCard";
+import { destinationPublicPath, homePath, localizedPath } from "@/lib/i18n/routing";
 import { uiLocale } from "@/lib/i18n/ui-locale";
 
 type Props = {
@@ -107,35 +107,13 @@ export async function DestinationHubPage({ hub, items, page, totalPages, related
             <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3">
               {items.map((item) => (
                 <li key={item.slug}>
-                  <Link
-                    href={structurePublicPath(item.slug, locale)}
-                    className="flex h-full flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white transition hover:border-[#0f4c81]/30 hover:shadow-sm dark:border-zinc-800 dark:bg-zinc-900"
-                  >
-                    {item.mainPhotoUrl ? (
-                      <SeoImage src={item.mainPhotoUrl} alt={item.name} className="h-36 w-full object-cover" />
-                    ) : (
-                      <div className="flex h-36 items-center justify-center bg-zinc-100 text-zinc-400 dark:bg-zinc-950">
-                        <Building2 className="h-8 w-8" />
-                      </div>
-                    )}
-                    <div className="flex flex-1 flex-col p-4">
-                      <p className="font-semibold text-zinc-950 dark:text-white">{item.name}</p>
-                      {item.address ? (
-                        <p className="mt-1 line-clamp-2 text-sm text-zinc-500">
-                          <MapPin className="mr-1 inline h-3.5 w-3.5" />
-                          {item.address}
-                        </p>
-                      ) : null}
-                      {structureAttractionHint ? (
-                        <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-zinc-500 sm:text-sm">
-                          {structureAttractionHint}
-                        </p>
-                      ) : null}
-                      <span className="mt-4 text-sm font-semibold text-[#0f4c81]">
-                        {hubLabels?.viewProperty ?? (ui === "en" ? "View property" : "Vedi struttura")}
-                      </span>
-                    </div>
-                  </Link>
+                  <DestinationStructureCard
+                    item={item}
+                    locale={locale}
+                    viewPropertyLabel={hubLabels?.viewProperty ?? (ui === "en" ? "View property" : "Vedi struttura")}
+                    attractionHint={structureAttractionHint}
+                    className="transition hover:border-[#0f4c81]/30 hover:shadow-sm"
+                  />
                 </li>
               ))}
             </ul>

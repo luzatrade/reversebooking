@@ -7,6 +7,8 @@ import { getStructureTypeLabels } from "@/lib/i18n/labels";
 import { structureProfileHrefFromExploreMap } from "@/lib/showcase/exploreMapReturn";
 import { structureRequestHref } from "@/lib/showcase/structureExploreLinks";
 import type { StructureExploreHotel } from "@/components/showcase/StructureExploreCard";
+import { BookingPartnerCta } from "@/components/affiliate/BookingPartnerCta";
+import { getCjBookingAffiliateHrefForStructureSlug } from "@/lib/affiliate/cj-booking";
 
 type StructureExploreActionSheetProps = {
   hotel: StructureExploreHotel;
