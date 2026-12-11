@@ -27,6 +27,8 @@ import { formatMessage } from "@/lib/i18n/format";
 import { destinationPublicPath, localizedPath } from "@/lib/i18n/routing";
 import { POPULAR_DESTINATION_CITIES } from "@/lib/seo/popular-destinations";
 import { DaytripHomeBanner } from "@/components/partners/DaytripHomeBanner";
+import { BookingPartnerCta } from "@/components/affiliate/BookingPartnerCta";
+import { getCjBookingAffiliateHrefForStructureSlug } from "@/lib/affiliate/cj-booking";
 import { defaultDestinationCities } from "@/data/defaultDestinationCities";
 import { getStructureTypeLabels } from "@/lib/i18n/labels";
 import { createBrowserSupabaseClient } from "@/lib/supabase/client";
@@ -716,6 +718,7 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
   const structuresCatalogHref = cityDestinationHref;
 
   function renderHotelCard(hotel: HotelAccount, layout: "compact" | "dense" = "compact") {
+    const bookingAffiliateHref = getCjBookingAffiliateHrefForStructureSlug(hotel.slug);
     const country = countryLabel(hotel.country_code);
     const locationLine = `${structureTypeLabels[hotel.structure_type]} · ${hotel.city_name}${country ? `, ${country}` : ""}`;
     const description = getStructureCardSecondaryLine(
@@ -770,6 +773,9 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
                 </Link>
               ) : null}
             </div>
+            {bookingAffiliateHref ? (
+              <BookingPartnerCta href={bookingAffiliateHref} locale={locale} variant="card" className="mt-2" />
+            ) : null}
           </div>
         </article>
       );
@@ -805,6 +811,9 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
               <Link href={createRequestHrefForHotel(hotel)} className={ctaRequest}><Euro className="h-3.5 w-3.5 shrink-0" /> {t.showcase.cardRequest}</Link>
             ) : null}
           </div>
+          {bookingAffiliateHref ? (
+            <BookingPartnerCta href={bookingAffiliateHref} locale={locale} variant="card" />
+          ) : null}
         </div>
       </article>
     );

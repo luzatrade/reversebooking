@@ -12,6 +12,8 @@ import {
   structureRequestHref,
 } from "@/lib/showcase/structureExploreLinks";
 import type { StructureType } from "@/types/app";
+import { BookingPartnerCta } from "@/components/affiliate/BookingPartnerCta";
+import { getCjBookingAffiliateHrefForStructureSlug } from "@/lib/affiliate/cj-booking";
 
 export type StructureExploreHotel = {
   id: string;
@@ -78,6 +80,7 @@ export function StructureExploreCard({ hotel, hideRequestButton = false, classNa
     locale,
     publicHotelDescription(pickLocalizedDescription(hotel.description, hotel.description_en, locale)),
   );
+  const bookingAffiliateHref = getCjBookingAffiliateHrefForStructureSlug(hotel.slug);
 
   return (
     <article
@@ -109,6 +112,9 @@ export function StructureExploreCard({ hotel, hideRequestButton = false, classNa
             </Link>
           ) : null}
         </div>
+        {bookingAffiliateHref ? (
+          <BookingPartnerCta href={bookingAffiliateHref} locale={locale} variant="card" />
+        ) : null}
       </div>
     </article>
   );
