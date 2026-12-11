@@ -1,6 +1,7 @@
 /**
  * CJ → Booking.com deep links (Evergreen creative + destination URL).
- * Pilot: map HotelsDrop structure slugs to Booking hotel URLs.
+ * Explicit overrides in BOOKING_HOTEL_URL_BY_STRUCTURE_SLUG; otherwise
+ * `https://www.booking.com/hotel/it/{slug}.it.html` (HotelsDrop slug convention).
  */
 
 const DEFAULT_EVERGREEN_LINK_ID = "15734767";
@@ -27,7 +28,10 @@ export function getBookingHotelUrlForStructureSlug(slug: string | null | undefin
   const key = normalizeStructureSlug(slug);
   if (!key) return null;
   const pilotKey = resolvePilotSlugKey(key);
-  return pilotKey ? BOOKING_HOTEL_URL_BY_STRUCTURE_SLUG[pilotKey] : null;
+  if (pilotKey && BOOKING_HOTEL_URL_BY_STRUCTURE_SLUG[pilotKey]) {
+    return BOOKING_HOTEL_URL_BY_STRUCTURE_SLUG[pilotKey];
+  }
+  return `https://www.booking.com/hotel/it/${key}.it.html`;
 }
 
 function evergreenClickBase(): string {
