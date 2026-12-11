@@ -35,6 +35,7 @@ export function StructureExploreActionSheet({
   const structureTypeLabels = getStructureTypeLabels(locale);
   const country = countryLabel(hotel.country_code, locale);
   const locationLine = `${structureTypeLabels[hotel.structure_type]} · ${hotel.city_name}${country ? `, ${country}` : ""}`;
+  const bookingAffiliateHref = getCjBookingAffiliateHrefForStructureSlug(hotel.slug);
 
   return (
     <div className="hd-explore-map-sheet shrink-0 border-t border-zinc-200 bg-white px-3 py-2 shadow-[0_-6px_20px_rgba(15,23,42,0.07)] safe-bottom sm:px-4 sm:py-3 md:px-5 md:py-4">
@@ -79,6 +80,7 @@ export function StructureExploreActionSheet({
           </Link>
         ) : null}
       </div>
+      <BookingPartnerCta href={bookingAffiliateHref} locale={locale} variant="card" className="mt-2" />
     </div>
   );
 }

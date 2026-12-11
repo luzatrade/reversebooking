@@ -1,37 +1,37 @@
 /**
- * CJ → Booking.com deep links (Evergreen creative + destination URL).
- * Explicit overrides in BOOKING_HOTEL_URL_BY_STRUCTURE_SLUG; otherwise
- * `https://www.booking.com/hotel/it/{slug}.it.html` (HotelsDrop slug convention).
+ * CJ → Booking.com affiliate href per card struttura.
+ *
+ * - Garibaldi Rooms (slug garibaldi-rooms-reggio-calabria[-N]): deep link CJ API
+ *   (Evergreen + url= pagina hotel Booking).
+ * - Tutte le altre strutture: link CJ generico fino a link diretti per property.
  */
 
 const DEFAULT_EVERGREEN_LINK_ID = "15734767";
 
-/** Booking.com hotel path slug → clean destination (no third-party aid in url=). */
-const BOOKING_HOTEL_URL_BY_STRUCTURE_SLUG: Record<string, string> = {
-  "garibaldi-rooms-reggio-calabria":
-    "https://www.booking.com/hotel/it/garibaldi-rooms-reggio-calabria.it.html",
-};
+const GARIBALDI_BOOKING_HOTEL_URL =
+  "https://www.booking.com/hotel/it/garibaldi-rooms-reggio-calabria.it.html";
+
+const GARIBALDI_SLUG_BASE = "garibaldi-rooms-reggio-calabria";
+
+/** Link CJ generico Booking.com Italy (dashboard / link-search). */
+const DEFAULT_GENERIC_BOOKING_AFFILIATE_URL =
+  "https://www.kqzyfj.com/is75vpyvpxCEDEMHDFHMCEKGKDDLI";
 
 export function normalizeStructureSlug(slug: string | null | undefined): string | null {
   const s = slug?.trim().toLowerCase();
   return s || null;
 }
 
-function resolvePilotSlugKey(slug: string): string | null {
-  if (BOOKING_HOTEL_URL_BY_STRUCTURE_SLUG[slug]) return slug;
-  const deduped = slug.replace(/-(\d+)$/, "");
-  if (deduped !== slug && BOOKING_HOTEL_URL_BY_STRUCTURE_SLUG[deduped]) return deduped;
-  return null;
+function isGaribaldiRoomsSlug(slug: string): boolean {
+  const base = slug.replace(/-(\d+)$/, "");
+  return base === GARIBALDI_SLUG_BASE;
 }
 
-export function getBookingHotelUrlForStructureSlug(slug: string | null | undefined): string | null {
-  const key = normalizeStructureSlug(slug);
-  if (!key) return null;
-  const pilotKey = resolvePilotSlugKey(key);
-  if (pilotKey && BOOKING_HOTEL_URL_BY_STRUCTURE_SLUG[pilotKey]) {
-    return BOOKING_HOTEL_URL_BY_STRUCTURE_SLUG[pilotKey];
-  }
-  return `https://www.booking.com/hotel/it/${key}.it.html`;
+function genericBookingAffiliateUrl(): string {
+  return (
+    process.env.NEXT_PUBLIC_CJ_BOOKING_FALLBACK_URL?.trim() ||
+    DEFAULT_GENERIC_BOOKING_AFFILIATE_URL
+  );
 }
 
 function evergreenClickBase(): string {
@@ -52,20 +52,26 @@ export function buildCjBookingDeepLink(
   bookingHotelUrl: string,
   options?: { sid?: string },
 ): string {
-  const base = evergreenClickBase();
-
-  const url = new URL(base);
+  const url = new URL(evergreenClickBase());
   url.searchParams.set("url", bookingHotelUrl);
   const sid = options?.sid?.trim();
   if (sid) url.searchParams.set("sid", sid);
   return url.toString();
 }
 
+/**
+ * Href per CTA «prenota su Booking» su card / scheda.
+ * Sempre definito (generico se slug assente o non Garibaldi).
+ */
 export function getCjBookingAffiliateHrefForStructureSlug(
   slug: string | null | undefined,
   sid?: string,
-): string | null {
-  const bookingUrl = getBookingHotelUrlForStructureSlug(slug);
-  if (!bookingUrl) return null;
-  return buildCjBookingDeepLink(bookingUrl, { sid: sid ?? `hotelsdrop-${normalizeStructureSlug(slug)}` });
+): string {
+  const key = normalizeStructureSlug(slug);
+  if (key && isGaribaldiRoomsSlug(key)) {
+    return buildCjBookingDeepLink(GARIBALDI_BOOKING_HOTEL_URL, {
+      sid: sid ?? `hotelsdrop-${key}`,
+    });
+  }
+  return genericBookingAffiliateUrl();
 }
