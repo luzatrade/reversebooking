@@ -1,10 +1,16 @@
 /**
  * CJ → Booking.com affiliate href per card struttura.
  *
- * - Garibaldi Rooms (slug garibaldi-rooms-reggio-calabria[-N]): deep link CJ API
+ * - Slug con URL in `booking-hotel-url-by-slug.ts` (+ Garibaldi): deep link CJ
  *   (Evergreen + url= pagina hotel Booking).
- * - Tutte le altre strutture: link CJ generico fino a link diretti per property.
+ * - Altre strutture: link CJ generico fino a mapping per property.
  */
+
+import { BOOKING_HOTEL_URL_BY_SLUG } from "@/lib/affiliate/booking-hotel-url-by-slug";
+import {
+  ICONIC_LUXURY_BOOKING_SID,
+  ICONIC_LUXURY_BOOKING_URL_BY_SLUG,
+} from "@/lib/affiliate/iconic-luxury-booking";
 
 const DEFAULT_EVERGREEN_LINK_ID = "15734767";
 
@@ -22,9 +28,34 @@ export function normalizeStructureSlug(slug: string | null | undefined): string 
   return s || null;
 }
 
+function structureSlugBase(slug: string): string {
+  return slug.replace(/-(\d+)$/, "");
+}
+
 function isGaribaldiRoomsSlug(slug: string): boolean {
-  const base = slug.replace(/-(\d+)$/, "");
-  return base === GARIBALDI_SLUG_BASE;
+  return structureSlugBase(slug) === GARIBALDI_SLUG_BASE;
+}
+
+function bookingHotelUrlForStructureSlug(slug: string): string | null {
+  const iconic = ICONIC_LUXURY_BOOKING_URL_BY_SLUG[slug];
+  if (iconic) return iconic;
+  const direct = BOOKING_HOTEL_URL_BY_SLUG[slug];
+  if (direct) return direct;
+  const base = structureSlugBase(slug);
+  if (base !== slug) {
+    const fromIconic = ICONIC_LUXURY_BOOKING_URL_BY_SLUG[base];
+    if (fromIconic) return fromIconic;
+    const fromBase = BOOKING_HOTEL_URL_BY_SLUG[base];
+    if (fromBase) return fromBase;
+  }
+  return null;
+}
+
+function affiliateSidForStructureSlug(slug: string): string {
+  if (ICONIC_LUXURY_BOOKING_URL_BY_SLUG[slug]) return ICONIC_LUXURY_BOOKING_SID;
+  const base = structureSlugBase(slug);
+  if (ICONIC_LUXURY_BOOKING_URL_BY_SLUG[base]) return ICONIC_LUXURY_BOOKING_SID;
+  return `hotelsdrop-${slug}`;
 }
 
 function genericBookingAffiliateUrl(): string {
@@ -68,10 +99,20 @@ export function getCjBookingAffiliateHrefForStructureSlug(
   sid?: string,
 ): string {
   const key = normalizeStructureSlug(slug);
-  if (key && isGaribaldiRoomsSlug(key)) {
+  if (!key) return genericBookingAffiliateUrl();
+
+  if (isGaribaldiRoomsSlug(key)) {
     return buildCjBookingDeepLink(GARIBALDI_BOOKING_HOTEL_URL, {
       sid: sid ?? `hotelsdrop-${key}`,
     });
   }
+
+  const bookingHotelUrl = bookingHotelUrlForStructureSlug(key);
+  if (bookingHotelUrl) {
+    return buildCjBookingDeepLink(bookingHotelUrl, {
+      sid: sid ?? affiliateSidForStructureSlug(key),
+    });
+  }
+
   return genericBookingAffiliateUrl();
 }

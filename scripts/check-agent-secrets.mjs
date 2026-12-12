@@ -30,6 +30,11 @@ const RECOMMENDED = [
     optional: true,
   },
   {
+    key: "SERPER_API_KEY",
+    why: "Ricerca Google (Serper) per URL Booking.com canoniche nei blocchi affiliate",
+    optional: true,
+  },
+  {
     key: "GOOGLE_PLACES_PHOTOS_KEY",
     why: "Download foto Places (opzionale se inclusa nella chiave principale)",
     optional: true,

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "06d1bdfe-fa13-4062-a37e-5446e06e93c5",
+    "slug": "atlantis-the-royal-dubai",
+    "booking_com_url": "https://www.booking.com/hotel/ae/the-royal-atlantis.it.html",
+    "seo_indexable": false,
+    "photos": 5
+  },
+  {
+    "id": "2b7c349c-03b4-4442-9ea0-8479957caa13",
+    "slug": "the-mark-new-york",
+    "booking_com_url": "https://www.booking.com/hotel/us/the-mark.it.html",
+    "seo_indexable": false,
+    "photos": 5
+  },
+  {
+    "id": "d01e1a50-cdee-46a4-a82f-80c827ed16c7",
+    "slug": "four-seasons-hotel-george-v-paris",
+    "booking_com_url": "https://www.booking.com/hotel/fr/four-seasons-george-v-paris.it.html",
+    "seo_indexable": false,
+    "photos": 5
+  },
+  {
+    "id": "f8abad5d-00d3-4606-a195-ee62b66e4e34",
+    "slug": "shangri-la-paris",
+    "booking_com_url": "https://www.booking.com/hotel/fr/shangri-la-paris.it.html",
+    "seo_indexable": false,
+    "photos": 5
+  },
+  {
+    "id": "7bf37232-06f6-4441-a688-02f44b065351",
+    "slug": "mandarin-oriental-ritz-madrid",
+    "booking_com_url": "https://www.booking.com/hotel/es/ritz-madrid.it.html",
+    "seo_indexable": false,
+    "photos": 1
+  },
+  {
+    "id": "3ed24713-2799-49c7-a697-9a5086847df2",
+    "slug": "mandarin-oriental-hyde-park-london",
+    "booking_com_url": "https://www.booking.com/hotel/gb/mandarin-oriental-hyde-park-london.it.html",
+    "seo_indexable": false,
+    "photos": 1
+  },
+  {
+    "id": "11a65c2a-284d-44ad-be58-68721edc340c",
+    "slug": "badrutt-s-palace-hotel-st-moritz",
+    "booking_com_url": "https://www.booking.com/hotel/ch/badrutt-s-palace-st-moritz.it.html",
+    "seo_indexable": false,
+    "photos": 1
+  },
+  {
+    "id": "24c10c23-22c0-4557-a81b-1b72869a793f",
+    "slug": "four-seasons-astir-palace-hotel-athens",
+    "booking_com_url": "https://www.booking.com/hotel/gr/four-seasons-astir-palace-athens.it.html",
+    "seo_indexable": false,
+    "photos": 1
+  },
+  {
+    "id": "6b14adfc-71de-4ad0-9d7e-109add0ba387",
+    "slug": "park-hyatt-sydney",
+    "booking_com_url": "https://www.booking.com/hotel/au/park-hyatt-sydney.it.html",
+    "seo_indexable": false,
+    "photos": 1
+  },
+  {
+    "id": "f5108af9-3589-412f-bfaf-df94db478425",
+    "slug": "the-oberoi-marrakech-marrakesh",
+    "booking_com_url": "https://www.booking.com/hotel/ma/the-oberoi-marrakech.it.html",
+    "seo_indexable": false,
+    "photos": 1
+  }
+]

@@ -1,0 +1,137 @@
+{
+  "defaults": {
+    "max_total_photos": 5
+  },
+  "hotels": [
+    {
+      "name": "Atlantis The Royal",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "language_code": "en",
+      "address": "Crescent Rd, The Palm Jumeirah, Dubai, United Arab Emirates",
+      "lat": 25.1372,
+      "lng": 55.1263,
+      "website": "https://www.atlantis.com/atlantis-the-royal",
+      "booking_com_url": "https://www.booking.com/hotel/ae/the-royal-atlantis.it.html",
+      "wikimedia_search": "Atlantis The Royal Dubai hotel"
+    },
+    {
+      "name": "The Mark",
+      "city": "New York",
+      "country": "United States",
+      "country_code": "US",
+      "language_code": "en",
+      "address": "25 East 77th Street, New York, NY 10075, United States",
+      "lat": 40.7749,
+      "lng": -73.9634,
+      "website": "https://www.themarkhotel.com",
+      "booking_com_url": "https://www.booking.com/hotel/us/the-mark.it.html",
+      "wikimedia_search": "The Mark Hotel New York Madison Avenue"
+    },
+    {
+      "name": "Four Seasons Hotel George V Paris",
+      "city": "Paris",
+      "country": "France",
+      "country_code": "FR",
+      "language_code": "en",
+      "address": "31 Avenue George V, 75008 Paris, France",
+      "lat": 48.8682,
+      "lng": 2.3008,
+      "website": "https://www.fourseasons.com/paris",
+      "booking_com_url": "https://www.booking.com/hotel/fr/four-seasons-george-v-paris.it.html",
+      "wikimedia_search": "Four Seasons George V Paris hotel"
+    },
+    {
+      "name": "Shangri-La Paris",
+      "city": "Paris",
+      "country": "France",
+      "country_code": "FR",
+      "language_code": "en",
+      "address": "10 Avenue d'Iéna, 75116 Paris, France",
+      "lat": 48.8634,
+      "lng": 2.2934,
+      "website": "https://www.shangri-la.com/paris/shangrila",
+      "booking_com_url": "https://www.booking.com/hotel/fr/shangri-la-paris.it.html",
+      "wikimedia_search": "Shangri-La Hotel Paris"
+    },
+    {
+      "name": "Mandarin Oriental Ritz, Madrid",
+      "city": "Madrid",
+      "country": "Spain",
+      "country_code": "ES",
+      "language_code": "en",
+      "address": "Plaza de la Lealtad 5, 28014 Madrid, Spain",
+      "lat": 40.4157,
+      "lng": -3.6925,
+      "website": "https://www.mandarinoriental.com/madrid/hotel-ritz",
+      "booking_com_url": "https://www.booking.com/hotel/es/ritz-madrid.it.html",
+      "wikimedia_search": "Hotel Ritz Madrid"
+    },
+    {
+      "name": "Mandarin Oriental Hyde Park, London",
+      "city": "London",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "language_code": "en",
+      "address": "66 Knightsbridge, London SW1X 7LA, United Kingdom",
+      "lat": 51.502,
+      "lng": -0.1599,
+      "website": "https://www.mandarinoriental.com/london",
+      "booking_com_url": "https://www.booking.com/hotel/gb/mandarin-oriental-hyde-park-london.it.html",
+      "wikimedia_search": "Mandarin Oriental Hyde Park London"
+    },
+    {
+      "name": "Badrutt's Palace Hotel",
+      "city": "St. Moritz",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "language_code": "en",
+      "address": "Via Serlas 27, 7500 St. Moritz, Switzerland",
+      "lat": 46.4808,
+      "lng": 9.8355,
+      "website": "https://www.badruttspalace.com",
+      "booking_com_url": "https://www.booking.com/hotel/ch/badrutt-s-palace-st-moritz.it.html",
+      "wikimedia_search": "Badrutt's Palace St Moritz"
+    },
+    {
+      "name": "Four Seasons Astir Palace Hotel Athens",
+      "city": "Athens",
+      "country": "Greece",
+      "country_code": "GR",
+      "language_code": "en",
+      "address": "40 Agiou Andrea Street, Vouliagmeni 166 71, Greece",
+      "lat": 37.805,
+      "lng": 23.774,
+      "website": "https://www.fourseasons.com/athens",
+      "booking_com_url": "https://www.booking.com/hotel/gr/four-seasons-astir-palace-athens.it.html",
+      "wikimedia_search": "Four Seasons Astir Palace Athens"
+    },
+    {
+      "name": "Park Hyatt Sydney",
+      "city": "Sydney",
+      "country": "Australia",
+      "country_code": "AU",
+      "language_code": "en",
+      "address": "7 Hickson Road, The Rocks, Sydney NSW 2000, Australia",
+      "lat": -33.8615,
+      "lng": 151.2092,
+      "website": "https://www.hyatt.com/en-US/hotel/australia/park-hyatt-sydney/sydph",
+      "booking_com_url": "https://www.booking.com/hotel/au/park-hyatt-sydney.it.html",
+      "wikimedia_search": "Park Hyatt Sydney hotel"
+    },
+    {
+      "name": "The Oberoi, Marrakech",
+      "city": "Marrakesh",
+      "country": "Morocco",
+      "country_code": "MA",
+      "language_code": "en",
+      "address": "Avenue Mohammed VI, Route de Ouarzazate, Marrakech 40000, Morocco",
+      "lat": 31.628,
+      "lng": -7.973,
+      "website": "https://www.oberoihotels.com/hotels/oberoi-marrakech",
+      "booking_com_url": "https://www.booking.com/hotel/ma/the-oberoi-marrakech.it.html",
+      "wikimedia_search": "Oberoi Marrakech hotel"
+    }
+  ]
+}
