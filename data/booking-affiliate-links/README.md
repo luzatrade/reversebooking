@@ -4,9 +4,10 @@
    `node scripts/export-booking-link-blocks.mjs`  
    Rigenera `blocks/block-NNN.json` + `block-NNN-prompt.md` e `manifest.json`.
 
-2. **Gemini**  
-   Per ogni blocco: incolla `blocks/block-NNN-prompt.md` (o allega il JSON).  
-   Salva la risposta in `responses/block-NNN.json` (array con `id`, `booking_com_url`).
+2. **Gemini** (o **Serper** se hai `SERPER_API_KEY` in Cursor Secrets)  
+   - Gemini: incolla `blocks/block-NNN-prompt.md`; salva in `responses/block-NNN.json`.  
+   - Serper: `node scripts/probe-booking-url-serper.mjs --block NNN` →  
+     `responses/block-NNN-serper.json` (URL **senza** query `aid`/`checkin`; primo risultato organic `booking.com/hotel/...html`).
 
 3. **Import (prossimo step)**  
    Script agente: valida URL → `buildCjBookingDeepLink()` → aggiorna mappa slug (o tabella Supabase).
