@@ -107,5 +107,7 @@ export const majorWorldCities: WorldCity[] = [
   { label: "Buenos Aires, Argentina", country_code: "AR", country_name: "Argentina", city_name: "Buenos Aires", city_id: "AR-BUE" },
   { label: "Cape Town, South Africa", country_code: "ZA", country_name: "South Africa", city_name: "Cape Town", city_id: "ZA-CPT" },
   { label: "Marrakesh, Morocco", country_code: "MA", country_name: "Morocco", city_name: "Marrakesh", city_id: "MA-RAK" },
+  { label: "Athens, Greece", country_code: "GR", country_name: "Greece", city_name: "Athens", city_id: "GR-ATH" },
+  { label: "St. Moritz, Switzerland", country_code: "CH", country_name: "Switzerland", city_name: "St. Moritz", city_id: "CH-SMR" },
   { label: "Cairo, Egypt", country_code: "EG", country_name: "Egypt", city_name: "Cairo", city_id: "EG-CAI" }
 ];
