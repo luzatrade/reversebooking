@@ -26,7 +26,32 @@ export const ICONIC_LUXURY_BOOKING_URL_BY_SLUG: Readonly<Record<string, string>>
     "https://www.booking.com/hotel/ma/the-oberoi-marrakech.it.html",
 };
 
-/** ID numerico property Booking (highlighted_hotels), da URL verificati utente. */
-export const ICONIC_LUXURY_BOOKING_PROPERTY_ID_BY_SLUG: Readonly<Record<string, string>> = {
-  "atlantis-the-royal-dubai": "524808733",
+/**
+ * Parametri query Booking **verificati** (stesso set del link utente su /hotel/…).
+ * Esclusi: checkin/checkout (rolling), sid/srepoch/srpvid (sessione Booking).
+ */
+export const ICONIC_LUXURY_VERIFIED_BOOKING_QUERY_BY_SLUG: Readonly<
+  Record<string, ReadonlyArray<readonly [string, string]>>
+> = {
+  "atlantis-the-royal-dubai": [
+    ["all_sr_blocks", "524808733_446287086_2_1_0"],
+    ["dest_id", "-782831"],
+    ["dest_type", "city"],
+    ["dist", "0"],
+    ["group_adults", "2"],
+    ["group_children", "0"],
+    ["hapos", "1"],
+    ["highlighted_blocks", "524808733_446287086_2_1_0"],
+    ["hpos", "1"],
+    ["matching_block_id", "524808733_446287086_2_1_0"],
+    ["no_rooms", "1"],
+    ["req_adults", "2"],
+    ["req_children", "0"],
+    ["room1", "A,A"],
+    ["sb_price_type", "total"],
+    ["sr_order", "popularity"],
+    ["sr_pri_blocks", "524808733_446287086_2_1_0__3190303"],
+    ["type", "total"],
+    ["ucfs", "1"],
+  ],
 };
