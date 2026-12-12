@@ -105,6 +105,14 @@ export function buildCjBookingDeepLink(
   return url.toString();
 }
 
+/** Passa dal redirect CJ (dpbolvw) così i click compaiono nel report publisher. */
+function cjTrackBookingLandingUrl(
+  bookingLandingUrl: string,
+  sid: string,
+): string {
+  return buildCjBookingDeepLink(bookingLandingUrl, { sid });
+}
+
 function defaultIconicStayDates(): { checkin: string; checkout: string } {
   const checkin = new Date();
   checkin.setUTCDate(checkin.getUTCDate() + 7);
@@ -245,9 +253,10 @@ export function getCjBookingAffiliateHrefForStructureSlug(
     const affiliateSid = sid ?? affiliateSidForStructureSlug(key);
     const baseSlug = structureSlugBase(key);
     if (isItalianLuxurySlug(key) || isItalianLuxurySlug(baseSlug)) {
-      return buildCleanItalianLuxuryBookingAffiliateUrl(bookingHotelUrl, {
+      const landing = buildCleanItalianLuxuryBookingAffiliateUrl(bookingHotelUrl, {
         sid: affiliateSid,
       });
+      return cjTrackBookingLandingUrl(landing, affiliateSid);
     }
     if (isIconicLuxurySlug(key) || isIconicLuxurySlug(baseSlug)) {
       const iconicSlug =
@@ -260,11 +269,14 @@ export function getCjBookingAffiliateHrefForStructureSlug(
         const verified = buildVerifiedIconicBookingAffiliateUrl(iconicSlug, {
           sid: affiliateSid,
         });
-        if (verified) return verified;
+        if (verified) {
+          return cjTrackBookingLandingUrl(verified, affiliateSid);
+        }
       }
-      return buildBookingPropertyAffiliateUrl(bookingHotelUrl, {
+      const landing = buildBookingPropertyAffiliateUrl(bookingHotelUrl, {
         sid: affiliateSid,
       });
+      return cjTrackBookingLandingUrl(landing, affiliateSid);
     }
     return buildCjBookingDeepLink(bookingHotelUrl, {
       sid: affiliateSid,
