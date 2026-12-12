@@ -26,16 +26,7 @@ export const ICONIC_LUXURY_BOOKING_URL_BY_SLUG: Readonly<Record<string, string>>
     "https://www.booking.com/hotel/ma/the-oberoi-marrakech.it.html",
 };
 
-/** dest_id Booking (città/hub) per landare sulla scheda hotel con ricerca, non su searchresults. */
-export const ICONIC_LUXURY_BOOKING_DEST_ID_BY_SLUG: Readonly<Record<string, string>> = {
-  "atlantis-the-royal-dubai": "-782831",
-  "the-mark-new-york": "20088325",
-  "four-seasons-hotel-george-v-paris": "-1456928",
-  "shangri-la-paris": "-1456928",
-  "mandarin-oriental-ritz-madrid": "-390625",
-  "mandarin-oriental-hyde-park-london": "-2601889",
-  "badrutt-s-palace-hotel-st-moritz": "-2554009",
-  "four-seasons-astir-palace-hotel-athens": "-814876",
-  "park-hyatt-sydney": "-1603135",
-  "the-oberoi-marrakech-marrakesh": "-38833",
+/** ID numerico property Booking (highlighted_hotels), da URL verificati utente. */
+export const ICONIC_LUXURY_BOOKING_PROPERTY_ID_BY_SLUG: Readonly<Record<string, string>> = {
+  "atlantis-the-royal-dubai": "524808733",
 };

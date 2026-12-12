@@ -8,7 +8,7 @@
 
 import { BOOKING_HOTEL_URL_BY_SLUG } from "@/lib/affiliate/booking-hotel-url-by-slug";
 import {
-  ICONIC_LUXURY_BOOKING_DEST_ID_BY_SLUG,
+  ICONIC_LUXURY_BOOKING_PROPERTY_ID_BY_SLUG,
   ICONIC_LUXURY_BOOKING_SID,
   ICONIC_LUXURY_BOOKING_URL_BY_SLUG,
 } from "@/lib/affiliate/iconic-luxury-booking";
@@ -102,39 +102,30 @@ function defaultIconicStayDates(): { checkin: string; checkout: string } {
   };
 }
 
+function encodeBookingQuery(pairs: ReadonlyArray<readonly [string, string]>): string {
+  return pairs
+    .map(([key, value]) => `${encodeURIComponent(key)}=${encodeURIComponent(value)}`)
+    .join("&");
+}
+
 /**
  * Scheda hotel Booking con date/occupazione + tag CJ (aid/label).
- * Solo aid/label senza stay → spesso atterra su searchresults città (lista hotel).
+ * Non usare dest_id sulla URL hotel (senza block SR) → lista città.
+ * Label con spazi: encodeURIComponent (%20), non URLSearchParams (+).
  */
 export function buildBookingPropertyAffiliateUrl(
   bookingHotelUrl: string,
   options?: {
     sid?: string;
-    destId?: string | null;
+    highlightedHotelId?: string | null;
     checkin?: string;
     checkout?: string;
   },
 ): string {
   const parsed = new URL(bookingHotelUrl.trim());
-  const out = new URL(`${parsed.origin}${parsed.pathname}`);
   const stay = defaultIconicStayDates();
   const checkin = options?.checkin ?? stay.checkin;
   const checkout = options?.checkout ?? stay.checkout;
-
-  out.searchParams.set("checkin", checkin);
-  out.searchParams.set("checkout", checkout);
-  out.searchParams.set("group_adults", "2");
-  out.searchParams.set("group_children", "0");
-  out.searchParams.set("no_rooms", "1");
-  out.searchParams.set("req_adults", "2");
-  out.searchParams.set("req_children", "0");
-  out.searchParams.set("room1", "A,A");
-
-  const destId = options?.destId?.trim();
-  if (destId) {
-    out.searchParams.set("dest_id", destId);
-    out.searchParams.set("dest_type", "city");
-  }
 
   const aid =
     process.env.NEXT_PUBLIC_BOOKING_AFFILIATE_AID?.trim() || "818291";
@@ -150,9 +141,27 @@ export function buildBookingPropertyAffiliateUrl(
   const sid = options?.sid?.trim() || "hotelsdrop";
   const label = `affnetcj-${linkId}_pub-${pub}_site-${site}_pname-FINE HOST_clkid-${sid}`;
 
-  out.searchParams.set("aid", aid);
-  out.searchParams.set("label", label);
-  return `${out.toString()}#hotelTmpl`;
+  const queryPairs: Array<[string, string]> = [
+    ["aid", aid],
+    ["label", label],
+    ["checkin", checkin],
+    ["checkout", checkout],
+    ["group_adults", "2"],
+    ["group_children", "0"],
+    ["no_rooms", "1"],
+    ["req_adults", "2"],
+    ["req_children", "0"],
+    ["room1", "A,A"],
+    ["ucfs", "1"],
+    ["type", "total"],
+  ];
+
+  const highlightedHotelId = options?.highlightedHotelId?.trim();
+  if (highlightedHotelId) {
+    queryPairs.push(["highlighted_hotels", highlightedHotelId]);
+  }
+
+  return `${parsed.origin}${parsed.pathname}?${encodeBookingQuery(queryPairs)}#hotelTmpl`;
 }
 
 function isIconicLuxurySlug(slug: string): boolean {
@@ -181,13 +190,13 @@ export function getCjBookingAffiliateHrefForStructureSlug(
     const affiliateSid = sid ?? affiliateSidForStructureSlug(key);
     const baseSlug = structureSlugBase(key);
     if (isIconicLuxurySlug(key) || isIconicLuxurySlug(baseSlug)) {
-      const destId =
-        ICONIC_LUXURY_BOOKING_DEST_ID_BY_SLUG[key] ??
-        ICONIC_LUXURY_BOOKING_DEST_ID_BY_SLUG[baseSlug] ??
+      const highlightedHotelId =
+        ICONIC_LUXURY_BOOKING_PROPERTY_ID_BY_SLUG[key] ??
+        ICONIC_LUXURY_BOOKING_PROPERTY_ID_BY_SLUG[baseSlug] ??
         null;
       return buildBookingPropertyAffiliateUrl(bookingHotelUrl, {
         sid: affiliateSid,
-        destId,
+        highlightedHotelId,
       });
     }
     return buildCjBookingDeepLink(bookingHotelUrl, {
