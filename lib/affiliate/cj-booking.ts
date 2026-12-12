@@ -12,6 +12,10 @@ import {
   ICONIC_LUXURY_BOOKING_URL_BY_SLUG,
   ICONIC_LUXURY_VERIFIED_BOOKING_QUERY_BY_SLUG,
 } from "@/lib/affiliate/iconic-luxury-booking";
+import {
+  ITALIAN_LUXURY_BOOKING_SID,
+  ITALIAN_LUXURY_BOOKING_URL_BY_SLUG,
+} from "@/lib/affiliate/italian-luxury-booking";
 
 const DEFAULT_EVERGREEN_LINK_ID = "15734767";
 
@@ -38,12 +42,16 @@ function isGaribaldiRoomsSlug(slug: string): boolean {
 }
 
 function bookingHotelUrlForStructureSlug(slug: string): string | null {
+  const italian = ITALIAN_LUXURY_BOOKING_URL_BY_SLUG[slug];
+  if (italian) return italian;
   const iconic = ICONIC_LUXURY_BOOKING_URL_BY_SLUG[slug];
   if (iconic) return iconic;
   const direct = BOOKING_HOTEL_URL_BY_SLUG[slug];
   if (direct) return direct;
   const base = structureSlugBase(slug);
   if (base !== slug) {
+    const fromItalian = ITALIAN_LUXURY_BOOKING_URL_BY_SLUG[base];
+    if (fromItalian) return fromItalian;
     const fromIconic = ICONIC_LUXURY_BOOKING_URL_BY_SLUG[base];
     if (fromIconic) return fromIconic;
     const fromBase = BOOKING_HOTEL_URL_BY_SLUG[base];
@@ -53,10 +61,16 @@ function bookingHotelUrlForStructureSlug(slug: string): string | null {
 }
 
 function affiliateSidForStructureSlug(slug: string): string {
+  if (ITALIAN_LUXURY_BOOKING_URL_BY_SLUG[slug]) return ITALIAN_LUXURY_BOOKING_SID;
   if (ICONIC_LUXURY_BOOKING_URL_BY_SLUG[slug]) return ICONIC_LUXURY_BOOKING_SID;
   const base = structureSlugBase(slug);
+  if (ITALIAN_LUXURY_BOOKING_URL_BY_SLUG[base]) return ITALIAN_LUXURY_BOOKING_SID;
   if (ICONIC_LUXURY_BOOKING_URL_BY_SLUG[base]) return ICONIC_LUXURY_BOOKING_SID;
   return `hotelsdrop-${slug}`;
+}
+
+function isItalianLuxurySlug(slug: string): boolean {
+  return Boolean(ITALIAN_LUXURY_BOOKING_URL_BY_SLUG[slug]);
 }
 
 function genericBookingAffiliateUrl(): string {
@@ -189,6 +203,22 @@ export function buildBookingPropertyAffiliateUrl(
   return `${parsed.origin}${parsed.pathname}?${encodeBookingQuery(queryPairs)}#hotelTmpl`;
 }
 
+/**
+ * Luxury IT: URL pulita + solo tag CJ (no date — evita pagine vuote su alcune property).
+ */
+export function buildCleanItalianLuxuryBookingAffiliateUrl(
+  bookingHotelUrl: string,
+  options?: { sid?: string },
+): string {
+  const parsed = new URL(bookingHotelUrl.trim());
+  const clkSid = options?.sid?.trim() || ITALIAN_LUXURY_BOOKING_SID;
+  const { aid, label } = bookingAffiliateAidAndLabel(clkSid);
+  return `${parsed.origin}${parsed.pathname}?${encodeBookingQuery([
+    ["aid", aid],
+    ["label", label],
+  ])}`;
+}
+
 function isIconicLuxurySlug(slug: string): boolean {
   return Boolean(ICONIC_LUXURY_BOOKING_URL_BY_SLUG[slug]);
 }
@@ -214,6 +244,11 @@ export function getCjBookingAffiliateHrefForStructureSlug(
   if (bookingHotelUrl) {
     const affiliateSid = sid ?? affiliateSidForStructureSlug(key);
     const baseSlug = structureSlugBase(key);
+    if (isItalianLuxurySlug(key) || isItalianLuxurySlug(baseSlug)) {
+      return buildCleanItalianLuxuryBookingAffiliateUrl(bookingHotelUrl, {
+        sid: affiliateSid,
+      });
+    }
     if (isIconicLuxurySlug(key) || isIconicLuxurySlug(baseSlug)) {
       const iconicSlug =
         ICONIC_LUXURY_VERIFIED_BOOKING_QUERY_BY_SLUG[key]

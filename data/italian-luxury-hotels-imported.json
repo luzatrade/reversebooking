@@ -1,0 +1,72 @@
+[
+  {
+    "id": "cd966372-624a-44e2-b657-ebab98847c80",
+    "slug": "belmond-hotel-cipriani-venice",
+    "booking_com_url": "https://www.booking.com/hotel/it/cipriani-venezia.it.html",
+    "seo_indexable": true,
+    "photos": 4
+  },
+  {
+    "id": "e8a9829d-fb91-4af0-a11e-050b242e5281",
+    "slug": "passalacqua-moltrasio",
+    "booking_com_url": "https://www.booking.com/hotel/it/passalacqua-moltrasio.it.html",
+    "seo_indexable": true,
+    "photos": 5
+  },
+  {
+    "id": "eb7172c4-6891-4295-93d0-8201e2b1587a",
+    "slug": "grand-hotel-tremezzo-tremezzina",
+    "booking_com_url": "https://www.booking.com/hotel/it/grandhoteltremezzopalace.it.html",
+    "seo_indexable": true,
+    "photos": 5
+  },
+  {
+    "id": "efd71d27-a837-43be-bb71-4e5a1b8548f6",
+    "slug": "le-sirenuse-positano",
+    "booking_com_url": "https://www.booking.com/hotel/it/le-sirenuse.it.html",
+    "seo_indexable": true,
+    "photos": 4
+  },
+  {
+    "id": "e2f7b1f1-709d-4bdf-b31d-4eecc70c0552",
+    "slug": "four-seasons-hotel-firenze",
+    "booking_com_url": "https://www.booking.com/hotel/it/four-seasons-firenze.it.html",
+    "seo_indexable": true,
+    "photos": 4
+  },
+  {
+    "id": "47a2c4ce-d8b2-4c38-98d5-9bb5a330b390",
+    "slug": "splendido-mare-a-belmond-hotel-portofino-portofino",
+    "booking_com_url": "https://www.booking.com/hotel/it/splendido-amp-splendido-mare.it.html",
+    "seo_indexable": true,
+    "photos": 5
+  },
+  {
+    "id": "f90df3b6-85b9-4393-8848-2633c09761cc",
+    "slug": "san-domenico-palace-taormina-a-four-seasons-hotel-taormina",
+    "booking_com_url": "https://www.booking.com/hotel/it/san-domenico-palace.it.html",
+    "seo_indexable": true,
+    "photos": 5
+  },
+  {
+    "id": "6a259b38-465f-49d9-b289-373167021b0d",
+    "slug": "belmond-grand-hotel-timeo-taormina",
+    "booking_com_url": "https://www.booking.com/hotel/it/grandhoteltimeo.it.html",
+    "seo_indexable": true,
+    "photos": 1
+  },
+  {
+    "id": "93cd1d05-df89-479c-a9ca-93bbe402a626",
+    "slug": "rocco-forte-hotel-de-russie-roma",
+    "booking_com_url": "https://www.booking.com/hotel/it/de-russie.it.html",
+    "seo_indexable": true,
+    "photos": 5
+  },
+  {
+    "id": "89ba94dc-6602-4c90-aa46-5798da0de82f",
+    "slug": "hotel-villa-cimbrone-ravello",
+    "booking_com_url": "https://www.booking.com/hotel/it/villa-cimbrone.it.html",
+    "seo_indexable": true,
+    "photos": 5
+  }
+]
