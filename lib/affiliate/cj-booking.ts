@@ -8,6 +8,7 @@
 
 import { BOOKING_HOTEL_URL_BY_SLUG } from "@/lib/affiliate/booking-hotel-url-by-slug";
 import {
+  ICONIC_LUXURY_BOOKING_DEST_ID_BY_SLUG,
   ICONIC_LUXURY_BOOKING_SID,
   ICONIC_LUXURY_BOOKING_URL_BY_SLUG,
 } from "@/lib/affiliate/iconic-luxury-booking";
@@ -90,16 +91,50 @@ export function buildCjBookingDeepLink(
   return url.toString();
 }
 
+function defaultIconicStayDates(): { checkin: string; checkout: string } {
+  const checkin = new Date();
+  checkin.setUTCDate(checkin.getUTCDate() + 7);
+  const checkout = new Date(checkin);
+  checkout.setUTCDate(checkout.getUTCDate() + 7);
+  return {
+    checkin: checkin.toISOString().slice(0, 10),
+    checkout: checkout.toISOString().slice(0, 10),
+  };
+}
+
 /**
- * Link diretto alla pagina hotel su Booking con tag affiliato CJ (aid/label).
- * Evita il click CJ "index" che spesso aggiunge checkin/checkout e dest_id → #no_availability_msg.
+ * Scheda hotel Booking con date/occupazione + tag CJ (aid/label).
+ * Solo aid/label senza stay → spesso atterra su searchresults città (lista hotel).
  */
 export function buildBookingPropertyAffiliateUrl(
   bookingHotelUrl: string,
-  options?: { sid?: string },
+  options?: {
+    sid?: string;
+    destId?: string | null;
+    checkin?: string;
+    checkout?: string;
+  },
 ): string {
   const parsed = new URL(bookingHotelUrl.trim());
   const out = new URL(`${parsed.origin}${parsed.pathname}`);
+  const stay = defaultIconicStayDates();
+  const checkin = options?.checkin ?? stay.checkin;
+  const checkout = options?.checkout ?? stay.checkout;
+
+  out.searchParams.set("checkin", checkin);
+  out.searchParams.set("checkout", checkout);
+  out.searchParams.set("group_adults", "2");
+  out.searchParams.set("group_children", "0");
+  out.searchParams.set("no_rooms", "1");
+  out.searchParams.set("req_adults", "2");
+  out.searchParams.set("req_children", "0");
+  out.searchParams.set("room1", "A,A");
+
+  const destId = options?.destId?.trim();
+  if (destId) {
+    out.searchParams.set("dest_id", destId);
+    out.searchParams.set("dest_type", "city");
+  }
 
   const aid =
     process.env.NEXT_PUBLIC_BOOKING_AFFILIATE_AID?.trim() || "818291";
@@ -117,7 +152,7 @@ export function buildBookingPropertyAffiliateUrl(
 
   out.searchParams.set("aid", aid);
   out.searchParams.set("label", label);
-  return out.toString();
+  return `${out.toString()}#hotelTmpl`;
 }
 
 function isIconicLuxurySlug(slug: string): boolean {
@@ -146,8 +181,13 @@ export function getCjBookingAffiliateHrefForStructureSlug(
     const affiliateSid = sid ?? affiliateSidForStructureSlug(key);
     const baseSlug = structureSlugBase(key);
     if (isIconicLuxurySlug(key) || isIconicLuxurySlug(baseSlug)) {
+      const destId =
+        ICONIC_LUXURY_BOOKING_DEST_ID_BY_SLUG[key] ??
+        ICONIC_LUXURY_BOOKING_DEST_ID_BY_SLUG[baseSlug] ??
+        null;
       return buildBookingPropertyAffiliateUrl(bookingHotelUrl, {
         sid: affiliateSid,
+        destId,
       });
     }
     return buildCjBookingDeepLink(bookingHotelUrl, {
