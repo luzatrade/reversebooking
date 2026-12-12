@@ -1,0 +1,152 @@
+[
+  {
+    "id": "98db388c-94fe-4b29-b436-cc98c80372b5",
+    "booking_com_url": "https://www.booking.com/hotel/it/abano-grand.it.html",
+    "booking_match_note": "Via Valerio Flacco 1; slug hotel.tel / reviews"
+  },
+  {
+    "id": "9477291d-2066-45a5-8ded-30e00e12a3fe",
+    "booking_com_url": "https://www.booking.com/hotel/it/corte-d-39-acqua.html",
+    "booking_match_note": "Via Ugo Foscolo 13/B; verificato browser Booking (slug apostrofo -39-)"
+  },
+  {
+    "id": "79ff1d87-bc8e-4bf1-84f3-8022092882cd",
+    "booking_com_url": "https://www.booking.com/hotel/it/atlantic-terme-natural-spa.html",
+    "booking_match_note": "Via Monteortone 66"
+  },
+  {
+    "id": "dbb525e1-6b59-4a39-bc01-849d4e640b2f",
+    "booking_com_url": "https://www.booking.com/hotel/it/ariston-molno-terme.html",
+    "booking_match_note": "Via Cornelio Augure 5; slug Booking typo molno"
+  },
+  {
+    "id": "96e36b27-a980-4165-abd1-c939ced8eec7",
+    "booking_com_url": "https://www.booking.com/hotel/it/bristolbujaabanorerme.html",
+    "booking_match_note": "Via Monteortone 2"
+  },
+  {
+    "id": "2b502c95-cb49-434a-8d4d-348f5a8c3622",
+    "booking_com_url": "https://www.booking.com/hotel/it/columbia-terme.html",
+    "booking_match_note": "Via Cornelio Augure 15; verificato browser Booking"
+  },
+  {
+    "id": "63173737-153f-4c2b-aa8f-a57ba891adb4",
+    "booking_com_url": "https://www.booking.com/hotel/it/lanterna.html",
+    "booking_match_note": "Via A. Volta 10; hotel.tel"
+  },
+  {
+    "id": "def9f728-85ab-4553-a846-496c6181c49e",
+    "booking_com_url": "https://www.booking.com/hotel/it/terme-mioni-pezzato-spa.it.html",
+    "booking_match_note": "Via Marzia 34"
+  },
+  {
+    "id": "1cae50c5-4e94-4964-a098-783c203db9c0",
+    "booking_com_url": "https://www.booking.com/hotel/it/panoramic-plaza.html",
+    "booking_match_note": "Piazza Repubblica 23; reviews Plaza Hotel Abano Terme"
+  },
+  {
+    "id": "a3d6a900-4b38-4089-9a3c-352174778e8b",
+    "booking_com_url": "https://www.booking.com/hotel/it/terme-principe-abano-terme.it.html",
+    "booking_match_note": "Viale delle Terme 87"
+  },
+  {
+    "id": "d176930a-d970-449a-968c-bace718cac7f",
+    "booking_com_url": "https://www.booking.com/hotel/it/terme-savoia.html",
+    "booking_match_note": "Via P. d'Abano 53"
+  },
+  {
+    "id": "37e371e1-43a0-47dd-978a-c9dcc9a6d6e1",
+    "booking_com_url": "https://www.booking.com/hotel/it/smeraldo-abano-terme.it.html",
+    "booking_match_note": "Via Flavio Busonera 174"
+  },
+  {
+    "id": "aa266869-2ee7-4a83-adfe-60e98acff0c9",
+    "booking_com_url": "https://www.booking.com/hotel/it/belvedere-abano-terme.html",
+    "booking_match_note": "Viale delle Terme 21; verificato browser Booking"
+  },
+  {
+    "id": "f849a895-41d9-4fe8-abb7-0df8ee9253ad",
+    "booking_com_url": "https://www.booking.com/hotel/it/firenze-abano-terme.html",
+    "booking_match_note": "Via Valerio Flacco 74; listing Hotel Firenze; verificato browser"
+  },
+  {
+    "id": "9c664138-46e3-44d6-b98f-ea2e4f3d7c3e",
+    "booking_com_url": "https://www.booking.com/hotel/it/terme-formentin.html",
+    "booking_match_note": "Via P. d'Abano 15"
+  },
+  {
+    "id": "fb16604f-9dcf-403c-81ae-2317241b9fd2",
+    "booking_com_url": "https://www.booking.com/hotel/it/internazionale-terme.html",
+    "booking_match_note": "Via Giuseppe Mazzini 5"
+  },
+  {
+    "id": "89d48e47-23ff-42fa-b4c3-93ed193d77a3",
+    "booking_com_url": "https://www.booking.com/hotel/it/terme-metropole-abano.html",
+    "booking_match_note": "Via Valerio Flacco 99"
+  },
+  {
+    "id": "922202f7-163a-486b-b4d3-15a6afb019c2",
+    "booking_com_url": "https://www.booking.com/hotel/it/hoteltermemilanoabanoterme.html",
+    "booking_match_note": "Viale delle Terme 169"
+  },
+  {
+    "id": "46096c2f-cdf7-4ab0-914d-b066331a4cdb",
+    "booking_com_url": "https://www.booking.com/hotel/it/terme-patria.it.html",
+    "booking_match_note": "Viale delle Terme 56"
+  },
+  {
+    "id": "35f7562b-4d17-4919-a3c9-314198c94442",
+    "booking_com_url": "https://www.booking.com/hotel/it/terme-salus.html",
+    "booking_match_note": "Via Marzia 2"
+  },
+  {
+    "id": "c6978b6f-0368-4de2-9208-663f380a53a3",
+    "booking_com_url": "https://www.booking.com/hotel/it/venezia-abano-terme.html",
+    "booking_match_note": "Via Valerio Flacco 42"
+  },
+  {
+    "id": "3a71b19a-5a84-420e-a80c-46f6087c9cf5",
+    "booking_com_url": "https://www.booking.com/hotel/it/il-filo-rosso-b-amp-b.it.html",
+    "booking_match_note": "Via San Lorenzo 53; reviews Booking"
+  },
+  {
+    "id": "8fde1d33-7168-4505-8870-325fa60b8c10",
+    "booking_com_url": "https://www.booking.com/hotel/it/terme-roma.html",
+    "booking_match_note": "Via Giuseppe Mazzini 1; Hotel Terme Roma"
+  },
+  {
+    "id": "5b09775b-e533-42ce-92fc-7a118569f65f",
+    "booking_com_url": "https://www.booking.com/hotel/it/terme-orvieto.html",
+    "booking_match_note": "Via G. Barbieri 13; ex Hotel Terme Orvieto / Termeterna"
+  },
+  {
+    "id": "36056e7a-c2bb-4c82-a63b-326f16931c59",
+    "booking_com_url": null,
+    "booking_match_note": "Abbadia Lariana Via Nazionale 170; nessun listing Booking trovato"
+  },
+  {
+    "id": "970c886c-7854-4530-8189-d8ace89d7d09",
+    "booking_com_url": null,
+    "booking_match_note": "Abbadia Lariana Via dei Mulini 22; nessun match affidabile"
+  },
+  {
+    "id": "f1ff0876-4fe2-4e51-8bbf-0c61adc21a6c",
+    "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-le-colombine.html",
+    "booking_match_note": "Via per Linzanico 13; verificato browser Booking"
+  },
+  {
+    "id": "693ce959-a3cc-4623-80dd-0fbcd6907343",
+    "booking_com_url": null,
+    "booking_match_note": "B&B Lecco Contrada Lunga Via alla Chiesetta 10; slug non trovato su Booking (ricerca browser)"
+  },
+  {
+    "id": "493117fe-0106-4863-8854-3f6b592cec6f",
+    "booking_com_url": null,
+    "booking_match_note": "Abbadia Lariana Via Val Zerbo 27; solo portale regionale, no Booking"
+  },
+  {
+    "id": "b87af744-2d39-40bf-9008-5f890fdedefa",
+    "booking_com_url": null,
+    "booking_match_note": "Abbadia Lariana Via Nazionale 80; nessun listing Booking trovato"
+  }
+]
