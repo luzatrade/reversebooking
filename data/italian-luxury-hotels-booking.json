@@ -1,0 +1,95 @@
+{
+  "defaults": {
+    "max_total_photos": 5,
+    "country": "Italy",
+    "country_code": "IT",
+    "language_code": "it"
+  },
+  "hotels": [
+    {
+      "name": "Belmond Hotel Cipriani",
+      "city": "Venezia",
+      "address": "Giudecca, 10, 30133 Venezia VE",
+      "phone": "041 240801",
+      "temporarily_closed": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/cipriani-venezia.it.html",
+      "places_query": "Belmond Hotel Cipriani Venezia Giudecca"
+    },
+    {
+      "name": "Passalacqua",
+      "city": "Moltrasio",
+      "address": "Via Besana, 59, 22010 Moltrasio CO",
+      "phone": "031 44311",
+      "booking_com_url": "https://www.booking.com/hotel/it/passalacqua-moltrasio.it.html",
+      "places_query": "Passalacqua hotel Moltrasio"
+    },
+    {
+      "name": "Grand Hotel Tremezzo",
+      "city": "Tremezzina",
+      "address": "Via Statale, 5401, 22019 Tremezzina CO",
+      "phone": "0344 42491",
+      "booking_com_url": "https://www.booking.com/hotel/it/grandhoteltremezzopalace.it.html",
+      "places_query": "Grand Hotel Tremezzo Lake Como"
+    },
+    {
+      "name": "Le Sirenuse",
+      "city": "Positano",
+      "address": "Via Cristoforo Colombo, 30, 84017 Positano SA",
+      "phone": "089 875066",
+      "temporarily_closed": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/le-sirenuse.it.html",
+      "places_query": "Le Sirenuse Positano"
+    },
+    {
+      "name": "Four Seasons Hotel Firenze",
+      "city": "Firenze",
+      "address": "Borgo Pinti, 99, 50121 Firenze FI",
+      "phone": "055 26261",
+      "booking_com_url": "https://www.booking.com/hotel/it/four-seasons-firenze.it.html",
+      "places_query": "Four Seasons Hotel Firenze"
+    },
+    {
+      "name": "Splendido, A Belmond Hotel, Portofino",
+      "city": "Portofino",
+      "address": "Viale Baratta, 16, 16034 Portofino GE",
+      "phone": "0185 267801",
+      "temporarily_closed": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/splendido-amp-splendido-mare.it.html",
+      "places_query": "Belmond Hotel Splendido Portofino"
+    },
+    {
+      "name": "San Domenico Palace, Taormina, A Four Seasons Hotel",
+      "city": "Taormina",
+      "address": "Via S. Domenico, 5, 98039 Taormina ME",
+      "phone": "0942 613111",
+      "temporarily_closed": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/san-domenico-palace.it.html",
+      "places_query": "San Domenico Palace Four Seasons Taormina"
+    },
+    {
+      "name": "Belmond Grand Hotel Timeo",
+      "city": "Taormina",
+      "address": "Via Teatro Greco, 59, 98039 Taormina ME",
+      "phone": "0942 627 0200",
+      "temporarily_closed": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/grandhoteltimeo.it.html",
+      "places_query": "Belmond Grand Hotel Timeo Taormina"
+    },
+    {
+      "name": "Rocco Forte Hotel De Russie",
+      "city": "Roma",
+      "address": "Via del Babuino, 9, 00187 Roma RM",
+      "phone": "06 328 881",
+      "booking_com_url": "https://www.booking.com/hotel/it/de-russie.it.html",
+      "places_query": "Rocco Forte Hotel De Russie Roma"
+    },
+    {
+      "name": "Hotel Villa Cimbrone",
+      "city": "Ravello",
+      "address": "Piazza San Giovanni del Toro, 2, 84010 Ravello SA",
+      "phone": "089 857459",
+      "booking_com_url": "https://www.booking.com/hotel/it/villa-cimbrone.it.html",
+      "places_query": "Hotel Villa Cimbrone Ravello"
+    }
+  ]
+}
