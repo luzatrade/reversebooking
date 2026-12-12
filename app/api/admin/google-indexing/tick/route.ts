@@ -1,6 +1,10 @@
 import { NextResponse } from "next/server";
 import { logAdminAction } from "@/lib/admin/audit";
 import { requireAdminApi } from "@/lib/admin/verify";
+import {
+  GOOGLE_INDEXING_UNSUPPORTED_SITE_REASON,
+  isGoogleIndexingPublishEnabled,
+} from "@/lib/seo/google-indexing-policy";
 import { googleIndexingDailyLimit, isGoogleIndexingConfigured, publishGoogleUrlNotification } from "@/lib/seo/google-indexing";
 import { logGoogleIndexingResult, pickNextGoogleIndexingUrl } from "@/lib/seo/google-indexing-queue";
 
@@ -13,6 +17,14 @@ export async function POST(request: Request) {
       { ok: false, error: "GOOGLE_INDEXING_SERVICE_ACCOUNT_JSON non configurata su Vercel" },
       { status: 503 },
     );
+  }
+
+  if (!isGoogleIndexingPublishEnabled()) {
+    return NextResponse.json({
+      ok: true,
+      skipped: true,
+      message: GOOGLE_INDEXING_UNSUPPORTED_SITE_REASON,
+    });
   }
 
   const pick = await pickNextGoogleIndexingUrl();

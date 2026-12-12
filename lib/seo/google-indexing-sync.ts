@@ -2,6 +2,7 @@ import {
   destinationIndexNowUrls,
   structureIndexNowUrls,
 } from "@/lib/seo/indexnow";
+import { isGoogleIndexingPublishEnabled } from "@/lib/seo/google-indexing-policy";
 import { enqueueGoogleIndexingUrls } from "@/lib/seo/google-indexing-queue";
 
 function collectStructureUrls(row: {
@@ -23,6 +24,7 @@ export function enqueueStructureGoogleIndexing(row: {
   slug_previous?: string | null;
   city_name?: string | null;
 }): void {
+  if (!isGoogleIndexingPublishEnabled()) return;
   const urls = collectStructureUrls(row);
   if (!urls.length) return;
   void enqueueGoogleIndexingUrls(urls, 1);
