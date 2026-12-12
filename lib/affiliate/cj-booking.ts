@@ -91,6 +91,40 @@ export function buildCjBookingDeepLink(
 }
 
 /**
+ * Link diretto alla pagina hotel su Booking con tag affiliato CJ (aid/label).
+ * Evita il click CJ "index" che spesso aggiunge checkin/checkout e dest_id → #no_availability_msg.
+ */
+export function buildBookingPropertyAffiliateUrl(
+  bookingHotelUrl: string,
+  options?: { sid?: string },
+): string {
+  const parsed = new URL(bookingHotelUrl.trim());
+  const out = new URL(`${parsed.origin}${parsed.pathname}`);
+
+  const aid =
+    process.env.NEXT_PUBLIC_BOOKING_AFFILIATE_AID?.trim() || "818291";
+  const linkId =
+    process.env.NEXT_PUBLIC_CJ_BOOKING_EVERGREEN_LINK_ID?.trim() ||
+    DEFAULT_EVERGREEN_LINK_ID;
+  const pub =
+    process.env.NEXT_PUBLIC_CJ_BOOKING_PUBLISHER_ID?.trim() || "8137621";
+  const site =
+    process.env.NEXT_PUBLIC_CJ_WEBSITE_PID?.trim() ||
+    process.env.CJ_WEBSITE_PID?.trim() ||
+    "101940249";
+  const sid = options?.sid?.trim() || "hotelsdrop";
+  const label = `affnetcj-${linkId}_pub-${pub}_site-${site}_pname-FINE HOST_clkid-${sid}`;
+
+  out.searchParams.set("aid", aid);
+  out.searchParams.set("label", label);
+  return out.toString();
+}
+
+function isIconicLuxurySlug(slug: string): boolean {
+  return Boolean(ICONIC_LUXURY_BOOKING_URL_BY_SLUG[slug]);
+}
+
+/**
  * Href per CTA «prenota su Booking» su card / scheda.
  * Sempre definito (generico se slug assente o non Garibaldi).
  */
@@ -109,8 +143,15 @@ export function getCjBookingAffiliateHrefForStructureSlug(
 
   const bookingHotelUrl = bookingHotelUrlForStructureSlug(key);
   if (bookingHotelUrl) {
+    const affiliateSid = sid ?? affiliateSidForStructureSlug(key);
+    const baseSlug = structureSlugBase(key);
+    if (isIconicLuxurySlug(key) || isIconicLuxurySlug(baseSlug)) {
+      return buildBookingPropertyAffiliateUrl(bookingHotelUrl, {
+        sid: affiliateSid,
+      });
+    }
     return buildCjBookingDeepLink(bookingHotelUrl, {
-      sid: sid ?? affiliateSidForStructureSlug(key),
+      sid: affiliateSid,
     });
   }
 
