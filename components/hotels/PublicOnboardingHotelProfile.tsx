@@ -90,8 +90,6 @@ export function PublicOnboardingHotelProfile() {
   const locationMeta = hotel ? resolveOnboardingLocationMeta(hotel.city_name, hotel.indirizzo) : null;
   const cityId = locationMeta?.cityId ?? null;
   const countryName = locationMeta ? localizedCountryLabel(locationMeta.countryCode, locale) : "";
-  const isClaimed = hotel?.status === "claimed";
-  const isPendingVerification = hotel?.status === "pending_verification";
   const mapBackHref = hotel
     ? exploreMapBackHref(
         searchParams,
@@ -140,26 +138,6 @@ export function PublicOnboardingHotelProfile() {
             {publicDescription ? (
               <p className="mt-4 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{publicDescription}</p>
             ) : null}
-
-            {!isClaimed && !isPendingVerification ? (
-              <div className="mt-5 rounded-2xl border border-amber-200 bg-amber-50 p-4 dark:border-amber-900/40 dark:bg-amber-950/30">
-                <p className="text-sm text-amber-950 dark:text-amber-100">{t.hotel.unclaimedBanner}</p>
-                <Link
-                  href={localizedPath(locale, `/registrazione?mode=partner&onboarding=${encodeURIComponent(hotel.id)}`)}
-                  className="mt-3 inline-flex items-center justify-center rounded-full bg-orange-500 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-orange-600"
-                >
-                  {t.hotel.claimThisProfile}
-                </Link>
-              </div>
-            ) : isPendingVerification ? (
-              <p className="mt-4 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900 dark:border-amber-900/40 dark:bg-amber-950/30 dark:text-amber-100">
-                {t.hotel.claimPendingVerification}
-              </p>
-            ) : (
-              <p className="mt-4 rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-800">
-                {t.hotel.claimVerifiedPartner}
-              </p>
-            )}
 
             {hotel.gallery_photo_urls?.length ? (
               <div className="mt-4 grid grid-cols-2 gap-2 sm:mt-6 sm:grid-cols-2 sm:gap-3 lg:grid-cols-3">
