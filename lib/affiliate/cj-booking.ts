@@ -144,6 +144,10 @@ export function buildVerifiedIconicBookingAffiliateUrl(
   const { aid, label } = bookingAffiliateAidAndLabel(clkSid);
 
   const queryPairs: Array<[string, string]> = [["aid", aid], ["label", label]];
+  const hasSrBlocks = verified.some(([key]) => key === "all_sr_blocks");
+  if (!hasSrBlocks) {
+    queryPairs.push(["checkin", checkin], ["checkout", checkout]);
+  }
 
   for (const [key, value] of verified) {
     queryPairs.push([key, value]);
