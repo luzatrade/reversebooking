@@ -46,8 +46,6 @@ export async function StructureSeoPage({ record }: Props) {
   const whatsAppHref = record.phone ? buildWhatsAppHref(record.name, record.phone) : null;
   const addressLine = record.address?.trim() || record.cityName || t.hotel.addressUnavailable;
   const isOnboarding = record.source === "onboarding";
-  const isClaimed = record.status === "claimed";
-  const isPendingVerification = record.status === "pending_verification";
   const profileLabel = isOnboarding ? t.hotel.catalogProfileLabel : t.hotel.structureProfileLabel;
   const kindLabel = isOnboarding ? t.hotel.lodgingKind : record.structureType ?? t.hotel.lodgingKind;
   const travelRequestHref = localizedPath(locale, buildStructureTravelRequestHref(record));
@@ -140,28 +138,6 @@ export async function StructureSeoPage({ record }: Props) {
                   ))}
                 </div>
               </section>
-
-              {isOnboarding && !isClaimed && !isPendingVerification ? (
-                <div className="mt-5 rounded-2xl border border-amber-200 bg-amber-50 p-4 dark:border-amber-900/40 dark:bg-amber-950/30">
-                  <p className="text-sm text-amber-950 dark:text-amber-100">{t.hotel.unclaimedBanner}</p>
-                  <Link
-                    href={localizedPath(locale, `/registrazione?mode=partner&onboarding=${encodeURIComponent(record.id)}`)}
-                    className="mt-3 inline-flex items-center justify-center rounded-full bg-orange-500 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-orange-600"
-                  >
-                    {t.hotel.claimThisProfile}
-                  </Link>
-                </div>
-              ) : null}
-              {isOnboarding && isPendingVerification ? (
-                <p className="mt-4 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900 dark:border-amber-900/40 dark:bg-amber-950/30 dark:text-amber-100">
-                  {t.hotel.claimPendingVerification}
-                </p>
-              ) : null}
-              {isOnboarding && isClaimed ? (
-                <p className="mt-4 rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-800">
-                  {t.hotel.claimVerifiedPartner}
-                </p>
-              ) : null}
 
               {destinationHub ? (
                 <p className="mt-4">
