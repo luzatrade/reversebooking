@@ -302,6 +302,17 @@ export const translations = {
       createRequest: "Crea richiesta",
       dropYourRequest: "Crea la tua richiesta",
       dropYourRequestHintCta: "Scopri come funziona HotelsDrop",
+      bookingPromoBanner: {
+        partnerBadge: "Offerta partner",
+        promoHeadline: "15% o più di sconto sui soggiorni di fine anno",
+        line1: "Viaggia sereno,",
+        line2: "prenota su",
+        cta: "Scopri le offerte",
+        logoAlt: "Booking.com",
+        asideLabel: "Promozione Booking.com",
+        partnerDisclaimer:
+          "Offerte su Booking.com, partner esterno. HotelsDrop non gestisce le prenotazioni su Booking.",
+      },
       daytripBanner: {
         partnerBadge: "Offerta partner",
         title: "Taxi privato e trasferimenti con conducente",
@@ -1733,6 +1744,17 @@ export const translations = {
       createRequest: "Create request",
       dropYourRequest: "Create your request",
       dropYourRequestHintCta: "See how HotelsDrop works",
+      bookingPromoBanner: {
+        partnerBadge: "Partner offer",
+        promoHeadline: "15% or more off end-of-year stays",
+        line1: "Travel worry-free,",
+        line2: "book on",
+        cta: "Explore deals",
+        logoAlt: "Booking.com",
+        asideLabel: "Booking.com promotion",
+        partnerDisclaimer:
+          "Deals on Booking.com, an external partner. HotelsDrop does not manage Booking reservations.",
+      },
       daytripBanner: {
         partnerBadge: "Partner offer",
         title: "Private Rides & Transfers",
