@@ -1,5 +1,9 @@
 import { NextResponse } from "next/server";
 import { isCronAuthorized } from "@/lib/cron/auth";
+import {
+  GOOGLE_INDEXING_UNSUPPORTED_SITE_REASON,
+  isGoogleIndexingPublishEnabled,
+} from "@/lib/seo/google-indexing-policy";
 import { googleIndexingDailyLimit, isGoogleIndexingConfigured, publishGoogleUrlNotification } from "@/lib/seo/google-indexing";
 import { logGoogleIndexingResult, pickNextGoogleIndexingUrl } from "@/lib/seo/google-indexing-queue";
 
@@ -17,6 +21,15 @@ export async function GET(request: Request) {
       ok: false,
       skipped: true,
       message: "GOOGLE_INDEXING_SERVICE_ACCOUNT_JSON mancante",
+    });
+  }
+
+  if (!isGoogleIndexingPublishEnabled()) {
+    return NextResponse.json({
+      ok: true,
+      skipped: true,
+      message: GOOGLE_INDEXING_UNSUPPORTED_SITE_REASON,
+      ranAt: new Date().toISOString(),
     });
   }
 

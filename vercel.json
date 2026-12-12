@@ -11,10 +11,6 @@
     {
       "path": "/api/cron/indexnow",
       "schedule": "0 4 * * 0"
-    },
-    {
-      "path": "/api/cron/google-indexing",
-      "schedule": "*/15 * * * *"
     }
   ]
 }
