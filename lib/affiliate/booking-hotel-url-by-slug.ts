@@ -2,6 +2,7 @@
  * Pagina hotel Booking.com (URL pulito) per slug HotelsDrop → deep link CJ.
  * Origine: data/booking-affiliate-links/responses/block-001.json + blocks/block-001.json
  * Urban 3–4★ batch: data/urban-batch-50-results.json (50 slug).
+ * Roma per-city batch: data/urban-per-city/roma-results.json (50 slug).
  * Aggiornare quando approvi nuovi blocchi (o rigenera da script import).
  */
 export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
@@ -179,17 +180,109 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/st-regis-rome.it.html",
   "turin-palace-hotel-true-stay-collection-torino":
     "https://www.booking.com/hotel/it/turin-palace.html",
+  "47-steps-roma":
+    "https://www.booking.com/hotel/it/47-steps.it.html",
+  "b-b-hotel-roma-trastevere-roma":
+    "https://www.booking.com/hotel/it/b-roma21.it.html",
+  "best-western-plus-hotel-universo-roma":
+    "https://www.booking.com/hotel/it/best-western-plus-universo.it.html",
+  "best-western-premier-hotel-royal-santina-roma":
+    "https://www.booking.com/hotel/it/hotel-royal-santina.it.html",
+  "hotel-77-seventy-seven-roma":
+    "https://www.booking.com/hotel/it/77-seventy-seven-maison-d-39-art-collection.it.html",
+  "hotel-agora-roma":
+    "https://www.booking.com/hotel/it/agora-roma.it.html",
+  "hotel-alpi-roma":
+    "https://www.booking.com/hotel/it/alpi.it.html",
+  "hotel-amalfi-roma":
+    "https://www.booking.com/hotel/it/amalfi-roma.it.html",
+  "hotel-aphrodite-roma":
+    "https://www.booking.com/hotel/it/aphrodite.it.html",
+  "hotel-ariston-roma":
+    "https://www.booking.com/hotel/it/ariston-roma.it.html",
+  "hotel-artemide-roma":
+    "https://www.booking.com/hotel/it/artemide.it.html",
+  "hotel-balilla-roma":
+    "https://www.booking.com/hotel/it/balilla.it.html",
+  "hotel-california-roma":
+    "https://www.booking.com/hotel/it/california-roma.it.html",
+  "hotel-camelia-roma":
+    "https://www.booking.com/hotel/it/camelia.it.html",
+  "hotel-campo-de-fiori-roma":
+    "https://www.booking.com/hotel/it/campo-de-fiori.it.html",
+  "hotel-caracciolo-roma":
+    "https://www.booking.com/hotel/it/caracciolo-roma.it.html",
+  "hotel-center-3-roma":
+    "https://www.booking.com/hotel/it/vicious.html",
+  "hotel-champagne-palace-roma":
+    "https://www.booking.com/hotel/it/champagne-palace.it.html",
+  "hotel-colosseum-roma":
+    "https://www.booking.com/hotel/it/hotelcolosseum.it.html",
+  "hotel-condotti-roma":
+    "https://www.booking.com/hotel/it/condotti.it.html",
+  "hotel-d-este-roma":
+    "https://www.booking.com/hotel/it/d-este.it.html",
+  "hotel-giolitti-rome-roma":
+    "https://www.booking.com/hotel/it/gordon.html",
+  "hotel-igea-roma":
+    "https://www.booking.com/hotel/it/igea-roma.it.html",
+  "hotel-infinito-gruppo-blam-hotels-roma":
+    "https://www.booking.com/hotel/it/prestige-portamaggiore.html",
+  "hotel-luce-roma":
+    "https://www.booking.com/hotel/it/luce.it.html",
+  "hotel-max-roma":
+    "https://www.booking.com/hotel/it/max.it.html",
+  "hotel-milo-gi-al-srl-roma":
+    "https://www.booking.com/hotel/it/milo.it.html",
+  "hotel-montreal-roma":
+    "https://www.booking.com/hotel/it/montreal-roma2.it.html",
+  "hotel-morgana-roma":
+    "https://www.booking.com/hotel/it/hotelmorganaroma.it.html",
+  "hotel-nord-nuova-roma":
+    "https://www.booking.com/hotel/it/hotelnordroma.it.html",
+  "hotel-novecento-roma":
+    "https://www.booking.com/hotel/it/novecento-roma.it.html",
+  "hotel-palladium-palace-roma":
+    "https://www.booking.com/hotel/it/palladium.it.html",
+  "hotel-romantica-roma":
+    "https://www.booking.com/hotel/it/romantica.it.html",
+  "hotel-serena-roma":
+    "https://www.booking.com/hotel/it/serena-roma.it.html",
+  "hotel-terminal-roma":
+    "https://www.booking.com/hotel/it/terminal-roma.it.html",
+  "iq-hotel-roma":
+    "https://www.booking.com/hotel/it/iq-roma.it.html",
+  "otivm-hotel-roma":
+    "https://www.booking.com/hotel/it/otivm.it.html",
+  "palazzo-navona-hotel-roma":
+    "https://www.booking.com/hotel/it/palazzo-navona-roma.it.html",
+  "residenza-roma-centro-roma":
+    "https://www.booking.com/hotel/it/relais-ottocento.it.html",
+  "river-palace-hotel-roma":
+    "https://www.booking.com/hotel/it/riverpalacehotel.it.html",
+  "room-mate-collection-mia-rome-colosseum-roma":
+    "https://www.booking.com/hotel/it/capo-d-africa.html",
+  "the-cross-hotel-roma":
+    "https://www.booking.com/hotel/it/hotelbledrome.it.html",
+  "the-liberty-boutique-hotel-roma":
+    "https://www.booking.com/hotel/it/the-liberty-boutique.html",
+  "unahotels-deco-roma":
+    "https://www.booking.com/hotel/it/una-roma.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
 export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
+  "47-steps-roma",
   "armani-hotel-milan",
   "art-hotel-commercianti-bologna",
   "art-hotel-orologio-bologna",
+  "b-b-hotel-roma-trastevere-roma",
   "b-b-reccia-luxury-rooms-frattamaggiore",
   "best-western-hotel-plaza-napoli",
   "best-western-hotel-tritone-venezia",
   "best-western-plus-hotel-bologna-venezia",
+  "best-western-plus-hotel-universo-roma",
+  "best-western-premier-hotel-royal-santina-roma",
   "bettoja-hotel-atlantico-roma",
   "bettoja-hotel-massimo-d-azeglio-roma",
   "bettoja-hotel-mediterraneo-roma",
@@ -203,46 +296,86 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "grand-hotel-cavour-firenze",
   "grand-hotel-piazza-borsa-palermo",
   "holiday-inn-napoli",
+  "hotel-77-seventy-seven-roma",
   "hotel-accademia-verona",
+  "hotel-agora-roma",
+  "hotel-alpi-roma",
+  "hotel-amalfi-roma",
+  "hotel-aphrodite-roma",
   "hotel-archimede-roma",
+  "hotel-ariston-roma",
+  "hotel-artemide-roma",
   "hotel-astoria-genova",
+  "hotel-balilla-roma",
   "hotel-berchielli-firenze",
   "hotel-brunelleschi-milano",
+  "hotel-california-roma",
+  "hotel-camelia-roma",
+  "hotel-campo-de-fiori-roma",
+  "hotel-caracciolo-roma",
+  "hotel-center-3-roma",
+  "hotel-champagne-palace-roma",
   "hotel-colomba-d-oro-verona",
+  "hotel-colosseum-roma",
+  "hotel-condotti-roma",
   "hotel-continental-genova",
+  "hotel-d-este-roma",
   "hotel-de-russie-rome",
   "hotel-degli-orafi-firenze",
   "hotel-dei-pittori-torino",
   "hotel-duomo-firenze",
   "hotel-firenze-verona",
+  "hotel-giolitti-rome-roma",
   "hotel-hassler-roma",
+  "hotel-igea-roma",
+  "hotel-infinito-gruppo-blam-hotels-roma",
+  "hotel-luce-roma",
+  "hotel-max-roma",
+  "hotel-milo-gi-al-srl-roma",
+  "hotel-montreal-roma",
+  "hotel-morgana-roma",
   "hotel-nh-genova-centro-genova",
   "hotel-nh-palermo",
   "hotel-nh-torino-centro-torino",
+  "hotel-nord-nuova-roma",
+  "hotel-novecento-roma",
   "hotel-orto-de-medici-firenze",
   "hotel-palazzo-grillo-genova",
+  "hotel-palladium-palace-roma",
   "hotel-plaza-venice-venezia",
   "hotel-porta-san-mamolo-bologna",
+  "hotel-romantica-roma",
   "hotel-royal-continental-napoli",
   "hotel-san-donato-bologna-centro-bologna",
   "hotel-san-pietro-napoli",
   "hotel-san-pietro-verona",
+  "hotel-serena-roma",
+  "hotel-terminal-roma",
   "hotel-the-square-milano-duomo-milano",
   "hotel-victoria-torino",
   "ih-hotels-milano-ambasciatori-milano",
+  "iq-hotel-roma",
   "leonardo-royal-hotel-venice-mestre-venezia",
   "mandarin-oriental-milano",
   "moderno-hotel-roma-adults-only-bzar-hotels-roma",
   "oriana-homel-verona",
+  "otivm-hotel-roma",
   "palazzo-brunaccini-boutique-hotel-palermo",
+  "palazzo-navona-hotel-roma",
   "park-hotel-ai-pini-venezia",
   "phi-hotel-bologna",
   "porta-di-castro-hotel-spa-palermo",
+  "residenza-roma-centro-roma",
+  "river-palace-hotel-roma",
   "rocco-forte-hotel-de-russie-roma",
   "rome-cavalieri-a-waldorf-astoria-hotel-roma",
+  "room-mate-collection-mia-rome-colosseum-roma",
   "starhotels-majestic-torino",
   "starhotels-president-genova",
   "the-corner-duomo-hotel-milano",
+  "the-cross-hotel-roma",
+  "the-liberty-boutique-hotel-roma",
   "the-st-regis-rome",
   "turin-palace-hotel-true-stay-collection-torino",
+  "unahotels-deco-roma",
 ]);

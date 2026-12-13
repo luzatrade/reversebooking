@@ -1,0 +1,165 @@
+{
+  "per_city": 50,
+  "min_user_rating_count": 250,
+  "most_visited_cities": [
+    "Roma",
+    "Milano",
+    "Venezia",
+    "Firenze",
+    "Napoli",
+    "Verona",
+    "Rimini",
+    "Bologna",
+    "Pisa",
+    "Torino",
+    "Palermo",
+    "Genova"
+  ],
+  "cities": [
+    {
+      "name": "Roma",
+      "queries": [
+        "hotel 4 stelle Roma Termini",
+        "hotel business Roma centro",
+        "hotel 3 stelle Roma Esquilino",
+        "hotel Roma Trastevere",
+        "hotel Roma Prati Vaticano",
+        "hotel Roma EUR business",
+        "hotel Roma Tiburtina",
+        "hotel Roma Ostiense",
+        "hotel Roma Fiumicino aeroporto",
+        "hotel Roma Ciampino",
+        "hotel Roma San Giovanni",
+        "hotel Roma Barberini",
+        "hotel Roma Repubblica",
+        "hotel Roma Colosseo",
+        "hotel Roma Monti"
+      ]
+    },
+    {
+      "name": "Milano",
+      "queries": [
+        "hotel 4 stelle Milano centro Duomo",
+        "hotel Milano Stazione Centrale",
+        "hotel business Milano Porta Nuova",
+        "hotel Milano Rho Fiera",
+        "hotel 3 stelle Milano Brera",
+        "hotel Milano Linate aeroporto",
+        "hotel Milano Malpensa",
+        "hotel Milano Garibaldi",
+        "hotel Milano Navigli",
+        "hotel Milano Corso Buenos Aires"
+      ]
+    },
+    {
+      "name": "Venezia",
+      "queries": [
+        "hotel Venezia Mestre stazione",
+        "hotel 4 stelle Venezia centro",
+        "hotel business Venezia Marghera",
+        "hotel Venezia Piazzale Roma",
+        "hotel Venezia Lido",
+        "hotel 3 stelle Venezia Santa Lucia"
+      ]
+    },
+    {
+      "name": "Firenze",
+      "queries": [
+        "hotel 4 stelle Firenze centro",
+        "hotel Firenze Santa Maria Novella",
+        "hotel business Firenze",
+        "hotel Firenze Duomo",
+        "hotel Firenze Fortezza Fiera",
+        "hotel 3 stelle Firenze Oltrarno"
+      ]
+    },
+    {
+      "name": "Napoli",
+      "queries": [
+        "hotel 4 stelle Napoli centro",
+        "hotel Napoli Stazione Centrale",
+        "hotel business Napoli Chiaia",
+        "hotel Napoli aeroporto",
+        "hotel Napoli porto",
+        "hotel 3 stelle Napoli storico"
+      ]
+    },
+    {
+      "name": "Verona",
+      "queries": [
+        "hotel 4 stelle Verona centro",
+        "hotel Verona Porta Nuova",
+        "hotel Verona fiera",
+        "hotel business Verona",
+        "hotel 3 stelle Verona arena"
+      ]
+    },
+    {
+      "name": "Rimini",
+      "queries": [
+        "hotel 4 stelle Rimini mare centro",
+        "hotel Rimini Fiera",
+        "hotel business Rimini stazione",
+        "hotel 3 stelle Rimini marina centro"
+      ]
+    },
+    {
+      "name": "Bologna",
+      "queries": [
+        "hotel 4 stelle Bologna centro",
+        "hotel Bologna stazione",
+        "hotel Bologna fiera",
+        "hotel business Bologna",
+        "hotel 3 stelle Bologna università"
+      ]
+    },
+    {
+      "name": "Pisa",
+      "queries": [
+        "hotel Pisa centro",
+        "hotel Pisa stazione",
+        "hotel 4 stelle Pisa Duomo",
+        "hotel Pisa aeroporto",
+        "hotel business Pisa"
+      ]
+    },
+    {
+      "name": "Torino",
+      "queries": [
+        "hotel 4 stelle Torino centro",
+        "hotel Torino Porta Nuova",
+        "hotel Torino Lingotto fiera",
+        "hotel business Torino",
+        "hotel 3 stelle Torino San Carlo"
+      ]
+    },
+    {
+      "name": "Palermo",
+      "queries": [
+        "hotel 4 stelle Palermo centro",
+        "hotel Palermo stazione",
+        "hotel Palermo aeroporto",
+        "hotel business Palermo",
+        "hotel 3 stelle Palermo porto"
+      ]
+    },
+    {
+      "name": "Genova",
+      "queries": [
+        "hotel 4 stelle Genova centro",
+        "hotel Genova Principe stazione",
+        "hotel Genova porto",
+        "hotel business Genova",
+        "hotel 3 stelle Genova caruggi"
+      ]
+    }
+  ],
+  "exclude_name_keywords": [
+    "mandarin",
+    "bulgari",
+    "four seasons",
+    "st. regis",
+    "waldorf",
+    "hassler"
+  ]
+}

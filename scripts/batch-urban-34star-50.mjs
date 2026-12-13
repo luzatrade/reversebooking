@@ -17,11 +17,35 @@ import { buildBookingSerperQuery, pickBookingHotelUrlFromOrganic } from "./lib/b
 const __dirname = dirname(fileURLToPath(import.meta.url));
 dotenv.config({ path: resolve(__dirname, "../.env.local"), override: true });
 
-const CONFIG = JSON.parse(
-  readFileSync(resolve(__dirname, "../data/urban-34star-batch-50-config.json"), "utf8"),
-);
-const CANDIDATES_PATH = resolve(__dirname, "../data/urban-batch-50-candidates.json");
-const RESULTS_PATH = resolve(__dirname, "../data/urban-batch-50-results.json");
+function configPath() {
+  const arg = process.argv.find((a) => a.startsWith("--config="));
+  if (arg) return resolve(process.cwd(), arg.split("=")[1]);
+  const idx = process.argv.indexOf("--config");
+  if (idx !== -1 && process.argv[idx + 1] && !process.argv[idx + 1].startsWith("--")) {
+    return resolve(process.cwd(), process.argv[idx + 1]);
+  }
+  return resolve(__dirname, "../data/urban-per-city-50-config.json");
+}
+
+const CONFIG = JSON.parse(readFileSync(configPath(), "utf8"));
+const cityFilter = (() => {
+  const eq = process.argv.find((a) => a.startsWith("--city="))?.split("=")[1];
+  const idx = process.argv.indexOf("--city");
+  const sp = idx !== -1 && process.argv[idx + 1] && !process.argv[idx + 1].startsWith("--") ? process.argv[idx + 1] : null;
+  return eq ?? sp ?? null;
+})();
+
+function citySlug(name) {
+  return name.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+}
+
+const perCityDir = resolve(__dirname, "../data/urban-per-city");
+const CANDIDATES_PATH = cityFilter
+  ? resolve(perCityDir, `${citySlug(cityFilter)}-candidates.json`)
+  : resolve(__dirname, "../data/urban-batch-50-candidates.json");
+const RESULTS_PATH = cityFilter
+  ? resolve(perCityDir, `${citySlug(cityFilter)}-results.json`)
+  : resolve(__dirname, "../data/urban-batch-50-results.json");
 
 const googleSearchKey = process.env.GOOGLE_PLACES_API_KEY_TEMP || process.env.GOOGLE_PLACES_API_KEY;
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
@@ -69,7 +93,7 @@ async function searchPlaces(textQuery) {
       textQuery,
       languageCode: "it",
       regionCode: "IT",
-      maxResultCount: 15,
+      maxResultCount: 20,
     }),
   });
   if (!res.ok) throw new Error(`Places ${res.status}: ${(await res.text()).slice(0, 200)}`);
@@ -78,9 +102,27 @@ async function searchPlaces(textQuery) {
 
 async function loadExistingPlaceIds() {
   const { createClient } = await import("@supabase/supabase-js");
+  const { readdirSync, existsSync: exists } = await import("fs");
+  const ids = new Set();
   const sb = createClient(url, serviceKey, { auth: { persistSession: false } });
   const { data } = await sb.from("onboarding_hotels").select("place_id").not("place_id", "is", null);
-  return new Set((data ?? []).map((r) => r.place_id).filter(Boolean));
+  for (const r of data ?? []) if (r.place_id) ids.add(r.place_id);
+  const paths = [
+    resolve(__dirname, "../data/urban-batch-50-results.json"),
+    ...((exists(perCityDir) ? readdirSync(perCityDir) : [])
+      .filter((f) => f.endsWith("-results.json"))
+      .map((f) => resolve(perCityDir, f))),
+  ];
+  for (const p of paths) {
+    if (!exists(p)) continue;
+    try {
+      const hotels = JSON.parse(readFileSync(p, "utf8")).hotels ?? [];
+      for (const h of hotels) if (h.place_id) ids.add(h.place_id);
+    } catch {
+      /* ignore */
+    }
+  }
+  return ids;
 }
 
 function placeRow(place, cityName, query) {
@@ -106,17 +148,30 @@ async function discover() {
     console.error("Manca GOOGLE_PLACES_API_KEY");
     process.exit(1);
   }
+  const { mkdirSync } = await import("fs");
+  mkdirSync(perCityDir, { recursive: true });
+
   const existing = await loadExistingPlaceIds();
   const seen = new Set();
   const picked = [];
 
-  for (const city of CONFIG.cities) {
+  const cities = cityFilter
+    ? CONFIG.cities.filter((c) => c.name.toLowerCase() === cityFilter.toLowerCase())
+    : CONFIG.cities;
+  if (cityFilter && !cities.length) {
+    console.error(`Città non in config: ${cityFilter}`);
+    process.exit(1);
+  }
+
+  const perCity = CONFIG.per_city ?? 50;
+
+  for (const city of cities) {
     const cityBucket = [];
     for (const query of city.queries) {
-      if (cityBucket.length >= CONFIG.per_city) break;
+      if (cityBucket.length >= perCity) break;
       const data = await searchPlaces(query);
       for (const place of data.places ?? []) {
-        if (cityBucket.length >= CONFIG.per_city) break;
+        if (cityBucket.length >= perCity) break;
         if (!isHotelPlace(place)) continue;
         const row = placeRow(place, city.name, query);
         if (!row.place_id || seen.has(row.place_id) || existing.has(row.place_id)) continue;
@@ -128,11 +183,12 @@ async function discover() {
       await sleep(280);
     }
     cityBucket.sort((a, b) => b.user_rating_count - a.user_rating_count);
-    picked.push(...cityBucket.slice(0, CONFIG.per_city));
-    console.log(`${city.name}: ${cityBucket.length} candidati (top ${CONFIG.per_city})`);
+    picked.push(...cityBucket.slice(0, perCity));
+    console.log(`${city.name}: ${cityBucket.length} candidati (target ${perCity})`);
   }
 
-  console.log(`Totale selezionati: ${picked.length}/${CONFIG.target_total}`);
+  const targetTotal = cities.length * perCity;
+  console.log(`Totale selezionati: ${picked.length}/${targetTotal}`);
   writeFileSync(CANDIDATES_PATH, JSON.stringify({ generated_at: new Date().toISOString(), candidates: picked }, null, 2));
   console.log(`Scritto ${CANDIDATES_PATH}`);
 }
