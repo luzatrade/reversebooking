@@ -30,6 +30,16 @@ Tipo: **Environment Variable** (runtime), scope repo `luzatrade/reversebooking`.
 
 Opzionali: `GOOGLE_PLACES_PHOTOS_KEY`, `RESEND_API_KEY`, `CRON_SECRET`, `GEMINI_MODEL` (default `gemini-2.0-flash`).
 
+**CTA «Viaggia sereno, prenota su Booking.com» (commissioni CJ):** ogni href property-specific deve essere un **deep link CJ** (`clickUrl` Link Search + `url=` property Booking), mai solo `booking.com?aid=` sul CTA.
+
+| Variabile | Perché |
+|-----------|--------|
+| `CJ_PERSONAL_ACCESS_TOKEN` | CJ Link Search API → `clickUrl` evergreen Booking |
+| `CJ_WEBSITE_PID` | PID sito (es. `101940249`) |
+| `CJ_BOOKING_CLICK_URL` o `NEXT_PUBLIC_CJ_BOOKING_CLICK_BASE` | Output di `node scripts/sync-cj-booking-click-base.mjs` (obbligatorio in produzione) |
+
+Pipeline import: URL Booking pulito verificato → `node scripts/build-cj-property-deep-link.mjs` → mapping slug → CTA (`createCjDeepLinkForCleanBookingPropertyUrl` in `lib/affiliate/cj-booking.ts`).
+
 Google Indexing API: **non usare per hotel/destinazioni** — Google accetta solo pagine con `JobPosting` o livestream (`BroadcastEvent`). Il cron `/api/cron/google-indexing` è **spento** di default (rimosso da `vercel.json`); non impostare `GOOGLE_INDEXING_CRON_ENABLED=true` salvo pagine supportate. Per Google: `sitemap.xml`, indicizzazione manuale GSC, link interni; per Bing: IndexNow (`/api/cron/indexnow`). Secrets opzionali: `GOOGLE_INDEXING_SERVICE_ACCOUNT_JSON`, `GOOGLE_INDEXING_DAILY_LIMIT`.
 
 `CRON_SECRET` è **obbligatorio in produzione** su Vercel (Settings → Environment Variables) per i cron job, incluso il keep-alive Supabase (`/api/cron/supabase-ping`, ogni 3 giorni via `vercel.json`). Vercel invia `Authorization: Bearer <CRON_SECRET>`; in locale/test anche `?secret=`.

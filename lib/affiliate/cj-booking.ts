@@ -93,6 +93,15 @@ function genericBookingAffiliateUrl(): string {
   );
 }
 
+/** clickUrl CJ (preferito: da Link Search API → `scripts/sync-cj-booking-click-base.mjs` → env). */
+export function syncCjBookingClickBaseFromEnv(): string {
+  const fromEnv =
+    process.env.NEXT_PUBLIC_CJ_BOOKING_CLICK_BASE?.trim() ||
+    process.env.CJ_BOOKING_CLICK_URL?.trim();
+  if (fromEnv) return fromEnv.replace(/\?$/, "");
+  return evergreenClickBase();
+}
+
 function evergreenClickBase(): string {
   const fromEnv = process.env.NEXT_PUBLIC_CJ_BOOKING_CLICK_BASE?.trim();
   if (fromEnv) return fromEnv;
@@ -247,8 +256,18 @@ const resolveCjBookingClickBase = cache(async (): Promise<string> => {
     process.env.NEXT_PUBLIC_CJ_BOOKING_CLICK_BASE?.trim();
   if (fromEnv) return fromEnv.replace(/\?$/, "");
   const fromApi = await fetchCjBookingClickBase();
-  return fromApi ?? evergreenClickBase();
+  if (fromApi) return fromApi;
+  return evergreenClickBase();
 });
+
+/** Destination Booking (anche URL con query verificate) → hop CJ commissionabile. */
+function cjDeepLinkForBookingDestination(
+  destinationUrl: string,
+  affiliateSid: string,
+  clickBase: string,
+): string {
+  return buildCjBookingDeepLink(destinationUrl, { sid: affiliateSid, clickBase });
+}
 
 function getCjBookingAffiliateHrefForStructureSlugWithBase(
   slug: string | null | undefined,
@@ -256,32 +275,18 @@ function getCjBookingAffiliateHrefForStructureSlugWithBase(
   clickBase: string | undefined,
 ): string {
   const key = normalizeStructureSlug(slug);
+  const clickBaseResolved = clickBase ?? syncCjBookingClickBaseFromEnv();
   if (!key) return genericBookingAffiliateUrl();
 
-  const deepOpts = (propertyUrl: string, affiliateSid: string) => ({
-    sid: affiliateSid,
-    clickBase,
-  });
-
   if (isGaribaldiRoomsSlug(key)) {
-    return buildCjBookingDeepLink(GARIBALDI_BOOKING_HOTEL_URL, {
-      sid: sid ?? `hotelsdrop-${key}`,
-      clickBase,
-    });
+    const clean = GARIBALDI_BOOKING_HOTEL_URL.split("?")[0].split("#")[0];
+    return cjDeepLinkForBookingDestination(clean, sid ?? `hotelsdrop-${key}`, clickBaseResolved);
   }
 
   const bookingHotelUrl = bookingHotelUrlForStructureSlug(key);
   if (bookingHotelUrl) {
     const affiliateSid = sid ?? affiliateSidForStructureSlug(key);
     const baseSlug = structureSlugBase(key);
-    if (
-      isItalianLuxurySlug(key) ||
-      isItalianLuxurySlug(baseSlug) ||
-      isCleanItCatalogBookingSlug(key, baseSlug)
-    ) {
-      const cleanDestination = bookingHotelUrl.split("?")[0].split("#")[0];
-      return buildCjBookingDeepLink(cleanDestination, deepOpts(cleanDestination, affiliateSid));
-    }
     if (isIconicLuxurySlug(key) || isIconicLuxurySlug(baseSlug)) {
       const iconicSlug =
         ICONIC_LUXURY_VERIFIED_BOOKING_QUERY_BY_SLUG[key]
@@ -293,13 +298,17 @@ function getCjBookingAffiliateHrefForStructureSlugWithBase(
         const verified = buildVerifiedIconicBookingAffiliateUrl(iconicSlug, {
           sid: affiliateSid,
         });
-        if (verified) return verified;
+        if (verified) {
+          return cjDeepLinkForBookingDestination(verified, affiliateSid, clickBaseResolved);
+        }
       }
-      return buildBookingPropertyAffiliateUrl(bookingHotelUrl, {
+      const propertyAffiliate = buildBookingPropertyAffiliateUrl(bookingHotelUrl, {
         sid: affiliateSid,
       });
+      return cjDeepLinkForBookingDestination(propertyAffiliate, affiliateSid, clickBaseResolved);
     }
-    return buildCjBookingDeepLink(bookingHotelUrl, deepOpts(bookingHotelUrl, affiliateSid));
+    const cleanDestination = bookingHotelUrl.split("?")[0].split("#")[0];
+    return cjDeepLinkForBookingDestination(cleanDestination, affiliateSid, clickBaseResolved);
   }
 
   return genericBookingAffiliateUrl();
@@ -309,7 +318,11 @@ export function getCjBookingAffiliateHrefForStructureSlug(
   slug: string | null | undefined,
   sid?: string,
 ): string {
-  return getCjBookingAffiliateHrefForStructureSlugWithBase(slug, sid, undefined);
+  return getCjBookingAffiliateHrefForStructureSlugWithBase(
+    slug,
+    sid,
+    syncCjBookingClickBaseFromEnv(),
+  );
 }
 
 /** Scheda hotel SSR: clickUrl da CJ Link Search API quando `CJ_PERSONAL_ACCESS_TOKEN` è configurato. */
@@ -319,4 +332,18 @@ export async function getCjBookingAffiliateHrefForStructureSlugAsync(
 ): Promise<string> {
   const clickBase = await resolveCjBookingClickBase();
   return getCjBookingAffiliateHrefForStructureSlugWithBase(slug, sid, clickBase);
+}
+
+/**
+ * Pipeline import: property Booking pulita → deep link CTA (clickUrl API o env).
+ * Chiamare dopo aver verificato l’URL su Booking.com.
+ */
+export async function createCjDeepLinkForCleanBookingPropertyUrl(
+  cleanBookingPropertyUrl: string,
+  options?: { sid?: string },
+): Promise<string> {
+  const clickBase = await resolveCjBookingClickBase();
+  const clean = cleanBookingPropertyUrl.trim().split("?")[0].split("#")[0];
+  const affiliateSid = options?.sid?.trim() || ITALIAN_LUXURY_BOOKING_SID;
+  return cjDeepLinkForBookingDestination(clean, affiliateSid, clickBase);
 }

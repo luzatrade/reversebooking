@@ -3,7 +3,7 @@ import { Building2, MapPin } from "lucide-react";
 import { BookingPartnerCta } from "@/components/affiliate/BookingPartnerCta";
 import { structurePublicPath } from "@/lib/i18n/routing";
 import type { Locale } from "@/lib/i18n/translations";
-import { getCjBookingAffiliateHrefForStructureSlug } from "@/lib/affiliate/cj-booking";
+import { getCjBookingAffiliateHrefForStructureSlugAsync } from "@/lib/affiliate/cj-booking";
 import type { DestinationStructureItem } from "@/lib/seo/destination-queries";
 import { SeoImage } from "@/components/seo/SeoImage";
 
@@ -17,7 +17,7 @@ type Props = {
   bodyClassName?: string;
 };
 
-export function DestinationStructureCard({
+export async function DestinationStructureCard({
   item,
   locale,
   viewPropertyLabel,
@@ -27,7 +27,7 @@ export function DestinationStructureCard({
   bodyClassName = "p-4",
 }: Props) {
   const profileHref = structurePublicPath(item.slug, locale);
-  const bookingHref = getCjBookingAffiliateHrefForStructureSlug(item.slug);
+  const bookingHref = await getCjBookingAffiliateHrefForStructureSlugAsync(item.slug);
 
   return (
     <article
