@@ -1,0 +1,35 @@
+{
+  "target_total": 50,
+  "per_city": 5,
+  "cities": [
+    { "name": "Roma", "queries": ["hotel 4 stelle centro Roma stazione Termini", "hotel business Roma centro", "hotel 4 stelle Roma Fiumicino aeroporto", "hotel 3 stelle Roma centro storico"] },
+    { "name": "Milano", "queries": ["hotel 4 stelle Milano centro Duomo", "hotel business Milano Stazione Centrale", "hotel 4 stelle Milano Rho Fiera", "hotel 3 stelle Milano Porta Garibaldi"] },
+    { "name": "Napoli", "queries": ["hotel 4 stelle Napoli centro", "hotel business Napoli stazione Centrale", "hotel 3 stelle Napoli Chiaia", "hotel 4 stelle Napoli aeroporto"] },
+    { "name": "Firenze", "queries": ["hotel 4 stelle Firenze centro", "hotel business Firenze Santa Maria Novella", "hotel 3 stelle Firenze centro storico"] },
+    { "name": "Venezia", "queries": ["hotel 4 stelle Venezia Mestre stazione", "hotel business Venezia centro", "hotel 3 stelle Venezia Santa Lucia"] },
+    { "name": "Bologna", "queries": ["hotel 4 stelle Bologna centro", "hotel business Bologna stazione", "hotel 3 stelle Bologna fiera"] },
+    { "name": "Torino", "queries": ["hotel 4 stelle Torino centro", "hotel business Torino Porta Nuova", "hotel 3 stelle Torino Lingotto"] },
+    { "name": "Genova", "queries": ["hotel 4 stelle Genova centro", "hotel business Genova stazione Principe", "hotel 3 stelle Genova porto"] },
+    { "name": "Verona", "queries": ["hotel 4 stelle Verona centro", "hotel business Verona stazione Porta Nuova", "hotel 3 stelle Verona fiera"] },
+    { "name": "Palermo", "queries": ["hotel 4 stelle Palermo centro", "hotel business Palermo stazione", "hotel 3 stelle Palermo aeroporto"] }
+  ],
+  "exclude_name_keywords": [
+    "mandarin",
+    "bulgari",
+    "four seasons",
+    "st. regis",
+    "waldorf",
+    "hassler",
+    "unahotels",
+    "hilton",
+    "marriott",
+    "sheraton",
+    "hyatt",
+    "radisson",
+    "intercontinental",
+    "nh collection",
+    "melia",
+    "ihg"
+  ],
+  "min_user_rating_count": 400
+}
