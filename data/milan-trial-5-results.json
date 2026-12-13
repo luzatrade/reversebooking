@@ -1,0 +1,47 @@
+{
+  "trial": "milan-luxury-5",
+  "import_file": "data/milan-trial-5-hotels.json",
+  "serper": "non disponibile in agent (SERPER_API_KEY assente) — URL Booking verificati via ricerca manuale",
+  "hotels": [
+    {
+      "name": "Mandarin Oriental Milano",
+      "slug": "mandarin-oriental-milano",
+      "booking_url_clean": "https://www.booking.com/hotel/it/mandarin-oriental-milan.it.html",
+      "hotelsdrop_it": "https://www.hotelsdrop.com/it/hotel/mandarin-oriental-milano",
+      "seo_indexable": true,
+      "photos": "main da Places (preesistente/aggiornato)"
+    },
+    {
+      "name": "Bulgari Hotel Milano",
+      "slug": "bulgari-hotel-milano-milano",
+      "booking_url_clean": "https://www.booking.com/hotel/it/bulgari-resorts.it.html",
+      "hotelsdrop_it": "https://www.hotelsdrop.com/it/hotel/bulgari-hotel-milano-milano",
+      "seo_indexable": true,
+      "photos": "placeholder (migliorare con GOOGLE_PLACES_PHOTOS_KEY)"
+    },
+    {
+      "name": "Four Seasons Hotel Milano",
+      "slug": "four-seasons-hotel-milano",
+      "booking_url_clean": "https://www.booking.com/hotel/it/four-seasons-milano.it.html",
+      "hotelsdrop_it": "https://www.hotelsdrop.com/it/hotel/four-seasons-hotel-milano",
+      "seo_indexable": true,
+      "photos": "main Places"
+    },
+    {
+      "name": "Armani Hotel Milano",
+      "slug": "armani-hotel-milan",
+      "booking_url_clean": "https://www.booking.com/hotel/it/armani-milano.it.html",
+      "hotelsdrop_it": "https://www.hotelsdrop.com/it/hotel/armani-hotel-milan",
+      "seo_indexable": true,
+      "photos": "placeholder"
+    },
+    {
+      "name": "Excelsior Hotel Gallia",
+      "slug": "excelsior-hotel-gallia-milano",
+      "booking_url_clean": "https://www.booking.com/hotel/it/excelsior-hotel-gallia.it.html",
+      "hotelsdrop_it": "https://www.hotelsdrop.com/it/hotel/excelsior-hotel-gallia-milano",
+      "seo_indexable": true,
+      "photos": "main Places"
+    }
+  ]
+}
