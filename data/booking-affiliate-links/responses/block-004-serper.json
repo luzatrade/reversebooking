@@ -1,0 +1,266 @@
+[
+  {
+    "id": "fe658ee9-f5f6-4dc3-a5ae-2e1e5c8f7706",
+    "booking_com_url": "https://www.booking.com/hotel/it/nuovo-italia-abbiategrasso.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Nuovo Hotel Italia\" Abbiategrasso; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Nuovo Hotel Italia\" Abbiategrasso",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/nuovo-italia-abbiategrasso.it.html",
+      "https://www.booking.com/hotel/it/beb-cascina-mentirone.cs.html",
+      "https://www.booking.com/hotel/it/appartamento-vitola-12.hi.html"
+    ]
+  },
+  {
+    "id": "4cf6f316-b180-4899-9ef2-ad757dcf37c9",
+    "booking_com_url": "https://www.booking.com/hotel/it/sanmartino67.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"SanMartino67\" Abbiategrasso; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"SanMartino67\" Abbiategrasso",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/sanmartino67.it.html"
+    ]
+  },
+  {
+    "id": "fce3484c-b9ff-4773-b16f-8abe5dd5bf57",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Albergo Ristorante Bar Sichi\" Abetone Cutigliano",
+    "serper_query": "site:booking.com/hotel \"Albergo Ristorante Bar Sichi\" Abetone Cutigliano",
+    "serper_top_links": []
+  },
+  {
+    "id": "dfd36fdd-e76f-4a2b-9253-a69e7df4c74b",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Albergo Ristorante La Villa - Abetone Cutigliano\" Abetone Cutigliano",
+    "serper_query": "site:booking.com/hotel \"Albergo Ristorante La Villa - Abetone Cutigliano\" Abetone Cutigliano",
+    "serper_top_links": []
+  },
+  {
+    "id": "0107925a-e0ae-4b9f-a978-715d9b0e3a9e",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Albergo Sport\" Abetone Cutigliano",
+    "serper_query": "site:booking.com/hotel \"Albergo Sport\" Abetone Cutigliano",
+    "serper_top_links": []
+  },
+  {
+    "id": "fe72116f-cbe5-49fb-9563-892c1d595025",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B Chalet\" Abetone Cutigliano",
+    "serper_query": "site:booking.com/hotel \"B&B Chalet\" Abetone Cutigliano",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-chalet.it.html",
+      "https://www.booking.com/hotel/it/b-amp-b-il-bosco.is.html"
+    ]
+  },
+  {
+    "id": "17f324c9-20c7-4d57-8f59-33e30da83eab",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B Dahu\" Abetone Cutigliano",
+    "serper_query": "site:booking.com/hotel \"B&B Dahu\" Abetone Cutigliano",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-dahu-abetone-cutigliano.it.html",
+      "https://www.booking.com/hotel/it/b-amp-b-dahu-abetone-cutigliano.html",
+      "https://www.booking.com/hotel/it/b-amp-b-dahu-abetone-cutigliano.sk.html"
+    ]
+  },
+  {
+    "id": "da1cc0f0-b3a8-4b62-bd93-a79d3cb1e03c",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Bed and Breakfast Regina\" Abetone Cutigliano",
+    "serper_query": "site:booking.com/hotel \"Bed and Breakfast Regina\" Abetone Cutigliano",
+    "serper_top_links": []
+  },
+  {
+    "id": "71f9da3c-fa0d-430a-9495-bb6fcad7272c",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Da Tosca\" Abetone Cutigliano",
+    "serper_query": "site:booking.com/hotel \"Da Tosca\" Abetone Cutigliano",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/albergo-quot-da-tosca-quot.it.html",
+      "https://www.booking.com/hotel/it/al-pianone.cs.html"
+    ]
+  },
+  {
+    "id": "d88edaad-b80c-4125-a922-da25fcdab00b",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"HG Abetone & Piramidi Resort\" Abetone Cutigliano",
+    "serper_query": "site:booking.com/hotel \"HG Abetone & Piramidi Resort\" Abetone Cutigliano",
+    "serper_top_links": []
+  },
+  {
+    "id": "bbe315e3-226b-49b1-a8e3-c32b3241afb7",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel Bellavista\" Abetone Cutigliano",
+    "serper_query": "site:booking.com/hotel \"Hotel Bellavista\" Abetone Cutigliano",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/bellavista-abetone.it.html",
+      "https://www.booking.com/hotel/it/pian-di-novello-trekking-hut.no.html",
+      "https://www.booking.com/hotel/it/al-pianone.cs.html"
+    ]
+  },
+  {
+    "id": "9221b98c-4be2-40f6-b24f-61a87ec008cd",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel Bristol\" Abetone Cutigliano",
+    "serper_query": "site:booking.com/hotel \"Hotel Bristol\" Abetone Cutigliano",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/bristol-ristorante.it.html",
+      "https://www.booking.com/hotel/it/bristolbujaabanorerme.en-gb.html",
+      "https://www.booking.com/hotel/it/bristol-vietri-sul-mare.html"
+    ]
+  },
+  {
+    "id": "93c9e387-94cc-4b8a-9301-8de0cfb552d9",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel La Valle\" Abetone Cutigliano",
+    "serper_query": "site:booking.com/hotel \"Hotel La Valle\" Abetone Cutigliano",
+    "serper_top_links": []
+  },
+  {
+    "id": "157a5fc5-04cf-46b7-82a2-fd63ee974b28",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel Ristorante Pizzeria Primula\" Abetone Cutigliano",
+    "serper_query": "site:booking.com/hotel \"Hotel Ristorante Pizzeria Primula\" Abetone Cutigliano",
+    "serper_top_links": []
+  },
+  {
+    "id": "3582415c-3a20-4ad3-bc97-54193c52acdf",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"I Pionieri\" Abetone Cutigliano",
+    "serper_query": "site:booking.com/hotel \"I Pionieri\" Abetone Cutigliano",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/i-pionieri.it.html",
+      "https://www.booking.com/hotel/it/pian-di-novello-trekking-hut.no.html",
+      "https://www.booking.com/hotel/it/al-pianone.cs.html"
+    ]
+  },
+  {
+    "id": "21072603-f91b-4300-93ed-7700dde858bd",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Pensione Ristorante Noemi\" Abetone Cutigliano",
+    "serper_query": "site:booking.com/hotel \"Pensione Ristorante Noemi\" Abetone Cutigliano",
+    "serper_top_links": []
+  },
+  {
+    "id": "89563e75-11a1-4571-aa1f-2c378810a985",
+    "booking_com_url": "https://www.booking.com/hotel/it/residenza-riva-abetone.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Residenza Riva\" Abetone Cutigliano; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Residenza Riva\" Abetone Cutigliano",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/residenza-riva-abetone.it.html",
+      "https://www.booking.com/hotel/it/residenza-riva-abetone.nl.html"
+    ]
+  },
+  {
+    "id": "012aaf8d-d6df-458e-b0bd-a704454012b7",
+    "booking_com_url": "https://www.booking.com/hotel/it/val-di-luce-spa-resort.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Val di Luce SPA Resort\" Abetone Cutigliano; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Val di Luce SPA Resort\" Abetone Cutigliano",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/val-di-luce-spa-resort.it.html",
+      "https://www.booking.com/hotel/it/b-amp-b-il-bosco.is.html",
+      "https://www.booking.com/hotel/it/pian-di-novello-trekking-hut.no.html"
+    ]
+  },
+  {
+    "id": "5286317a-bc07-44e7-826b-315396c18ebb",
+    "booking_com_url": "https://www.booking.com/hotel/it/villa-patrizia-cortona1.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Villa Patrizia\" Abetone Cutigliano; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Villa Patrizia\" Abetone Cutigliano",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/villa-patrizia-cortona1.html",
+      "https://www.booking.com/hotel/it/villa-patrizia-cortona.it.html"
+    ]
+  },
+  {
+    "id": "48a7680c-258a-4343-8744-44497f765c36",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel Giubileo\" Abriola",
+    "serper_query": "site:booking.com/hotel \"Hotel Giubileo\" Abriola",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/giubileo.it.html"
+    ]
+  },
+  {
+    "id": "bec42460-1cf0-4405-ba78-4be297d55744",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel Sellata\" Abriola",
+    "serper_query": "site:booking.com/hotel \"Hotel Sellata\" Abriola",
+    "serper_top_links": []
+  },
+  {
+    "id": "38bcb356-79c8-4dd4-a95c-0f4654f1a3f4",
+    "booking_com_url": "https://www.booking.com/hotel/it/la-dolce-vita-salerno3.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"La Dolce Vita\" Abriola; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"La Dolce Vita\" Abriola",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/la-dolce-vita-salerno3.html"
+    ]
+  },
+  {
+    "id": "8755bd48-ffd2-4584-9286-d2c0ba98a636",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Parco Ricevimenti Hotel Pierfaone\" Abriola",
+    "serper_query": "site:booking.com/hotel \"Parco Ricevimenti Hotel Pierfaone\" Abriola",
+    "serper_top_links": []
+  },
+  {
+    "id": "a9a90c9c-0cdd-41cd-88d5-48c21787d5db",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"PIERFAONE HOTEL E SPA\" Abriola",
+    "serper_query": "site:booking.com/hotel \"PIERFAONE HOTEL E SPA\" Abriola",
+    "serper_top_links": []
+  },
+  {
+    "id": "8950bad0-a5ce-43f5-8963-660fbba162cf",
+    "booking_com_url": "https://www.booking.com/hotel/it/dimora-tra-le-vigne.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Baglio Occhipinti\" Acate; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Baglio Occhipinti\" Acate",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/dimora-tra-le-vigne.it.html"
+    ]
+  },
+  {
+    "id": "88401646-710d-48d9-bc19-1da083480078",
+    "booking_com_url": "https://www.booking.com/hotel/it/gh-baraka-village-scoglitti.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"GH Baraka Village\" Acate; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"GH Baraka Village\" Acate",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/gh-baraka-village-scoglitti.html"
+    ]
+  },
+  {
+    "id": "97af25f9-bab4-469d-8747-544a49252a69",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel Mida\" Acate",
+    "serper_query": "site:booking.com/hotel \"Hotel Mida\" Acate",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/hotelmida.it.html"
+    ]
+  },
+  {
+    "id": "087f0e8a-70bf-4065-8baa-29ded9d05a27",
+    "booking_com_url": "https://www.booking.com/hotel/it/casaleroccafiorita.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Rocca\" Acate; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Rocca\" Acate",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/casaleroccafiorita.it.html",
+      "https://www.booking.com/hotel/it/revo-apartments-rocca-fiorita.html",
+      "https://www.booking.com/hotel/it/la-rocca-orvieto.html"
+    ]
+  },
+  {
+    "id": "6476fa85-82e7-4c5d-8c3e-1665d9c072a0",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Agriturismo La fortezza\" Accadia",
+    "serper_query": "site:booking.com/hotel \"Agriturismo La fortezza\" Accadia",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/la-fortezza-ariano-irpino.it.html"
+    ]
+  },
+  {
+    "id": "f9e1106a-f35d-4e30-a262-497189f3994e",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B Sant Arcangelo\" Accadia",
+    "serper_query": "site:booking.com/hotel \"B&B Sant Arcangelo\" Accadia",
+    "serper_top_links": []
+  }
+]

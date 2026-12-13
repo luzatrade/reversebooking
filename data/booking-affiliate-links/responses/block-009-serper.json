@@ -1,0 +1,253 @@
+[
+  {
+    "id": "774bc838-136b-406b-802a-b33d8111a02f",
+    "booking_com_url": "https://www.booking.com/hotel/it/giulia-gonzaga.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Albergo Giulia Gonzaga\" Acquanegra sul Chiese; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Albergo Giulia Gonzaga\" Acquanegra sul Chiese",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/giulia-gonzaga.it.html"
+    ]
+  },
+  {
+    "id": "6a068fce-ff70-4bd4-ad3e-d415ce05f2f8",
+    "booking_com_url": "https://www.booking.com/hotel/it/la-casa-sul-fiume-provincia-di-mantova.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"B&B La Casa sul Fiume\" Acquanegra sul Chiese; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"B&B La Casa sul Fiume\" Acquanegra sul Chiese",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/la-casa-sul-fiume-provincia-di-mantova.it.html"
+    ]
+  },
+  {
+    "id": "9919e19a-2611-49e3-b97b-159c0b66d512",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Bed&Biker\" Acquanegra sul Chiese",
+    "serper_query": "site:booking.com/hotel \"Bed&Biker\" Acquanegra sul Chiese",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/bed-amp-biker.it.html"
+    ]
+  },
+  {
+    "id": "56b361ad-1210-448f-ba19-e6dcd96f86df",
+    "booking_com_url": "https://www.booking.com/hotel/it/camere-della-perla.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Camere della Perla\" Acquanegra sul Chiese; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Camere della Perla\" Acquanegra sul Chiese",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/camere-della-perla.it.html"
+    ]
+  },
+  {
+    "id": "6cfcab02-f951-46d7-ab20-1e507451c79c",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Casa delle Rondini B&B\" Acquanegra sul Chiese",
+    "serper_query": "site:booking.com/hotel \"Casa delle Rondini B&B\" Acquanegra sul Chiese",
+    "serper_top_links": []
+  },
+  {
+    "id": "b6d77d51-a54d-4507-bae2-fd5c564e4c87",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Castellucchio Hotel | Castellucchio (Mantova)\" Acquanegra sul Chiese",
+    "serper_query": "site:booking.com/hotel \"Castellucchio Hotel | Castellucchio (Mantova)\" Acquanegra sul Chiese",
+    "serper_top_links": []
+  },
+  {
+    "id": "5b7230e5-8aec-4e14-aba0-6816e924165b",
+    "booking_com_url": "https://www.booking.com/hotel/it/appartamento-manzoglio.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Corte Manzoglio\" Acquanegra sul Chiese; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Corte Manzoglio\" Acquanegra sul Chiese",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/appartamento-manzoglio.it.html"
+    ]
+  },
+  {
+    "id": "a9af6fba-7cf3-4fbc-a2eb-05bad43c9960",
+    "booking_com_url": "https://www.booking.com/hotel/it/corte-pioppazza.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Corte Pioppazza\" Acquanegra sul Chiese; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Corte Pioppazza\" Acquanegra sul Chiese",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/corte-pioppazza.it.html"
+    ]
+  },
+  {
+    "id": "303e16c7-2ac7-4e38-abae-7f6c7de9ce31",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Corte Rachele\" Acquanegra sul Chiese",
+    "serper_query": "site:booking.com/hotel \"Corte Rachele\" Acquanegra sul Chiese",
+    "serper_top_links": []
+  },
+  {
+    "id": "afb4603e-390e-4519-bdc8-26a0277f786f",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel Gambara\" Acquanegra sul Chiese",
+    "serper_query": "site:booking.com/hotel \"Hotel Gambara\" Acquanegra sul Chiese",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/gambara-gambara.it.html",
+      "https://www.booking.com/hotel/it/gambara.it.html"
+    ]
+  },
+  {
+    "id": "b1abcef7-758e-4f56-99f3-68c62f6f4aa0",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel La Quercia con Ristorante\" Acquanegra sul Chiese",
+    "serper_query": "site:booking.com/hotel \"Hotel La Quercia con Ristorante\" Acquanegra sul Chiese",
+    "serper_top_links": []
+  },
+  {
+    "id": "a05a4d98-1bfd-453f-a29e-1e8256f56993",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel Paris\" Acquanegra sul Chiese",
+    "serper_query": "site:booking.com/hotel \"Hotel Paris\" Acquanegra sul Chiese",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/paris-castel-goffredo.it.html"
+    ]
+  },
+  {
+    "id": "5e681634-4028-48de-a589-fce4242b399f",
+    "booking_com_url": "https://www.booking.com/hotel/it/house-sabbioneta-sabbioneta.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"House Sabbioneta\" Acquanegra sul Chiese; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"House Sabbioneta\" Acquanegra sul Chiese",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/house-sabbioneta-sabbioneta.it.html"
+    ]
+  },
+  {
+    "id": "82def61e-89a7-4b83-a2f8-4cd6a24d6415",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"il Giglio B&B\" Acquanegra sul Chiese",
+    "serper_query": "site:booking.com/hotel \"il Giglio B&B\" Acquanegra sul Chiese",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/il-giglio-b-amp-b-provincia-di-mantova.it.html"
+    ]
+  },
+  {
+    "id": "990f292e-430b-48fd-a7b6-5a38f216a190",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"L'Alveare\" Acquanegra sul Chiese",
+    "serper_query": "site:booking.com/hotel \"L'Alveare\" Acquanegra sul Chiese",
+    "serper_top_links": []
+  },
+  {
+    "id": "a9055068-e1d8-4549-a6c4-614e24c9987b",
+    "booking_com_url": "https://www.booking.com/hotel/it/la-cantinetta-goito.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"La Piazzetta Goito\" Acquanegra sul Chiese; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"La Piazzetta Goito\" Acquanegra sul Chiese",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/la-cantinetta-goito.it.html"
+    ]
+  },
+  {
+    "id": "4955fd9d-276f-4e0b-97d6-03e29ee66b06",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Toson d'Oro Bed & Breakfast\" Acquanegra sul Chiese",
+    "serper_query": "site:booking.com/hotel \"Toson d'Oro Bed & Breakfast\" Acquanegra sul Chiese",
+    "serper_top_links": []
+  },
+  {
+    "id": "d1363926-8c9d-4280-9777-f5b70fb9e15a",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Acquapendente Casa Howard\" Acquapendente",
+    "serper_query": "site:booking.com/hotel \"Acquapendente Casa Howard\" Acquapendente",
+    "serper_top_links": []
+  },
+  {
+    "id": "42eef45f-f0b2-4839-81d4-6c0d228aa93b",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Agriturismo Il Sentiero\" Acquapendente",
+    "serper_query": "site:booking.com/hotel \"Agriturismo Il Sentiero\" Acquapendente",
+    "serper_top_links": []
+  },
+  {
+    "id": "7f93ee12-4a67-4b45-9734-b919a65398fa",
+    "booking_com_url": "https://www.booking.com/hotel/it/agriturismo-podernuovo-acquapendente.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Agriturismo Podernuovo Acquapendente\" Acquapendente; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Agriturismo Podernuovo Acquapendente\" Acquapendente",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/agriturismo-podernuovo-acquapendente.it.html",
+      "https://www.booking.com/hotel/it/agriturismo-podernuovo-acquapendente.es-mx.html",
+      "https://www.booking.com/hotel/it/agriturismo-podernuovo-acquapendente.zh-hk.html"
+    ]
+  },
+  {
+    "id": "6d917644-0ff5-4e7c-a9c7-b669d19c526b",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Albergo Ristorante Toscana\" Acquapendente",
+    "serper_query": "site:booking.com/hotel \"Albergo Ristorante Toscana\" Acquapendente",
+    "serper_top_links": []
+  },
+  {
+    "id": "80e3c1ab-9840-4a6a-8c7a-2be5dd63c1b8",
+    "booking_com_url": "https://www.booking.com/hotel/it/alloggi-per-uso-turistico-a-amp-m.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Alloggi Per Uso Turistico A&M\" Acquapendente; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Alloggi Per Uso Turistico A&M\" Acquapendente",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/alloggi-per-uso-turistico-a-amp-m.it.html"
+    ]
+  },
+  {
+    "id": "002825b9-9d3d-47cf-afcb-97d4c7f967fa",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Alloggio 76\" Acquapendente",
+    "serper_query": "site:booking.com/hotel \"Alloggio 76\" Acquapendente",
+    "serper_top_links": []
+  },
+  {
+    "id": "8744722b-c8f4-4264-9ad4-b06c35297003",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Alloggio Turistico San Pietro\" Acquapendente",
+    "serper_query": "site:booking.com/hotel \"Alloggio Turistico San Pietro\" Acquapendente",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/agriturismo-tenute-di-hera-acquapendente.sl.html"
+    ]
+  },
+  {
+    "id": "57ff26de-568f-4537-8a33-ce5522bfe4da",
+    "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-predio-san-fernando.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"B&B Predio San Fernando\" Acquapendente; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"B&B Predio San Fernando\" Acquapendente",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-predio-san-fernando.html",
+      "https://www.booking.com/hotel/it/b-amp-b-predio-san-fernando.de.html",
+      "https://www.booking.com/hotel/it/b-amp-b-predio-san-fernando.es-ar.html"
+    ]
+  },
+  {
+    "id": "27421a57-4b0a-478c-bab3-9a13161b1d0d",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B Quasi Toscana\" Acquapendente",
+    "serper_query": "site:booking.com/hotel \"B&B Quasi Toscana\" Acquapendente",
+    "serper_top_links": []
+  },
+  {
+    "id": "0768e75f-96d4-41be-9791-06d3b7ae88d1",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Casa Girolamo\" Acquapendente",
+    "serper_query": "site:booking.com/hotel \"Casa Girolamo\" Acquapendente",
+    "serper_top_links": []
+  },
+  {
+    "id": "e2c4e578-cfd1-4b8a-8e1e-712c2a90909b",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"EcoAlbergo Monte Rufeno\" Acquapendente",
+    "serper_query": "site:booking.com/hotel \"EcoAlbergo Monte Rufeno\" Acquapendente",
+    "serper_top_links": []
+  },
+  {
+    "id": "9e2563ae-739e-42a7-b0d0-099b49bb3bed",
+    "booking_com_url": "https://www.booking.com/hotel/it/il-teatro-bb.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Il Teatro alloggio turistico\" Acquapendente; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Il Teatro alloggio turistico\" Acquapendente",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/il-teatro-bb.it.html"
+    ]
+  },
+  {
+    "id": "d88a2657-b5d6-46ac-98d8-f646b9c61e79",
+    "booking_com_url": "https://www.booking.com/hotel/it/antico-camino-alloggio-turistico.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"L'Antico Camino Alloggio Turistico\" Acquapendente; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"L'Antico Camino Alloggio Turistico\" Acquapendente",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/antico-camino-alloggio-turistico.it.html",
+      "https://www.booking.com/hotel/it/palazzo-bellavista-luxury-suites.sv.html",
+      "https://www.booking.com/hotel/it/palazzo-bellavista-luxury-suites.pt-pt.html"
+    ]
+  }
+]

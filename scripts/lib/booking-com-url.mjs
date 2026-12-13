@@ -29,8 +29,11 @@ function bookingCountryFromPath(path) {
   return m ? m[1].toLowerCase() : null;
 }
 
-/** Slug Booking con suffisso paese spurio (.no, .hr) nel path /hotel/it/… */
+/** Slug Booking con suffisso lingua/paese spurio (.no, .zh-tw) o path degenere. */
 function isSuspiciousBookingSlug(hotelSlug) {
+  if (!hotelSlug) return true;
+  if (hotelSlug.startsWith("-") || hotelSlug.includes("nessun-nome")) return true;
+  if (/\.[a-z]{2}-[a-z]{2}$/i.test(hotelSlug)) return true;
   return /\.[a-z]{2}$/i.test(hotelSlug) && !/\.it$/i.test(hotelSlug);
 }
 

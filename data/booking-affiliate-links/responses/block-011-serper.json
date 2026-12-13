@@ -1,0 +1,257 @@
+[
+  {
+    "id": "047958b5-c7f7-4f90-bdb6-d0ff57066f45",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Bar Albergo Martini\" Acquasparta",
+    "serper_query": "site:booking.com/hotel \"Bar Albergo Martini\" Acquasparta",
+    "serper_top_links": []
+  },
+  {
+    "id": "ae6d9c32-b0e5-48f9-b517-f187872741cd",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Bed & Breakfast Le Cerque\" Acquasparta",
+    "serper_query": "site:booking.com/hotel \"Bed & Breakfast Le Cerque\" Acquasparta",
+    "serper_top_links": []
+  },
+  {
+    "id": "f0924f33-3d93-4c0f-8c56-d6d24e359d5a",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel DUE STELLE\" Acquasparta",
+    "serper_query": "site:booking.com/hotel \"Hotel DUE STELLE\" Acquasparta",
+    "serper_top_links": []
+  },
+  {
+    "id": "caea9100-14b6-48e0-aeea-758c6a890e4b",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Il Pianaccio\" Acquasparta",
+    "serper_query": "site:booking.com/hotel \"Il Pianaccio\" Acquasparta",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/il-pianaccio.it.html"
+    ]
+  },
+  {
+    "id": "0dfa472d-d2da-4c86-95a7-e74eccbb3188",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"La Perticara Agriturismo\" Acquasparta",
+    "serper_query": "site:booking.com/hotel \"La Perticara Agriturismo\" Acquasparta",
+    "serper_top_links": []
+  },
+  {
+    "id": "f29dcd28-6615-445a-ba02-27ce838ef597",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Relais Tenuta Amerina\" Acquasparta",
+    "serper_query": "site:booking.com/hotel \"Relais Tenuta Amerina\" Acquasparta",
+    "serper_top_links": []
+  },
+  {
+    "id": "34bb2657-61f2-4a79-9383-0c02be6ba44e",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Torre Sangiovanni Albergo & Ristorante\" Acquasparta",
+    "serper_query": "site:booking.com/hotel \"Torre Sangiovanni Albergo & Ristorante\" Acquasparta",
+    "serper_top_links": []
+  },
+  {
+    "id": "4cefb3b9-c542-4da5-81fc-eb584f54e7ef",
+    "booking_com_url": "https://www.booking.com/hotel/it/al-settimo-cielo.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Al Settimo Cielo\" Acquaviva Collecroce; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Al Settimo Cielo\" Acquaviva Collecroce",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/al-settimo-cielo.it.html",
+      "https://www.booking.com/hotel/it/al-settimo-cielo-termoli-termoli.it.html"
+    ]
+  },
+  {
+    "id": "c70e0f76-10dc-4eb8-a138-825fe50d6433",
+    "booking_com_url": "https://www.booking.com/hotel/it/borgo-delle-fonti-acquaviva-collecroce.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Albergo Diffuso \"Borgo delle Fonti\"\" Acquaviva Collecroce; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Albergo Diffuso \"Borgo delle Fonti\"\" Acquaviva Collecroce",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/borgo-delle-fonti-acquaviva-collecroce.it.html",
+      "https://www.booking.com/hotel/it/albergo-diffuso-borgo-montemaggiore.html",
+      "https://www.booking.com/hotel/it/borgo-di-livemmo-albergo-diffuso.html"
+    ]
+  },
+  {
+    "id": "1e25ce46-e702-4b1b-8e31-8e8dadc12d9e",
+    "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-pozzo-innamorato.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"B&B Pozzo Innamorato\" Acquaviva Collecroce; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"B&B Pozzo Innamorato\" Acquaviva Collecroce",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-pozzo-innamorato.it.html"
+    ]
+  },
+  {
+    "id": "410c3e6c-6c34-4d01-b0b2-827c0aa977c2",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B Gocciaverde\" Acquaviva d'Isernia",
+    "serper_query": "site:booking.com/hotel \"B&B Gocciaverde\" Acquaviva d'Isernia",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-gocciaverde.it.html",
+      "https://www.booking.com/hotel/it/casa-rosi-loft-tra-i-monti-di-roccaraso.es.html"
+    ]
+  },
+  {
+    "id": "759a859e-7983-4193-bbc8-15082f077106",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"b&b Il Lavatoio Dimora Storica\" Acquaviva d'Isernia",
+    "serper_query": "site:booking.com/hotel \"b&b Il Lavatoio Dimora Storica\" Acquaviva d'Isernia",
+    "serper_top_links": []
+  },
+  {
+    "id": "48180a74-4cf4-492a-b8dd-a1633f4d14b9",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Palazzo De' Farrocco\" Acquaviva d'Isernia",
+    "serper_query": "site:booking.com/hotel \"Palazzo De' Farrocco\" Acquaviva d'Isernia",
+    "serper_top_links": []
+  },
+  {
+    "id": "f2ae2bdf-4b57-49f6-b08d-8ab887169ec2",
+    "booking_com_url": "https://www.booking.com/hotel/it/sport-village.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Sport Village Hotel & Spa\" Acquaviva d'Isernia; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Sport Village Hotel & Spa\" Acquaviva d'Isernia",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/sport-village.it.html",
+      "https://www.booking.com/hotel/it/casa-rosi-loft-tra-i-monti-di-roccaraso.es.html"
+    ]
+  },
+  {
+    "id": "f89ea387-266f-475c-a6c0-cb48a0e98886",
+    "booking_com_url": "https://www.booking.com/hotel/it/albertario.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Albertario | B&B e Affittacamere\" Acquaviva delle Fonti; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Albertario | B&B e Affittacamere\" Acquaviva delle Fonti",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/albertario.it.html"
+    ]
+  },
+  {
+    "id": "76e2c8fa-e1d2-411d-952e-e59119a06826",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Altrove Bed&Breakfast\" Acquaviva delle Fonti",
+    "serper_query": "site:booking.com/hotel \"Altrove Bed&Breakfast\" Acquaviva delle Fonti",
+    "serper_top_links": []
+  },
+  {
+    "id": "8f6ee91f-d906-42af-bd25-2176b46399ac",
+    "booking_com_url": "https://www.booking.com/hotel/it/aqua-letto-e-colazione.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Aqua - Letto e Colazione\" Acquaviva delle Fonti; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Aqua - Letto e Colazione\" Acquaviva delle Fonti",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/aqua-letto-e-colazione.it.html"
+    ]
+  },
+  {
+    "id": "f179da94-e886-42d6-8d26-e75f43b895d3",
+    "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-bellini-appartamento-acquaviva-delle-fonti.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"B&B Bellini Appartamento\" Acquaviva delle Fonti; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"B&B Bellini Appartamento\" Acquaviva delle Fonti",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-bellini-appartamento-acquaviva-delle-fonti.it.html"
+    ]
+  },
+  {
+    "id": "7bb8efa4-3688-435a-9328-d25decd28ffb",
+    "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-dell-orologio.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"B&B dell'Orologio\" Acquaviva delle Fonti; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"B&B dell'Orologio\" Acquaviva delle Fonti",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-dell-orologio.it.html",
+      "https://www.booking.com/hotel/it/b-amp-b-dell-orologio.cs.html"
+    ]
+  },
+  {
+    "id": "b78840ac-4dbe-445e-bc2c-df1fe5c64aa5",
+    "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-la-stazione.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"B&B La Stazione\" Acquaviva delle Fonti; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"B&B La Stazione\" Acquaviva delle Fonti",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-la-stazione.html",
+      "https://www.booking.com/hotel/it/b-amp-b-la-stazione-diamante.it.html"
+    ]
+  },
+  {
+    "id": "34bdf72f-78ee-44ae-8393-0efd6281dd4f",
+    "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-piazza-kolbe.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"B&B PIAZZA KOLBE\" Acquaviva delle Fonti; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"B&B PIAZZA KOLBE\" Acquaviva delle Fonti",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-piazza-kolbe.it.html"
+    ]
+  },
+  {
+    "id": "74cec85f-ef59-47e0-925d-08011bb1d999",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B Terraeccellente Italia\" Acquaviva delle Fonti",
+    "serper_query": "site:booking.com/hotel \"B&B Terraeccellente Italia\" Acquaviva delle Fonti",
+    "serper_top_links": []
+  },
+  {
+    "id": "f553cef3-b926-4d8c-bbc0-c695893e72d3",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Bed & Breakfast Via Roma 15\" Acquaviva delle Fonti",
+    "serper_query": "site:booking.com/hotel \"Bed & Breakfast Via Roma 15\" Acquaviva delle Fonti",
+    "serper_top_links": []
+  },
+  {
+    "id": "47e6da61-0f7e-4d76-9a33-a00356120dee",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Boutique Hotel Casa Del Teatro\" Acquaviva delle Fonti",
+    "serper_query": "site:booking.com/hotel \"Boutique Hotel Casa Del Teatro\" Acquaviva delle Fonti",
+    "serper_top_links": []
+  },
+  {
+    "id": "110ffa5a-a162-432e-ad17-65e7259a0102",
+    "booking_com_url": "https://www.booking.com/hotel/it/garibaldi-house-b-amp-b-luxury.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Garibaldi House - B&B Luxury\" Acquaviva delle Fonti; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Garibaldi House - B&B Luxury\" Acquaviva delle Fonti",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/garibaldi-house-b-amp-b-luxury.it.html"
+    ]
+  },
+  {
+    "id": "0ce0530a-b09f-4e30-bde4-ccee1c748815",
+    "booking_com_url": "https://www.booking.com/hotel/it/hydria-guest-house-art-gallery.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"HYDRIA GUEST HOUSE ART GALLERY\" Acquaviva delle Fonti; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"HYDRIA GUEST HOUSE ART GALLERY\" Acquaviva delle Fonti",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/hydria-guest-house-art-gallery.it.html",
+      "https://www.booking.com/hotel/it/hydria-guest-house-art-gallery.cs.html"
+    ]
+  },
+  {
+    "id": "dfdbaa48-3b9d-42ee-81c5-14a8ad6b0a65",
+    "booking_com_url": "https://www.booking.com/hotel/it/nessun-nome-sammichele-di-bari.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Il rifugio di Vaaz\" Acquaviva delle Fonti; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Il rifugio di Vaaz\" Acquaviva delle Fonti",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/nessun-nome-sammichele-di-bari.it.html"
+    ]
+  },
+  {
+    "id": "2c245e3f-77b2-425e-8a3b-7fcc844a4f74",
+    "booking_com_url": "https://www.booking.com/hotel/it/inn-puglia-guest-house.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Inn Puglia Guest House\" Acquaviva delle Fonti; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Inn Puglia Guest House\" Acquaviva delle Fonti",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/inn-puglia-guest-house.it.html",
+      "https://www.booking.com/hotel/it/inn-puglia-guest-house-acquaviva-delle-fonti.it.html"
+    ]
+  },
+  {
+    "id": "cd884227-fd21-4c58-9e4e-df37a0e2527f",
+    "booking_com_url": "https://www.booking.com/hotel/it/interno-4-via-maselli.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Interno 4 - Maselli\" Acquaviva delle Fonti; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Interno 4 - Maselli\" Acquaviva delle Fonti",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/interno-4-via-maselli.it.html"
+    ]
+  },
+  {
+    "id": "2f55f546-d75d-4bbb-be6c-2a7c649310e5",
+    "booking_com_url": "https://www.booking.com/hotel/it/italians-b-amp-b-luxury-suite.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Italians B&B Luxury Suite\" Acquaviva delle Fonti; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Italians B&B Luxury Suite\" Acquaviva delle Fonti",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/italians-b-amp-b-luxury-suite.it.html"
+    ]
+  }
+]
