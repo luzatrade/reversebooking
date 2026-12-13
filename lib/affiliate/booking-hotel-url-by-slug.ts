@@ -5,6 +5,7 @@
  * Roma per-city batch: data/urban-per-city/roma-results.json (50 slug).
  * Milano per-city batch: data/urban-per-city/milano-results.json (45 slug).
  * Serper: responses/block-002-serper.json … block-011-serper.json (script import-serper-booking-urls.mjs).
+ * Alpen Suite Hotel: data/alpen-suite-hotel.json (URL Booking fornito).
  * Aggiornare quando approvi nuovi blocchi (o rigenera da script import).
  */
 export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
@@ -12,6 +13,8 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/abano-grand.it.html",
   "agriturismo-corte-d-acqua-padova":
     "https://www.booking.com/hotel/it/corte-d-39-acqua.html",
+  "alpen-suite-hotel-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/alpen-suite.it.html",
   "armani-hotel-milan":
     "https://www.booking.com/hotel/it/armani-milano.it.html",
   "art-hotel-commercianti-bologna":
@@ -593,6 +596,7 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
 export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "47-steps-roma",
+  "alpen-suite-hotel-madonna-di-campiglio",
   "armani-hotel-milan",
   "art-hotel-commercianti-bologna",
   "art-hotel-orologio-bologna",

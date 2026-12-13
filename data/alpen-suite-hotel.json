@@ -1,0 +1,28 @@
+{
+  "name": "Alpen Suite Hotel",
+  "city": "Madonna di Campiglio",
+  "city_istat": "022143",
+  "address": "Viale Dolomiti Brenta, 84, 38086 Madonna di Campiglio (TN)",
+  "phone": "0465440100",
+  "email": "info@alpensuitehotel.it",
+  "website": "https://www.alpensuitehotel.it/",
+  "latitude": 46.2252891,
+  "longitude": 10.8247135,
+  "booking_com_url": "https://www.booking.com/hotel/it/alpen-suite.it.html",
+  "cin": "IT022143A1CYQYMM7N",
+  "confirmed_amenities": [
+    "28 suite",
+    "piscina coperta",
+    "spa e wellness Alpen Beauty",
+    "ristorante La Cucina del Convivio",
+    "parcheggio",
+    "shuttle sci stagionale"
+  ],
+  "photo_urls": [
+    "https://www.alpensuitehotel.it/inc/scripts/source/www.alpensuitehotel.it/crp1920x1080-index-big-gallery.jpg?v=1796918083.jpg",
+    "https://www.alpensuitehotel.it/inc/scripts/source/www.alpensuitehotel.it/crp1920x1080-index-big-servizi.jpg?v=1796918083.jpg",
+    "https://www.alpensuitehotel.it/inc/scripts/source/www.alpensuitehotel.it/crp1000x800-suite-regina.jpg?v=1796918083.jpg",
+    "https://www.alpensuitehotel.it/inc/scripts/source/www.alpensuitehotel.it/crp800x800-wellness-fitness-2026.jpg?v=1796918083.jpg",
+    "https://www.alpensuitehotel.it/inc/scripts/source/www.alpensuitehotel.it/crp800x800-la-cucina-2026.jpg?v=1796918083.jpg"
+  ]
+}

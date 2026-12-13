@@ -1,0 +1,17 @@
+{
+  "id": "0fed3024-e7d5-4656-8c97-52302dca263b",
+  "slug": "alpen-suite-hotel-madonna-di-campiglio",
+  "booking_com_url": "https://www.booking.com/hotel/it/alpen-suite.it.html",
+  "seo_indexable": true,
+  "photos": 5,
+  "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/alpen-suite-hotel-madonna-di-campiglio",
+  "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/alpen-suite-hotel-madonna-di-campiglio",
+  "description_source": "manual-after-gemini-402",
+  "indexnow": {
+    "status": 200,
+    "urls": [
+      "https://www.hotelsdrop.com/it/hotel/alpen-suite-hotel-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/alpen-suite-hotel-madonna-di-campiglio"
+    ]
+  }
+}
