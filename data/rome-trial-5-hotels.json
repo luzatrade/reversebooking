@@ -1,0 +1,37 @@
+{
+  "defaults": {
+    "country": "Italy",
+    "country_code": "IT",
+    "language_code": "it",
+    "max_total_photos": 5,
+    "city": "Roma",
+    "city_id": "IT-ROM"
+  },
+  "hotels": [
+    {
+      "name": "Hotel Hassler Roma",
+      "zone": "Trinità dei Monti",
+      "address": "Piazza Trinità dei Monti 6, 00187 Roma RM"
+    },
+    {
+      "name": "Rocco Forte Hotel De Russie",
+      "zone": "Centro storico",
+      "address": "Via del Babuino, 9, 00187 Roma RM"
+    },
+    {
+      "name": "The St. Regis Rome",
+      "zone": "Repubblica",
+      "address": "Via Vittorio Emanuele Orlando, 3, 00185 Roma RM"
+    },
+    {
+      "name": "Rome Cavalieri, A Waldorf Astoria Hotel",
+      "zone": "Monte Mario",
+      "address": "Via Alberto Cadlolo, 101, 00136 Roma RM"
+    },
+    {
+      "name": "Bulgari Hotel Roma",
+      "zone": "Campo Marzio",
+      "address": "Piazza Augusto Imperatore, 10, 00186 Roma RM"
+    }
+  ]
+}

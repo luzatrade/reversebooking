@@ -35,6 +35,11 @@ const RECOMMENDED = [
     optional: true,
   },
   {
+    key: "CJ_PERSONAL_ACCESS_TOKEN",
+    why: "CJ Link Search API — clickUrl ufficiale per deep link Booking sul CTA",
+    optional: true,
+  },
+  {
     key: "GOOGLE_PLACES_PHOTOS_KEY",
     why: "Download foto Places (opzionale se inclusa nella chiave principale)",
     optional: true,
