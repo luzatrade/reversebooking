@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ArrowUpRight } from "lucide-react";
 import type { Locale } from "@/lib/i18n/translations";
 
 type Variant = "card" | "hero";
@@ -15,36 +16,53 @@ const copy = {
   en: { line1: "Travel worry-free,", line2: "book on", logoAlt: "Booking.com" },
 } as const;
 
-/** Logo height tracks the adjacent copy cap height (Booking wordmark is very wide). */
-const heroLogoClass =
-  "h-[1em] min-h-[1.1rem] w-auto max-w-[min(11rem,calc(100vw-3rem))] shrink-0 object-contain object-left sm:min-h-[1.25rem]";
-const cardLogoClass =
-  "h-[1em] min-h-[0.75rem] w-auto max-w-[min(7.5rem,calc(100vw-5rem))] shrink-0 object-contain object-left sm:min-h-[0.85rem]";
+const BOOKING_LOGO = "/images/partners/booking-com-logo.png";
+
+const buttonBase =
+  "group relative flex w-full items-center justify-center gap-2 rounded-xl bg-[#0071c2] text-white shadow-sm ring-1 ring-[#003580]/25 transition hover:bg-[#0062a8] hover:shadow-md active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0071c2]";
+
+const logoWrapClass =
+  "inline-flex shrink-0 items-center rounded-md bg-white px-1.5 py-0.5 shadow-sm";
+
+const logoImgCard = "h-[0.75rem] min-h-[0.7rem] w-auto max-w-[4.75rem] object-contain sm:min-h-[0.8rem] sm:max-w-[5.25rem]";
+const logoImgHero = "h-[0.9rem] min-h-[0.8rem] w-auto max-w-[5.5rem] object-contain sm:min-h-[0.95rem] sm:max-w-[6.25rem]";
 
 export function BookingPartnerCta({ href, locale, variant = "card", className = "" }: Props) {
   const c = copy[locale === "en" ? "en" : "it"];
+  const aria =
+    locale === "en"
+      ? "Book on Booking.com — travel worry-free (opens in a new tab)"
+      : "Prenota su Booking.com — viaggia sereno (si apre in una nuova scheda)";
+
+  const label = (
+    <>
+      <span className="flex min-w-0 flex-col items-center gap-0.5 text-center leading-tight sm:flex-row sm:gap-2">
+        <span className="text-[11px] font-medium text-white/95 sm:text-xs">{c.line1}</span>
+        <span className="inline-flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5 text-xs font-bold sm:text-sm">
+          <span>{c.line2}</span>
+          <span className={logoWrapClass}>
+            <Image src={BOOKING_LOGO} alt={c.logoAlt} width={302} height={50} className={variant === "hero" ? logoImgHero : logoImgCard} />
+          </span>
+        </span>
+      </span>
+      <ArrowUpRight
+        className="h-4 w-4 shrink-0 text-white/90 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5 sm:h-[1.1rem] sm:w-[1.1rem]"
+        aria-hidden
+      />
+    </>
+  );
 
   if (variant === "hero") {
     return (
-      <div className={`border-b border-zinc-200 bg-[#003580]/[0.06] px-4 py-3.5 dark:border-zinc-800 dark:bg-[#003580]/20 sm:px-6 ${className}`}>
+      <div className={`border-b border-zinc-200 bg-zinc-50 px-4 py-3 dark:border-zinc-800 dark:bg-zinc-950/50 sm:px-6 ${className}`}>
         <a
           href={href}
           target="_blank"
           rel="noopener noreferrer sponsored"
-          className="group mx-auto flex max-w-3xl flex-wrap items-center justify-center gap-x-2 gap-y-1.5 text-center text-lg font-semibold leading-tight text-zinc-800 transition hover:text-[#003580] dark:text-zinc-100 dark:hover:text-blue-200 sm:text-xl"
+          aria-label={aria}
+          className={`${buttonBase} mx-auto min-h-[3.25rem] max-w-3xl px-4 py-3.5 sm:min-h-[3.5rem] sm:px-6`}
         >
-          <span>{c.line1}</span>
-          <span className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
-            <span>{c.line2}</span>
-            <Image
-              src="/images/partners/booking-com-logo.png"
-              alt={c.logoAlt}
-              width={302}
-              height={50}
-              className={heroLogoClass}
-              priority={false}
-            />
-          </span>
+          {label}
         </a>
       </div>
     );
@@ -55,17 +73,10 @@ export function BookingPartnerCta({ href, locale, variant = "card", className = 
       href={href}
       target="_blank"
       rel="noopener noreferrer sponsored"
-      className={`mt-2 inline-flex w-full flex-wrap items-center justify-center gap-x-1.5 gap-y-1 rounded-xl border border-[#003580]/15 bg-[#003580]/[0.05] px-2.5 py-2.5 text-center text-[11px] font-semibold leading-tight text-zinc-800 transition hover:border-[#003580]/35 hover:bg-[#003580]/10 dark:text-zinc-100 sm:text-xs ${className}`}
+      aria-label={aria}
+      className={`${buttonBase} mt-2 min-h-[2.75rem] px-3 py-2.5 sm:min-h-[3rem] sm:px-4 ${className}`}
     >
-      <span>{c.line1}</span>
-      <span>{c.line2}</span>
-      <Image
-        src="/images/partners/booking-com-logo.png"
-        alt={c.logoAlt}
-        width={240}
-        height={40}
-        className={cardLogoClass}
-      />
+      {label}
     </a>
   );
 }
