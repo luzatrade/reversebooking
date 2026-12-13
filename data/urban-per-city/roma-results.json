@@ -1,0 +1,943 @@
+{
+  "hotels": [
+    {
+      "place_id": "ChIJAQ27UCFgLxMReBnln9plLBE",
+      "name": "B&B HOTEL Roma Trastevere",
+      "address": "Viale di Trastevere, 249/D, 00153 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 4393,
+      "rating": 4.6,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "b-b-hotel-roma-trastevere-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJ8fpdxqVhLxMRHX2Ds00WftQ",
+      "name": "Best Western Plus Hotel Universo",
+      "address": "V. Principe Amedeo, 5/B, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 3344,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "best-western-plus-hotel-universo-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJk6d0a6RhLxMRVH_wYTNrTDQ",
+      "name": "UNAHOTELS Dec\u00f2",
+      "address": "Via Giovanni Amendola, 57, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 2789,
+      "rating": 4.4,
+      "types": [
+        "hotel",
+        "lodging",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Roma Termini",
+      "slug": "unahotels-deco-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJOZm9OaRhLxMRHst-uYUrJ3o",
+      "name": "Bettoja Hotel Mediterraneo",
+      "address": "Via Cavour, 15, 00187 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 2740,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "mediterranean_restaurant",
+        "observation_deck",
+        "lodging",
+        "event_venue",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Roma Termini",
+      "slug": "bettoja-hotel-mediterraneo-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJQRmRLqFhLxMR4PWnoX8m9sU",
+      "name": "Best Western Premier Hotel Royal Santina",
+      "address": "Via Marsala, 22, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 2210,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "spa",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Roma Termini",
+      "slug": "best-western-premier-hotel-royal-santina-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJ-XEpPK9hLxMRCnJJKst12y4",
+      "name": "Hotel Artemide",
+      "address": "Via Nazionale, 22, 00184 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 2075,
+      "rating": 4.8,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "hotel-artemide-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJ0ZzSX69hLxMR8cWy5M46zsQ",
+      "name": "iQ Hotel Roma",
+      "address": "Via Firenze, 8, 00184 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 2021,
+      "rating": 4.8,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "iq-hotel-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJ0fI3qaFhLxMRs7-QOyAkNKU",
+      "name": "Hotel Archimede",
+      "address": "Via dei Mille, 19, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 2014,
+      "rating": 3.2,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Roma Termini",
+      "slug": "hotel-archimede-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJgd0zh6NhLxMRDXp7KxDK9VA",
+      "name": "Hotel Ariston",
+      "address": "Via Filippo Turati, 16, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 1830,
+      "rating": 3.9,
+      "types": [
+        "hotel",
+        "fitness_center",
+        "gym",
+        "lounge_bar",
+        "night_club",
+        "lodging",
+        "bar",
+        "sports_activity_location",
+        "health",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Roma Termini",
+      "slug": "hotel-ariston-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJhzVE0aVhLxMRd3kdL7GlRlA",
+      "name": "Hotel Nord Nuova Roma",
+      "address": "Via Giovanni Amendola, 3, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 1804,
+      "rating": 4.1,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "hotel-nord-nuova-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJ6dM9FqZhLxMRQ4sh1q7TANQ",
+      "name": "Bettoja Hotel Massimo d'Azeglio",
+      "address": "Via Cavour, 18, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 1766,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "convention_center",
+        "lodging",
+        "event_venue",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Roma Termini",
+      "slug": "bettoja-hotel-massimo-d-azeglio-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJSVFJZ6RhLxMRuJw1YjIB1tQ",
+      "name": "Hotel California",
+      "address": "V. Principe Amedeo, 39, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 1588,
+      "rating": 3.8,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-california-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJMbC-nKNhLxMRAbgLIU7f208",
+      "name": "Hotel Morgana",
+      "address": "Via Filippo Turati, 33-37, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 1548,
+      "rating": 3.9,
+      "types": [
+        "hotel",
+        "extended_stay_hotel",
+        "lodging",
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Roma Termini",
+      "slug": "hotel-morgana-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJs9-giKRhLxMR2tJ0iOBPupY",
+      "name": "Hotel Palladium Palace",
+      "address": "V. Gioberti, 36, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 1519,
+      "rating": 4,
+      "types": [
+        "hotel",
+        "convention_center",
+        "fitness_center",
+        "gym",
+        "observation_deck",
+        "sports_activity_location",
+        "lodging",
+        "event_venue",
+        "bar",
+        "service",
+        "point_of_interest",
+        "health",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "hotel-palladium-palace-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJP33tZqRhLxMRD4Ag5fxzTVY",
+      "name": "Hotel Serena",
+      "address": "V. Principe Amedeo, 64, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 1328,
+      "rating": 3.7,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-serena-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJkQGMsaRhLxMRsXoY9toq-xo",
+      "name": "Hotel d'Este",
+      "address": "Via Carlo Alberto, 4B, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 1139,
+      "rating": 3.9,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-d-este-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJqaAJh7dhLxMRV_hElem9GTE",
+      "name": "The Cross Hotel",
+      "address": "V. Santa Croce in Gerusalemme, 40, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 1092,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "the-cross-hotel-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJJ4pNobphLxMRpFOgm0xMb8Q",
+      "name": "Hotel Colosseum",
+      "address": "Via Sforza, 10, 00184 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 982,
+      "rating": 4.4,
+      "types": [
+        "hotel",
+        "extended_stay_hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "hotel-colosseum-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJi3ORaaBhLxMRXGusTKRtAFk",
+      "name": "The Liberty Boutique Hotel",
+      "address": "Via Palestro, 64, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 903,
+      "rating": 4.8,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "the-liberty-boutique-hotel-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJpwiygqFhLxMRv0XjLP1ifkk",
+      "name": "Hotel Aphrodite",
+      "address": "Via Marsala, 90, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 893,
+      "rating": 3.6,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Roma Termini",
+      "slug": "hotel-aphrodite-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJl7lDVKdhLxMRuTaYlHUqvd8",
+      "name": "Hotel Camelia Roma",
+      "address": "Via Goito, 36, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 889,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "hotel-camelia-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJT5F8Q7hhLxMRqJm2JfhTtlQ",
+      "name": "Room Mate Collection Mia, Rome Colosseum",
+      "address": "Via Capo d'Africa, 54, 00184 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 871,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "room-mate-collection-mia-rome-colosseum-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJ1RZ5BFVgLxMRR4zYhtRwwYQ",
+      "name": "Hotel Condotti",
+      "address": "V. M\u00e0rio de' Fiori, 37, 00187 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 858,
+      "rating": 4.1,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "hotel-condotti-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJN8-Dl6BhLxMRIkyasCyVH70",
+      "name": "Hotel Alpi",
+      "address": "Via Castelfidardo, 84, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 857,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "hotel-alpi-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJQbOguU9gLxMRC6A-qd3kAMg",
+      "name": "Palazzo Navona Hotel",
+      "address": "Largo della Sapienza, 8, 00186 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 837,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "palazzo-navona-hotel-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJQRwHCqFhLxMR27RrZuMDQeo",
+      "name": "Hotel Luce",
+      "address": "Via Magenta, 34, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 829,
+      "rating": 3.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Roma Termini",
+      "slug": "hotel-luce-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJYWGbOKRhLxMRAXb-Q2o9PyI",
+      "name": "Bettoja Hotel Atlantico",
+      "address": "Via Cavour, 23, 00184 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 790,
+      "rating": 4,
+      "types": [
+        "hotel",
+        "business_center",
+        "lodging",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Roma Termini",
+      "slug": "bettoja-hotel-atlantico-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJzeM3gvlgLxMRNRzhL_jOBGo",
+      "name": "River Palace Hotel",
+      "address": "Via Flaminia, 33, 00196 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 780,
+      "rating": 4.4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "river-palace-hotel-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJV7siZaNhLxMRxioBN4PAsRc",
+      "name": "Hotel Terminal Roma",
+      "address": "V. Principe Amedeo, 103, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 759,
+      "rating": 3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-terminal-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJBfgBfqRhLxMR-LumIQ4DWtw",
+      "name": "Hotel Champagne Palace",
+      "address": "V. Principe Amedeo, 82, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 739,
+      "rating": 2.7,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Roma Termini",
+      "slug": "hotel-champagne-palace-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJy5zMZKNhLxMR0tAfff-XQ2g",
+      "name": "Hotel Igea Roma",
+      "address": "V. Principe Amedeo, 97, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 722,
+      "rating": 3.6,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-igea-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJjROyfrthLxMRyoV_UmkzzGk",
+      "name": "Hotel Amalfi",
+      "address": "Via Merulana, 278, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 713,
+      "rating": 4.6,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-amalfi-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJMSW4SFZhLxMROsWt9zYKxL4",
+      "name": "Hotel 77 Seventy Seven",
+      "address": "Via Agostino Depretis, 77, 00184 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 711,
+      "rating": 3.4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "hotel-77-seventy-seven-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJgWzUhqRhLxMRT1QETAaS7IE",
+      "name": "Hotel RomAntica",
+      "address": "V. Principe Amedeo, 77/c, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 675,
+      "rating": 4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-romantica-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJrTYtlZZhLxMR7WLG1o4NpjE",
+      "name": "Hotel Infinito - GRUPPO BLAM HOTELS",
+      "address": "Via Ettore Perrone, 1, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 642,
+      "rating": 4.1,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-infinito-gruppo-blam-hotels-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJQX0t3KBhLxMRADDex7w2lxg",
+      "name": "Moderno Hotel Roma - Adults Only | BZAR hotels",
+      "address": "Via Magenta, 2, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 641,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Roma Termini",
+      "slug": "moderno-hotel-roma-adults-only-bzar-hotels-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJfZiP1ZBhLxMR06mSeePfvWg",
+      "name": "Hotel Center 3",
+      "address": "Via Achille Grandi, 7, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 615,
+      "rating": 3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-center-3-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJoUiZQkxgLxMRnMFawmN7-KE",
+      "name": "Otivm Hotel",
+      "address": "Via d'Aracoeli, 11A, 00186 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 602,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "otivm-hotel-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJHQCjEKthLxMRg062WMsNc8M",
+      "name": "Hotel Cecil Rome",
+      "address": "Via Francesco Crispi, 55, 00187 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 573,
+      "rating": 4.4,
+      "types": [
+        "hotel",
+        "observation_deck",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "hotel-cecil-rome-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJ53NHY6RhLxMRjQR8rq7dy5A",
+      "name": "Hotel Milo Gi. Al. Srl",
+      "address": "V. Principe Amedeo, 76, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 478,
+      "rating": 3.5,
+      "types": [
+        "hotel",
+        "guest_house",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-milo-gi-al-srl-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJiTnfXU9gLxMRfgMOAOickbM",
+      "name": "Hotel Campo de' Fiori",
+      "address": "Via del Biscione, 6, 00186 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 471,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "hotel-campo-de-fiori-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJk-zDd6FhLxMRtkj8rZBPGs8",
+      "name": "Hotel Agor\u00e0 Roma",
+      "address": "Via Marsala, 80, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 471,
+      "rating": 3.4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-agora-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJ-QuifqRhLxMR27BlYRNV52Q",
+      "name": "Hotel Max Roma",
+      "address": "V. Gioberti, 30, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 362,
+      "rating": 3.1,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-max-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJXS5TY5ZhLxMR3_92ukahXrg",
+      "name": "Hotel Novecento Roma",
+      "address": "Via Carlo Emanuele I, 12, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 352,
+      "rating": 3.8,
+      "types": [
+        "hotel",
+        "bed_and_breakfast",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-novecento-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJX0_nPJdhLxMR4-DMrVEucXk",
+      "name": "Hotel Balilla",
+      "address": "Via Balilla, 1, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 339,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-balilla-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJEakripdhLxMRSICmxYkObXs",
+      "name": "Hotel Caracciolo Roma",
+      "address": "V. Cair\u00f2li, 86, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 323,
+      "rating": 4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-caracciolo-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJ7cKsrqRhLxMRrVxbTtbR5CA",
+      "name": "Hotel Montreal",
+      "address": "Via Carlo Alberto, 4, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 276,
+      "rating": 3.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-montreal-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJF5q1MJdhLxMRXQeua3zTQN0",
+      "name": "Hotel Giolitti | Rome",
+      "address": "Via Giovanni Giolitti, 415, 00815 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 272,
+      "rating": 3.4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "slug": "hotel-giolitti-rome-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJVXbVECRhLxMRIutPyLJNmm8",
+      "name": "47 Steps",
+      "address": "Via Milazzo, 8, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 269,
+      "rating": 4.7,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Roma Termini",
+      "slug": "47-steps-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    },
+    {
+      "place_id": "ChIJ8dKSLqhhLxMRVT2Z7rzxQLI",
+      "name": "Residenza Roma Centro",
+      "address": "Via Lucullo, 11, 00187 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 262,
+      "rating": 4.7,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Roma centro",
+      "slug": "residenza-roma-centro-roma",
+      "import_ok": true,
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+    }
+  ]
+}
