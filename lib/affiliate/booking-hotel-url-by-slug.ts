@@ -3,6 +3,7 @@
  * Origine: data/booking-affiliate-links/responses/block-001.json + blocks/block-001.json
  * Urban 3–4★ batch: data/urban-batch-50-results.json (50 slug).
  * Roma per-city batch: data/urban-per-city/roma-results.json (50 slug).
+ * Milano per-city batch: data/urban-per-city/milano-results.json (45 slug).
  * Aggiornare quando approvi nuovi blocchi (o rigenera da script import).
  */
 export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
@@ -268,6 +269,96 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/the-liberty-boutique.html",
   "unahotels-deco-roma":
     "https://www.booking.com/hotel/it/una-roma.it.html",
+  "baviera-mokinba-hotels-milano":
+    "https://www.booking.com/hotel/it/hotelbavieramilano.it.html",
+  "belstay-milano-linate-milano":
+    "https://www.booking.com/hotel/it/belstaymilanolinate.it.html",
+  "best-western-hotel-madison-milano":
+    "https://www.booking.com/hotel/it/madisonhotel.html",
+  "c-hotels-atlantic-milano":
+    "https://www.booking.com/hotel/it/c-hotels-atlantic.it.html",
+  "club-hotel-milano":
+    "https://www.booking.com/hotel/it/club.it.html",
+  "doria-grand-hotel-milano":
+    "https://www.booking.com/hotel/it/doriagrand.it.html",
+  "glam-hotel-milano":
+    "https://www.booking.com/hotel/it/glam-milano.html",
+  "hd8-hotel-milano":
+    "https://www.booking.com/hotel/it/hd8-milano.it.html",
+  "heart-hotel-milano":
+    "https://www.booking.com/hotel/it/cervo.it.html",
+  "hotel-berna-milano":
+    "https://www.booking.com/hotel/it/hotelbernamilano.it.html",
+  "hotel-bernina-milano":
+    "https://www.booking.com/hotel/it/hotelbernina.it.html",
+  "hotel-brianza-milano":
+    "https://www.booking.com/hotel/it/brianza.it.html",
+  "hotel-cavour-milano":
+    "https://www.booking.com/hotel/it/cavour.it.html",
+  "hotel-dei-cavalieri-milano-duomo-milano":
+    "https://www.booking.com/hotel/it/deicavalierimilano.it.html",
+  "hotel-delle-nazioni-milano":
+    "https://www.booking.com/hotel/it/tidellenazioni.it.html",
+  "hotel-demo-milano":
+    "https://www.booking.com/hotel/it/hoteldemomilan.it.html",
+  "hotel-esperia-milano":
+    "https://www.booking.com/hotel/it/esperia-rho.it.html",
+  "hotel-fiera-rho-milano":
+    "https://www.booking.com/hotel/it/fiera-rho.it.html",
+  "hotel-ibis-milano-centro-milano":
+    "https://www.booking.com/hotel/it/ibismilanocentromilano.pl.html",
+  "hotel-manin-milano":
+    "https://www.booking.com/hotel/it/gthotelmanin.it.html",
+  "hotel-mediolanum-milano":
+    "https://www.booking.com/hotel/it/mediolanum.it.html",
+  "hotel-nettuno-milano":
+    "https://www.booking.com/hotel/it/nettuno-milano.it.html",
+  "hotel-nh-collection-milano-porta-nuova-milano":
+    "https://www.booking.com/hotel/it/nh-milano-grand-hotel-verdi.it.html",
+  "hotel-nh-collection-milano-touring-milano":
+    "https://www.booking.com/hotel/it/nh-collection-milano-touring.it.html",
+  "hotel-nh-linate-milano":
+    "https://www.booking.com/hotel/it/linate.it.html",
+  "hotel-nh-milano-fiera-milano":
+    "https://www.booking.com/hotel/it/nh-milano-fiera.it.html",
+  "hotel-nh-milano-machiavelli-milano":
+    "https://www.booking.com/hotel/it/nh-milano-machiavelli.pl.html",
+  "hotel-sanpi-milano":
+    "https://www.booking.com/hotel/it/hotelsanpimilano.it.html",
+  "hotel-vintage-milano-centrale-milano":
+    "https://www.booking.com/hotel/it/leonardo-milano-centrale.it.html",
+  "hotel-vitruvio-by-cp-hotels-milano":
+    "https://www.booking.com/hotel/it/gonzaga.html",
+  "hotel-windsor-milano":
+    "https://www.booking.com/hotel/it/windsor-milano.it.html",
+  "ibis-milano-fiera-milano":
+    "https://www.booking.com/hotel/it/ibis-milano-fiera.it.html",
+  "ih-hotels-milano-centrale-milano":
+    "https://www.booking.com/hotel/it/ih-hotels-milano-centrale.it.html",
+  "innside-by-melia-milano-torre-galfa-milano":
+    "https://www.booking.com/hotel/it/innside-milano-torre-galfa.it.html",
+  "italiana-hotels-milano-rho-fiera-milano":
+    "https://www.booking.com/hotel/it/holiday-inn-milan-rho-fair.it.html",
+  "just-hotel-milano":
+    "https://www.booking.com/hotel/it/augustus-milano.it.html",
+  "king-mokinba-hotels-milano":
+    "https://www.booking.com/hotel/it/hotelkingmilano.html",
+  "me-milan-il-duca-milano":
+    "https://www.booking.com/hotel/it/me-milan-ii-duca.es-ar.html",
+  "monica-hotel-fiera-milano":
+    "https://www.booking.com/hotel/it/monica-fiera.it.html",
+  "novotel-milano-linate-aeroporto-milano":
+    "https://www.booking.com/hotel/it/novotelmilanoestaeroporto.it.html",
+  "scarlatti-hotel-milano":
+    "https://www.booking.com/hotel/it/cristallo-milano.it.html",
+  "smart-hotel-milano":
+    "https://www.booking.com/hotel/it/idea-milano-centrale.it.html",
+  "spice-hotel-milano":
+    "https://www.booking.com/hotel/it/amadeus.it.html",
+  "the-best-hotel-milano":
+    "https://www.booking.com/hotel/it/thebesthotelmilano.it.html",
+  "the-westin-palace-milan-milano":
+    "https://www.booking.com/hotel/it/westinpalacemilano.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -278,6 +369,9 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "art-hotel-orologio-bologna",
   "b-b-hotel-roma-trastevere-roma",
   "b-b-reccia-luxury-rooms-frattamaggiore",
+  "baviera-mokinba-hotels-milano",
+  "belstay-milano-linate-milano",
+  "best-western-hotel-madison-milano",
   "best-western-hotel-plaza-napoli",
   "best-western-hotel-tritone-venezia",
   "best-western-plus-hotel-bologna-venezia",
@@ -288,13 +382,19 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "bettoja-hotel-mediterraneo-roma",
   "bulgari-hotel-milano-milano",
   "bulgari-hotel-roma",
+  "c-hotels-atlantic-milano",
+  "club-hotel-milano",
+  "doria-grand-hotel-milano",
   "duomo-hotel-apartments-milano",
   "eurostars-centrale-palace-palermo",
   "excelsior-hotel-gallia-milano",
   "four-seasons-hotel-milano",
+  "glam-hotel-milano",
   "gold-tower-lifestyle-hotel-napoli",
   "grand-hotel-cavour-firenze",
   "grand-hotel-piazza-borsa-palermo",
+  "hd8-hotel-milano",
+  "heart-hotel-milano",
   "holiday-inn-napoli",
   "hotel-77-seventy-seven-roma",
   "hotel-accademia-verona",
@@ -308,11 +408,15 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "hotel-astoria-genova",
   "hotel-balilla-roma",
   "hotel-berchielli-firenze",
+  "hotel-berna-milano",
+  "hotel-bernina-milano",
+  "hotel-brianza-milano",
   "hotel-brunelleschi-milano",
   "hotel-california-roma",
   "hotel-camelia-roma",
   "hotel-campo-de-fiori-roma",
   "hotel-caracciolo-roma",
+  "hotel-cavour-milano",
   "hotel-center-3-roma",
   "hotel-champagne-palace-roma",
   "hotel-colomba-d-oro-verona",
@@ -322,19 +426,33 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "hotel-d-este-roma",
   "hotel-de-russie-rome",
   "hotel-degli-orafi-firenze",
+  "hotel-dei-cavalieri-milano-duomo-milano",
   "hotel-dei-pittori-torino",
+  "hotel-delle-nazioni-milano",
+  "hotel-demo-milano",
   "hotel-duomo-firenze",
+  "hotel-esperia-milano",
+  "hotel-fiera-rho-milano",
   "hotel-firenze-verona",
   "hotel-giolitti-rome-roma",
   "hotel-hassler-roma",
+  "hotel-ibis-milano-centro-milano",
   "hotel-igea-roma",
   "hotel-infinito-gruppo-blam-hotels-roma",
   "hotel-luce-roma",
+  "hotel-manin-milano",
   "hotel-max-roma",
+  "hotel-mediolanum-milano",
   "hotel-milo-gi-al-srl-roma",
   "hotel-montreal-roma",
   "hotel-morgana-roma",
+  "hotel-nettuno-milano",
+  "hotel-nh-collection-milano-porta-nuova-milano",
+  "hotel-nh-collection-milano-touring-milano",
   "hotel-nh-genova-centro-genova",
+  "hotel-nh-linate-milano",
+  "hotel-nh-milano-fiera-milano",
+  "hotel-nh-milano-machiavelli-milano",
   "hotel-nh-palermo",
   "hotel-nh-torino-centro-torino",
   "hotel-nord-nuova-roma",
@@ -349,15 +467,28 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "hotel-san-donato-bologna-centro-bologna",
   "hotel-san-pietro-napoli",
   "hotel-san-pietro-verona",
+  "hotel-sanpi-milano",
   "hotel-serena-roma",
   "hotel-terminal-roma",
   "hotel-the-square-milano-duomo-milano",
   "hotel-victoria-torino",
+  "hotel-vintage-milano-centrale-milano",
+  "hotel-vitruvio-by-cp-hotels-milano",
+  "hotel-windsor-milano",
+  "ibis-milano-fiera-milano",
   "ih-hotels-milano-ambasciatori-milano",
+  "ih-hotels-milano-centrale-milano",
+  "innside-by-melia-milano-torre-galfa-milano",
   "iq-hotel-roma",
+  "italiana-hotels-milano-rho-fiera-milano",
+  "just-hotel-milano",
+  "king-mokinba-hotels-milano",
   "leonardo-royal-hotel-venice-mestre-venezia",
   "mandarin-oriental-milano",
+  "me-milan-il-duca-milano",
   "moderno-hotel-roma-adults-only-bzar-hotels-roma",
+  "monica-hotel-fiera-milano",
+  "novotel-milano-linate-aeroporto-milano",
   "oriana-homel-verona",
   "otivm-hotel-roma",
   "palazzo-brunaccini-boutique-hotel-palermo",
@@ -370,12 +501,17 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "rocco-forte-hotel-de-russie-roma",
   "rome-cavalieri-a-waldorf-astoria-hotel-roma",
   "room-mate-collection-mia-rome-colosseum-roma",
+  "scarlatti-hotel-milano",
+  "smart-hotel-milano",
+  "spice-hotel-milano",
   "starhotels-majestic-torino",
   "starhotels-president-genova",
+  "the-best-hotel-milano",
   "the-corner-duomo-hotel-milano",
   "the-cross-hotel-roma",
   "the-liberty-boutique-hotel-roma",
   "the-st-regis-rome",
+  "the-westin-palace-milan-milano",
   "turin-palace-hotel-true-stay-collection-torino",
   "unahotels-deco-roma",
 ]);
