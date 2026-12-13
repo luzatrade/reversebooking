@@ -5,6 +5,7 @@ import { AppFooter } from "@/components/legal/AppFooter";
 import { CookieBanner } from "@/components/legal/CookieBanner";
 import { LanguageProvider } from "@/components/i18n/LanguageProvider";
 import { ConditionalSiteHeader } from "@/components/navigation/ConditionalSiteHeader";
+import { CjAffiliateSiteTag } from "@/components/affiliate/CjAffiliateSiteTag";
 import { GlobalJsonLd } from "@/components/seo/GlobalJsonLd";
 import { getServerLocale, getServerTranslations } from "@/lib/i18n/get-translations";
 import { buildLanguageAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo/metadata-helpers";
@@ -72,6 +73,7 @@ export default async function RootLayout({
           <FloatingChatWidget />
           <CookieBanner />
         </LanguageProvider>
+        <CjAffiliateSiteTag />
       </body>
     </html>
   );
