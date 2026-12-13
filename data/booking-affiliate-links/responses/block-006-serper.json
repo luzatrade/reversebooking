@@ -1,0 +1,265 @@
+[
+  {
+    "id": "8f1be898-c64f-4d4e-8e7e-085b7080beea",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Albergo Il Casone - Il Casone Srl\" Acerenza",
+    "serper_query": "site:booking.com/hotel \"Albergo Il Casone - Il Casone Srl\" Acerenza",
+    "serper_top_links": []
+  },
+  {
+    "id": "0dfcf4b9-7358-4d27-a43d-43e0b163f400",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Antica Dimora del Drengot\" Acerenza",
+    "serper_query": "site:booking.com/hotel \"Antica Dimora del Drengot\" Acerenza",
+    "serper_top_links": []
+  },
+  {
+    "id": "70014148-8fb5-4b4e-8ae5-25cb643c570d",
+    "booking_com_url": "https://www.booking.com/hotel/it/casa-normanna-acerenza.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Casa Normanna\" Acerenza",
+    "serper_query": "site:booking.com/hotel \"Casa Normanna\" Acerenza",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/casa-normanna-acerenza.it.html",
+      "https://www.booking.com/hotel/it/casa-normanna.it.html",
+      "https://www.booking.com/hotel/it/casa-normanna-salerno.it.html"
+    ]
+  },
+  {
+    "id": "7fcedba8-7840-49b9-a24f-0a22e2aee80b",
+    "booking_com_url": "https://www.booking.com/hotel/it/mantra-suite-amp-rooms.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"MANTRA - Suite & Room\" Acerenza; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"MANTRA - Suite & Room\" Acerenza",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/mantra-suite-amp-rooms.it.html"
+    ]
+  },
+  {
+    "id": "a86cdb01-1b95-419b-b5ea-62a6762a3d28",
+    "booking_com_url": "https://www.booking.com/hotel/it/nido-nel-borgo-acerenza4.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Nido nel Borgo\" Acerenza; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Nido nel Borgo\" Acerenza",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/nido-nel-borgo-acerenza4.it.html",
+      "https://www.booking.com/hotel/it/nido-nel-borgo-acerenza4.cs.html",
+      "https://www.booking.com/hotel/it/il-nido-nel-borgo-casa-vacanze.it.html"
+    ]
+  },
+  {
+    "id": "8af94901-ae07-466f-93fa-344793f4ab45",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Agriturismo La Magione Del Capitano Vincenza\" Acerno",
+    "serper_query": "site:booking.com/hotel \"Agriturismo La Magione Del Capitano Vincenza\" Acerno",
+    "serper_top_links": []
+  },
+  {
+    "id": "be5800bf-2924-4882-8309-770ded2e5bce",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Domus Vivian b&b\" Acerno",
+    "serper_query": "site:booking.com/hotel \"Domus Vivian b&b\" Acerno",
+    "serper_top_links": []
+  },
+  {
+    "id": "dc44adf0-0d23-4d65-b1f5-cae7b8a93ccf",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Lorenzo\" Acerno",
+    "serper_query": "site:booking.com/hotel \"Lorenzo\" Acerno",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/radici24.it.html"
+    ]
+  },
+  {
+    "id": "51a3d8c9-1042-42ed-a76a-4c6aa0e03b8c",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Altamu' B&B Acerra AFFITTACAMERE\" Acerra",
+    "serper_query": "site:booking.com/hotel \"Altamu' B&B Acerra AFFITTACAMERE\" Acerra",
+    "serper_top_links": []
+  },
+  {
+    "id": "7d3a3a2d-e625-42ba-9324-46a02b1654b9",
+    "booking_com_url": "https://www.booking.com/hotel/it/bed-amp-breakfast-la-primavera.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Bed & Breakfast La Primavera\" Acerra; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Bed & Breakfast La Primavera\" Acerra",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/bed-amp-breakfast-la-primavera.it.html"
+    ]
+  },
+  {
+    "id": "975ebb4b-6279-4b24-8484-ef7f153a8641",
+    "booking_com_url": "https://www.booking.com/hotel/it/casa-giulia-bergamo4.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Casa Giulia\" Acerra; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Casa Giulia\" Acerra",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/casa-giulia-bergamo4.html",
+      "https://www.booking.com/hotel/it/casa-giulia-reggello.it.html",
+      "https://www.booking.com/hotel/it/casa-giulia-a-1-min-da-piazza-vittoria-con-terrazza-e-parcheggio.it.html"
+    ]
+  },
+  {
+    "id": "f821a282-948c-4e53-b2bf-07a6e88b2a2c",
+    "booking_com_url": "https://www.booking.com/hotel/it/infinity-suite-acerra2.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Infinity Suite\" Acerra; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Infinity Suite\" Acerra",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/infinity-suite-acerra2.html",
+      "https://www.booking.com/hotel/it/infinity-suite-spa.it.html"
+    ]
+  },
+  {
+    "id": "83e39084-a387-43ee-b3e9-063e3379a193",
+    "booking_com_url": "https://www.booking.com/hotel/it/la-dolce-sosta-acerra.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"La dolce sosta\" Acerra",
+    "serper_query": "site:booking.com/hotel \"La dolce sosta\" Acerra",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/la-dolce-sosta-acerra.it.html",
+      "https://www.booking.com/hotel/it/dolce-sosta-executive.html",
+      "https://www.booking.com/hotel/it/la-dolce-sosta-campagnano-di-roma.it.html"
+    ]
+  },
+  {
+    "id": "397fd711-c749-46f1-aec9-9fcab9c86013",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Victoria Hotel\" Acerra",
+    "serper_query": "site:booking.com/hotel \"Victoria Hotel\" Acerra",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/victoria-castello-di-cisterna.it.html",
+      "https://www.booking.com/hotel/it/victoria-b-amp-b.it.html",
+      "https://www.booking.com/hotel/it/victoria-vicenza.html"
+    ]
+  },
+  {
+    "id": "c47fba44-5240-4804-bc33-7435365597b7",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B I Colori dell'Etna\" Aci Bonaccorsi",
+    "serper_query": "site:booking.com/hotel \"B&B I Colori dell'Etna\" Aci Bonaccorsi",
+    "serper_top_links": []
+  },
+  {
+    "id": "b3d02774-5e15-40ac-a413-f36bab8fd87d",
+    "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-la-casetta-aci-bonaccorsi.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"B&B La Casetta\" Aci Bonaccorsi; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"B&B La Casetta\" Aci Bonaccorsi",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-la-casetta-aci-bonaccorsi.it.html",
+      "https://www.booking.com/hotel/it/b-amp-b-la-casetta-villa-santa-maria.html",
+      "https://www.booking.com/hotel/it/b-amp-b-la-casetta-montecarlo.it.html"
+    ]
+  },
+  {
+    "id": "748075e2-83e0-42c8-8831-1a56c8ce40d8",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Profumi di Aci - Boutique B&B\" Aci Bonaccorsi",
+    "serper_query": "site:booking.com/hotel \"Profumi di Aci - Boutique B&B\" Aci Bonaccorsi",
+    "serper_top_links": []
+  },
+  {
+    "id": "29fb5b66-afcb-4b21-b049-476919ed2c96",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"4 Spa Resort Hotel\" Aci Castello",
+    "serper_query": "site:booking.com/hotel \"4 Spa Resort Hotel\" Aci Castello",
+    "serper_top_links": []
+  },
+  {
+    "id": "c65de0c3-99ca-4d3f-8f88-70332ebb472c",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Aci Trezza La Cornera Appartamenti Lungomare\" Aci Castello",
+    "serper_query": "site:booking.com/hotel \"Aci Trezza La Cornera Appartamenti Lungomare\" Aci Castello",
+    "serper_top_links": []
+  },
+  {
+    "id": "82c866b8-6740-4e38-99f3-9f2f69f3a1d0",
+    "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-borgo-marinaro-porto-san-giorgio.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"b&b Borgo Marinaro\" Aci Castello; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"b&b Borgo Marinaro\" Aci Castello",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-borgo-marinaro-porto-san-giorgio.it.html"
+    ]
+  },
+  {
+    "id": "98c51bf3-ebfa-49be-a0ff-dd891e335359",
+    "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-brezza-di-mare-aci-castello.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"B&B Brezza di Mare\" Aci Castello; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"B&B Brezza di Mare\" Aci Castello",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-brezza-di-mare-aci-castello.it.html"
+    ]
+  },
+  {
+    "id": "772db7e1-760e-4759-ac3c-290699b7c0ed",
+    "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-epos-acitrezza.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"B&B Epos Acitrezza\" Aci Castello; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"B&B Epos Acitrezza\" Aci Castello",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-epos-acitrezza.it.html"
+    ]
+  },
+  {
+    "id": "4ad6f98c-c6a1-498e-bdd1-8a634a33b2de",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B La Scivola Rooms\" Aci Castello",
+    "serper_query": "site:booking.com/hotel \"B&B La Scivola Rooms\" Aci Castello",
+    "serper_top_links": []
+  },
+  {
+    "id": "7913cb9d-6ea0-4bcf-9751-de60942364b2",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B Oasis - Acitrezza\" Aci Castello",
+    "serper_query": "site:booking.com/hotel \"B&B Oasis - Acitrezza\" Aci Castello",
+    "serper_top_links": []
+  },
+  {
+    "id": "c5b38005-2097-44cb-910d-d6f677af2742",
+    "booking_com_url": "https://www.booking.com/hotel/it/stella-marina-bari.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"B&B Stella Marina\" Aci Castello; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"B&B Stella Marina\" Aci Castello",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-acitrezza.it.html",
+      "https://www.booking.com/hotel/it/stella-marina-bari.it.html",
+      "https://www.booking.com/hotel/it/stella-marina-punta-grande1.it.html"
+    ]
+  },
+  {
+    "id": "e00e6633-d4f8-425f-8fea-4752e86c9afd",
+    "booking_com_url": "https://www.booking.com/hotel/it/cbh-sicitaly-group.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"CBH Sicitaly Group\" Aci Castello; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"CBH Sicitaly Group\" Aci Castello",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/cbh-sicitaly-group.it.html"
+    ]
+  },
+  {
+    "id": "845d3e24-d8b4-428c-975c-71e62c3eff72",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Ciclope Resort\" Aci Castello",
+    "serper_query": "site:booking.com/hotel \"Ciclope Resort\" Aci Castello",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/ciclope.it.html"
+    ]
+  },
+  {
+    "id": "22872f17-5deb-4530-bb7d-af3e292675e0",
+    "booking_com_url": "https://www.booking.com/hotel/it/grand-baia-verde.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Grand Hotel Baia Verde\" Aci Castello; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Grand Hotel Baia Verde\" Aci Castello",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/grand-baia-verde.it.html"
+    ]
+  },
+  {
+    "id": "83f572f4-84ae-41e2-9334-55285f682add",
+    "booking_com_url": "https://www.booking.com/hotel/it/grand-faraglioni-aci-castello.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"GRAND HOTEL FARAGLIONI\" Aci Castello; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"GRAND HOTEL FARAGLIONI\" Aci Castello",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/grand-faraglioni-aci-castello.it.html"
+    ]
+  },
+  {
+    "id": "2328393d-1e7e-4b1d-b4bc-3a1de45dfff4",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hello B&B\" Aci Castello",
+    "serper_query": "site:booking.com/hotel \"Hello B&B\" Aci Castello",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/hello-b-amp-b.it.html"
+    ]
+  }
+]

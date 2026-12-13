@@ -1,0 +1,243 @@
+[
+  {
+    "id": "5dbec892-db4d-4664-90bb-822b0a65e7e7",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Smart Room Abbadia San Salvatore\" Abbadia San Salvatore",
+    "serper_query": "site:booking.com/hotel \"Smart Room Abbadia San Salvatore\" Abbadia San Salvatore",
+    "serper_top_links": []
+  },
+  {
+    "id": "396d0165-ed84-414b-b5d3-383c8d158aa2",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Agriturismo Villa Gaia Cabras\" Abbasanta",
+    "serper_query": "site:booking.com/hotel \"Agriturismo Villa Gaia Cabras\" Abbasanta",
+    "serper_top_links": []
+  },
+  {
+    "id": "131ac2a5-a9ca-4a45-8eb3-5a3d359ad090",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B Affittacamere Perdalonga\" Abbasanta",
+    "serper_query": "site:booking.com/hotel \"B&B Affittacamere Perdalonga\" Abbasanta",
+    "serper_top_links": []
+  },
+  {
+    "id": "4b511cc7-4fe5-436f-8cb3-606bfca6ab3c",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Bed & Breakfast Al piano di sopra\" Abbasanta",
+    "serper_query": "site:booking.com/hotel \"Bed & Breakfast Al piano di sopra\" Abbasanta",
+    "serper_top_links": []
+  },
+  {
+    "id": "9505502b-a3a3-406f-a851-4fe2bd5a2cf8",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Country Hotel Mandra Edera\" Abbasanta",
+    "serper_query": "site:booking.com/hotel \"Country Hotel Mandra Edera\" Abbasanta",
+    "serper_top_links": []
+  },
+  {
+    "id": "7a330d5c-795e-42b9-9fdd-3c663ebf6d76",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Le Sughere Societa' Cooperativa\" Abbasanta",
+    "serper_query": "site:booking.com/hotel \"Le Sughere Societa' Cooperativa\" Abbasanta",
+    "serper_top_links": []
+  },
+  {
+    "id": "e25566dc-cedc-447c-bf9d-73bcbd7a50d9",
+    "booking_com_url": "https://www.booking.com/hotel/it/regia-abbasanta1234.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Regia Hotel\" Abbasanta; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Regia Hotel\" Abbasanta",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/regia-abbasanta1234.it.html",
+      "https://www.booking.com/hotel/it/su-livariu.html",
+      "https://www.booking.com/hotel/it/la-rosa-dei-venti-sennariolo.cs.html"
+    ]
+  },
+  {
+    "id": "dd86f8b7-859e-4468-9520-c38526fadebb",
+    "booking_com_url": "https://www.booking.com/hotel/it/rosa-dei-venti-rooms.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"ROSA DEI VENTI ROOMS\" Abbasanta; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"ROSA DEI VENTI ROOMS\" Abbasanta",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/rosa-dei-venti-rooms.it.html"
+    ]
+  },
+  {
+    "id": "51c93193-da4b-4d55-90a9-532c1a43928e",
+    "booking_com_url": "https://www.booking.com/hotel/it/agriturismo-il-portone.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Agriturismo Borgo San Martino\" Abbateggio; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Agriturismo Borgo San Martino\" Abbateggio",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/agriturismo-il-portone.it.html",
+      "https://www.booking.com/hotel/it/la-maison-de-martine.hr.html",
+      "https://www.booking.com/hotel/it/the-barons-estate.is.html"
+    ]
+  },
+  {
+    "id": "16a9e46b-131f-4f38-ae3f-936fa4a70cc3",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Agriturismo Colle della Selva\" Abbateggio",
+    "serper_query": "site:booking.com/hotel \"Agriturismo Colle della Selva\" Abbateggio",
+    "serper_top_links": []
+  },
+  {
+    "id": "e4d2d623-f1f1-4900-9517-7bc0449ae35d",
+    "booking_com_url": "https://www.booking.com/hotel/it/borgo-majella.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Borgo Majella\" Abbateggio; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Borgo Majella\" Abbateggio",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/borgo-majella.it.html"
+    ]
+  },
+  {
+    "id": "304c5bed-3be2-4d76-9643-416b6310322c",
+    "booking_com_url": "https://www.booking.com/hotel/it/casa-dell-orso-abbateggio.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Casa dell’Orso\" Abbateggio",
+    "serper_query": "site:booking.com/hotel \"Casa dell’Orso\" Abbateggio",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/casa-dell-orso-abbateggio.it.html",
+      "https://www.booking.com/hotel/it/casa-dell-orso.it.html",
+      "https://www.booking.com/hotel/it/la-casa-dell-39-orso-ciampino.it.html"
+    ]
+  },
+  {
+    "id": "b8527671-fd78-47fe-8b2a-bee9ef055c55",
+    "booking_com_url": "https://www.booking.com/hotel/it/country-house-antiche-dimore.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Country House Antiche Dimore\" Abbateggio; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Country House Antiche Dimore\" Abbateggio",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/country-house-antiche-dimore.it.html",
+      "https://www.booking.com/hotel/it/roccamorice.it.html"
+    ]
+  },
+  {
+    "id": "2e6d8c0d-a13a-4072-9fd2-91244c890a84",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel Panorama\" Abbateggio",
+    "serper_query": "site:booking.com/hotel \"Hotel Panorama\" Abbateggio",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/panorama-vermiglio.html",
+      "https://www.booking.com/hotel/it/grand-panorama.it.html",
+      "https://www.booking.com/hotel/it/panorama-bertinoro.it.html"
+    ]
+  },
+  {
+    "id": "847d8737-9302-436b-865b-6bb16d4c91c8",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"La casa dalle finestre blu B&B\" Abbateggio",
+    "serper_query": "site:booking.com/hotel \"La casa dalle finestre blu B&B\" Abbateggio",
+    "serper_top_links": []
+  },
+  {
+    "id": "0f7084f0-7dd4-41bf-9782-d336cdcba660",
+    "booking_com_url": "https://www.booking.com/hotel/it/la-quercia-b-amp-b.en-gb.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"La Quercia B&B\" Abbateggio; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"La Quercia B&B\" Abbateggio",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/la-quercia-b-amp-b.en-gb.html",
+      "https://www.booking.com/hotel/it/la-quercia-b-amp-b.es-ar.html",
+      "https://www.booking.com/hotel/it/la-quercia-b-amp-b.sv.html"
+    ]
+  },
+  {
+    "id": "cc77a4ce-4157-4d24-9c38-57325306162e",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Masseria Majella\" Abbateggio",
+    "serper_query": "site:booking.com/hotel \"Masseria Majella\" Abbateggio",
+    "serper_top_links": []
+  },
+  {
+    "id": "7e386268-8276-4fea-a6a1-0121284db5bb",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Sapori di Bea\" Abbateggio",
+    "serper_query": "site:booking.com/hotel \"Sapori di Bea\" Abbateggio",
+    "serper_top_links": []
+  },
+  {
+    "id": "8881e72d-b045-47b1-9da3-fc63f60abe43",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Affittacamere Le Camere della Cervia\" Abbiategrasso",
+    "serper_query": "site:booking.com/hotel \"Affittacamere Le Camere della Cervia\" Abbiategrasso",
+    "serper_top_links": []
+  },
+  {
+    "id": "baf28526-2622-4f8c-a610-4c7f36d94d6e",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Agriturismo Cascina Palazzo\" Abbiategrasso",
+    "serper_query": "site:booking.com/hotel \"Agriturismo Cascina Palazzo\" Abbiategrasso",
+    "serper_top_links": []
+  },
+  {
+    "id": "11cceb7a-0bbb-4506-8004-265465647248",
+    "booking_com_url": "https://www.booking.com/hotel/it/agriturismo-i-leprotti.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Agriturismo i Leprotti\" Abbiategrasso; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Agriturismo i Leprotti\" Abbiategrasso",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/agriturismo-i-leprotti.it.html"
+    ]
+  },
+  {
+    "id": "45bb1ad4-5aa6-45bc-8094-fca9ce8436ed",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Agriturismo La Morosina - Ristorante - Camere\" Abbiategrasso",
+    "serper_query": "site:booking.com/hotel \"Agriturismo La Morosina - Ristorante - Camere\" Abbiategrasso",
+    "serper_top_links": []
+  },
+  {
+    "id": "dcda13d6-9221-46a9-93a2-5f447a7dc089",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Agriturismo Ristoro Cascina Riazzolo\" Abbiategrasso",
+    "serper_query": "site:booking.com/hotel \"Agriturismo Ristoro Cascina Riazzolo\" Abbiategrasso",
+    "serper_top_links": []
+  },
+  {
+    "id": "098b9064-595a-4ab2-83fe-086ee35e1606",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B La Ginibissa\" Abbiategrasso",
+    "serper_query": "site:booking.com/hotel \"B&B La Ginibissa\" Abbiategrasso",
+    "serper_top_links": []
+  },
+  {
+    "id": "ac56ceb2-dcdb-4daf-bb66-5de7479b764b",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B Locanda Lugagnano\" Abbiategrasso",
+    "serper_query": "site:booking.com/hotel \"B&B Locanda Lugagnano\" Abbiategrasso",
+    "serper_top_links": []
+  },
+  {
+    "id": "e33a68ae-ca2b-4ce3-ba75-c6c37f2d9d8f",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B Nel cortile\" Abbiategrasso",
+    "serper_query": "site:booking.com/hotel \"B&B Nel cortile\" Abbiategrasso",
+    "serper_top_links": []
+  },
+  {
+    "id": "9d162af3-03c0-477e-bfe2-46692232c638",
+    "booking_com_url": "https://www.booking.com/hotel/it/agriturismo-cascina-poscallone.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Cascina Poscallone\" Abbiategrasso; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Cascina Poscallone\" Abbiategrasso",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/agriturismo-cascina-poscallone.it.html"
+    ]
+  },
+  {
+    "id": "f7f0ea3d-45eb-4285-b953-f36cfdf5b80e",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Cascina San Donato - Azienda agricola - Vendita diretta frutta e verdura - Fattoria Didattica\" Abbiategrasso",
+    "serper_query": "site:booking.com/hotel \"Cascina San Donato - Azienda agricola - Vendita diretta frutta e verdura - Fattoria Didattica\" Abbiategrasso",
+    "serper_top_links": []
+  },
+  {
+    "id": "4f5f3f14-787b-48a5-988b-d645d7975805",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"FARISTHA HOUSE\" Abbiategrasso",
+    "serper_query": "site:booking.com/hotel \"FARISTHA HOUSE\" Abbiategrasso",
+    "serper_top_links": []
+  },
+  {
+    "id": "3d874551-9e2e-4194-91fa-e6cef6013d42",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"La Cardinala\" Abbiategrasso",
+    "serper_query": "site:booking.com/hotel \"La Cardinala\" Abbiategrasso",
+    "serper_top_links": []
+  }
+]

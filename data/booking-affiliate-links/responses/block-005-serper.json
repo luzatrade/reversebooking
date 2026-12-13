@@ -1,0 +1,242 @@
+[
+  {
+    "id": "89d94a6c-d18f-489a-976e-e48011d4bb75",
+    "booking_com_url": "https://www.booking.com/hotel/it/giusy-home-accadia.zh-tw.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"L'Antico Monastero\" Accadia; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"L'Antico Monastero\" Accadia",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/giusy-home-accadia.zh-tw.html"
+    ]
+  },
+  {
+    "id": "b9d04902-3cd5-4e03-baa1-d3fba6348767",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Maison Antoinette, Accadia (FG), Italia\" Accadia",
+    "serper_query": "site:booking.com/hotel \"Maison Antoinette, Accadia (FG), Italia\" Accadia",
+    "serper_top_links": []
+  },
+  {
+    "id": "45f468f7-5c2e-4b09-8796-93dbd34a93c4",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"VIENIACASACCADIA\" Accadia",
+    "serper_query": "site:booking.com/hotel \"VIENIACASACCADIA\" Accadia",
+    "serper_top_links": []
+  },
+  {
+    "id": "494d1a49-4b72-4807-8d72-bebbc7b76032",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Albergo Ristorante Le Marmotte\" Acceglio",
+    "serper_query": "site:booking.com/hotel \"Albergo Ristorante Le Marmotte\" Acceglio",
+    "serper_top_links": []
+  },
+  {
+    "id": "ccba3ea3-2704-46a4-afcf-a2f7e4bf2f42",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Albergo Roburent\" Acceglio",
+    "serper_query": "site:booking.com/hotel \"Albergo Roburent\" Acceglio",
+    "serper_top_links": []
+  },
+  {
+    "id": "68f351af-c270-4094-9a5c-9b79ec206028",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel Alpi Cozie\" Acceglio",
+    "serper_query": "site:booking.com/hotel \"Hotel Alpi Cozie\" Acceglio",
+    "serper_top_links": []
+  },
+  {
+    "id": "1fdea6ae-a1d5-4e8d-82f6-aad36c29fc13",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"HOTEL LONDRA - Locanda Occitana - Quality Hotels\" Acceglio",
+    "serper_query": "site:booking.com/hotel \"HOTEL LONDRA - Locanda Occitana - Quality Hotels\" Acceglio",
+    "serper_top_links": []
+  },
+  {
+    "id": "793bcdec-0382-40d2-94d2-82c1c5f770f1",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"La Locanda di Chialvetta\" Acceglio",
+    "serper_query": "site:booking.com/hotel \"La Locanda di Chialvetta\" Acceglio",
+    "serper_top_links": []
+  },
+  {
+    "id": "ad7baa51-98c2-43e5-91d0-94a42ea38fb3",
+    "booking_com_url": "https://www.booking.com/hotel/it/albergo-locanda-mistral.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Locanda Mistral\" Acceglio; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Locanda Mistral\" Acceglio",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/albergo-locanda-mistral.it.html",
+      "https://www.booking.com/hotel/it/albergo-locanda-mistral.lt.html",
+      "https://www.booking.com/hotel/it/rifugio-di-chiappera.sv.html"
+    ]
+  },
+  {
+    "id": "543c05d2-0608-421c-ab98-be96b7b60723",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Oronaye Bed and Breakfast Acceglio - Valle Maira\" Acceglio",
+    "serper_query": "site:booking.com/hotel \"Oronaye Bed and Breakfast Acceglio - Valle Maira\" Acceglio",
+    "serper_top_links": []
+  },
+  {
+    "id": "517e33ad-627d-469a-b3dd-a7f047479606",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Rifugio di Viviere\" Acceglio",
+    "serper_query": "site:booking.com/hotel \"Rifugio di Viviere\" Acceglio",
+    "serper_top_links": []
+  },
+  {
+    "id": "058e68f3-5f82-4d29-9b46-41590814312d",
+    "booking_com_url": "https://www.booking.com/hotel/it/visaisa-foresteria.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Visaisa Taverna & Foresteria\" Acceglio; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Visaisa Taverna & Foresteria\" Acceglio",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/visaisa-foresteria.it.html"
+    ]
+  },
+  {
+    "id": "8f4980c6-2f38-41d6-ac4b-49744a937e5b",
+    "booking_com_url": "https://www.booking.com/hotel/it/aura-glamping-experience.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Aura Glamping\" Accettura; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Aura Glamping\" Accettura",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/aura-glamping-experience.it.html"
+    ]
+  },
+  {
+    "id": "b95557b9-7a17-4f09-bebe-892c2734766d",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel Croccia Accettura\" Accettura",
+    "serper_query": "site:booking.com/hotel \"Hotel Croccia Accettura\" Accettura",
+    "serper_top_links": []
+  },
+  {
+    "id": "16232138-dce0-48c4-925a-3f7b127f2514",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel Ristorante 407\" Accettura",
+    "serper_query": "site:booking.com/hotel \"Hotel Ristorante 407\" Accettura",
+    "serper_top_links": []
+  },
+  {
+    "id": "b815e458-681b-4250-9723-68bc500910b9",
+    "booking_com_url": "https://www.booking.com/hotel/it/san-giuliano.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Hotel San Giuliano\" Accettura; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Hotel San Giuliano\" Accettura",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/san-giuliano.html"
+    ]
+  },
+  {
+    "id": "1541fe20-3ce8-4a03-9f71-a65cb0e8ba89",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Albergo Ma.Re\" Acciano",
+    "serper_query": "site:booking.com/hotel \"Albergo Ma.Re\" Acciano",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/albergo-ma-re.it.html"
+    ]
+  },
+  {
+    "id": "28af6aed-856a-4319-9c2d-ec3ec53f8efe",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B BellaVista\" Acciano",
+    "serper_query": "site:booking.com/hotel \"B&B BellaVista\" Acciano",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-bellavista-celano.it.html",
+      "https://www.booking.com/hotel/it/b-amp-b-bellavista.html",
+      "https://www.booking.com/hotel/it/b-amp-b-bellavista-san-bartolomeo.html"
+    ]
+  },
+  {
+    "id": "ba5869f9-aa33-4436-a21d-edc1a878d15e",
+    "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-goriano-valli-san-pio-delle-camere8.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"B&B Goriano Valli\" Acciano; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"B&B Goriano Valli\" Acciano",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-goriano-valli-san-pio-delle-camere8.it.html",
+      "https://www.booking.com/hotel/it/suite-francesco-d-alessandro.sr.html",
+      "https://www.booking.com/hotel/it/nonna-domenica-casa-vacanze-gagliano-aterno.sv.html"
+    ]
+  },
+  {
+    "id": "dbc04490-6754-4096-9a58-3860592d3075",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Bed & Breakfast La Solagna\" Acciano",
+    "serper_query": "site:booking.com/hotel \"Bed & Breakfast La Solagna\" Acciano",
+    "serper_top_links": []
+  },
+  {
+    "id": "79eab0b9-59d9-4c8f-89e4-e38732d5a007",
+    "booking_com_url": "https://www.booking.com/hotel/it/charme-in-perillis.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Charme in Perillis\" Acciano; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Charme in Perillis\" Acciano",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/charme-in-perillis.it.html",
+      "https://www.booking.com/hotel/it/charme-in-perillis.no.html"
+    ]
+  },
+  {
+    "id": "cb05de9b-e240-49a5-98f6-e94887db331b",
+    "booking_com_url": "https://www.booking.com/hotel/it/tre-monti-popoli.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Hotel Tre Monti\" Acciano; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Hotel Tre Monti\" Acciano",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/tre-monti-popoli.it.html",
+      "https://www.booking.com/hotel/it/neo-tre-monti-provincia-di-sassari.it.html"
+    ]
+  },
+  {
+    "id": "9dfde8b0-738c-48ba-9058-3737b047ddb6",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Agricampeggio Alta Montagna Bio\" Accumoli",
+    "serper_query": "site:booking.com/hotel \"Agricampeggio Alta Montagna Bio\" Accumoli",
+    "serper_top_links": []
+  },
+  {
+    "id": "a453a1f0-b09c-4f34-aa46-b8b1123c9557",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Agricamping Il Casale\" Accumoli",
+    "serper_query": "site:booking.com/hotel \"Agricamping Il Casale\" Accumoli",
+    "serper_top_links": []
+  },
+  {
+    "id": "e54f5894-a39b-470c-a5b7-70f323312a3a",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Agriturismo 'Coop. Grisciano'\" Accumoli",
+    "serper_query": "site:booking.com/hotel \"Agriturismo 'Coop. Grisciano'\" Accumoli",
+    "serper_top_links": []
+  },
+  {
+    "id": "f447f371-6c87-423e-93b3-65e56662fd6c",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Agriturismo La Valle del Sambuco\" Accumoli",
+    "serper_query": "site:booking.com/hotel \"Agriturismo La Valle del Sambuco\" Accumoli",
+    "serper_top_links": []
+  },
+  {
+    "id": "976caad0-cc4a-4849-b628-1a0275a7eb61",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Camere Antico Mulino\" Accumoli",
+    "serper_query": "site:booking.com/hotel \"Camere Antico Mulino\" Accumoli",
+    "serper_top_links": []
+  },
+  {
+    "id": "0cad0c95-e896-40fe-a1ea-5ef753f7ad23",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Country House Il Casale di Ginetto\" Accumoli",
+    "serper_query": "site:booking.com/hotel \"Country House Il Casale di Ginetto\" Accumoli",
+    "serper_top_links": []
+  },
+  {
+    "id": "7c31f0bc-f81f-40a3-9765-3ceb1f988868",
+    "booking_com_url": "https://www.booking.com/hotel/it/country-house-il-vecchio-ippocastano-cascia.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Country House il Vecchio Ippocastano\" Accumoli; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Country House il Vecchio Ippocastano\" Accumoli",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/country-house-il-vecchio-ippocastano-cascia.it.html"
+    ]
+  },
+  {
+    "id": "96f89844-e2cc-43f8-9526-a106b327d492",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Agriturismo La Loggia Del Monaco\" Acerenza",
+    "serper_query": "site:booking.com/hotel \"Agriturismo La Loggia Del Monaco\" Acerenza",
+    "serper_top_links": []
+  }
+]

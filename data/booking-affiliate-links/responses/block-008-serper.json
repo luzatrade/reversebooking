@@ -1,0 +1,268 @@
+[
+  {
+    "id": "c6a9ba4a-286d-4651-9389-4527abeae319",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel ibis Styles Catania Acireale\" Acireale",
+    "serper_query": "site:booking.com/hotel \"Hotel ibis Styles Catania Acireale\" Acireale",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/dimsi-way.pl.html",
+      "https://www.booking.com/hotel/it/dimsi-way.sr.html",
+      "https://www.booking.com/hotel/it/dimsi-way.sl.html"
+    ]
+  },
+  {
+    "id": "31921986-7bc0-4f0f-88d0-c7e0247ea6db",
+    "booking_com_url": "https://www.booking.com/hotel/it/orizzonte-acireale.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Hotel Orizzonte Acireale\" Acireale; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Hotel Orizzonte Acireale\" Acireale",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/orizzonte-acireale.it.html"
+    ]
+  },
+  {
+    "id": "fa8f5b2d-91e7-4f22-abdd-239246a0edea",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Hotel Santa Tecla Palace\" Acireale",
+    "serper_query": "site:booking.com/hotel \"Hotel Santa Tecla Palace\" Acireale",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/amazing-house-by-the-sea-acireale2.sv.html",
+      "https://www.booking.com/hotel/it/amazing-house-by-the-sea-acireale2.ca.html",
+      "https://www.booking.com/hotel/it/amazing-house-by-the-sea-acireale2.ms.html"
+    ]
+  },
+  {
+    "id": "c561c600-0b11-45ab-8c88-e4082deafea8",
+    "booking_com_url": "https://www.booking.com/hotel/it/il-vecchio-sentiero.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Il vecchio sentiero\" Acireale; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Il vecchio sentiero\" Acireale",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/il-vecchio-sentiero.it.html"
+    ]
+  },
+  {
+    "id": "9a3f0a4d-555d-460a-8a7b-3fcb8793c7ab",
+    "booking_com_url": "https://www.booking.com/hotel/it/luxury-b-amp-b-euphorbia.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Luxury B&b Euphorbia\" Acireale; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Luxury B&b Euphorbia\" Acireale",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/luxury-b-amp-b-euphorbia.it.html",
+      "https://www.booking.com/hotel/it/casa-u-baruni-centro-storico-acireale.pt-pt.html"
+    ]
+  },
+  {
+    "id": "0eacd768-0a35-46db-bce2-a6caf604feb4",
+    "booking_com_url": "https://www.booking.com/hotel/it/palazzo-giovanni-bed-and-breakfast.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Palazzo Giovanni Bed and Breakfast\" Acireale; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Palazzo Giovanni Bed and Breakfast\" Acireale",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/palazzo-giovanni-bed-and-breakfast.it.html",
+      "https://www.booking.com/hotel/it/palazzo-giovanni-bed-and-breakfast.cs.html"
+    ]
+  },
+  {
+    "id": "591d2bbe-2b34-4cf5-9172-5ad41ca66367",
+    "booking_com_url": "https://www.booking.com/hotel/it/residenza-cavour-acireale.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Residenza Cavour\" Acireale",
+    "serper_query": "site:booking.com/hotel \"Residenza Cavour\" Acireale",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/residenza-cavour-acireale.it.html",
+      "https://www.booking.com/hotel/it/residenza-cavour.it.html"
+    ]
+  },
+  {
+    "id": "19cd0f42-7ccb-402a-9e6e-2969f9e863cc",
+    "booking_com_url": "https://www.booking.com/hotel/it/riflessi-acireale-palace-suites.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Riflessi Acireale Palace Suites\" Acireale; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Riflessi Acireale Palace Suites\" Acireale",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/riflessi-acireale-palace-suites.it.html",
+      "https://www.booking.com/hotel/it/casa-u-baruni-centro-storico-acireale.pt-pt.html"
+    ]
+  },
+  {
+    "id": "ff472eba-a13c-4b7b-a2be-7b7bf273b6e2",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Savoia Residence\" Acireale",
+    "serper_query": "site:booking.com/hotel \"Savoia Residence\" Acireale",
+    "serper_top_links": []
+  },
+  {
+    "id": "db2c51e9-2fe3-4bf0-862b-a3b439dc5b49",
+    "booking_com_url": "https://www.booking.com/hotel/it/villa-arianna-acireale.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Villa Arianna Acireale\" Acireale; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Villa Arianna Acireale\" Acireale",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/villa-arianna-acireale.it.html",
+      "https://www.booking.com/hotel/it/casa-u-baruni-centro-storico-acireale.pt-pt.html"
+    ]
+  },
+  {
+    "id": "045a1320-d80a-4fc0-af03-22862c0b7cf6",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Villa Corallo dell'Etna\" Acireale",
+    "serper_query": "site:booking.com/hotel \"Villa Corallo dell'Etna\" Acireale",
+    "serper_top_links": []
+  },
+  {
+    "id": "f9435d6c-2187-451c-b3d4-40017be89f97",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Villa Feluchia B&B\" Acireale",
+    "serper_query": "site:booking.com/hotel \"Villa Feluchia B&B\" Acireale",
+    "serper_top_links": []
+  },
+  {
+    "id": "f595cfa1-6300-403e-8df4-80b4dd443a9a",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Wave Hotel\" Acireale",
+    "serper_query": "site:booking.com/hotel \"Wave Hotel\" Acireale",
+    "serper_top_links": []
+  },
+  {
+    "id": "321b1830-4300-4d0c-aee1-ba4935557235",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B La Montagnarosa\" Acquafondata",
+    "serper_query": "site:booking.com/hotel \"B&B La Montagnarosa\" Acquafondata",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-la-montagna-rosa.it.html"
+    ]
+  },
+  {
+    "id": "b33014ac-abec-418a-a602-1553dcc36525",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"La Sorgente\" Acquafondata",
+    "serper_query": "site:booking.com/hotel \"La Sorgente\" Acquafondata",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/la-sorgente-savelletri-di-fasano.html",
+      "https://www.booking.com/hotel/it/la-sorgente-luxury-smart-suite-in-the-center.it.html",
+      "https://www.booking.com/hotel/it/la-sorgente.html"
+    ]
+  },
+  {
+    "id": "34f9b46d-62b1-477a-b073-48e0ae453a1d",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B KA EDDA\" Acquaformosa",
+    "serper_query": "site:booking.com/hotel \"B&B KA EDDA\" Acquaformosa",
+    "serper_top_links": []
+  },
+  {
+    "id": "8ec1789b-c31c-4e86-b8e5-7de4aa74ce58",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Caffè ù giruni\" Acquaformosa",
+    "serper_query": "site:booking.com/hotel \"Caffè ù giruni\" Acquaformosa",
+    "serper_top_links": []
+  },
+  {
+    "id": "7391d012-0b4a-4b30-98a4-f5431cd68a93",
+    "booking_com_url": "https://www.booking.com/hotel/it/club-san-diego.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Hotel Club San Diego\" Acquafredda; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Hotel Club San Diego\" Acquafredda",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/club-san-diego.it.html",
+      "https://www.booking.com/hotel/it/appartamento-da-rita-acquafredda.fi.html",
+      "https://www.booking.com/hotel/it/appartamento-da-rita-acquafredda.zh-tw.html"
+    ]
+  },
+  {
+    "id": "116ba6b3-e7e8-42f2-893b-5feec52b2244",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Palazzo Bed and Breakfast\" Acquafredda",
+    "serper_query": "site:booking.com/hotel \"Palazzo Bed and Breakfast\" Acquafredda",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/palazzo-bed-and-breakfast.it.html"
+    ]
+  },
+  {
+    "id": "deda085f-0202-4adc-8c18-3b10595c4155",
+    "booking_com_url": "https://www.booking.com/hotel/it/albergo-leon-d-39-oro-maniago.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Albergo Leon D'Oro\" Acqualagna; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Albergo Leon D'Oro\" Acqualagna",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/albergo-leon-d-39-oro-maniago.it.html"
+    ]
+  },
+  {
+    "id": "a8fb3737-ffcf-43c1-9484-364427e97524",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Albergo Ristorante Birra al Pozzo\" Acqualagna",
+    "serper_query": "site:booking.com/hotel \"Albergo Ristorante Birra al Pozzo\" Acqualagna",
+    "serper_top_links": []
+  },
+  {
+    "id": "94c837f4-2cec-40b5-9813-2d7b0f88668d",
+    "booking_com_url": "https://www.booking.com/hotel/it/albergoshineacqualagna.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Albergo Shine Acqualagna\" Acqualagna; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Albergo Shine Acqualagna\" Acqualagna",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/albergoshineacqualagna.it.html"
+    ]
+  },
+  {
+    "id": "a3a3b708-4926-43a7-b6e4-5cdda90cb043",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B Aquilegia\" Acqualagna",
+    "serper_query": "site:booking.com/hotel \"B&B Aquilegia\" Acqualagna",
+    "serper_top_links": []
+  },
+  {
+    "id": "543cef03-99b5-467f-8e54-952de61a7135",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B Canavaccio\" Acqualagna",
+    "serper_query": "site:booking.com/hotel \"B&B Canavaccio\" Acqualagna",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-canavaccio.it.html"
+    ]
+  },
+  {
+    "id": "f192d09b-8000-43c3-a7f0-e23f1da576ae",
+    "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-monte-san-pietro.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"B&b Monte San Pietro\" Acqualagna; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"B&b Monte San Pietro\" Acqualagna",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/b-amp-b-monte-san-pietro.it.html",
+      "https://www.booking.com/hotel/it/denise-b-amp-b-oca.it.html"
+    ]
+  },
+  {
+    "id": "457c45c4-9660-4f36-9b5c-aad8886fda85",
+    "booking_com_url": "https://www.booking.com/hotel/it/inloco-natural-experience.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"InLoco - Natural Experience\" Acqualagna; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"InLoco - Natural Experience\" Acqualagna",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/inloco-natural-experience.it.html",
+      "https://www.booking.com/hotel/it/inloco-natural-experience.no.html",
+      "https://www.booking.com/hotel/it/inloco-natural-experience.sk.html"
+    ]
+  },
+  {
+    "id": "d8d7715b-de59-40d5-b6a3-594608572512",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"Ristorante Hotel La Ginestra - Gola del Furlo\" Acqualagna",
+    "serper_query": "site:booking.com/hotel \"Ristorante Hotel La Ginestra - Gola del Furlo\" Acqualagna",
+    "serper_top_links": []
+  },
+  {
+    "id": "2de2ad94-ec31-4e60-addb-fa1b35afacd4",
+    "booking_com_url": null,
+    "booking_match_note": "Serper: nessun /hotel/ in top; query=site:booking.com/hotel \"B&B Cascina le Madonne\" Acquanegra Cremonese",
+    "serper_query": "site:booking.com/hotel \"B&B Cascina le Madonne\" Acquanegra Cremonese",
+    "serper_top_links": []
+  },
+  {
+    "id": "d8a543d6-3dd2-46a7-bb94-919f18f314a2",
+    "booking_com_url": "https://www.booking.com/hotel/it/cremona-palace.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Cremona Palace Hotel\" Acquanegra Cremonese; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Cremona Palace Hotel\" Acquanegra Cremonese",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/cremona-palace.it.html"
+    ]
+  },
+  {
+    "id": "7c3ce048-5161-4abf-8e8c-fce4941263df",
+    "booking_com_url": "https://www.booking.com/hotel/it/affittacamere-cigole.it.html",
+    "booking_match_note": "Serper: site:booking.com/hotel \"Affittacamere Cigole\" Acquanegra sul Chiese; guess≠picked",
+    "serper_query": "site:booking.com/hotel \"Affittacamere Cigole\" Acquanegra sul Chiese",
+    "serper_top_links": [
+      "https://www.booking.com/hotel/it/affittacamere-cigole.it.html"
+    ]
+  }
+]
