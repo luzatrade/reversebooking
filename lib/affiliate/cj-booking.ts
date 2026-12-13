@@ -6,7 +6,10 @@
  * - Altre strutture: link CJ generico fino a mapping per property.
  */
 
-import { BOOKING_HOTEL_URL_BY_SLUG } from "@/lib/affiliate/booking-hotel-url-by-slug";
+import {
+  BOOKING_CLEAN_IT_AFFILIATE_SLUGS,
+  BOOKING_HOTEL_URL_BY_SLUG,
+} from "@/lib/affiliate/booking-hotel-url-by-slug";
 import {
   ICONIC_LUXURY_BOOKING_SID,
   ICONIC_LUXURY_BOOKING_URL_BY_SLUG,
@@ -66,11 +69,19 @@ function affiliateSidForStructureSlug(slug: string): string {
   const base = structureSlugBase(slug);
   if (ITALIAN_LUXURY_BOOKING_URL_BY_SLUG[base]) return ITALIAN_LUXURY_BOOKING_SID;
   if (ICONIC_LUXURY_BOOKING_URL_BY_SLUG[base]) return ICONIC_LUXURY_BOOKING_SID;
+  if (isCleanItCatalogBookingSlug(slug, base)) return ICONIC_LUXURY_BOOKING_SID;
   return `hotelsdrop-${slug}`;
 }
 
 function isItalianLuxurySlug(slug: string): boolean {
   return Boolean(ITALIAN_LUXURY_BOOKING_URL_BY_SLUG[slug]);
+}
+
+function isCleanItCatalogBookingSlug(slug: string, baseSlug: string): boolean {
+  return (
+    BOOKING_CLEAN_IT_AFFILIATE_SLUGS.has(slug) ||
+    BOOKING_CLEAN_IT_AFFILIATE_SLUGS.has(baseSlug)
+  );
 }
 
 function genericBookingAffiliateUrl(): string {
@@ -244,7 +255,11 @@ export function getCjBookingAffiliateHrefForStructureSlug(
   if (bookingHotelUrl) {
     const affiliateSid = sid ?? affiliateSidForStructureSlug(key);
     const baseSlug = structureSlugBase(key);
-    if (isItalianLuxurySlug(key) || isItalianLuxurySlug(baseSlug)) {
+    if (
+      isItalianLuxurySlug(key) ||
+      isItalianLuxurySlug(baseSlug) ||
+      isCleanItCatalogBookingSlug(key, baseSlug)
+    ) {
       return buildCleanItalianLuxuryBookingAffiliateUrl(bookingHotelUrl, {
         sid: affiliateSid,
       });
