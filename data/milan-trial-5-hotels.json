@@ -1,0 +1,40 @@
+{
+  "defaults": {
+    "country": "Italy",
+    "country_code": "IT",
+    "language_code": "it",
+    "max_total_photos": 5
+  },
+  "hotels": [
+    {
+      "name": "Mandarin Oriental Milano",
+      "city": "Milano",
+      "city_id": "IT-MIL",
+      "zone": "Centro"
+    },
+    {
+      "name": "Bulgari Hotel Milano",
+      "city": "Milano",
+      "city_id": "IT-MIL",
+      "zone": "Brera"
+    },
+    {
+      "name": "Four Seasons Hotel Milano",
+      "city": "Milano",
+      "city_id": "IT-MIL",
+      "zone": "Quadrilatero"
+    },
+    {
+      "name": "Armani Hotel Milano",
+      "city": "Milano",
+      "city_id": "IT-MIL",
+      "zone": "Montenapoleone"
+    },
+    {
+      "name": "Excelsior Hotel Gallia, a Luxury Collection Hotel",
+      "city": "Milano",
+      "city_id": "IT-MIL",
+      "zone": "Stazione Centrale"
+    }
+  ]
+}

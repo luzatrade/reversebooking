@@ -56,9 +56,24 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/b-amp-b-le-colombine.html",
   "b-b-reccia-luxury-rooms-frattamaggiore":
     "https://www.booking.com/hotel/it/luxury-suite-terrace.it.html",
+  "mandarin-oriental-milano":
+    "https://www.booking.com/hotel/it/mandarin-oriental-milan.it.html",
+  "bulgari-hotel-milano-milano":
+    "https://www.booking.com/hotel/it/bulgari-resorts.it.html",
+  "four-seasons-hotel-milano":
+    "https://www.booking.com/hotel/it/four-seasons-milano.it.html",
+  "armani-hotel-milan":
+    "https://www.booking.com/hotel/it/armani-milano.it.html",
+  "excelsior-hotel-gallia-milano":
+    "https://www.booking.com/hotel/it/excelsior-hotel-gallia.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
 export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "b-b-reccia-luxury-rooms-frattamaggiore",
+  "mandarin-oriental-milano",
+  "bulgari-hotel-milano-milano",
+  "four-seasons-hotel-milano",
+  "armani-hotel-milan",
+  "excelsior-hotel-gallia-milano",
 ]);
