@@ -1,0 +1,302 @@
+{
+  "defaults": {
+    "city": "Madonna di Campiglio",
+    "city_istat": "022143",
+    "country": "Italy",
+    "country_code": "IT",
+    "max_total_photos": 5
+  },
+  "hotels": [
+    {
+      "name": "Hotel Cristallo",
+      "slug": "hotel-cristallo-madonna-di-campiglio",
+      "city": "Madonna di Campiglio",
+      "city_istat": "022143",
+      "address": "Viale Dolomiti di Brenta, 35, 38086 Madonna di Campiglio (TN)",
+      "latitude": 46.2274968,
+      "longitude": 10.8267437,
+      "website": "https://www.campigliodolomiti.it/it/hotels/cristallo",
+      "booking_com_url": "https://www.booking.com/hotel/it/cristallo-madonna-di-campiglio1.it.html",
+      "confirmed_amenities": [
+        "ristorante",
+        "bar",
+        "Wi-Fi",
+        "parcheggio",
+        "centro paese"
+      ],
+      "photo_urls": [
+        "https://www.campigliodolomiti.it/imports/foto-hotels/cristallo-df32c019-1041-400c-9e04-882c8c43dfcf/21697/image-thumb__21697__thumb800/images-trn-1-d1f9e825-11b1-4b05-a913-772c109cb828-99-image.jpg",
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7 1w"
+      ],
+      "phone": null,
+      "email": null,
+      "description": "L'Hotel Cristallo si trova in Viale Dolomiti di Brenta, 35, 38086 Madonna di Campiglio (TN), coordinate GPS 46.2274968, 10.8267437. La struttura appartiene all'hub partner Madonna di Campiglio, nel cuore delle Dolomiti di Brenta in Trentino: da qui si raggiungono Piazza Brenta Alta, la funivia di Monte Spinale e i sentieri verso le cascate di Vallesinella. L'hotel si rivolge a coppie e famiglie che cercano una base sulla Skirama Dolomiti, con accesso al Parco Naturale Adamello Brenta e agli impianti del comprensorio.\n\nLe camere hanno bagno privato e Wi-Fi. In hotel sono confermati ristorante, bar, Wi-Fi, parcheggio e centro paese. Dove previsto, la prima colazione accompagna la notte senza costi nascosti per il viaggiatore. Il soggiorno combina sci, camminate nel parco e relax, con collegamento al centro del paese e agli impianti di risalita.",
+      "description_en": "Hotel Cristallo is at Viale Dolomiti di Brenta, 35, 38086 Madonna di Campiglio (TN), GPS coordinates 46.2274968, 10.8267437. The property sits in the Madonna di Campiglio partner hub in the Brenta Dolomites, Trentino, close to Piazza Brenta Alta, the Monte Spinale gondola and trails toward the Vallesinella waterfalls. Couples and families use it as a base on the Skirama Dolomiti slopes and the Adamello Brenta Nature Park, with walking routes into the UNESCO-listed Brenta range.\n\nRooms have a private bathroom and Wi-Fi. Confirmed facilities include ristorante, bar, Wi-Fi, parcheggio and centro paese. Where the property offers it, morning breakfast supports a full day on the slopes or on foot. The stay combines skiing, walking and downtime without relying on a car for everyday moves between the village, lifts and wellness areas."
+    },
+    {
+      "name": "Nira Montana",
+      "slug": "nira-montana-madonna-di-campiglio",
+      "city": "Madonna di Campiglio",
+      "city_istat": "022143",
+      "address": "Viale Dolomiti di Brenta, 88, 38086 Madonna di Campiglio (TN)",
+      "latitude": 46.2296494,
+      "longitude": 10.8263563,
+      "website": "https://www.niramontana.com/",
+      "contact_pages": [
+        "https://www.campigliocristalpalace.com/it/home/"
+      ],
+      "booking_com_url": "https://www.booking.com/hotel/it/nira-montana.it.html",
+      "confirmed_amenities": [
+        "spa",
+        "ristorante",
+        "piscina",
+        "Wi-Fi",
+        "parcheggio"
+      ],
+      "photo_urls": [
+        "https://www.facebook.com/tr?id=684765125939547&ev=PageView&noscript=1",
+        "https://www.campigliocristalpalace.com/gallery/block_home-blockhotel.jpg",
+        "https://www.campigliocristalpalace.com/gallery/block_testata-pagina-camere-v2.jpg",
+        "https://www.campigliocristalpalace.com/gallery/block_dsc0707-as-smart-object-1.jpg",
+        "https://www.campigliocristalpalace.com/gallery/block_home-blockwellness-spa.jpg",
+        "https://www.campigliocristalpalace.com/gallery/block_home-blockinverno.jpg",
+        "https://www.campigliocristalpalace.com/gallery/block_home-blockestate.jpg",
+        "https://www.campigliocristalpalace.com/gallery/block_wildeside-16-0947-5014.jpg",
+        "https://www.campigliocristalpalace.com/gallery/block_home-blockbusiness.jpg",
+        "https://www.campigliocristalpalace.com/gallery/social/512741980.jpg"
+      ],
+      "phone": null,
+      "email": "info@cristalpalacecampiglio.it",
+      "description": "Il Nira Montana si trova in Viale Dolomiti di Brenta, 88, 38086 Madonna di Campiglio (TN), coordinate GPS 46.2296494, 10.8263563. La struttura appartiene all'hub partner Madonna di Campiglio, nel cuore delle Dolomiti di Brenta in Trentino: da qui si raggiungono Piazza Brenta Alta, la funivia di Monte Spinale e i sentieri verso le cascate di Vallesinella. L'hotel si rivolge a coppie e famiglie che cercano una base sulla Skirama Dolomiti, con accesso al Parco Naturale Adamello Brenta e agli impianti del comprensorio.\n\nLe camere hanno bagno privato e Wi-Fi. In hotel sono confermati spa, ristorante, piscina, Wi-Fi e parcheggio. Dove previsto, la prima colazione accompagna la notte senza costi nascosti per il viaggiatore. Il soggiorno combina sci, camminate nel parco e relax, con collegamento al centro del paese e agli impianti di risalita.",
+      "description_en": "Nira Montana is at Viale Dolomiti di Brenta, 88, 38086 Madonna di Campiglio (TN), GPS coordinates 46.2296494, 10.8263563. The property sits in the Madonna di Campiglio partner hub in the Brenta Dolomites, Trentino, close to Piazza Brenta Alta, the Monte Spinale gondola and trails toward the Vallesinella waterfalls. Couples and families use it as a base on the Skirama Dolomiti slopes and the Adamello Brenta Nature Park, with walking routes into the UNESCO-listed Brenta range.\n\nRooms have a private bathroom and Wi-Fi. Confirmed facilities include spa, ristorante, piscina, Wi-Fi and parcheggio. Where the property offers it, morning breakfast supports a full day on the slopes or on foot. The stay combines skiing, walking and downtime without relying on a car for everyday moves between the village, lifts and wellness areas."
+    },
+    {
+      "name": "Club Relais Des Alpes",
+      "slug": "club-relais-des-alpes-madonna-di-campiglio",
+      "city": "Madonna di Campiglio",
+      "city_istat": "022143",
+      "address": "Via Pradalago, 4, 38086 Madonna di Campiglio (TN)",
+      "latitude": 46.2309475,
+      "longitude": 10.8285337,
+      "website": "https://www.campigliodolomiti.it/en/hotels/hotel-club-relais-des-alpes",
+      "booking_com_url": "https://www.booking.com/hotel/it/club-relais-des-alpes.it.html",
+      "confirmed_amenities": [
+        "ristorante",
+        "spa",
+        "Wi-Fi",
+        "parcheggio",
+        "ski room"
+      ],
+      "photo_urls": [
+        "https://www.campigliodolomiti.it/imports/foto-hotels/hotel-club-relais-des-alpes-1a595a85-8ec2-418a-b72b-8bf13eeb10ce/17283/image-thumb__17283__thumb800/images-trn-1-008949d5-84fa-4f94-8961-0de6d76568d7-99-image.jpg",
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7 1w"
+      ],
+      "phone": null,
+      "email": null,
+      "description": "Il Club Relais Des Alpes si trova in Via Pradalago, 4, 38086 Madonna di Campiglio (TN), coordinate GPS 46.2309475, 10.8285337. La struttura appartiene all'hub partner Madonna di Campiglio, nel cuore delle Dolomiti di Brenta in Trentino: da qui si raggiungono Piazza Brenta Alta, la funivia di Monte Spinale e i sentieri verso le cascate di Vallesinella. L'hotel si rivolge a coppie e famiglie che cercano una base sulla Skirama Dolomiti, con accesso al Parco Naturale Adamello Brenta e agli impianti del comprensorio.\n\nLe camere hanno bagno privato e Wi-Fi. In hotel sono confermati ristorante, spa, Wi-Fi, parcheggio e ski room. Dove previsto, la prima colazione accompagna la notte senza costi nascosti per il viaggiatore. Il soggiorno combina sci, camminate nel parco e relax, con collegamento al centro del paese e agli impianti di risalita.",
+      "description_en": "Club Relais Des Alpes is at Via Pradalago, 4, 38086 Madonna di Campiglio (TN), GPS coordinates 46.2309475, 10.8285337. The property sits in the Madonna di Campiglio partner hub in the Brenta Dolomites, Trentino, close to Piazza Brenta Alta, the Monte Spinale gondola and trails toward the Vallesinella waterfalls. Couples and families use it as a base on the Skirama Dolomiti slopes and the Adamello Brenta Nature Park, with walking routes into the UNESCO-listed Brenta range.\n\nRooms have a private bathroom and Wi-Fi. Confirmed facilities include ristorante, spa, Wi-Fi, parcheggio and ski room. Where the property offers it, morning breakfast supports a full day on the slopes or on foot. The stay combines skiing, walking and downtime without relying on a car for everyday moves between the village, lifts and wellness areas."
+    },
+    {
+      "name": "Hotel Diana",
+      "slug": "hotel-diana-madonna-di-campiglio",
+      "city": "Madonna di Campiglio",
+      "city_istat": "022143",
+      "address": "Via Cima Tosa, 52, 38086 Madonna di Campiglio (TN)",
+      "latitude": 46.2331297,
+      "longitude": 10.8255406,
+      "website": "https://www.hoteldiana.net/it/",
+      "contact_pages": [
+        "https://www.campigliodolomiti.it/it/hotels/diana"
+      ],
+      "booking_com_url": "https://www.booking.com/hotel/it/diana-madonna-di-campiglio.it.html",
+      "confirmed_amenities": [
+        "ristorante",
+        "Wi-Fi",
+        "parcheggio",
+        "centro paese"
+      ],
+      "photo_urls": [
+        "https://www.campigliodolomiti.it/imports/foto-hotels/diana-2090fa39-33c0-4d52-b088-383393339b20/12224/image-thumb__12224__thumb800/images-trn-1-afcaee87-f0ec-4fc1-a056-8e129705eff9-99-image.jpg",
+        "https://www.hoteldiana.net/redakteure/_optimized_/320/976199/diana-home-header-1.jpg",
+        "https://www.hoteldiana.net/redakteure/_optimized_/320/867601/csm_diana-home-header-1_e7f729f300.jpg",
+        "https://www.hoteldiana.net/redakteure/_optimized_/320/421770/csm_diana-home-header-1_81222f18c3.jpg",
+        "https://www.hoteldiana.net/redakteure/_optimized_/320/1236444/diana-home-header-2.jpg",
+        "https://www.hoteldiana.net/redakteure/_optimized_/320/1068000/csm_diana-home-header-2_22c486f81d.jpg",
+        "https://www.hoteldiana.net/redakteure/_optimized_/320/540561/csm_diana-home-header-2_4953d6e0e1.jpg",
+        "https://www.hoteldiana.net/redakteure/_optimized_/320/1060648/diana-home-header-3.jpg",
+        "https://www.hoteldiana.net/redakteure/_optimized_/320/970723/csm_diana-home-header-3_a2734ce5c2.jpg",
+        "https://www.hoteldiana.net/redakteure/_optimized_/320/429530/csm_diana-home-header-3_7d74ad62dc.jpg"
+      ],
+      "phone": "+390465441011",
+      "email": null,
+      "description": "L'Hotel Diana si trova in Via Cima Tosa, 52, 38086 Madonna di Campiglio (TN), coordinate GPS 46.2331297, 10.8255406. La struttura appartiene all'hub partner Madonna di Campiglio, nel cuore delle Dolomiti di Brenta in Trentino: da qui si raggiungono Piazza Brenta Alta, la funivia di Monte Spinale e i sentieri verso le cascate di Vallesinella. L'hotel si rivolge a coppie e famiglie che cercano una base sulla Skirama Dolomiti, con accesso al Parco Naturale Adamello Brenta e agli impianti del comprensorio.\n\nLe camere hanno bagno privato e Wi-Fi. In hotel sono confermati ristorante, Wi-Fi, parcheggio e centro paese. Dove previsto, la prima colazione accompagna la notte senza costi nascosti per il viaggiatore. Il soggiorno combina sci, camminate nel parco e relax, con collegamento al centro del paese e agli impianti di risalita.",
+      "description_en": "Hotel Diana is at Via Cima Tosa, 52, 38086 Madonna di Campiglio (TN), GPS coordinates 46.2331297, 10.8255406. The property sits in the Madonna di Campiglio partner hub in the Brenta Dolomites, Trentino, close to Piazza Brenta Alta, the Monte Spinale gondola and trails toward the Vallesinella waterfalls. Couples and families use it as a base on the Skirama Dolomiti slopes and the Adamello Brenta Nature Park, with walking routes into the UNESCO-listed Brenta range.\n\nRooms have a private bathroom and Wi-Fi. Confirmed facilities include ristorante, Wi-Fi, parcheggio and centro paese. Where the property offers it, morning breakfast supports a full day on the slopes or on foot. The stay combines skiing, walking and downtime without relying on a car for everyday moves between the village, lifts and wellness areas."
+    },
+    {
+      "name": "Cristal Palace Hotel",
+      "slug": "cristal-palace-hotel-madonna-di-campiglio",
+      "city": "Madonna di Campiglio",
+      "city_istat": "022143",
+      "address": "Via Cima Tosa, 104/a, 38086 Madonna di Campiglio (TN)",
+      "latitude": 46.2348308,
+      "longitude": 10.827143,
+      "website": "https://www.campigliocristalpalace.com/it/home/",
+      "contact_pages": [
+        "https://www.campigliodolomiti.it/it/hotels/cristal-palace-hotel"
+      ],
+      "booking_com_url": "https://www.booking.com/hotel/it/cristal-palace-madonna-di-campiglio-tn.it.html",
+      "confirmed_amenities": [
+        "ristorante",
+        "spa",
+        "piscina",
+        "Wi-Fi",
+        "parcheggio"
+      ],
+      "photo_urls": [
+        "https://www.campigliodolomiti.it/imports/foto-hotels/cristal-palace-hotel-bfd0b786-57ef-43b5-8ae8-0aff3259285e/24437/image-thumb__24437__thumb800/images-trn-1-d861d284-edd7-461f-bb4c-bc6ee5e1787a-99-image.jpg",
+        "https://www.facebook.com/tr?id=684765125939547&ev=PageView&noscript=1",
+        "https://www.campigliocristalpalace.com/gallery/block_home-blockhotel.jpg",
+        "https://www.campigliocristalpalace.com/gallery/block_testata-pagina-camere-v2.jpg",
+        "https://www.campigliocristalpalace.com/gallery/block_dsc0707-as-smart-object-1.jpg",
+        "https://www.campigliocristalpalace.com/gallery/block_home-blockwellness-spa.jpg",
+        "https://www.campigliocristalpalace.com/gallery/block_home-blockinverno.jpg",
+        "https://www.campigliocristalpalace.com/gallery/block_home-blockestate.jpg",
+        "https://www.campigliocristalpalace.com/gallery/block_wildeside-16-0947-5014.jpg",
+        "https://www.campigliocristalpalace.com/gallery/block_home-blockbusiness.jpg"
+      ],
+      "phone": null,
+      "email": "info@cristalpalacecampiglio.it",
+      "description": "Il Cristal Palace Hotel si trova in Via Cima Tosa, 104/a, 38086 Madonna di Campiglio (TN), coordinate GPS 46.2348308, 10.827143. La struttura appartiene all'hub partner Madonna di Campiglio, nel cuore delle Dolomiti di Brenta in Trentino: da qui si raggiungono Piazza Brenta Alta, la funivia di Monte Spinale e i sentieri verso le cascate di Vallesinella. L'hotel si rivolge a coppie e famiglie che cercano una base sulla Skirama Dolomiti, con accesso al Parco Naturale Adamello Brenta e agli impianti del comprensorio.\n\nLe camere hanno bagno privato e Wi-Fi. In hotel sono confermati ristorante, spa, piscina, Wi-Fi e parcheggio. Dove previsto, la prima colazione accompagna la notte senza costi nascosti per il viaggiatore. Il soggiorno combina sci, camminate nel parco e relax, con collegamento al centro del paese e agli impianti di risalita.",
+      "description_en": "Cristal Palace Hotel is at Via Cima Tosa, 104/a, 38086 Madonna di Campiglio (TN), GPS coordinates 46.2348308, 10.827143. The property sits in the Madonna di Campiglio partner hub in the Brenta Dolomites, Trentino, close to Piazza Brenta Alta, the Monte Spinale gondola and trails toward the Vallesinella waterfalls. Couples and families use it as a base on the Skirama Dolomiti slopes and the Adamello Brenta Nature Park, with walking routes into the UNESCO-listed Brenta range.\n\nRooms have a private bathroom and Wi-Fi. Confirmed facilities include ristorante, spa, piscina, Wi-Fi and parcheggio. Where the property offers it, morning breakfast supports a full day on the slopes or on foot. The stay combines skiing, walking and downtime without relying on a car for everyday moves between the village, lifts and wellness areas."
+    },
+    {
+      "name": "Hotel Garnì Arnica",
+      "slug": "hotel-garni-arnica-madonna-di-campiglio",
+      "city": "Madonna di Campiglio",
+      "city_istat": "022143",
+      "address": "Via delle Alpi, 12, 38086 Madonna di Campiglio (TN)",
+      "latitude": 46.2269942,
+      "longitude": 10.8270157,
+      "website": "https://hotelarnica.com/",
+      "contact_pages": [
+        "https://www.campigliodolomiti.it/it/hotels/arnica"
+      ],
+      "booking_com_url": "https://www.booking.com/hotel/it/hotel-garni-arnica.it.html",
+      "confirmed_amenities": [
+        "colazione",
+        "Wi-Fi",
+        "parcheggio",
+        "ski room"
+      ],
+      "photo_urls": [
+        "https://www.campigliodolomiti.it/imports/foto-hotels/arnica-b095496c-eb42-4b94-9e77-460e1094af97/17273/image-thumb__17273__thumb800/images-trn-1-47e78168-2091-4980-8591-7c5a2de78a16-99-image.jpg",
+        "https://hotelarnica.com/wp-content/uploads/2025/10/BB-a-Campiglio-1024x578.jpeg",
+        "https://i.vimeocdn.com/video/2096551602-a40a7c48378863a967d969795de69a5834e1e33391ac1d5a65127c24d9d0e98a-d_1280?region=us",
+        "https://i.vimeocdn.com/video/2096560229-550cac512dcb68c047d1d111d283a2ecae536d75c73665280b18caa2514461fe-d_1280?region=us",
+        "https://hotelarnica.com/wp-content/uploads/2025/10/BB-a-Campiglio.jpeg",
+        "https://hotelarnica.com/wp-content/uploads/2025/09/Family-Room-Hotel-Campiglio.jpg",
+        "https://hotelarnica.com/wp-content/uploads/2025/10/BB-con-spa-a-Madonna-di-Campiglio.jpg",
+        "https://hotelarnica.com/wp-content/uploads/2025/10/colazione-dolce-bed-and-breakfast-campiglio.jpg",
+        "https://hotelarnica.com/wp-content/uploads/2025/11/Mappa-Hotel-BB-Arnica-Campiglio.jpg",
+        "https://hotelarnica.com/wp-content/uploads/2025/10/bed-and-breakfast-a-madonna-di-campiglio-inverno.jpeg"
+      ],
+      "phone": "0465442148",
+      "email": "info@hotelarnica.com",
+      "description": "L'Hotel Garnì Arnica si trova in Via delle Alpi, 12, 38086 Madonna di Campiglio (TN), coordinate GPS 46.2269942, 10.8270157. La struttura appartiene all'hub partner Madonna di Campiglio, nel cuore delle Dolomiti di Brenta in Trentino: da qui si raggiungono Piazza Brenta Alta, la funivia di Monte Spinale e i sentieri verso le cascate di Vallesinella. L'hotel si rivolge a coppie e famiglie che cercano una base sulla Skirama Dolomiti, con accesso al Parco Naturale Adamello Brenta e agli impianti del comprensorio.\n\nLe camere hanno bagno privato e Wi-Fi. In hotel sono confermati colazione, Wi-Fi, parcheggio e ski room. Dove previsto, la prima colazione accompagna la notte senza costi nascosti per il viaggiatore. Il soggiorno combina sci, camminate nel parco e relax, con collegamento al centro del paese e agli impianti di risalita.",
+      "description_en": "Hotel Garnì Arnica is at Via delle Alpi, 12, 38086 Madonna di Campiglio (TN), GPS coordinates 46.2269942, 10.8270157. The property sits in the Madonna di Campiglio partner hub in the Brenta Dolomites, Trentino, close to Piazza Brenta Alta, the Monte Spinale gondola and trails toward the Vallesinella waterfalls. Couples and families use it as a base on the Skirama Dolomiti slopes and the Adamello Brenta Nature Park, with walking routes into the UNESCO-listed Brenta range.\n\nRooms have a private bathroom and Wi-Fi. Confirmed facilities include colazione, Wi-Fi, parcheggio and ski room. Where the property offers it, morning breakfast supports a full day on the slopes or on foot. The stay combines skiing, walking and downtime without relying on a car for everyday moves between the village, lifts and wellness areas."
+    },
+    {
+      "name": "Pineta Palace Hotel",
+      "slug": "pineta-palace-hotel-madonna-di-campiglio",
+      "city": "Madonna di Campiglio",
+      "city_istat": "022143",
+      "address": "Via Fivizza, 15, 38086 Madonna di Campiglio (TN)",
+      "latitude": 46.2282,
+      "longitude": 10.8291,
+      "website": "https://pineta-hotel.com/",
+      "contact_pages": [
+        "https://www.campigliodolomiti.it/it/hotels/centro-pineta-family-hotel-wellness"
+      ],
+      "booking_com_url": "https://www.booking.com/hotel/it/pineta-palace.it.html",
+      "confirmed_amenities": [
+        "ristorante",
+        "spa",
+        "Wi-Fi",
+        "parcheggio",
+        "hotel per famiglie"
+      ],
+      "photo_urls": [
+        "https://www.campigliodolomiti.it/imports/foto-hotels/centro-pineta-family-hotel-wellness-7ad2c471-4b9d-4af1-9de4-69f8ce70c41e/17540/image-thumb__17540__thumb800/images-trn-1-a80bbf3e-3d55-4319-ac4a-c01b412ffb66-99-image.jpg",
+        "https://pineta-hotel.com/wp-content/uploads/2026/09/Hotel-Loiano-esterno.webp",
+        "https://pineta-hotel.com/wp-content/uploads/2026/07/3stars.webp",
+        "https://pineta-hotel.com/wp-content/uploads/2026/07/hotel-pineta-1.webp",
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7 1w"
+      ],
+      "phone": null,
+      "email": null,
+      "description": "Il Pineta Palace Hotel si trova in Via Fivizza, 15, 38086 Madonna di Campiglio (TN), coordinate GPS 46.2282, 10.8291. La struttura appartiene all'hub partner Madonna di Campiglio, nel cuore delle Dolomiti di Brenta in Trentino: da qui si raggiungono Piazza Brenta Alta, la funivia di Monte Spinale e i sentieri verso le cascate di Vallesinella. L'hotel si rivolge a coppie e famiglie che cercano una base sulla Skirama Dolomiti, con accesso al Parco Naturale Adamello Brenta e agli impianti del comprensorio.\n\nLe camere hanno bagno privato e Wi-Fi. In hotel sono confermati ristorante, spa, Wi-Fi, parcheggio e hotel per famiglie. Dove previsto, la prima colazione accompagna la notte senza costi nascosti per il viaggiatore. Il soggiorno combina sci, camminate nel parco e relax, con collegamento al centro del paese e agli impianti di risalita.",
+      "description_en": "Pineta Palace Hotel is at Via Fivizza, 15, 38086 Madonna di Campiglio (TN), GPS coordinates 46.2282, 10.8291. The property sits in the Madonna di Campiglio partner hub in the Brenta Dolomites, Trentino, close to Piazza Brenta Alta, the Monte Spinale gondola and trails toward the Vallesinella waterfalls. Couples and families use it as a base on the Skirama Dolomiti slopes and the Adamello Brenta Nature Park, with walking routes into the UNESCO-listed Brenta range.\n\nRooms have a private bathroom and Wi-Fi. Confirmed facilities include ristorante, spa, Wi-Fi, parcheggio and hotel per famiglie. Where the property offers it, morning breakfast supports a full day on the slopes or on foot. The stay combines skiing, walking and downtime without relying on a car for everyday moves between the village, lifts and wellness areas."
+    },
+    {
+      "name": "Hotel Montana",
+      "slug": "hotel-montana-madonna-di-campiglio",
+      "city": "Madonna di Campiglio",
+      "city_istat": "022143",
+      "address": "Via Cima Tosa, 95, 38086 Madonna di Campiglio (TN)",
+      "latitude": 46.2333693,
+      "longitude": 10.8234204,
+      "website": "https://www.campigliodolomiti.it/it/hotels/montana",
+      "booking_com_url": "https://www.booking.com/hotel/it/montana-madonna-di-campiglio.it.html",
+      "confirmed_amenities": [
+        "ristorante",
+        "Wi-Fi",
+        "parcheggio",
+        "garni"
+      ],
+      "photo_urls": [
+        "https://www.campigliodolomiti.it/imports/foto-hotels/montana-245b46a1-f09b-405c-98fd-1ada28e2f180/21265/image-thumb__21265__thumb800/images-trn-1-275161ce-3636-4efc-b268-13673077ac56-99-image.jpg",
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7 1w"
+      ],
+      "phone": null,
+      "email": null,
+      "description": "L'Hotel Montana si trova in Via Cima Tosa, 95, 38086 Madonna di Campiglio (TN), coordinate GPS 46.2333693, 10.8234204. La struttura appartiene all'hub partner Madonna di Campiglio, nel cuore delle Dolomiti di Brenta in Trentino: da qui si raggiungono Piazza Brenta Alta, la funivia di Monte Spinale e i sentieri verso le cascate di Vallesinella. L'hotel si rivolge a coppie e famiglie che cercano una base sulla Skirama Dolomiti, con accesso al Parco Naturale Adamello Brenta e agli impianti del comprensorio.\n\nLe camere hanno bagno privato e Wi-Fi. In hotel sono confermati ristorante, Wi-Fi, parcheggio e garni. Dove previsto, la prima colazione accompagna la notte senza costi nascosti per il viaggiatore. Il soggiorno combina sci, camminate nel parco e relax, con collegamento al centro del paese e agli impianti di risalita.",
+      "description_en": "Hotel Montana is at Via Cima Tosa, 95, 38086 Madonna di Campiglio (TN), GPS coordinates 46.2333693, 10.8234204. The property sits in the Madonna di Campiglio partner hub in the Brenta Dolomites, Trentino, close to Piazza Brenta Alta, the Monte Spinale gondola and trails toward the Vallesinella waterfalls. Couples and families use it as a base on the Skirama Dolomiti slopes and the Adamello Brenta Nature Park, with walking routes into the UNESCO-listed Brenta range.\n\nRooms have a private bathroom and Wi-Fi. Confirmed facilities include ristorante, Wi-Fi, parcheggio and garni. Where the property offers it, morning breakfast supports a full day on the slopes or on foot. The stay combines skiing, walking and downtime without relying on a car for everyday moves between the village, lifts and wellness areas."
+    },
+    {
+      "name": "Hotel Orso Grigio",
+      "slug": "hotel-orso-grigio-madonna-di-campiglio",
+      "city": "Madonna di Campiglio",
+      "city_istat": "022143",
+      "address": "Via Genova, 6, 38086 Madonna di Campiglio (TN)",
+      "latitude": 46.2288,
+      "longitude": 10.8279,
+      "website": "https://www.hotel-orsogrigio.it/",
+      "contact_pages": [
+        "https://www.campigliodolomiti.it/it/hotels/orso-grigio"
+      ],
+      "booking_com_url": "https://www.booking.com/hotel/it/orso-grigio.it.html",
+      "confirmed_amenities": [
+        "ristorante",
+        "Wi-Fi",
+        "parcheggio",
+        "ski room"
+      ],
+      "photo_urls": [
+        "https://www.campigliodolomiti.it/imports/foto-hotels/orso-grigio-d7df8840-484c-4bde-8027-179d6a63cf1b/24893/image-thumb__24893__thumb800/images-trn-1-21c949c2-9fa2-46bb-9dc5-7808febbf6c0-99-image.jpg",
+        "https://www.hotel-orsogrigio.it/wp-content/uploads/2025/11/%C2%A9%EF%B8%8FAPolla_007.avif",
+        "https://www.hotel-orsogrigio.it/wp-content/uploads/2025/12/Hotel_Orso_Grigio_Carisolo_YETIstudio_126.jpg",
+        "https://www.hotel-orsogrigio.it/wp-content/uploads/2025/11/Orso-Grigio-Funivie-Pinzolo-1031x611.avif",
+        "https://www.hotel-orsogrigio.it/wp-content/uploads/2025/11/Hotel_Orso_Grigio_Carisolo_YETIstudio_139-1031x611.jpg",
+        "https://www.hotel-orsogrigio.it/wp-content/uploads/2025/11/Hotel_Orso_Grigio_Carisolo_YETIstudio_252-1031x611.jpg",
+        "https://www.hotel-orsogrigio.it/wp-content/uploads/2025/11/Hotel_Orso_Grigio_Carisolo_YETIstudio_144-1031x611.jpg",
+        "https://www.hotel-orsogrigio.it/wp-content/uploads/2025/11/Hotel_Orso_Grigio_Carisolo_YETIstudio_124-1031x611.jpg",
+        "https://www.hotel-orsogrigio.it/wp-content/uploads/2025/11/Hotel_Orso_Grigio_Carisolo_YETIstudio_122-1031x611.jpg",
+        "https://www.hotel-orsogrigio.it/wp-content/uploads/2025/11/Hotel_Orso_Grigio_Carisolo_YETIstudio_118-1031x611.jpg"
+      ],
+      "phone": "0465441010",
+      "email": "info@hotel-orsogrigio.it",
+      "description": "L'Hotel Orso Grigio si trova in Via Genova, 6, 38086 Madonna di Campiglio (TN), coordinate GPS 46.2288, 10.8279. La struttura appartiene all'hub partner Madonna di Campiglio, nel cuore delle Dolomiti di Brenta in Trentino: da qui si raggiungono Piazza Brenta Alta, la funivia di Monte Spinale e i sentieri verso le cascate di Vallesinella. L'hotel si rivolge a coppie e famiglie che cercano una base sulla Skirama Dolomiti, con accesso al Parco Naturale Adamello Brenta e agli impianti del comprensorio.\n\nLe camere hanno bagno privato e Wi-Fi. In hotel sono confermati ristorante, Wi-Fi, parcheggio e ski room. Dove previsto, la prima colazione accompagna la notte senza costi nascosti per il viaggiatore. Il soggiorno combina sci, camminate nel parco e relax, con collegamento al centro del paese e agli impianti di risalita.",
+      "description_en": "Hotel Orso Grigio is at Via Genova, 6, 38086 Madonna di Campiglio (TN), GPS coordinates 46.2288, 10.8279. The property sits in the Madonna di Campiglio partner hub in the Brenta Dolomites, Trentino, close to Piazza Brenta Alta, the Monte Spinale gondola and trails toward the Vallesinella waterfalls. Couples and families use it as a base on the Skirama Dolomiti slopes and the Adamello Brenta Nature Park, with walking routes into the UNESCO-listed Brenta range.\n\nRooms have a private bathroom and Wi-Fi. Confirmed facilities include ristorante, Wi-Fi, parcheggio and ski room. Where the property offers it, morning breakfast supports a full day on the slopes or on foot. The stay combines skiing, walking and downtime without relying on a car for everyday moves between the village, lifts and wellness areas."
+    }
+  ]
+}

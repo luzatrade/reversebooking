@@ -6,6 +6,7 @@
  * Milano per-city batch: data/urban-per-city/milano-results.json (45 slug).
  * Serper: responses/block-002-serper.json … block-011-serper.json (script import-serper-booking-urls.mjs).
  * Alpen Suite Hotel: data/alpen-suite-hotel.json (URL Booking fornito).
+ * Madonna di Campiglio batch 2: data/madonna-di-campiglio-hotels-batch2.json.
  * Madonna di Campiglio (10 hotel): data/madonna-di-campiglio-hotels.json.
  * Aggiornare quando approvi nuovi blocchi (o rigenera da script import).
  */
@@ -612,6 +613,24 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/grifone-madonna-di-campiglio.it.html",
   "design-oberosler-hotel-madonna-di-campiglio":
     "https://www.booking.com/hotel/it/design-oberosler.it.html",
+  "hotel-cristallo-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/cristallo-madonna-di-campiglio1.it.html",
+  "nira-montana-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/nira-montana.it.html",
+  "club-relais-des-alpes-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/club-relais-des-alpes.it.html",
+  "hotel-diana-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/diana-madonna-di-campiglio.it.html",
+  "cristal-palace-hotel-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/cristal-palace-madonna-di-campiglio-tn.it.html",
+  "hotel-garni-arnica-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/hotel-garni-arnica.it.html",
+  "pineta-palace-hotel-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/pineta-palace.it.html",
+  "hotel-montana-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/montana-madonna-di-campiglio.it.html",
+  "hotel-orso-grigio-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/orso-grigio.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -778,4 +797,13 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "savoia-palace-hotel-madonna-di-campiglio",
   "style-hotel-grifone-madonna-di-campiglio",
   "design-oberosler-hotel-madonna-di-campiglio",
+  "hotel-cristallo-madonna-di-campiglio",
+  "nira-montana-madonna-di-campiglio",
+  "club-relais-des-alpes-madonna-di-campiglio",
+  "hotel-diana-madonna-di-campiglio",
+  "cristal-palace-hotel-madonna-di-campiglio",
+  "hotel-garni-arnica-madonna-di-campiglio",
+  "pineta-palace-hotel-madonna-di-campiglio",
+  "hotel-montana-madonna-di-campiglio",
+  "hotel-orso-grigio-madonna-di-campiglio",
 ]);

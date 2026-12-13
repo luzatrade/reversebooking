@@ -17,8 +17,23 @@ import { canonicalBookingHotelUrl } from "./lib/booking-com-url.mjs";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 dotenv.config({ path: resolve(__dirname, "../.env.local"), override: true });
 
-const DATA_FILE = resolve(__dirname, "../data/madonna-di-campiglio-hotels.json");
-const OUT_FILE = resolve(__dirname, "../data/madonna-di-campiglio-hotels-imported.json");
+function argValue(flag) {
+  const eq = process.argv.find((a) => a.startsWith(`${flag}=`));
+  if (eq) return eq.slice(flag.length + 1);
+  const idx = process.argv.indexOf(flag);
+  if (idx !== -1 && process.argv[idx + 1] && !process.argv[idx + 1].startsWith("--")) {
+    return process.argv[idx + 1];
+  }
+  return null;
+}
+
+const dataArg = argValue("--file");
+const DATA_FILE = dataArg
+  ? resolve(process.cwd(), dataArg)
+  : resolve(__dirname, "../data/madonna-di-campiglio-hotels.json");
+const OUT_FILE = dataArg
+  ? DATA_FILE.replace(/\.json$/i, "-imported.json")
+  : resolve(__dirname, "../data/madonna-di-campiglio-hotels-imported.json");
 const MAP_PATH = resolve(__dirname, "../lib/affiliate/booking-hotel-url-by-slug.ts");
 const BUCKET = "hotel-photos";
 
@@ -178,11 +193,14 @@ function patchBookingMap(entries) {
     const nextSetEnd = source.indexOf("]);", source.indexOf("new Set([", source.indexOf("export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS")));
     source = `${source.slice(0, nextSetEnd)}${cleanLines.join("\n")}\n${source.slice(nextSetEnd)}`;
   }
-  if (!source.includes("Madonna di Campiglio (10 hotel")) {
-    source = source.replace(
-      " * Alpen Suite Hotel: data/alpen-suite-hotel.json (URL Booking fornito).",
-      " * Alpen Suite Hotel: data/alpen-suite-hotel.json (URL Booking fornito).\n * Madonna di Campiglio (10 hotel): data/madonna-di-campiglio-hotels.json.",
-    );
+  const batchNote = dataArg?.includes("batch2")
+    ? " * Madonna di Campiglio batch 2: data/madonna-di-campiglio-hotels-batch2.json."
+    : " * Madonna di Campiglio (10 hotel): data/madonna-di-campiglio-hotels.json.";
+  if (!source.includes(batchNote.trim().slice(2))) {
+    const anchor = " * Alpen Suite Hotel: data/alpen-suite-hotel.json (URL Booking fornito).";
+    if (source.includes(anchor) && !source.includes(batchNote.trim().slice(2))) {
+      source = source.replace(anchor, `${anchor}\n${batchNote}`);
+    }
   }
 
   writeFileSync(MAP_PATH, source);

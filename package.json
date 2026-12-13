@@ -29,6 +29,7 @@
     "import:nyc-manhattan": "node scripts/import-catalog-verified-batch.mjs --file data/nyc-manhattan-hotels-verified.json",
     "import:nyc-batch2": "node scripts/import-catalog-verified-batch.mjs --file data/nyc-hotels-verified-batch2.json",
     "import:alpen-suite": "node scripts/import-alpen-suite-hotel.mjs",
+    "import:campiglio-batch2": "node scripts/import-campiglio-hotels.mjs --file data/madonna-di-campiglio-hotels-batch2.json",
     "import:campiglio": "node scripts/import-campiglio-hotels.mjs",
     "photos:main-only-miami": "node scripts/enforce-google-main-photo-only.mjs --miami",
     "photos:main-only-us-pilot": "node scripts/enforce-google-main-photo-only.mjs --us-pilot",
