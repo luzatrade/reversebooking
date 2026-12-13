@@ -26,6 +26,7 @@ import { formatAdvertiserPublicName, oneAdvertiserProfile } from "@/lib/advertis
 import { formatMessage } from "@/lib/i18n/format";
 import { destinationPublicPath, localizedPath } from "@/lib/i18n/routing";
 import { POPULAR_DESTINATION_CITIES } from "@/lib/seo/popular-destinations";
+import { BookingPromoHomeBanner } from "@/components/partners/BookingPromoHomeBanner";
 import { DaytripHomeBanner } from "@/components/partners/DaytripHomeBanner";
 import { BookingPartnerCta } from "@/components/affiliate/BookingPartnerCta";
 import { getCjBookingAffiliateHrefForStructureSlug } from "@/lib/affiliate/cj-booking";
@@ -957,6 +958,7 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
           {t.showcase.dropYourRequestHintCta}
         </button>
 
+        <BookingPromoHomeBanner />
         <DaytripHomeBanner />
 
         <section className="hd-bento-card overflow-hidden p-0">
