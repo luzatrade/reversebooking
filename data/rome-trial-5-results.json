@@ -1,0 +1,48 @@
+{
+  "trial": "rome-luxury-5",
+  "import_file": "data/rome-trial-5-hotels.json",
+  "booking_urls": "verificati su Booking.com (path .it.html standard IT)",
+  "hotels": [
+    {
+      "name": "Hotel Hassler Roma",
+      "slug": "hotel-hassler-roma",
+      "booking_url_clean": "https://www.booking.com/hotel/it/hassler.it.html",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhassler.it.html&sid=bookinghotelsdrop",
+      "hotelsdrop_it": "https://www.hotelsdrop.com/it/hotel/hotel-hassler-roma",
+      "notes": "Scheda già live; CTA passa a deep link CJ dopo deploy mapping"
+    },
+    {
+      "name": "Rocco Forte Hotel De Russie",
+      "slug": "rocco-forte-hotel-de-russie-roma",
+      "booking_url_clean": "https://www.booking.com/hotel/it/de-russie.it.html",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fde-russie.it.html&sid=bookinghotelsdrop",
+      "hotelsdrop_it": "https://www.hotelsdrop.com/it/hotel/rocco-forte-hotel-de-russie-roma",
+      "notes": "CTA CJ già attivo in produzione (italian-luxury import)"
+    },
+    {
+      "name": "The St. Regis Rome",
+      "slug": "the-st-regis-rome",
+      "booking_url_clean": "https://www.booking.com/hotel/it/st-regis-rome.it.html",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fst-regis-rome.it.html&sid=bookinghotelsdrop",
+      "hotelsdrop_it": "https://www.hotelsdrop.com/it/hotel/the-st-regis-rome",
+      "notes": "Scheda live; mapping CTA in PR"
+    },
+    {
+      "name": "Rome Cavalieri, A Waldorf Astoria Hotel",
+      "slug": "rome-cavalieri-a-waldorf-astoria-hotel-roma",
+      "booking_url_clean": "https://www.booking.com/hotel/it/waldorf-astoria-rome-cavalieri.it.html",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fwaldorf-astoria-rome-cavalieri.it.html&sid=bookinghotelsdrop",
+      "hotelsdrop_it": "https://www.hotelsdrop.com/it/hotel/rome-cavalieri-a-waldorf-astoria-hotel-roma",
+      "notes": "Scheda live; mapping CTA in PR"
+    },
+    {
+      "name": "Bulgari Hotel Roma",
+      "slug": "bulgari-hotel-roma",
+      "booking_url_clean": "https://www.booking.com/hotel/it/bulgari-roma.it.html",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbulgari-roma.it.html&sid=bookinghotelsdrop",
+      "hotelsdrop_it": "https://www.hotelsdrop.com/it/hotel/bulgari-hotel-roma",
+      "seo_indexable": true,
+      "photos": "Google Places — 1 main + 4 gallery (import agente)"
+    }
+  ]
+}

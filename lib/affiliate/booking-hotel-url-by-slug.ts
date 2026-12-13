@@ -66,6 +66,18 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/armani-milano.it.html",
   "excelsior-hotel-gallia-milano":
     "https://www.booking.com/hotel/it/excelsior-hotel-gallia.it.html",
+  "hotel-hassler-roma":
+    "https://www.booking.com/hotel/it/hassler.it.html",
+  "rocco-forte-hotel-de-russie-roma":
+    "https://www.booking.com/hotel/it/de-russie.it.html",
+  "hotel-de-russie-rome":
+    "https://www.booking.com/hotel/it/de-russie.it.html",
+  "the-st-regis-rome":
+    "https://www.booking.com/hotel/it/st-regis-rome.it.html",
+  "rome-cavalieri-a-waldorf-astoria-hotel-roma":
+    "https://www.booking.com/hotel/it/waldorf-astoria-rome-cavalieri.it.html",
+  "bulgari-hotel-roma":
+    "https://www.booking.com/hotel/it/bulgari-roma.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -76,4 +88,10 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "four-seasons-hotel-milano",
   "armani-hotel-milan",
   "excelsior-hotel-gallia-milano",
+  "hotel-hassler-roma",
+  "rocco-forte-hotel-de-russie-roma",
+  "hotel-de-russie-rome",
+  "the-st-regis-rome",
+  "rome-cavalieri-a-waldorf-astoria-hotel-roma",
+  "bulgari-hotel-roma",
 ]);
