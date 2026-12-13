@@ -5,6 +5,8 @@
  * Roma per-city batch: data/urban-per-city/roma-results.json (50 slug).
  * Milano per-city batch: data/urban-per-city/milano-results.json (45 slug).
  * Serper: responses/block-002-serper.json … block-011-serper.json (script import-serper-booking-urls.mjs).
+ * Alpen Suite Hotel: data/alpen-suite-hotel.json (URL Booking fornito).
+ * Madonna di Campiglio (10 hotel): data/madonna-di-campiglio-hotels.json.
  * Aggiornare quando approvi nuovi blocchi (o rigenera da script import).
  */
 export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
@@ -12,6 +14,8 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/abano-grand.it.html",
   "agriturismo-corte-d-acqua-padova":
     "https://www.booking.com/hotel/it/corte-d-39-acqua.html",
+  "alpen-suite-hotel-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/alpen-suite.it.html",
   "armani-hotel-milan":
     "https://www.booking.com/hotel/it/armani-milano.it.html",
   "art-hotel-commercianti-bologna":
@@ -588,11 +592,32 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/visaisa-foresteria.it.html",
   "zaffiro-lavico-rooms-etna-nature-sea-aci-sant-antonio":
     "https://www.booking.com/hotel/it/zaffiro-lavico-rooms-etna-nature-sea.it.html",
+  "dv-chalet-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/dv-chalet-boutique-hotel-spa.it.html",
+  "hotel-chalet-del-sogno-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/hotel-chalet-del-sogno.it.html",
+  "hotel-lorenzetti-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/lorenzetti.it.html",
+  "cerana-relax-hotel-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/cerana-relax.it.html",
+  "hotel-spinale-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/spinale.it.html",
+  "th-golf-hotel-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/golf-campiglio.it.html",
+  "hotel-bertelli-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/bertelli.it.html",
+  "savoia-palace-hotel-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/savoia-palace.it.html",
+  "style-hotel-grifone-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/grifone-madonna-di-campiglio.it.html",
+  "design-oberosler-hotel-madonna-di-campiglio":
+    "https://www.booking.com/hotel/it/design-oberosler.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
 export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "47-steps-roma",
+  "alpen-suite-hotel-madonna-di-campiglio",
   "armani-hotel-milan",
   "art-hotel-commercianti-bologna",
   "art-hotel-orologio-bologna",
@@ -743,4 +768,14 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "the-westin-palace-milan-milano",
   "turin-palace-hotel-true-stay-collection-torino",
   "unahotels-deco-roma",
+  "dv-chalet-madonna-di-campiglio",
+  "hotel-chalet-del-sogno-madonna-di-campiglio",
+  "hotel-lorenzetti-madonna-di-campiglio",
+  "cerana-relax-hotel-madonna-di-campiglio",
+  "hotel-spinale-madonna-di-campiglio",
+  "th-golf-hotel-madonna-di-campiglio",
+  "hotel-bertelli-madonna-di-campiglio",
+  "savoia-palace-hotel-madonna-di-campiglio",
+  "style-hotel-grifone-madonna-di-campiglio",
+  "design-oberosler-hotel-madonna-di-campiglio",
 ]);
