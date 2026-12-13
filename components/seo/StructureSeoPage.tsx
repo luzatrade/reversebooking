@@ -28,7 +28,7 @@ import {
   type StructureSeoRecord,
 } from "@/lib/seo/structure-queries";
 import { BookingPartnerCta } from "@/components/affiliate/BookingPartnerCta";
-import { getCjBookingAffiliateHrefForStructureSlug } from "@/lib/affiliate/cj-booking";
+import { getCjBookingAffiliateHrefForStructureSlugAsync } from "@/lib/affiliate/cj-booking";
 
 type Props = {
   record: StructureSeoRecord;
@@ -64,7 +64,7 @@ export async function StructureSeoPage({ record }: Props) {
   const displayCountry = localizedCountryLabel(record.countryCode, locale);
   const geoSubtitle = buildStructureGeoSubtitle(record.cityName, record.countryName, locale);
   const pageUrl = canonicalUrl(localizedPath(locale, `/hotel/${record.slug}`));
-  const bookingAffiliateHref = getCjBookingAffiliateHrefForStructureSlug(record.slug);
+  const bookingAffiliateHref = await getCjBookingAffiliateHrefForStructureSlugAsync(record.slug);
 
   return (
     <div className="space-y-6">
