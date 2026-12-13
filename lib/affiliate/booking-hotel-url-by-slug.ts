@@ -1,6 +1,7 @@
 /**
  * Pagina hotel Booking.com (URL pulito) per slug HotelsDrop → deep link CJ.
  * Origine: data/booking-affiliate-links/responses/block-001.json + blocks/block-001.json
+ * Urban 3–4★ batch: data/urban-batch-50-results.json (50 slug).
  * Aggiornare quando approvi nuovi blocchi (o rigenera da script import).
  */
 export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
@@ -8,22 +9,112 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/abano-grand.it.html",
   "agriturismo-corte-d-acqua-padova":
     "https://www.booking.com/hotel/it/corte-d-39-acqua.html",
+  "armani-hotel-milan":
+    "https://www.booking.com/hotel/it/armani-milano.it.html",
+  "art-hotel-commercianti-bologna":
+    "https://www.booking.com/hotel/it/commercianti.it.html",
+  "art-hotel-orologio-bologna":
+    "https://www.booking.com/hotel/it/orologiohotel.it.html",
   "atlantic-terme-natural-spa-hotel-abano-terme":
     "https://www.booking.com/hotel/it/atlantic-terme-natural-spa.html",
+  "b-b-le-colombine-abbadia-lariana":
+    "https://www.booking.com/hotel/it/b-amp-b-le-colombine.html",
+  "b-b-reccia-luxury-rooms-frattamaggiore":
+    "https://www.booking.com/hotel/it/luxury-suite-terrace.it.html",
+  "best-western-hotel-plaza-napoli":
+    "https://www.booking.com/hotel/it/hotelplazanapoli.es-ar.html",
+  "best-western-hotel-tritone-venezia":
+    "https://www.booking.com/hotel/it/tritoneveneziamestre.it.html",
+  "best-western-plus-hotel-bologna-venezia":
+    "https://www.booking.com/hotel/it/bestwestern.it.html",
+  "bettoja-hotel-atlantico-roma":
+    "https://www.booking.com/hotel/it/hotelatlanticoroma.it.html",
+  "bettoja-hotel-massimo-d-azeglio-roma":
+    "https://www.booking.com/hotel/it/hotelmassimodazeglioroma.it.html",
+  "bettoja-hotel-mediterraneo-roma":
+    "https://www.booking.com/hotel/it/hotelmediterraneoroma.it.html",
+  "bulgari-hotel-milano-milano":
+    "https://www.booking.com/hotel/it/bulgari-resorts.it.html",
+  "bulgari-hotel-roma":
+    "https://www.booking.com/hotel/it/bulgari-roma.it.html",
+  "duomo-hotel-apartments-milano":
+    "https://www.booking.com/hotel/it/duomo-apartments-enjoy-palace.it.html",
+  "eurostars-centrale-palace-palermo":
+    "https://www.booking.com/hotel/it/eurostars-centrale-palace.it.html",
+  "excelsior-hotel-gallia-milano":
+    "https://www.booking.com/hotel/it/excelsior-hotel-gallia.it.html",
+  "four-seasons-hotel-milano":
+    "https://www.booking.com/hotel/it/four-seasons-milano.it.html",
+  "gold-tower-lifestyle-hotel-napoli":
+    "https://www.booking.com/hotel/it/gold-tower-lifestyle.it.html",
+  "grand-hotel-cavour-firenze":
+    "https://www.booking.com/hotel/it/grandhotelcavour.it.html",
+  "grand-hotel-piazza-borsa-palermo":
+    "https://www.booking.com/hotel/it/grand-piazza-borsa.it.html",
+  "holiday-inn-napoli":
+    "https://www.booking.com/hotel/it/holiday-inn-naples.html",
+  "hotel-accademia-verona":
+    "https://www.booking.com/hotel/it/accademia-verona.it.html",
+  "hotel-archimede-roma":
+    "https://www.booking.com/hotel/it/archimede-roma.it.html",
   "hotel-ariston-molino-buja-abano-terme":
     "https://www.booking.com/hotel/it/ariston-molno-terme.html",
+  "hotel-astoria-genova":
+    "https://www.booking.com/hotel/it/astoria-genova.it.html",
+  "hotel-berchielli-firenze":
+    "https://www.booking.com/hotel/it/berchielli.it.html",
   "hotel-bristol-buja-buja":
     "https://www.booking.com/hotel/it/bristolbujaabanorerme.html",
+  "hotel-brunelleschi-milano":
+    "https://www.booking.com/hotel/it/brunelleschi.it.html",
+  "hotel-colomba-d-oro-verona":
+    "https://www.booking.com/hotel/it/colomba-d-oro.it.html",
   "hotel-columbia-terme-abano-terme":
     "https://www.booking.com/hotel/it/columbia-terme.html",
+  "hotel-continental-genova":
+    "https://www.booking.com/hotel/it/savoia-genova.it.html",
+  "hotel-de-russie-rome":
+    "https://www.booking.com/hotel/it/de-russie.it.html",
+  "hotel-degli-orafi-firenze":
+    "https://www.booking.com/hotel/it/hoteldegliorafi.it.html",
+  "hotel-dei-pittori-torino":
+    "https://www.booking.com/hotel/it/dei-pittori.it.html",
+  "hotel-duomo-firenze":
+    "https://www.booking.com/hotel/it/hotelduomofirenze.it.html",
+  "hotel-firenze-verona":
+    "https://www.booking.com/hotel/it/firenze-srl.it.html",
+  "hotel-hassler-roma":
+    "https://www.booking.com/hotel/it/hassler.it.html",
   "hotel-lanterna-abano-terme":
     "https://www.booking.com/hotel/it/lanterna.html",
   "hotel-mioni-pezzato-abano-terme":
     "https://www.booking.com/hotel/it/terme-mioni-pezzato-spa.it.html",
+  "hotel-nh-genova-centro-genova":
+    "https://www.booking.com/hotel/it/nh-genova-plaza.html",
+  "hotel-nh-palermo":
+    "https://www.booking.com/hotel/it/jolly-palermo.it.html",
+  "hotel-nh-torino-centro-torino":
+    "https://www.booking.com/hotel/it/nh-torino-ambasciatori.it.html",
+  "hotel-orto-de-medici-firenze":
+    "https://www.booking.com/hotel/it/ortodeimedici.it.html",
+  "hotel-palazzo-grillo-genova":
+    "https://www.booking.com/hotel/it/palazzo-grillo.it.html",
   "hotel-plaza-abano-terme-abano-terme":
     "https://www.booking.com/hotel/it/panoramic-plaza.html",
+  "hotel-plaza-venice-venezia":
+    "https://www.booking.com/hotel/it/plaza-mestre.html",
+  "hotel-porta-san-mamolo-bologna":
+    "https://www.booking.com/hotel/it/vicino-al-areoporto.es-mx.html",
   "hotel-principe-terme-abano-terme":
     "https://www.booking.com/hotel/it/terme-principe-abano-terme.it.html",
+  "hotel-royal-continental-napoli":
+    "https://www.booking.com/hotel/it/royalcontinentalnapoli.html",
+  "hotel-san-donato-bologna-centro-bologna":
+    "https://www.booking.com/hotel/it/best-western-san-donato.it.html",
+  "hotel-san-pietro-napoli":
+    "https://www.booking.com/hotel/it/san-pietro.it.html",
+  "hotel-san-pietro-verona":
+    "https://www.booking.com/hotel/it/san-pietro-villafranca-di-verona.it.html",
   "hotel-savoia-therm-spa-abano-terme":
     "https://www.booking.com/hotel/it/terme-savoia.html",
   "hotel-smeraldo-terme-abano-terme":
@@ -46,52 +137,112 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/terme-salus.html",
   "hotel-terme-venezia-abano-terme":
     "https://www.booking.com/hotel/it/venezia-abano-terme.html",
+  "hotel-the-square-milano-duomo-milano":
+    "https://www.booking.com/hotel/it/the-square-milano-duomo.it.html",
+  "hotel-victoria-torino":
+    "https://www.booking.com/hotel/it/victoria-torino.html",
+  "ih-hotels-milano-ambasciatori-milano":
+    "https://www.booking.com/hotel/it/hotelambasciatori.it.html",
   "il-filo-rosso-b-b-padova":
     "https://www.booking.com/hotel/it/il-filo-rosso-b-amp-b.it.html",
-  "sbirziola-hotels-terme-roma-abano-terme":
-    "https://www.booking.com/hotel/it/terme-roma.html",
-  "termeterna-longevity-spring-resort-abano-terme":
-    "https://www.booking.com/hotel/it/terme-orvieto.html",
-  "b-b-le-colombine-abbadia-lariana":
-    "https://www.booking.com/hotel/it/b-amp-b-le-colombine.html",
-  "b-b-reccia-luxury-rooms-frattamaggiore":
-    "https://www.booking.com/hotel/it/luxury-suite-terrace.it.html",
+  "leonardo-royal-hotel-venice-mestre-venezia":
+    "https://www.booking.com/hotel/it/leonardo-royal-venice-mestre.it.html",
   "mandarin-oriental-milano":
     "https://www.booking.com/hotel/it/mandarin-oriental-milan.it.html",
-  "bulgari-hotel-milano-milano":
-    "https://www.booking.com/hotel/it/bulgari-resorts.it.html",
-  "four-seasons-hotel-milano":
-    "https://www.booking.com/hotel/it/four-seasons-milano.it.html",
-  "armani-hotel-milan":
-    "https://www.booking.com/hotel/it/armani-milano.it.html",
-  "excelsior-hotel-gallia-milano":
-    "https://www.booking.com/hotel/it/excelsior-hotel-gallia.it.html",
-  "hotel-hassler-roma":
-    "https://www.booking.com/hotel/it/hassler.it.html",
+  "moderno-hotel-roma-adults-only-bzar-hotels-roma":
+    "https://www.booking.com/hotel/it/smart-roma.it.html",
+  "oriana-homel-verona":
+    "https://www.booking.com/hotel/it/oriana-suites-verona.it.html",
+  "palazzo-brunaccini-boutique-hotel-palermo":
+    "https://www.booking.com/hotel/it/palazzo-brunaccini.it.html",
+  "park-hotel-ai-pini-venezia":
+    "https://www.booking.com/hotel/it/park-ai-pini.it.html",
+  "phi-hotel-bologna":
+    "https://www.booking.com/hotel/it/alcappellorossohotelbologna.it.html",
+  "porta-di-castro-hotel-spa-palermo":
+    "https://www.booking.com/hotel/it/porta-di-castro.it.html",
   "rocco-forte-hotel-de-russie-roma":
     "https://www.booking.com/hotel/it/de-russie.it.html",
-  "hotel-de-russie-rome":
-    "https://www.booking.com/hotel/it/de-russie.it.html",
-  "the-st-regis-rome":
-    "https://www.booking.com/hotel/it/st-regis-rome.it.html",
   "rome-cavalieri-a-waldorf-astoria-hotel-roma":
     "https://www.booking.com/hotel/it/waldorf-astoria-rome-cavalieri.it.html",
-  "bulgari-hotel-roma":
-    "https://www.booking.com/hotel/it/bulgari-roma.it.html",
+  "sbirziola-hotels-terme-roma-abano-terme":
+    "https://www.booking.com/hotel/it/terme-roma.html",
+  "starhotels-majestic-torino":
+    "https://www.booking.com/hotel/it/hotel-majestic.it.html",
+  "starhotels-president-genova":
+    "https://www.booking.com/hotel/it/president.it.html",
+  "termeterna-longevity-spring-resort-abano-terme":
+    "https://www.booking.com/hotel/it/terme-orvieto.html",
+  "the-corner-duomo-hotel-milano":
+    "https://www.booking.com/hotel/it/the-corner-duomo-milano.it.html",
+  "the-st-regis-rome":
+    "https://www.booking.com/hotel/it/st-regis-rome.it.html",
+  "turin-palace-hotel-true-stay-collection-torino":
+    "https://www.booking.com/hotel/it/turin-palace.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
 export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
-  "b-b-reccia-luxury-rooms-frattamaggiore",
-  "mandarin-oriental-milano",
-  "bulgari-hotel-milano-milano",
-  "four-seasons-hotel-milano",
   "armani-hotel-milan",
-  "excelsior-hotel-gallia-milano",
-  "hotel-hassler-roma",
-  "rocco-forte-hotel-de-russie-roma",
-  "hotel-de-russie-rome",
-  "the-st-regis-rome",
-  "rome-cavalieri-a-waldorf-astoria-hotel-roma",
+  "art-hotel-commercianti-bologna",
+  "art-hotel-orologio-bologna",
+  "b-b-reccia-luxury-rooms-frattamaggiore",
+  "best-western-hotel-plaza-napoli",
+  "best-western-hotel-tritone-venezia",
+  "best-western-plus-hotel-bologna-venezia",
+  "bettoja-hotel-atlantico-roma",
+  "bettoja-hotel-massimo-d-azeglio-roma",
+  "bettoja-hotel-mediterraneo-roma",
+  "bulgari-hotel-milano-milano",
   "bulgari-hotel-roma",
+  "duomo-hotel-apartments-milano",
+  "eurostars-centrale-palace-palermo",
+  "excelsior-hotel-gallia-milano",
+  "four-seasons-hotel-milano",
+  "gold-tower-lifestyle-hotel-napoli",
+  "grand-hotel-cavour-firenze",
+  "grand-hotel-piazza-borsa-palermo",
+  "holiday-inn-napoli",
+  "hotel-accademia-verona",
+  "hotel-archimede-roma",
+  "hotel-astoria-genova",
+  "hotel-berchielli-firenze",
+  "hotel-brunelleschi-milano",
+  "hotel-colomba-d-oro-verona",
+  "hotel-continental-genova",
+  "hotel-de-russie-rome",
+  "hotel-degli-orafi-firenze",
+  "hotel-dei-pittori-torino",
+  "hotel-duomo-firenze",
+  "hotel-firenze-verona",
+  "hotel-hassler-roma",
+  "hotel-nh-genova-centro-genova",
+  "hotel-nh-palermo",
+  "hotel-nh-torino-centro-torino",
+  "hotel-orto-de-medici-firenze",
+  "hotel-palazzo-grillo-genova",
+  "hotel-plaza-venice-venezia",
+  "hotel-porta-san-mamolo-bologna",
+  "hotel-royal-continental-napoli",
+  "hotel-san-donato-bologna-centro-bologna",
+  "hotel-san-pietro-napoli",
+  "hotel-san-pietro-verona",
+  "hotel-the-square-milano-duomo-milano",
+  "hotel-victoria-torino",
+  "ih-hotels-milano-ambasciatori-milano",
+  "leonardo-royal-hotel-venice-mestre-venezia",
+  "mandarin-oriental-milano",
+  "moderno-hotel-roma-adults-only-bzar-hotels-roma",
+  "oriana-homel-verona",
+  "palazzo-brunaccini-boutique-hotel-palermo",
+  "park-hotel-ai-pini-venezia",
+  "phi-hotel-bologna",
+  "porta-di-castro-hotel-spa-palermo",
+  "rocco-forte-hotel-de-russie-roma",
+  "rome-cavalieri-a-waldorf-astoria-hotel-roma",
+  "starhotels-majestic-torino",
+  "starhotels-president-genova",
+  "the-corner-duomo-hotel-milano",
+  "the-st-regis-rome",
+  "turin-palace-hotel-true-stay-collection-torino",
 ]);

@@ -1,0 +1,834 @@
+{
+  "generated_at": "2026-12-13T18:29:34.819Z",
+  "candidates": [
+    {
+      "place_id": "ChIJOZm9OaRhLxMRHst-uYUrJ3o",
+      "name": "Bettoja Hotel Mediterraneo",
+      "address": "Via Cavour, 15, 00187 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 2740,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "mediterranean_restaurant",
+        "observation_deck",
+        "lodging",
+        "event_venue",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle centro Roma stazione Termini"
+    },
+    {
+      "place_id": "ChIJ0fI3qaFhLxMRs7-QOyAkNKU",
+      "name": "Hotel Archimede",
+      "address": "Via dei Mille, 19, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 2014,
+      "rating": 3.2,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle centro Roma stazione Termini"
+    },
+    {
+      "place_id": "ChIJ6dM9FqZhLxMRQ4sh1q7TANQ",
+      "name": "Bettoja Hotel Massimo d'Azeglio",
+      "address": "Via Cavour, 18, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 1766,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "convention_center",
+        "lodging",
+        "event_venue",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle centro Roma stazione Termini"
+    },
+    {
+      "place_id": "ChIJYWGbOKRhLxMRAXb-Q2o9PyI",
+      "name": "Bettoja Hotel Atlantico",
+      "address": "Via Cavour, 23, 00184 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 790,
+      "rating": 4,
+      "types": [
+        "hotel",
+        "business_center",
+        "lodging",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle centro Roma stazione Termini"
+    },
+    {
+      "place_id": "ChIJQX0t3KBhLxMRADDex7w2lxg",
+      "name": "Moderno Hotel Roma - Adults Only | BZAR hotels",
+      "address": "Via Magenta, 2, 00185 Roma RM",
+      "city": "Roma",
+      "user_rating_count": 641,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle centro Roma stazione Termini"
+    },
+    {
+      "place_id": "ChIJ7YMkh7Qh1RIRDxMRd2xZyLU",
+      "name": "Hotel Brunelleschi",
+      "address": "Via Flavio Baracchini, 12, 20123 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1970,
+      "rating": 4.1,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo"
+    },
+    {
+      "place_id": "ChIJvZrqeqnGhkcR3vPZgptLlhI",
+      "name": "Hotel The Square Milano Duomo",
+      "address": "Via Alberico Albricci, 2-4, 20123 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1674,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo"
+    },
+    {
+      "place_id": "ChIJ1wx_ta_GhkcRrF4QrCtCddk",
+      "name": "Duomo Hotel & Apartments",
+      "address": "Via S. Paolo, 13, 20121 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1331,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "apartment_complex",
+        "lodging",
+        "service",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo"
+    },
+    {
+      "place_id": "ChIJMfdyf6_GhkcR9H2XA1tpxw8",
+      "name": "iH Hotels Milano Ambasciatori",
+      "address": "Galleria del Corso, P.za Cesare Beccaria, 3, 20122 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1184,
+      "rating": 3.7,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo"
+    },
+    {
+      "place_id": "ChIJYTDRl8rHhkcRIMnc9-SVdN4",
+      "name": "The Corner Duomo Hotel",
+      "address": "Via Adalberto Catena, 2, 20121 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 513,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo"
+    },
+    {
+      "place_id": "ChIJp3sVQawJOxMRv9PjPp6hlhA",
+      "name": "Hotel Royal Continental",
+      "address": "Via Partenope, 38, 80121 Napoli NA",
+      "city": "Napoli",
+      "user_rating_count": 6164,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "event_venue",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Napoli centro"
+    },
+    {
+      "place_id": "ChIJ27NtrP-nOxMRzk0GSgHCWAg",
+      "name": "Holiday Inn Napoli",
+      "address": "Centro Direzionale - Isola E6, V. Domenico Aulisio, 80143 Napoli NA",
+      "city": "Napoli",
+      "user_rating_count": 4049,
+      "rating": 4,
+      "types": [
+        "hotel",
+        "fitness_center",
+        "gym",
+        "inn",
+        "business_center",
+        "lodging",
+        "swimming_pool",
+        "sports_activity_location",
+        "health",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Napoli centro"
+    },
+    {
+      "place_id": "ChIJrZ5xIRQIOxMR7oWd_x0kJJM",
+      "name": "Best Western Hotel Plaza",
+      "address": "P.za Principe Umberto, I, 23, 80142 Napoli NA",
+      "city": "Napoli",
+      "user_rating_count": 1423,
+      "rating": 4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Napoli centro"
+    },
+    {
+      "place_id": "ChIJQVg19m2nOxMRuTCKlAiH3Go",
+      "name": "Gold Tower Lifestyle Hotel - Napoli",
+      "address": "Via Brecce a S. Erasmo, 185, 80146 Napoli NA",
+      "city": "Napoli",
+      "user_rating_count": 1105,
+      "rating": 4.6,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Napoli centro"
+    },
+    {
+      "place_id": "ChIJfwIghBUIOxMReCxgip85fgw",
+      "name": "Hotel San Pietro",
+      "address": "Via San Pietro ad Aram, 18, 80139 Napoli NA",
+      "city": "Napoli",
+      "user_rating_count": 691,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "extended_stay_hotel",
+        "observation_deck",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Napoli centro"
+    },
+    {
+      "place_id": "ChIJu2QHVQFUKhMRLJ6_YDd5Qvc",
+      "name": "Grand Hotel Cavour",
+      "address": "Via del Proconsolo, 3, 50122 Firenze FI",
+      "city": "Firenze",
+      "user_rating_count": 1649,
+      "rating": 4.4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Firenze centro"
+    },
+    {
+      "place_id": "ChIJF_BUhBxUKhMRw5nEDOsKZXU",
+      "name": "Hotel Orto De' Medici",
+      "address": "Via S. Gallo, 30, 50129 Firenze FI",
+      "city": "Firenze",
+      "user_rating_count": 1559,
+      "rating": 4.8,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Firenze centro"
+    },
+    {
+      "place_id": "ChIJ848xlqpWKhMROxuq70GulAQ",
+      "name": "Hotel Berchielli",
+      "address": "Lungarno degli Acciaiuoli, 14, 50123 Firenze FI",
+      "city": "Firenze",
+      "user_rating_count": 837,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Firenze centro"
+    },
+    {
+      "place_id": "ChIJB8NyegBUKhMRZfC4ShEbwcg",
+      "name": "Hotel degli Orafi",
+      "address": "Lungarno degli Archibusieri, 4, 50122 Firenze FI",
+      "city": "Firenze",
+      "user_rating_count": 589,
+      "rating": 4.7,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Firenze centro"
+    },
+    {
+      "place_id": "ChIJz9rt2ANUKhMR1ox42Y0Niko",
+      "name": "Hotel Duomo Firenze",
+      "address": "Piazza del Duomo, 1, 50122 Firenze FI",
+      "city": "Firenze",
+      "user_rating_count": 527,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Firenze centro"
+    },
+    {
+      "place_id": "ChIJeXWZjyS0fkcRKHXcVZrJTGA",
+      "name": "Hotel Plaza Venice",
+      "address": "Viale Stazione, 36, 30171 Venezia VE",
+      "city": "Venezia",
+      "user_rating_count": 3909,
+      "rating": 4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Venezia Mestre stazione"
+    },
+    {
+      "place_id": "ChIJiXzdYCK0fkcRa3C_gc4f-0U",
+      "name": "Leonardo Royal Hotel Venice Mestre",
+      "address": "Via Ca' Marcello, 6, 30172 Venezia VE",
+      "city": "Venezia",
+      "user_rating_count": 2350,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Venezia Mestre stazione"
+    },
+    {
+      "place_id": "ChIJ9aCwZy20fkcROMdxETvFZKQ",
+      "name": "Park Hotel Ai Pini",
+      "address": "Via Miranese, 176, 30174 Venezia VE",
+      "city": "Venezia",
+      "user_rating_count": 1992,
+      "rating": 4.6,
+      "types": [
+        "hotel",
+        "mediterranean_restaurant",
+        "vegetarian_restaurant",
+        "banquet_hall",
+        "italian_restaurant",
+        "european_restaurant",
+        "lodging",
+        "event_venue",
+        "restaurant",
+        "food",
+        "service",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Venezia Mestre stazione"
+    },
+    {
+      "place_id": "ChIJOTQVhzqufkcRIYz5xcSfFNc",
+      "name": "Best Western Plus Hotel Bologna",
+      "address": "Via Piave, 214, 30171 Venezia VE",
+      "city": "Venezia",
+      "user_rating_count": 1981,
+      "rating": 4.4,
+      "types": [
+        "hotel",
+        "lodging",
+        "restaurant",
+        "food",
+        "service",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Venezia Mestre stazione"
+    },
+    {
+      "place_id": "ChIJn_k7giS0fkcRQ9IrP_KyYwI",
+      "name": "Best Western Hotel Tritone",
+      "address": "Viale Stazione, 16, 30171 Venezia VE",
+      "city": "Venezia",
+      "user_rating_count": 1332,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Venezia Mestre stazione"
+    },
+    {
+      "place_id": "ChIJ97gHJrzUf0cRbF6xI5q-wEE",
+      "name": "Hotel San Donato - Bologna centro",
+      "address": "Via Luigi Zamboni, 16, 40126 Bologna BO",
+      "city": "Bologna",
+      "user_rating_count": 1104,
+      "rating": 4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Bologna centro"
+    },
+    {
+      "place_id": "ChIJL6Vpc5XUf0cRDlGdb3kZZV4",
+      "name": "Phi Hotel Bologna",
+      "address": "Via de' Fusari, 9, 40123 Bologna BO",
+      "city": "Bologna",
+      "user_rating_count": 692,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "extended_stay_hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Bologna centro"
+    },
+    {
+      "place_id": "ChIJqUprYpXUf0cRRoXdR-gl0EI",
+      "name": "Art Hotel Commercianti",
+      "address": "Via de' Pignattari, 11, 40124 Bologna BO",
+      "city": "Bologna",
+      "user_rating_count": 690,
+      "rating": 4.7,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Bologna centro"
+    },
+    {
+      "place_id": "ChIJURsh98HUf0cRiCzvKvkeFfU",
+      "name": "Hotel Porta San Mamolo",
+      "address": "Vicolo del Falcone, 6/8, 40124 Bologna BO",
+      "city": "Bologna",
+      "user_rating_count": 652,
+      "rating": 4.4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Bologna centro"
+    },
+    {
+      "place_id": "ChIJSSzxnpXUf0cRWXbG0oLHQuw",
+      "name": "Art Hotel Orologio",
+      "address": "Piazzetta Giorgio Guazzaloca 10 C, Via IV Novembre, 10C, 40123 Bologna BO",
+      "city": "Bologna",
+      "user_rating_count": 441,
+      "rating": 4.6,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Bologna centro"
+    },
+    {
+      "place_id": "ChIJI0KBVmptiEcR8bbQJ34ZSQY",
+      "name": "Turin Palace Hotel | True Stay Collection",
+      "address": "Via Paolo Sacchi, 8, 10128 Torino TO",
+      "city": "Torino",
+      "user_rating_count": 3182,
+      "rating": 4.8,
+      "types": [
+        "hotel",
+        "lodging",
+        "spa",
+        "event_venue",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Torino centro"
+    },
+    {
+      "place_id": "ChIJa5NoiRBtiEcRuB84vpkQoII",
+      "name": "Hotel NH Torino Centro",
+      "address": "C.so Vittorio Emanuele II, 104, 10121 Torino TO",
+      "city": "Torino",
+      "user_rating_count": 2923,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Torino centro"
+    },
+    {
+      "place_id": "ChIJlyI6dmltiEcRDPW1IPRGexQ",
+      "name": "Starhotels Majestic",
+      "address": "C.so Vittorio Emanuele II, 54, 10123 Torino TO",
+      "city": "Torino",
+      "user_rating_count": 2428,
+      "rating": 4.4,
+      "types": [
+        "hotel",
+        "convention_center",
+        "extended_stay_hotel",
+        "lodging",
+        "event_venue",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Torino centro"
+    },
+    {
+      "place_id": "ChIJd-FvWG9tiEcR2lrgLtyR0a4",
+      "name": "Hotel Victoria Torino",
+      "address": "Via Nino Costa, 4, 10123 Torino TO",
+      "city": "Torino",
+      "user_rating_count": 1309,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "spa",
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Torino centro"
+    },
+    {
+      "place_id": "ChIJPwDE6n1tiEcRbaFzWK_j67g",
+      "name": "Hotel Dei Pittori",
+      "address": "Corso Regina Margherita, 57, 10124 Torino TO",
+      "city": "Torino",
+      "user_rating_count": 679,
+      "rating": 4.4,
+      "types": [
+        "hotel",
+        "italian_restaurant",
+        "lodging",
+        "european_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Torino centro"
+    },
+    {
+      "place_id": "ChIJaWEI6r9D0xIRjOQwnJ_1SVI",
+      "name": "Starhotels President",
+      "address": "Corte dei Lambruschini, 4, 16129 Genova GE",
+      "city": "Genova",
+      "user_rating_count": 2776,
+      "rating": 4,
+      "types": [
+        "hotel",
+        "convention_center",
+        "extended_stay_hotel",
+        "lodging",
+        "event_venue",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Genova centro"
+    },
+    {
+      "place_id": "ChIJlb5yzuhD0xIRxCo_6mZptOo",
+      "name": "Hotel NH Genova Centro",
+      "address": "Via Martin Piaggio, 11, 16122 Genova GE",
+      "city": "Genova",
+      "user_rating_count": 1933,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Genova centro"
+    },
+    {
+      "place_id": "ChIJ8Zl8FlhB0xIRJvhfLyXwDgQ",
+      "name": "Hotel Continental",
+      "address": "Via Arsenale di Terra, 1, 16126 Genova GE",
+      "city": "Genova",
+      "user_rating_count": 811,
+      "rating": 4.4,
+      "types": [
+        "hotel",
+        "lodging",
+        "spa",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Genova centro"
+    },
+    {
+      "place_id": "ChIJ7aSFqetD0xIRNpSAmwqIdxY",
+      "name": "Hotel Astoria",
+      "address": "Piazza Brignole, 4, 16122 Genova GE",
+      "city": "Genova",
+      "user_rating_count": 729,
+      "rating": 4.6,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Genova centro"
+    },
+    {
+      "place_id": "ChIJzzwoJOdD0xIRblbpJcSMVyU",
+      "name": "Hotel Palazzo Grillo",
+      "address": "Piazza delle Vigne, 4, 16123 Genova GE",
+      "city": "Genova",
+      "user_rating_count": 548,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "museum",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Genova centro"
+    },
+    {
+      "place_id": "ChIJw-4r60hff0cR13gI5t4W39g",
+      "name": "Hotel Accademia",
+      "address": "Via Scala, 12, 37121 Verona VR",
+      "city": "Verona",
+      "user_rating_count": 1324,
+      "rating": 4.7,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Verona centro"
+    },
+    {
+      "place_id": "ChIJzebMWEJff0cRL4NdjBe9Wqs",
+      "name": "Hotel Firenze",
+      "address": "Corso Porta Nuova, 88, 37122 Verona VR",
+      "city": "Verona",
+      "user_rating_count": 1271,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Verona centro"
+    },
+    {
+      "place_id": "ChIJzb3603Fff0cRNDmk6xL1aEE",
+      "name": "Hotel San Pietro",
+      "address": "Via Santa Teresa, 1, 37135 Verona VR",
+      "city": "Verona",
+      "user_rating_count": 824,
+      "rating": 4.4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Verona centro"
+    },
+    {
+      "place_id": "ChIJ__9vXU9ff0cR2NidYMzIqjo",
+      "name": "Oriana Homèl Verona",
+      "address": "Via Guglielmo Oberdan, 9, 37121 Verona VR",
+      "city": "Verona",
+      "user_rating_count": 487,
+      "rating": 4.9,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Verona centro"
+    },
+    {
+      "place_id": "ChIJ_eJVhUVff0cRkYeQExeKK1A",
+      "name": "Hotel Colomba d'Oro",
+      "address": "Via Carlo Cattaneo, 10, 37121 Verona VR",
+      "city": "Verona",
+      "user_rating_count": 481,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Verona centro"
+    },
+    {
+      "place_id": "ChIJYSbMTpPlGRMRlTY7KVojAWU",
+      "name": "Hotel NH Palermo",
+      "address": "Foro Italico Umberto I, 22/B, 90133 Palermo PA",
+      "city": "Palermo",
+      "user_rating_count": 3441,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Palermo centro"
+    },
+    {
+      "place_id": "ChIJrRLS74rlGRMRXoEQodLEOrM",
+      "name": "Eurostars Centrale Palace",
+      "address": "Via Vittorio Emanuele, 327, 90134 Palermo PA",
+      "city": "Palermo",
+      "user_rating_count": 1287,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "lodging",
+        "event_venue",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Palermo centro"
+    },
+    {
+      "place_id": "ChIJ55vUrYzlGRMRBiTa155CRKU",
+      "name": "Grand Hotel Piazza Borsa",
+      "address": "V. dei Cartari, 18, 90133 Palermo PA",
+      "city": "Palermo",
+      "user_rating_count": 1006,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "convention_center",
+        "lodging",
+        "spa",
+        "event_venue",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Palermo centro"
+    },
+    {
+      "place_id": "ChIJwyKBsmPvGRMR44TX0v7mtAg",
+      "name": "Porta di Castro Hotel & Spa",
+      "address": "Via Porta di Castro, 223, 90134 Palermo PA",
+      "city": "Palermo",
+      "user_rating_count": 580,
+      "rating": 4.7,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Palermo centro"
+    },
+    {
+      "place_id": "ChIJeS5PJYrlGRMRCWm_zaLu94g",
+      "name": "Palazzo Brunaccini Boutique Hotel",
+      "address": "Piazzetta Lucrezia Brunaccini, 10, 90139 Palermo PA",
+      "city": "Palermo",
+      "user_rating_count": 543,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "wedding_venue",
+        "lodging",
+        "spa",
+        "event_venue",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Palermo centro"
+    }
+  ]
+}
