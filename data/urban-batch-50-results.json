@@ -1,4 +1,7 @@
 {
+  "batch": "urban-3-4star-50",
+  "resolved_at": "2026-12-13T18:46:36.463Z",
+  "serper": "scripts/resolve-urban-batch-50-booking.mjs",
   "hotels": [
     {
       "place_id": "ChIJOZm9OaRhLxMRHst-uYUrJ3o",
@@ -21,7 +24,12 @@
       ],
       "discovery_query": "hotel 4 stelle centro Roma stazione Termini",
       "slug": "bettoja-hotel-mediterraneo-roma",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelmediterraneoroma.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Bettoja Hotel Mediterraneo\" Roma",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/hotelmediterraneoroma.it.html"
+      ]
     },
     {
       "place_id": "ChIJ0fI3qaFhLxMRs7-QOyAkNKU",
@@ -38,7 +46,12 @@
       ],
       "discovery_query": "hotel 4 stelle centro Roma stazione Termini",
       "slug": "hotel-archimede-roma",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/archimede-roma.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel Archimede\" Roma",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/archimede-roma.it.html"
+      ]
     },
     {
       "place_id": "ChIJ6dM9FqZhLxMRQ4sh1q7TANQ",
@@ -60,7 +73,12 @@
       ],
       "discovery_query": "hotel 4 stelle centro Roma stazione Termini",
       "slug": "bettoja-hotel-massimo-d-azeglio-roma",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelmassimodazeglioroma.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Bettoja Hotel Massimo d'Azeglio\" Roma",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/hotelmassimodazeglioroma.it.html"
+      ]
     },
     {
       "place_id": "ChIJYWGbOKRhLxMRAXb-Q2o9PyI",
@@ -79,7 +97,12 @@
       ],
       "discovery_query": "hotel 4 stelle centro Roma stazione Termini",
       "slug": "bettoja-hotel-atlantico-roma",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelatlanticoroma.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Bettoja Hotel Atlantico\" Roma",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/hotelatlanticoroma.it.html"
+      ]
     },
     {
       "place_id": "ChIJQX0t3KBhLxMRADDex7w2lxg",
@@ -96,7 +119,10 @@
       ],
       "discovery_query": "hotel 4 stelle centro Roma stazione Termini",
       "slug": "moderno-hotel-roma-adults-only-bzar-hotels-roma",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/smart-roma.it.html",
+      "booking_match_note": "Manual: WebSearch: Moderno Hotel Roma = smart-roma slug (B.ZAR)",
+      "serper_top_links": []
     },
     {
       "place_id": "ChIJ7YMkh7Qh1RIRDxMRd2xZyLU",
@@ -113,7 +139,12 @@
       ],
       "discovery_query": "hotel 4 stelle Milano centro Duomo",
       "slug": "hotel-brunelleschi-milano",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/brunelleschi.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel Brunelleschi\" Milano",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/brunelleschi.it.html"
+      ]
     },
     {
       "place_id": "ChIJvZrqeqnGhkcR3vPZgptLlhI",
@@ -130,7 +161,12 @@
       ],
       "discovery_query": "hotel 4 stelle Milano centro Duomo",
       "slug": "hotel-the-square-milano-duomo-milano",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/the-square-milano-duomo.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel The Square Milano Duomo\" Milano",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/the-square-milano-duomo.it.html"
+      ]
     },
     {
       "place_id": "ChIJ1wx_ta_GhkcRrF4QrCtCddk",
@@ -149,7 +185,12 @@
       ],
       "discovery_query": "hotel 4 stelle Milano centro Duomo",
       "slug": "duomo-hotel-apartments-milano",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/duomo-apartments-enjoy-palace.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Duomo Hotel & Apartments\" Milano",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/duomo-apartments-enjoy-palace.it.html"
+      ]
     },
     {
       "place_id": "ChIJMfdyf6_GhkcR9H2XA1tpxw8",
@@ -166,7 +207,12 @@
       ],
       "discovery_query": "hotel 4 stelle Milano centro Duomo",
       "slug": "ih-hotels-milano-ambasciatori-milano",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelambasciatori.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"iH Hotels Milano Ambasciatori\" Milano",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/hotelambasciatori.it.html"
+      ]
     },
     {
       "place_id": "ChIJYTDRl8rHhkcRIMnc9-SVdN4",
@@ -183,7 +229,12 @@
       ],
       "discovery_query": "hotel 4 stelle Milano centro Duomo",
       "slug": "the-corner-duomo-hotel-milano",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/the-corner-duomo-milano.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"The Corner Duomo Hotel\" Milano",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/the-corner-duomo-milano.it.html"
+      ]
     },
     {
       "place_id": "ChIJp3sVQawJOxMRv9PjPp6hlhA",
@@ -204,7 +255,12 @@
       ],
       "discovery_query": "hotel 4 stelle Napoli centro",
       "slug": "hotel-royal-continental-napoli",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/royalcontinentalnapoli.html",
+      "booking_match_note": "Manual: Serper retry simplified name",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/villa-in-bed.nl.html"
+      ]
     },
     {
       "place_id": "ChIJ27NtrP-nOxMRzk0GSgHCWAg",
@@ -229,7 +285,12 @@
       ],
       "discovery_query": "hotel 4 stelle Napoli centro",
       "slug": "holiday-inn-napoli",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/holiday-inn-naples.html",
+      "booking_match_note": "Manual: WebSearch: Holiday Inn Naples by IHG",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/cristeen-holiday-inn.et.html"
+      ]
     },
     {
       "place_id": "ChIJrZ5xIRQIOxMR7oWd_x0kJJM",
@@ -246,7 +307,12 @@
       ],
       "discovery_query": "hotel 4 stelle Napoli centro",
       "slug": "best-western-hotel-plaza-napoli",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelplazanapoli.es-ar.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Best Western Hotel Plaza\" Napoli",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/hotelplazanapoli.es-ar.html"
+      ]
     },
     {
       "place_id": "ChIJQVg19m2nOxMRuTCKlAiH3Go",
@@ -263,7 +329,12 @@
       ],
       "discovery_query": "hotel 4 stelle Napoli centro",
       "slug": "gold-tower-lifestyle-hotel-napoli",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/gold-tower-lifestyle.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Gold Tower Lifestyle Hotel - Napoli\" Napoli",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/gold-tower-lifestyle.it.html"
+      ]
     },
     {
       "place_id": "ChIJfwIghBUIOxMReCxgip85fgw",
@@ -282,7 +353,12 @@
       ],
       "discovery_query": "hotel 4 stelle Napoli centro",
       "slug": "hotel-san-pietro-napoli",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/san-pietro.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel San Pietro\" Napoli",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/san-pietro.it.html"
+      ]
     },
     {
       "place_id": "ChIJu2QHVQFUKhMRLJ6_YDd5Qvc",
@@ -299,7 +375,12 @@
       ],
       "discovery_query": "hotel 4 stelle Firenze centro",
       "slug": "grand-hotel-cavour-firenze",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/grandhotelcavour.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Grand Hotel Cavour\" Firenze",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/grandhotelcavour.it.html"
+      ]
     },
     {
       "place_id": "ChIJF_BUhBxUKhMRw5nEDOsKZXU",
@@ -316,7 +397,12 @@
       ],
       "discovery_query": "hotel 4 stelle Firenze centro",
       "slug": "hotel-orto-de-medici-firenze",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/ortodeimedici.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel Orto De' Medici\" Firenze",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/ortodeimedici.it.html"
+      ]
     },
     {
       "place_id": "ChIJ848xlqpWKhMROxuq70GulAQ",
@@ -333,7 +419,14 @@
       ],
       "discovery_query": "hotel 4 stelle Firenze centro",
       "slug": "hotel-berchielli-firenze",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/berchielli.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel Berchielli\" Firenze",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/berchielli.it.html",
+        "https://www.booking.com/hotel/it/donatello-penthouse.it.html",
+        "https://www.booking.com/hotel/it/michelangelo-penthouse.it.html"
+      ]
     },
     {
       "place_id": "ChIJB8NyegBUKhMRZfC4ShEbwcg",
@@ -350,7 +443,12 @@
       ],
       "discovery_query": "hotel 4 stelle Firenze centro",
       "slug": "hotel-degli-orafi-firenze",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/hoteldegliorafi.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel degli Orafi\" Firenze",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/hoteldegliorafi.it.html"
+      ]
     },
     {
       "place_id": "ChIJz9rt2ANUKhMR1ox42Y0Niko",
@@ -367,7 +465,12 @@
       ],
       "discovery_query": "hotel 4 stelle Firenze centro",
       "slug": "hotel-duomo-firenze",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelduomofirenze.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel Duomo Firenze\" Firenze",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/hotelduomofirenze.it.html"
+      ]
     },
     {
       "place_id": "ChIJeXWZjyS0fkcRKHXcVZrJTGA",
@@ -384,7 +487,10 @@
       ],
       "discovery_query": "hotel 4 stelle Venezia Mestre stazione",
       "slug": "hotel-plaza-venice-venezia",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/plaza-mestre.html",
+      "booking_match_note": "Manual: WebSearch: Hotel Plaza Mestre (Venice area)",
+      "serper_top_links": []
     },
     {
       "place_id": "ChIJiXzdYCK0fkcRa3C_gc4f-0U",
@@ -401,7 +507,12 @@
       ],
       "discovery_query": "hotel 4 stelle Venezia Mestre stazione",
       "slug": "leonardo-royal-hotel-venice-mestre-venezia",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/leonardo-royal-venice-mestre.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Leonardo Royal Hotel Venice Mestre\" Venezia",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/leonardo-royal-venice-mestre.it.html"
+      ]
     },
     {
       "place_id": "ChIJ9aCwZy20fkcROMdxETvFZKQ",
@@ -427,7 +538,12 @@
       ],
       "discovery_query": "hotel 4 stelle Venezia Mestre stazione",
       "slug": "park-hotel-ai-pini-venezia",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/park-ai-pini.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Park Hotel Ai Pini\" Venezia",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/park-ai-pini.it.html"
+      ]
     },
     {
       "place_id": "ChIJOTQVhzqufkcRIYz5xcSfFNc",
@@ -447,7 +563,14 @@
       ],
       "discovery_query": "hotel 4 stelle Venezia Mestre stazione",
       "slug": "best-western-plus-hotel-bologna-venezia",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/bestwestern.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Best Western Plus Hotel Bologna\" Venezia",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/bestwestern.it.html",
+        "https://www.booking.com/hotel/it/casa-da-miki-e-ico.it.html",
+        "https://www.booking.com/hotel/it/il-giovane-principe-di-venezia.tr.html"
+      ]
     },
     {
       "place_id": "ChIJn_k7giS0fkcRQ9IrP_KyYwI",
@@ -464,7 +587,14 @@
       ],
       "discovery_query": "hotel 4 stelle Venezia Mestre stazione",
       "slug": "best-western-hotel-tritone-venezia",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/tritoneveneziamestre.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Best Western Hotel Tritone\" Venezia",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/tritoneveneziamestre.it.html",
+        "https://www.booking.com/hotel/it/casa-da-miki-e-ico.it.html",
+        "https://www.booking.com/hotel/it/il-giovane-principe-di-venezia.de.html"
+      ]
     },
     {
       "place_id": "ChIJ97gHJrzUf0cRbF6xI5q-wEE",
@@ -481,7 +611,12 @@
       ],
       "discovery_query": "hotel 4 stelle Bologna centro",
       "slug": "hotel-san-donato-bologna-centro-bologna",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/best-western-san-donato.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel San Donato - Bologna centro\" Bologna",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/best-western-san-donato.it.html"
+      ]
     },
     {
       "place_id": "ChIJL6Vpc5XUf0cRDlGdb3kZZV4",
@@ -499,7 +634,14 @@
       ],
       "discovery_query": "hotel 4 stelle Bologna centro",
       "slug": "phi-hotel-bologna",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/alcappellorossohotelbologna.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Phi Hotel Bologna\" Bologna",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/alcappellorossohotelbologna.it.html",
+        "https://www.booking.com/hotel/it/light-house-osteria-nuova.en-gb.html",
+        "https://www.booking.com/hotel/it/loft-il-tiglio-open-space-loft-studio.is.html"
+      ]
     },
     {
       "place_id": "ChIJqUprYpXUf0cRRoXdR-gl0EI",
@@ -516,7 +658,14 @@
       ],
       "discovery_query": "hotel 4 stelle Bologna centro",
       "slug": "art-hotel-commercianti-bologna",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/commercianti.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Art Hotel Commercianti\" Bologna",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/commercianti.it.html",
+        "https://www.booking.com/hotel/it/loft-il-tiglio-open-space-loft-studio.is.html",
+        "https://www.booking.com/hotel/it/bilocale-con-terrazzo-trebbo-di-reno-bolognafiere.ru.html"
+      ]
     },
     {
       "place_id": "ChIJURsh98HUf0cRiCzvKvkeFfU",
@@ -533,7 +682,12 @@
       ],
       "discovery_query": "hotel 4 stelle Bologna centro",
       "slug": "hotel-porta-san-mamolo-bologna",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/vicino-al-areoporto.es-mx.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel Porta San Mamolo\" Bologna",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/vicino-al-areoporto.es-mx.html"
+      ]
     },
     {
       "place_id": "ChIJSSzxnpXUf0cRWXbG0oLHQuw",
@@ -550,7 +704,14 @@
       ],
       "discovery_query": "hotel 4 stelle Bologna centro",
       "slug": "art-hotel-orologio-bologna",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/orologiohotel.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Art Hotel Orologio\" Bologna",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/orologiohotel.it.html",
+        "https://www.booking.com/hotel/it/light-house-osteria-nuova.en-gb.html",
+        "https://www.booking.com/hotel/it/bilocale-con-terrazzo-trebbo-di-reno-bolognafiere.ru.html"
+      ]
     },
     {
       "place_id": "ChIJI0KBVmptiEcR8bbQJ34ZSQY",
@@ -571,7 +732,10 @@
       ],
       "discovery_query": "hotel 4 stelle Torino centro",
       "slug": "turin-palace-hotel-true-stay-collection-torino",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/turin-palace.html",
+      "booking_match_note": "Manual: Serper retry simplified name",
+      "serper_top_links": []
     },
     {
       "place_id": "ChIJa5NoiRBtiEcRuB84vpkQoII",
@@ -588,7 +752,12 @@
       ],
       "discovery_query": "hotel 4 stelle Torino centro",
       "slug": "hotel-nh-torino-centro-torino",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/nh-torino-ambasciatori.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel NH Torino Centro\" Torino",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/nh-torino-ambasciatori.it.html"
+      ]
     },
     {
       "place_id": "ChIJlyI6dmltiEcRDPW1IPRGexQ",
@@ -609,7 +778,14 @@
       ],
       "discovery_query": "hotel 4 stelle Torino centro",
       "slug": "starhotels-majestic-torino",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/hotel-majestic.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Starhotels Majestic\" Torino",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/hotel-majestic.it.html",
+        "https://www.booking.com/hotel/it/appartamento-comodo-a-mirafiori-santorelli-home.it.html",
+        "https://www.booking.com/hotel/it/storie-di-barriera.hi.html"
+      ]
     },
     {
       "place_id": "ChIJd-FvWG9tiEcR2lrgLtyR0a4",
@@ -628,7 +804,10 @@
       ],
       "discovery_query": "hotel 4 stelle Torino centro",
       "slug": "hotel-victoria-torino",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/victoria-torino.html",
+      "booking_match_note": "Manual: WebSearch: Hotel Victoria & Iside Spa Torino",
+      "serper_top_links": []
     },
     {
       "place_id": "ChIJPwDE6n1tiEcRbaFzWK_j67g",
@@ -649,7 +828,12 @@
       ],
       "discovery_query": "hotel 4 stelle Torino centro",
       "slug": "hotel-dei-pittori-torino",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/dei-pittori.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel Dei Pittori\" Torino",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/dei-pittori.it.html"
+      ]
     },
     {
       "place_id": "ChIJaWEI6r9D0xIRjOQwnJ_1SVI",
@@ -670,7 +854,12 @@
       ],
       "discovery_query": "hotel 4 stelle Genova centro",
       "slug": "starhotels-president-genova",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/president.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Starhotels President\" Genova",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/president.it.html"
+      ]
     },
     {
       "place_id": "ChIJlb5yzuhD0xIRxCo_6mZptOo",
@@ -687,7 +876,12 @@
       ],
       "discovery_query": "hotel 4 stelle Genova centro",
       "slug": "hotel-nh-genova-centro-genova",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/nh-genova-plaza.html",
+      "booking_match_note": "Manual: WebSearch: NH Genova Centro slug nh-genova-plaza",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/nh-genova-plaza.pl.html"
+      ]
     },
     {
       "place_id": "ChIJ8Zl8FlhB0xIRJvhfLyXwDgQ",
@@ -707,7 +901,12 @@
       ],
       "discovery_query": "hotel 4 stelle Genova centro",
       "slug": "hotel-continental-genova",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/savoia-genova.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel Continental\" Genova",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/savoia-genova.it.html"
+      ]
     },
     {
       "place_id": "ChIJ7aSFqetD0xIRNpSAmwqIdxY",
@@ -724,7 +923,12 @@
       ],
       "discovery_query": "hotel 4 stelle Genova centro",
       "slug": "hotel-astoria-genova",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/astoria-genova.it.html",
+      "booking_match_note": "Manual: Serper retry",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/aedeshotelastoria.html"
+      ]
     },
     {
       "place_id": "ChIJzzwoJOdD0xIRblbpJcSMVyU",
@@ -742,7 +946,14 @@
       ],
       "discovery_query": "hotel 4 stelle Genova centro",
       "slug": "hotel-palazzo-grillo-genova",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/palazzo-grillo.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel Palazzo Grillo\" Genova",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/palazzo-grillo.it.html",
+        "https://www.booking.com/hotel/it/casa-vincent-citta-metropolitana-di-genova.en-gb.html",
+        "https://www.booking.com/hotel/it/la-nuvole-residenza-d-epoca.it.html"
+      ]
     },
     {
       "place_id": "ChIJw-4r60hff0cR13gI5t4W39g",
@@ -759,7 +970,12 @@
       ],
       "discovery_query": "hotel 4 stelle Verona centro",
       "slug": "hotel-accademia-verona",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/accademia-verona.it.html",
+      "booking_match_note": "Manual: Serper retry",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/accademia-bologna.it.html"
+      ]
     },
     {
       "place_id": "ChIJzebMWEJff0cRL4NdjBe9Wqs",
@@ -776,7 +992,12 @@
       ],
       "discovery_query": "hotel 4 stelle Verona centro",
       "slug": "hotel-firenze-verona",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/firenze-srl.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel Firenze\" Verona",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/firenze-srl.it.html"
+      ]
     },
     {
       "place_id": "ChIJzb3603Fff0cRNDmk6xL1aEE",
@@ -793,11 +1014,18 @@
       ],
       "discovery_query": "hotel 4 stelle Verona centro",
       "slug": "hotel-san-pietro-verona",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/san-pietro-villafranca-di-verona.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel San Pietro\" Verona",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/hotelpietroverona.it.html",
+        "https://www.booking.com/hotel/it/san-pietro-villafranca-di-verona.it.html",
+        "https://www.booking.com/hotel/it/parc-san-pietro.it.html"
+      ]
     },
     {
       "place_id": "ChIJ__9vXU9ff0cR2NidYMzIqjo",
-      "name": "Oriana Hom\u00e8l Verona",
+      "name": "Oriana Homèl Verona",
       "address": "Via Guglielmo Oberdan, 9, 37121 Verona VR",
       "city": "Verona",
       "user_rating_count": 487,
@@ -810,7 +1038,12 @@
       ],
       "discovery_query": "hotel 4 stelle Verona centro",
       "slug": "oriana-homel-verona",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/oriana-suites-verona.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Oriana Homèl Verona\" Verona",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/oriana-suites-verona.it.html"
+      ]
     },
     {
       "place_id": "ChIJ_eJVhUVff0cRkYeQExeKK1A",
@@ -827,7 +1060,12 @@
       ],
       "discovery_query": "hotel 4 stelle Verona centro",
       "slug": "hotel-colomba-d-oro-verona",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/colomba-d-oro.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Hotel Colomba d'Oro\" Verona",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/colomba-d-oro.it.html"
+      ]
     },
     {
       "place_id": "ChIJYSbMTpPlGRMRlTY7KVojAWU",
@@ -844,7 +1082,14 @@
       ],
       "discovery_query": "hotel 4 stelle Palermo centro",
       "slug": "hotel-nh-palermo",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/jolly-palermo.it.html",
+      "booking_match_note": "Manual: Serper: NH Palermo legacy Jolly slug",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/jolly-palermo.pl.html",
+        "https://www.booking.com/hotel/it/jolly-palermo.hr.html",
+        "https://www.booking.com/hotel/it/jolly-palermo.sk.html"
+      ]
     },
     {
       "place_id": "ChIJrRLS74rlGRMRXoEQodLEOrM",
@@ -863,7 +1108,12 @@
       ],
       "discovery_query": "hotel 4 stelle Palermo centro",
       "slug": "eurostars-centrale-palace-palermo",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/eurostars-centrale-palace.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Eurostars Centrale Palace\" Palermo",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/eurostars-centrale-palace.it.html"
+      ]
     },
     {
       "place_id": "ChIJ55vUrYzlGRMRBiTa155CRKU",
@@ -887,7 +1137,12 @@
       ],
       "discovery_query": "hotel 4 stelle Palermo centro",
       "slug": "grand-hotel-piazza-borsa-palermo",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/grand-piazza-borsa.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Grand Hotel Piazza Borsa\" Palermo",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/grand-piazza-borsa.it.html"
+      ]
     },
     {
       "place_id": "ChIJwyKBsmPvGRMR44TX0v7mtAg",
@@ -904,7 +1159,10 @@
       ],
       "discovery_query": "hotel 4 stelle Palermo centro",
       "slug": "porta-di-castro-hotel-spa-palermo",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/porta-di-castro.it.html",
+      "booking_match_note": "Manual: Serper retry",
+      "serper_top_links": []
     },
     {
       "place_id": "ChIJeS5PJYrlGRMRCWm_zaLu94g",
@@ -927,7 +1185,13 @@
       ],
       "discovery_query": "hotel 4 stelle Palermo centro",
       "slug": "palazzo-brunaccini-boutique-hotel-palermo",
-      "import_ok": true
+      "import_ok": true,
+      "booking_com_url": "https://www.booking.com/hotel/it/palazzo-brunaccini.it.html",
+      "booking_match_note": "Serper pick; query=site:booking.com/hotel \"Palazzo Brunaccini Boutique Hotel\" Palermo",
+      "serper_top_links": [
+        "https://www.booking.com/hotel/it/palazzo-brunaccini.it.html"
+      ]
     }
-  ]
+  ],
+  "mapped_count": 50
 }
