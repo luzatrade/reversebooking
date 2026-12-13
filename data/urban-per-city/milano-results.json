@@ -1,0 +1,781 @@
+{
+  "hotels": [
+    {
+      "place_id": "ChIJG5wkscfGhkcRxl6WAL7Vp3I",
+      "name": "Hotel ibis Milano Centro",
+      "address": "Cin: It015146a12holv2mz, Via Camillo Finocchiaro Aprile, 2, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 9349,
+      "rating": 3.9,
+      "types": [
+        "hotel",
+        "lodging",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Milano Porta Nuova",
+      "slug": "hotel-ibis-milano-centro-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJMQm1f-TFhkcRG5nFM0hVU64",
+      "name": "Novotel Milano Linate Aeroporto",
+      "address": "Via Mecenate, 121, 20138 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 5359,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "lodging",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Linate aeroporto",
+      "slug": "novotel-milano-linate-aeroporto-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJ9YxrLcjGhkcR3da4FUgJU7I",
+      "name": "Hotel NH Collection Milano Touring",
+      "address": "Via Iginio Ugo Tarchetti, 2, 20121 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 4879,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Milano Porta Nuova",
+      "slug": "hotel-nh-collection-milano-touring-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJWQnQFMXGhkcRQG23k31e4b0",
+      "name": "Glam Hotel",
+      "address": "Piazza Duca d'Aosta, 4/6, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 3664,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo",
+      "slug": "glam-hotel-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJryjTfKnGhkcRL9k5IKNNy90",
+      "name": "Hotel Dei Cavalieri Milano Duomo",
+      "address": "Piazza Giuseppe Missori, 1, 20123 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 3352,
+      "rating": 4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo",
+      "slug": "hotel-dei-cavalieri-milano-duomo-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJ37CX--7qhkcR5tPVBaQKysk",
+      "name": "Hotel NH Milano Fiera",
+      "address": "Viale degli Alberghi, 1, 20017 Rho MI",
+      "city": "Milano",
+      "user_rating_count": 3178,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Rho Fiera",
+      "slug": "hotel-nh-milano-fiera-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJYcCAjsjGhkcRBz3xeqNkCRU",
+      "name": "The Westin Palace Milan",
+      "address": "Piazza della Repubblica, 20, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 3051,
+      "rating": 4.4,
+      "types": [
+        "hotel",
+        "wedding_venue",
+        "lodging",
+        "event_venue",
+        "service",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Milano Porta Nuova",
+      "slug": "the-westin-palace-milan-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJsfkXJd3GhkcR-7MvSj_q97U",
+      "name": "Doria Grand Hotel",
+      "address": "Vle Andrea Doria, 22, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 2958,
+      "rating": 4.1,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo",
+      "slug": "doria-grand-hotel-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJ5WPqpcXGhkcRrOGVM1wS6nQ",
+      "name": "Hotel Berna",
+      "address": "Via Napo Torriani, 18, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 2799,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo",
+      "slug": "hotel-berna-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJ7SVZj8PGhkcRCUAEwbE0ZJ8",
+      "name": "Spice Hotel Milano",
+      "address": "Via Vitruvio, 48, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 2776,
+      "rating": 4.1,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Stazione Centrale",
+      "slug": "spice-hotel-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJN4-HCcXGhkcR-b2GapVA1BQ",
+      "name": "c-hotels Atlantic Milano",
+      "address": "Via Napo Torriani, 24, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 2482,
+      "rating": 4.4,
+      "types": [
+        "hotel",
+        "lodging",
+        "event_venue",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Stazione Centrale",
+      "slug": "c-hotels-atlantic-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJg2gqc2vrhkcR3EnC79cPVg8",
+      "name": "Italiana Hotels Milano Rho Fiera",
+      "address": "Via Alessandro Volta, 54, 20017 Rho MI",
+      "city": "Milano",
+      "user_rating_count": 2033,
+      "rating": 4.1,
+      "types": [
+        "hotel",
+        "lodging",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Rho Fiera",
+      "slug": "italiana-hotels-milano-rho-fiera-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJBWsDi6CUhkcR-4IXniork2M",
+      "name": "ibis Milano Fiera",
+      "address": "Via Pirelli, 4, 20045 Lainate MI",
+      "city": "Milano",
+      "user_rating_count": 1903,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Rho Fiera",
+      "slug": "ibis-milano-fiera-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJ2xfD9NDGhkcR35eMRTufEqo",
+      "name": "Best Western Hotel Madison",
+      "address": "Via Privata Leopoldo Gasparotto, 8, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1649,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Stazione Centrale",
+      "slug": "best-western-hotel-madison-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJoblDc8XGhkcRRRp9eRqFDxg",
+      "name": "Just Hotel",
+      "address": "Via Napo Torriani, 29, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1620,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo",
+      "slug": "just-hotel-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJCUdkK8TGhkcRufDpbX6Kovg",
+      "name": "Hotel delle Nazioni",
+      "address": "Via Alfredo Cappellini, 18, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1499,
+      "rating": 4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Stazione Centrale",
+      "slug": "hotel-delle-nazioni-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJHeUwu8fGhkcRZtdvg5z_xZU",
+      "name": "Hotel NH Milano Machiavelli",
+      "address": "Via Lazzaretto, 5, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1429,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Milano Porta Nuova",
+      "slug": "hotel-nh-milano-machiavelli-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJe6OzfMnGhkcR_0qYmATNj5E",
+      "name": "Hotel Windsor Milano",
+      "address": "V. Galileo Galilei, 2, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1398,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Milano Porta Nuova",
+      "slug": "hotel-windsor-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJx9LAD8nGhkcRmqwA3l1CZNc",
+      "name": "ME Milan Il Duca",
+      "address": "Piazza della Repubblica, 13, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1346,
+      "rating": 4.6,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Milano Porta Nuova",
+      "slug": "me-milan-il-duca-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJX63sLTLHhkcR09qPbQ6hm-k",
+      "name": "Heart Hotel Milano",
+      "address": "Piazzale Principessa Clotilde, 10, 20121 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1309,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Milano Porta Nuova",
+      "slug": "heart-hotel-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJE4JAB7fGhkcRT9CUeq_hjMg",
+      "name": "Hotel Manin",
+      "address": "Via Daniele Manin, 7, 20121 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1270,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Milano Porta Nuova",
+      "slug": "hotel-manin-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJKfsXfMvGhkcRDNphDGuRBcQ",
+      "name": "Hotel NH Collection Milano Porta Nuova",
+      "address": "Via Melchiorre Gioia, 6, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1260,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Milano Porta Nuova",
+      "slug": "hotel-nh-collection-milano-porta-nuova-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJBZOPBcfGhkcRmXBLCAffFA0",
+      "name": "Hotel Sanpi",
+      "address": "Via Lazzaro Palazzi, 18, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1215,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo",
+      "slug": "hotel-sanpi-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJ_TE2C8XGhkcRIzZ9NunM7WA",
+      "name": "Hotel Bernina Milano",
+      "address": "Via Napo Torriani, 27, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1192,
+      "rating": 4.1,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Stazione Centrale",
+      "slug": "hotel-bernina-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJu-C6EMXGhkcRIqluqwdZl_c",
+      "name": "HD8 Hotel Milano",
+      "address": "Piazza Duca d'Aosta, 8, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1166,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo",
+      "slug": "hd8-hotel-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJcxvzDMXGhkcRShyPRwnmCaE",
+      "name": "Smart Hotel Milano",
+      "address": "Via Napo Torriani, 28, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1118,
+      "rating": 4.4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Stazione Centrale",
+      "slug": "smart-hotel-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJSVLO2rbGhkcRgBMKDZkHuXc",
+      "name": "Hotel Cavour Milano",
+      "address": "Via Fatebenefratelli, 21, 20121 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1115,
+      "rating": 4.2,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Milano Porta Nuova",
+      "slug": "hotel-cavour-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJu5zKp8PGhkcRPziL9NPPdig",
+      "name": "The Best Hotel",
+      "address": "Via Benedetto Marcello, 83, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1083,
+      "rating": 3.7,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Stazione Centrale",
+      "slug": "the-best-hotel-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJr3yWscbHhkcRs5Y0_nODlsU",
+      "name": "INNSiDE by Meli\u00e1 Milano Torre GalFa",
+      "address": "Via Generale, Via Gustavo Fara, 41, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 1017,
+      "rating": 4.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo",
+      "slug": "innside-by-melia-milano-torre-galfa-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJpTGmotDGhkcR11_qzUbjtQI",
+      "name": "Hotel Dem\u00f3",
+      "address": "Via Tonale, 14, 20125 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 957,
+      "rating": 3.2,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Stazione Centrale",
+      "slug": "hotel-demo-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJ84ZMxcjGhkcRLczom4dtbGg",
+      "name": "Hotel Mediolanum",
+      "address": "Via Mauro Macchi, 1, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 955,
+      "rating": 4.1,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo",
+      "slug": "hotel-mediolanum-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJ5aIQvdDGhkcRM_ROmZH959A",
+      "name": "Club Hotel",
+      "address": "Via Copernico, 18, 20125 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 936,
+      "rating": 3.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Stazione Centrale",
+      "slug": "club-hotel-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJZb5ze1HBhkcRhYJU3-u4AZ0",
+      "name": "King Mokinba Hotels",
+      "address": "Corso Magenta, 19, 20123 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 927,
+      "rating": 3.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo",
+      "slug": "king-mokinba-hotels-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJcT8Gy0jPhkcR7y1PeUF-P78",
+      "name": "Hotel NH Linate",
+      "address": "Via A. Grandi, 12, 20068 Peschiera Borromeo MI",
+      "city": "Milano",
+      "user_rating_count": 819,
+      "rating": 3.9,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Linate aeroporto",
+      "slug": "hotel-nh-linate-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJuyowf8jGhkcRvvLOmknD34M",
+      "name": "Baviera Mokinba Hotels",
+      "address": "Via Panfilo Castaldi, 7, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 815,
+      "rating": 3.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Milano Porta Nuova",
+      "slug": "baviera-mokinba-hotels-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJ5T8dPH3JhkcRd6oxtGkqDig",
+      "name": "Belstay Milano Linate",
+      "address": "Via Bruno Buozzi, 2, 20068 Peschiera Borromeo MI",
+      "city": "Milano",
+      "user_rating_count": 710,
+      "rating": 4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Linate aeroporto",
+      "slug": "belstay-milano-linate-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJr1-E98TGhkcR5a1h7Dke6Zw",
+      "name": "Hotel Vitruvio By CP HOTELS",
+      "address": "Via Vitruvio, 43, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 565,
+      "rating": 3.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Stazione Centrale",
+      "slug": "hotel-vitruvio-by-cp-hotels-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJr86ubsHGhkcRMnmvx98yf4c",
+      "name": "Hotel Nettuno",
+      "address": "Via Alessandro Tadino, 27, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 552,
+      "rating": 3.5,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Stazione Centrale",
+      "slug": "hotel-nettuno-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJmzRCi5vHhkcRIVsJKGtWhZg",
+      "name": "Scarlatti Hotel Milano",
+      "address": "Via Domenico Scarlatti, 22, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 549,
+      "rating": 4.4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Stazione Centrale",
+      "slug": "scarlatti-hotel-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJvwA2X6nHhkcROGzSdQArMjM",
+      "name": "iH Hotels Milano Centrale",
+      "address": "Via Antonio da Recanate, 4, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 539,
+      "rating": 4.1,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel 4 stelle Milano centro Duomo",
+      "slug": "ih-hotels-milano-centrale-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJA0Kkl-P9f0cRvt5MgU6-LWA",
+      "name": "Hotel Fiera Rho",
+      "address": "Via Ludovico Ariosto, 29, 20017 Rho MI",
+      "city": "Milano",
+      "user_rating_count": 521,
+      "rating": 3.9,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Rho Fiera",
+      "slug": "hotel-fiera-rho-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJEd6HIYPrhkcRf99qtaV9uDE",
+      "name": "Monica Hotel Fiera",
+      "address": "Via Olivetti, 1/3, 20006 Pregnana Milanese MI",
+      "city": "Milano",
+      "user_rating_count": 511,
+      "rating": 4.3,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Rho Fiera",
+      "slug": "monica-hotel-fiera-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJL2BpbdzGhkcRmbZk7KcrCpo",
+      "name": "Hotel Vintage Milano Centrale",
+      "address": "Via Soperga, 19, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 491,
+      "rating": 2.6,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Stazione Centrale",
+      "slug": "hotel-vintage-milano-centrale-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJJ-k1vMfGhkcRxNxIGzpWwS4",
+      "name": "Hotel Brianza",
+      "address": "Via Panfilo Castaldi, 16, 20124 Milano MI",
+      "city": "Milano",
+      "user_rating_count": 465,
+      "rating": 3.7,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel business Milano Porta Nuova",
+      "slug": "hotel-brianza-milano",
+      "import_ok": true
+    },
+    {
+      "place_id": "ChIJX4MTsRXrhkcRc5v08bKLuZA",
+      "name": "Hotel Esperia",
+      "address": "Piazza della Libert\u00e0, 2, 20017 Rho MI",
+      "city": "Milano",
+      "user_rating_count": 429,
+      "rating": 4,
+      "types": [
+        "hotel",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "discovery_query": "hotel Milano Rho Fiera",
+      "slug": "hotel-esperia-milano",
+      "import_ok": true
+    }
+  ]
+}
