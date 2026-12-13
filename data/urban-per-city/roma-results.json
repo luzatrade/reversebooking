@@ -16,7 +16,9 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "b-b-hotel-roma-trastevere-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-roma21.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"B&B HOTEL Roma Trastevere\" Roma"
     },
     {
       "place_id": "ChIJ8fpdxqVhLxMRHX2Ds00WftQ",
@@ -34,11 +36,13 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "best-western-plus-hotel-universo-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/best-western-plus-universo.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Best Western Plus Hotel Universo\" Roma"
     },
     {
       "place_id": "ChIJk6d0a6RhLxMRVH_wYTNrTDQ",
-      "name": "UNAHOTELS Dec\u00f2",
+      "name": "UNAHOTELS Decò",
       "address": "Via Giovanni Amendola, 57, 00185 Roma RM",
       "city": "Roma",
       "user_rating_count": 2789,
@@ -54,7 +58,10 @@
       "discovery_query": "hotel 4 stelle Roma Termini",
       "slug": "unahotels-deco-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/una-roma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"UNAHOTELS Decò\" Roma",
+      "booking_match_note": "Manual: verified Booking property page (corrected Serper mispick)"
     },
     {
       "place_id": "ChIJOZm9OaRhLxMRHst-uYUrJ3o",
@@ -78,7 +85,9 @@
       "discovery_query": "hotel 4 stelle Roma Termini",
       "slug": "bettoja-hotel-mediterraneo-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelmediterraneoroma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Bettoja Hotel Mediterraneo\" Roma"
     },
     {
       "place_id": "ChIJQRmRLqFhLxMR4PWnoX8m9sU",
@@ -97,7 +106,9 @@
       "discovery_query": "hotel 4 stelle Roma Termini",
       "slug": "best-western-premier-hotel-royal-santina-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotel-royal-santina.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Best Western Premier Hotel Royal Santina\" Roma"
     },
     {
       "place_id": "ChIJ-XEpPK9hLxMRCnJJKst12y4",
@@ -115,7 +126,9 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "hotel-artemide-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/artemide.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Artemide\" Roma"
     },
     {
       "place_id": "ChIJ0ZzSX69hLxMR8cWy5M46zsQ",
@@ -133,7 +146,9 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "iq-hotel-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/iq-roma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"iQ Hotel Roma\" Roma"
     },
     {
       "place_id": "ChIJ0fI3qaFhLxMRs7-QOyAkNKU",
@@ -151,7 +166,9 @@
       "discovery_query": "hotel 4 stelle Roma Termini",
       "slug": "hotel-archimede-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/archimede-roma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Archimede\" Roma"
     },
     {
       "place_id": "ChIJgd0zh6NhLxMRDXp7KxDK9VA",
@@ -177,7 +194,9 @@
       "discovery_query": "hotel 4 stelle Roma Termini",
       "slug": "hotel-ariston-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/ariston-roma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Ariston\" Roma"
     },
     {
       "place_id": "ChIJhzVE0aVhLxMRd3kdL7GlRlA",
@@ -195,7 +214,9 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "hotel-nord-nuova-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelnordroma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Nord Nuova Roma\" Roma"
     },
     {
       "place_id": "ChIJ6dM9FqZhLxMRQ4sh1q7TANQ",
@@ -218,7 +239,9 @@
       "discovery_query": "hotel 4 stelle Roma Termini",
       "slug": "bettoja-hotel-massimo-d-azeglio-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelmassimodazeglioroma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Bettoja Hotel Massimo d'Azeglio\" Roma"
     },
     {
       "place_id": "ChIJSVFJZ6RhLxMRuJw1YjIB1tQ",
@@ -236,7 +259,9 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-california-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/california-roma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel California\" Roma"
     },
     {
       "place_id": "ChIJMbC-nKNhLxMRAbgLIU7f208",
@@ -256,7 +281,9 @@
       "discovery_query": "hotel 4 stelle Roma Termini",
       "slug": "hotel-morgana-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelmorganaroma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Morgana\" Roma"
     },
     {
       "place_id": "ChIJs9-giKRhLxMR2tJ0iOBPupY",
@@ -283,7 +310,9 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "hotel-palladium-palace-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/palladium.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Palladium Palace\" Roma"
     },
     {
       "place_id": "ChIJP33tZqRhLxMRD4Ag5fxzTVY",
@@ -301,7 +330,9 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-serena-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/serena-roma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Serena\" Roma"
     },
     {
       "place_id": "ChIJkQGMsaRhLxMRsXoY9toq-xo",
@@ -319,7 +350,9 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-d-este-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/d-este.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel d'Este\" Roma"
     },
     {
       "place_id": "ChIJqaAJh7dhLxMRV_hElem9GTE",
@@ -337,7 +370,9 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "the-cross-hotel-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelbledrome.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"The Cross Hotel\" Roma"
     },
     {
       "place_id": "ChIJJ4pNobphLxMRpFOgm0xMb8Q",
@@ -356,7 +391,9 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "hotel-colosseum-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelcolosseum.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Colosseum\" Roma"
     },
     {
       "place_id": "ChIJi3ORaaBhLxMRXGusTKRtAFk",
@@ -374,7 +411,9 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "the-liberty-boutique-hotel-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/the-liberty-boutique.html",
+      "booking_serper_query": "site:booking.com/hotel \"The Liberty Boutique Hotel\" Roma"
     },
     {
       "place_id": "ChIJpwiygqFhLxMRv0XjLP1ifkk",
@@ -392,7 +431,9 @@
       "discovery_query": "hotel 4 stelle Roma Termini",
       "slug": "hotel-aphrodite-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/aphrodite.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Aphrodite\" Roma"
     },
     {
       "place_id": "ChIJl7lDVKdhLxMRuTaYlHUqvd8",
@@ -410,7 +451,9 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "hotel-camelia-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/camelia.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Camelia Roma\" Roma"
     },
     {
       "place_id": "ChIJT5F8Q7hhLxMRqJm2JfhTtlQ",
@@ -428,12 +471,15 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "room-mate-collection-mia-rome-colosseum-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/capo-d-africa.html",
+      "booking_serper_query": "site:booking.com/hotel \"Room Mate Collection Mia, Rome Colosseum\" Roma",
+      "booking_match_note": "Manual: verified Booking property page (corrected Serper mispick)"
     },
     {
       "place_id": "ChIJ1RZ5BFVgLxMRR4zYhtRwwYQ",
       "name": "Hotel Condotti",
-      "address": "V. M\u00e0rio de' Fiori, 37, 00187 Roma RM",
+      "address": "V. Màrio de' Fiori, 37, 00187 Roma RM",
       "city": "Roma",
       "user_rating_count": 858,
       "rating": 4.1,
@@ -446,7 +492,9 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "hotel-condotti-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/condotti.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Condotti\" Roma"
     },
     {
       "place_id": "ChIJN8-Dl6BhLxMRIkyasCyVH70",
@@ -464,7 +512,9 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "hotel-alpi-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/alpi.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Alpi\" Roma"
     },
     {
       "place_id": "ChIJQbOguU9gLxMRC6A-qd3kAMg",
@@ -482,7 +532,9 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "palazzo-navona-hotel-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/palazzo-navona-roma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Palazzo Navona Hotel\" Roma"
     },
     {
       "place_id": "ChIJQRwHCqFhLxMR27RrZuMDQeo",
@@ -500,7 +552,9 @@
       "discovery_query": "hotel 4 stelle Roma Termini",
       "slug": "hotel-luce-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/luce.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Luce\" Roma"
     },
     {
       "place_id": "ChIJYWGbOKRhLxMRAXb-Q2o9PyI",
@@ -520,7 +574,9 @@
       "discovery_query": "hotel 4 stelle Roma Termini",
       "slug": "bettoja-hotel-atlantico-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelatlanticoroma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Bettoja Hotel Atlantico\" Roma"
     },
     {
       "place_id": "ChIJzeM3gvlgLxMRNRzhL_jOBGo",
@@ -538,7 +594,9 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "river-palace-hotel-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/riverpalacehotel.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"River Palace Hotel\" Roma"
     },
     {
       "place_id": "ChIJV7siZaNhLxMRxioBN4PAsRc",
@@ -556,7 +614,9 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-terminal-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/terminal-roma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Terminal Roma\" Roma"
     },
     {
       "place_id": "ChIJBfgBfqRhLxMR-LumIQ4DWtw",
@@ -574,7 +634,9 @@
       "discovery_query": "hotel 4 stelle Roma Termini",
       "slug": "hotel-champagne-palace-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/champagne-palace.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Champagne Palace\" Roma"
     },
     {
       "place_id": "ChIJy5zMZKNhLxMR0tAfff-XQ2g",
@@ -592,7 +654,9 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-igea-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/igea-roma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Igea Roma\" Roma"
     },
     {
       "place_id": "ChIJjROyfrthLxMRyoV_UmkzzGk",
@@ -610,7 +674,9 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-amalfi-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/amalfi-roma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Amalfi\" Roma"
     },
     {
       "place_id": "ChIJMSW4SFZhLxMROsWt9zYKxL4",
@@ -628,7 +694,9 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "hotel-77-seventy-seven-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/77-seventy-seven-maison-d-39-art-collection.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel 77 Seventy Seven\" Roma"
     },
     {
       "place_id": "ChIJgWzUhqRhLxMRT1QETAaS7IE",
@@ -646,7 +714,9 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-romantica-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/romantica.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel RomAntica\" Roma"
     },
     {
       "place_id": "ChIJrTYtlZZhLxMR7WLG1o4NpjE",
@@ -664,7 +734,10 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-infinito-gruppo-blam-hotels-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/prestige-portamaggiore.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Infinito - GRUPPO BLAM HOTELS\" Roma",
+      "booking_match_note": "Manual: verified Booking property page (corrected Serper mispick)"
     },
     {
       "place_id": "ChIJQX0t3KBhLxMRADDex7w2lxg",
@@ -682,7 +755,9 @@
       "discovery_query": "hotel 4 stelle Roma Termini",
       "slug": "moderno-hotel-roma-adults-only-bzar-hotels-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_com_url": "https://www.booking.com/hotel/it/smart-roma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Moderno Hotel Roma - Adults Only | BZAR hotels\" Roma",
+      "booking_match_note": "Manual: WebSearch verified canonical IT property URL"
     },
     {
       "place_id": "ChIJfZiP1ZBhLxMR06mSeePfvWg",
@@ -700,7 +775,10 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-center-3-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/vicious.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Center 3\" Roma",
+      "booking_match_note": "Manual: verified Booking property page (corrected Serper mispick)"
     },
     {
       "place_id": "ChIJoUiZQkxgLxMRnMFawmN7-KE",
@@ -718,7 +796,9 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "otivm-hotel-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/otivm.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Otivm Hotel\" Roma"
     },
     {
       "place_id": "ChIJHQCjEKthLxMRg062WMsNc8M",
@@ -737,7 +817,10 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "hotel-cecil-rome-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "not_on_booking",
+      "booking_com_url": null,
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Cecil Rome\" Roma",
+      "booking_match_note": "No Booking.com listing found (Serper + WebSearch); property may be direct-only"
     },
     {
       "place_id": "ChIJ53NHY6RhLxMRjQR8rq7dy5A",
@@ -756,7 +839,9 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-milo-gi-al-srl-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_com_url": "https://www.booking.com/hotel/it/milo.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Milo Gi. Al. Srl\" Roma",
+      "booking_match_note": "Manual: WebSearch verified canonical IT property URL"
     },
     {
       "place_id": "ChIJiTnfXU9gLxMRfgMOAOickbM",
@@ -774,11 +859,13 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "hotel-campo-de-fiori-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/campo-de-fiori.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Campo de' Fiori\" Roma"
     },
     {
       "place_id": "ChIJk-zDd6FhLxMRtkj8rZBPGs8",
-      "name": "Hotel Agor\u00e0 Roma",
+      "name": "Hotel Agorà Roma",
       "address": "Via Marsala, 80, 00185 Roma RM",
       "city": "Roma",
       "user_rating_count": 471,
@@ -792,7 +879,9 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-agora-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/agora-roma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Agorà Roma\" Roma"
     },
     {
       "place_id": "ChIJ-QuifqRhLxMR27BlYRNV52Q",
@@ -810,7 +899,9 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-max-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/max.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Max Roma\" Roma"
     },
     {
       "place_id": "ChIJXS5TY5ZhLxMR3_92ukahXrg",
@@ -829,7 +920,9 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-novecento-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/novecento-roma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Novecento Roma\" Roma"
     },
     {
       "place_id": "ChIJX0_nPJdhLxMR4-DMrVEucXk",
@@ -847,12 +940,14 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-balilla-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/balilla.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Balilla\" Roma"
     },
     {
       "place_id": "ChIJEakripdhLxMRSICmxYkObXs",
       "name": "Hotel Caracciolo Roma",
-      "address": "V. Cair\u00f2li, 86, 00185 Roma RM",
+      "address": "V. Cairòli, 86, 00185 Roma RM",
       "city": "Roma",
       "user_rating_count": 323,
       "rating": 4,
@@ -865,7 +960,9 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-caracciolo-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/caracciolo-roma.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Caracciolo Roma\" Roma"
     },
     {
       "place_id": "ChIJ7cKsrqRhLxMRrVxbTtbR5CA",
@@ -883,7 +980,9 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-montreal-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/montreal-roma2.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Montreal\" Roma"
     },
     {
       "place_id": "ChIJF5q1MJdhLxMRXQeua3zTQN0",
@@ -901,7 +1000,9 @@
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "slug": "hotel-giolitti-rome-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_com_url": "https://www.booking.com/hotel/it/gordon.html",
+      "booking_serper_query": "site:booking.com/hotel \"Hotel Giolitti | Rome\" Roma",
+      "booking_match_note": "Manual: WebSearch verified canonical IT property URL"
     },
     {
       "place_id": "ChIJVXbVECRhLxMRIutPyLJNmm8",
@@ -919,7 +1020,9 @@
       "discovery_query": "hotel 4 stelle Roma Termini",
       "slug": "47-steps-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/47-steps.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"47 Steps\" Roma"
     },
     {
       "place_id": "ChIJ8dKSLqhhLxMRVT2Z7rzxQLI",
@@ -937,7 +1040,9 @@
       "discovery_query": "hotel business Roma centro",
       "slug": "residenza-roma-centro-roma",
       "import_ok": true,
-      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale)."
+      "booking_error": "SERPER_API_KEY mancante (Cursor Secrets o env locale).",
+      "booking_com_url": "https://www.booking.com/hotel/it/relais-ottocento.it.html",
+      "booking_serper_query": "site:booking.com/hotel \"Residenza Roma Centro\" Roma"
     }
   ]
 }
