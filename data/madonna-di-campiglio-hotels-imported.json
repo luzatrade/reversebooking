@@ -1,0 +1,129 @@
+{
+  "imported": [
+    {
+      "id": "bde08076-1fa5-4802-b356-300fd1933bf6",
+      "slug": "dv-chalet-madonna-di-campiglio",
+      "nome": "DV Chalet Boutique Hotel & Spa",
+      "booking_com_url": "https://www.booking.com/hotel/it/dv-chalet-boutique-hotel-spa.it.html",
+      "seo_indexable": true,
+      "photos": 4,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/dv-chalet-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/dv-chalet-madonna-di-campiglio"
+    },
+    {
+      "id": "dc187f92-8aa4-4e79-b941-e4dccddd3978",
+      "slug": "hotel-chalet-del-sogno-madonna-di-campiglio",
+      "nome": "Hotel Chalet Del Sogno",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotel-chalet-del-sogno.it.html",
+      "seo_indexable": true,
+      "photos": 5,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/hotel-chalet-del-sogno-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/hotel-chalet-del-sogno-madonna-di-campiglio"
+    },
+    {
+      "id": "4bca26c5-74a5-4c7b-921e-0dd81a18b478",
+      "slug": "hotel-lorenzetti-madonna-di-campiglio",
+      "nome": "Hotel Lorenzetti",
+      "booking_com_url": "https://www.booking.com/hotel/it/lorenzetti.it.html",
+      "seo_indexable": true,
+      "photos": 5,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/hotel-lorenzetti-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/hotel-lorenzetti-madonna-di-campiglio"
+    },
+    {
+      "id": "66404b9f-9953-478b-bf8a-78a41bb45de6",
+      "slug": "cerana-relax-hotel-madonna-di-campiglio",
+      "nome": "Cerana Relax Hotel",
+      "booking_com_url": "https://www.booking.com/hotel/it/cerana-relax.it.html",
+      "seo_indexable": true,
+      "photos": 4,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/cerana-relax-hotel-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/cerana-relax-hotel-madonna-di-campiglio"
+    },
+    {
+      "id": "744b6135-11d6-4808-8a9d-6d992f4b09d9",
+      "slug": "hotel-spinale-madonna-di-campiglio",
+      "nome": "Hotel Spinale",
+      "booking_com_url": "https://www.booking.com/hotel/it/spinale.it.html",
+      "seo_indexable": true,
+      "photos": 5,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/hotel-spinale-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/hotel-spinale-madonna-di-campiglio"
+    },
+    {
+      "id": "cde22c29-866f-478f-976a-a13d6bdded27",
+      "slug": "th-golf-hotel-madonna-di-campiglio",
+      "nome": "TH Golf Hotel",
+      "booking_com_url": "https://www.booking.com/hotel/it/golf-campiglio.it.html",
+      "seo_indexable": true,
+      "photos": 5,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/th-golf-hotel-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/th-golf-hotel-madonna-di-campiglio"
+    },
+    {
+      "id": "e2a98c1e-b102-4407-813e-b504c03d5cda",
+      "slug": "hotel-bertelli-madonna-di-campiglio",
+      "nome": "Hotel Bertelli",
+      "booking_com_url": "https://www.booking.com/hotel/it/bertelli.it.html",
+      "seo_indexable": true,
+      "photos": 5,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/hotel-bertelli-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/hotel-bertelli-madonna-di-campiglio"
+    },
+    {
+      "id": "d155f29f-bb32-4c3b-939a-ca5c7d44ce18",
+      "slug": "savoia-palace-hotel-madonna-di-campiglio",
+      "nome": "Savoia Palace Hotel",
+      "booking_com_url": "https://www.booking.com/hotel/it/savoia-palace.it.html",
+      "seo_indexable": true,
+      "photos": 5,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/savoia-palace-hotel-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/savoia-palace-hotel-madonna-di-campiglio"
+    },
+    {
+      "id": "16d1b7b9-d831-49cc-9deb-e111e5f0bd11",
+      "slug": "style-hotel-grifone-madonna-di-campiglio",
+      "nome": "Style Hotel Grifone",
+      "booking_com_url": "https://www.booking.com/hotel/it/grifone-madonna-di-campiglio.it.html",
+      "seo_indexable": true,
+      "photos": 5,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/style-hotel-grifone-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/style-hotel-grifone-madonna-di-campiglio"
+    },
+    {
+      "id": "054a99cf-b35b-4cee-9ea7-5b22b884f9f6",
+      "slug": "design-oberosler-hotel-madonna-di-campiglio",
+      "nome": "Design Oberosler Hotel",
+      "booking_com_url": "https://www.booking.com/hotel/it/design-oberosler.it.html",
+      "seo_indexable": true,
+      "photos": 5,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/design-oberosler-hotel-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/design-oberosler-hotel-madonna-di-campiglio"
+    }
+  ],
+  "indexnow": {
+    "status": 200,
+    "urls": [
+      "https://www.hotelsdrop.com/it/hotel/dv-chalet-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/dv-chalet-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/hotel-chalet-del-sogno-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/hotel-chalet-del-sogno-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/hotel-lorenzetti-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/hotel-lorenzetti-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/cerana-relax-hotel-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/cerana-relax-hotel-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/hotel-spinale-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/hotel-spinale-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/th-golf-hotel-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/th-golf-hotel-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/hotel-bertelli-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/hotel-bertelli-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/savoia-palace-hotel-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/savoia-palace-hotel-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/style-hotel-grifone-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/style-hotel-grifone-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/design-oberosler-hotel-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/design-oberosler-hotel-madonna-di-campiglio"
+    ]
+  }
+}
