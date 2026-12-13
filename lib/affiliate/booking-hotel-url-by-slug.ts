@@ -54,4 +54,11 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/terme-orvieto.html",
   "b-b-le-colombine-abbadia-lariana":
     "https://www.booking.com/hotel/it/b-amp-b-le-colombine.html",
+  "b-b-reccia-luxury-rooms-frattamaggiore":
+    "https://www.booking.com/hotel/it/luxury-suite-terrace.it.html",
 };
+
+/** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
+export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
+  "b-b-reccia-luxury-rooms-frattamaggiore",
+]);
