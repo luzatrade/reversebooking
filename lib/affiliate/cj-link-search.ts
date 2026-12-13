@@ -59,6 +59,7 @@ export async function fetchCjBookingClickBase(
   const params = new URLSearchParams({
     "website-id": websiteId,
     "link-id": linkId,
+    "advertiser-ids": "4347401",
     "records-per-page": "1",
   });
 

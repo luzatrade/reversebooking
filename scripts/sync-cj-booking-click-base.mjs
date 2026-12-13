@@ -38,6 +38,7 @@ async function main() {
   const q = new URLSearchParams({
     "website-id": websiteId,
     "link-id": linkId,
+    "advertiser-ids": "4347401",
     "records-per-page": "1",
   });
 
