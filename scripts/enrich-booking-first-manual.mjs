@@ -136,6 +136,7 @@ function bootstrapFromHints(hotel) {
   if (hotel.latitude == null && hint?.latitude != null) hotel.latitude = hint.latitude;
   if (hotel.longitude == null && hint?.longitude != null) hotel.longitude = hint.longitude;
   if (!hotel.address && hint?.address) hotel.address = hint.address;
+  if (hotel.skipped === "geo_mancante" && hotel.latitude != null && hotel.address) delete hotel.skipped;
   if (!hotel.name) {
     const slug = key?.match(/\/([^/]+)\.html$/)?.[1] ?? "";
     hotel.name = slug

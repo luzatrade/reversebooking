@@ -756,6 +756,66 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/constellation-rimini.it.html",
   "hotel-enzo-moro-sutrio":
     "https://www.booking.com/hotel/it/enzo-moro-sutrio.it.html",
+  "stadthotel-citta-bolzano":
+    "https://www.booking.com/hotel/it/stadthotel-citta-bolzano.it.html",
+  "hotel-corona-bressanone":
+    "https://www.booking.com/hotel/it/corona-brixen.it.html",
+  "grand-hotel-trento":
+    "https://www.booking.com/hotel/it/grand-hotel-trento.it.html",
+  "hotel-america-trento":
+    "https://www.booking.com/hotel/it/america-trento.it.html",
+  "hotel-cristallo-levico-terme":
+    "https://www.booking.com/hotel/it/cristallo-levico.it.html",
+  "hotel-san-marco-gubbio":
+    "https://www.booking.com/hotel/it/san-marco-gubbio.it.html",
+  "grand-hotel-rimini":
+    "https://www.booking.com/hotel/it/grand-hotel-rimini.it.html",
+  "hotel-san-carlo-torino":
+    "https://www.booking.com/hotel/it/san-carlo-torino.it.html",
+  "starhotels-rosa-grand-milano":
+    "https://www.booking.com/hotel/it/starhotels-rosa-grand.it.html",
+  "nh-collection-napoli-piazza-napoli":
+    "https://www.booking.com/hotel/it/nh-collection-napoli.it.html",
+  "palazzo-gatto-art-hotel-novara":
+    "https://www.booking.com/hotel/it/palazzo-gatto-art-hotel.it.html",
+  "savoia-excelsior-palace-trieste":
+    "https://www.booking.com/hotel/it/savoia-excelsior-palace.it.html",
+  "albergo-monaco-grand-canal-venezia":
+    "https://www.booking.com/hotel/it/albergo-monaco-amp-grand-canal.it.html",
+  "maison-rouge-strasbourg":
+    "https://www.booking.com/hotel/fr/maison-rouge.it.html",
+  "la-maison-des-tetes-colmar":
+    "https://www.booking.com/hotel/fr/la-maison-des-tetes.it.html",
+  "hotel-platzl-munchen":
+    "https://www.booking.com/hotel/de/platzl.it.html",
+  "sheraton-carlton-hotel-nurnberg":
+    "https://www.booking.com/hotel/de/sheraton-carlton-nuernberg.it.html",
+  "hotel-taschenbergpalais-kempinski-dresden":
+    "https://www.booking.com/hotel/de/taschenbergpalais-kempinski.it.html",
+  "excelsior-hotel-ernst-koln":
+    "https://www.booking.com/hotel/de/excelsior-hotel-ernst.it.html",
+  "hotel-eisenhut-rothenburg-ob-der-tauber":
+    "https://www.booking.com/hotel/de/eisenhut.it.html",
+  "hotel-sacher-wien-vienna":
+    "https://www.booking.com/hotel/at/hotel-sacher-wien.it.html",
+  "hotel-goldener-hirsch-salzburg":
+    "https://www.booking.com/hotel/at/goldener-hirsch.it.html",
+  "grand-hotel-les-trois-rois-basel":
+    "https://www.booking.com/hotel/ch/hotel-les-trois-rois.it.html",
+  "storchen-zurich":
+    "https://www.booking.com/hotel/ch/storchen-zurich.it.html",
+  "hotel-amigo-bruxelles":
+    "https://www.booking.com/hotel/be/amigo.it.html",
+  "hotel-de-tuilerieen-bruges":
+    "https://www.booking.com/hotel/be/de-tuilerieen.it.html",
+  "nimb-hotel-copenhagen":
+    "https://www.booking.com/hotel/dk/nimb.it.html",
+  "the-savoy-london":
+    "https://www.booking.com/hotel/gb/the-savoy.it.html",
+  "hotel-europa-tyrol-levico-terme":
+    "https://www.booking.com/hotel/it/europa-tyrol.it.html",
+  "le-parc-hotel-obernai":
+    "https://www.booking.com/hotel/fr/le-parc-obernai.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -993,4 +1053,34 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "hotel-arcobaleno-fai-della-paganella",
   "hotel-constellation-rimini",
   "hotel-enzo-moro-sutrio",
+  "stadthotel-citta-bolzano",
+  "hotel-corona-bressanone",
+  "grand-hotel-trento",
+  "hotel-america-trento",
+  "hotel-cristallo-levico-terme",
+  "hotel-san-marco-gubbio",
+  "grand-hotel-rimini",
+  "hotel-san-carlo-torino",
+  "starhotels-rosa-grand-milano",
+  "nh-collection-napoli-piazza-napoli",
+  "palazzo-gatto-art-hotel-novara",
+  "savoia-excelsior-palace-trieste",
+  "albergo-monaco-grand-canal-venezia",
+  "maison-rouge-strasbourg",
+  "la-maison-des-tetes-colmar",
+  "hotel-platzl-munchen",
+  "sheraton-carlton-hotel-nurnberg",
+  "hotel-taschenbergpalais-kempinski-dresden",
+  "excelsior-hotel-ernst-koln",
+  "hotel-eisenhut-rothenburg-ob-der-tauber",
+  "hotel-sacher-wien-vienna",
+  "hotel-goldener-hirsch-salzburg",
+  "grand-hotel-les-trois-rois-basel",
+  "storchen-zurich",
+  "hotel-amigo-bruxelles",
+  "hotel-de-tuilerieen-bruges",
+  "nimb-hotel-copenhagen",
+  "the-savoy-london",
+  "hotel-europa-tyrol-levico-terme",
+  "le-parc-hotel-obernai",
 ]);
