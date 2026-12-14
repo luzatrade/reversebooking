@@ -934,6 +934,10 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/cz/praguecentreplaza.it.html",
   "tenerife-holidays-playa-de-las-americas":
     "https://www.booking.com/hotel/es/tenerife-holidays.it.html",
+  "hotel-colosseum-roma-2":
+    "https://www.booking.com/hotel/it/colosseum.it.html",
+  "hotel-cecil-rome-roma":
+    "https://www.booking.com/hotel/it/cecil.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -1260,4 +1264,6 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "vienna-suites-vienna",
   "prague-centre-plaza-prague",
   "tenerife-holidays-playa-de-las-americas",
+  "hotel-colosseum-roma-2",
+  "hotel-cecil-rome-roma",
 ]);

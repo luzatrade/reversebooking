@@ -18,7 +18,9 @@ function parseClickUrl(xml) {
  * @returns {Promise<string|null>} clickUrl evergreen Booking da Link Search API
  */
 export async function fetchCjBookingClickBaseFromApi() {
-  const token = process.env.CJ_PERSONAL_ACCESS_TOKEN?.trim();
+  const token =
+    process.env.CJ_PERSONAL_ACCESS_TOKEN?.trim() ||
+    process.env.CJ_ACCESS_TOKEN?.trim();
   const websiteId =
     process.env.CJ_WEBSITE_PID?.trim() ||
     process.env.NEXT_PUBLIC_CJ_WEBSITE_PID?.trim() ||

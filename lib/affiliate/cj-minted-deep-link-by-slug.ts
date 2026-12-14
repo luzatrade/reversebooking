@@ -548,4 +548,8 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fshangri-la-paris.it.html&sid=bookinghotelsdrop",
   "park-hyatt-sydney":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fau%2Fpark-hyatt-sydney.it.html&sid=bookinghotelsdrop",
+  "hotel-colosseum-roma-2":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcolosseum.it.html&sid=bookinghotelsdrop",
+  "hotel-cecil-rome-roma":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcecil.it.html&sid=bookinghotelsdrop",
 };
