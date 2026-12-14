@@ -2,26 +2,99 @@
 
 **Codice interno:** `booking-first`
 
-Flusso ufficiale HotelsDrop per onboarding **hotel in centro** (batch urban 3★ o singole strutture) **senza dipendere da Google Places**: si parte sempre da un **URL Booking.com canonico** (o link CJ con `url=` Booking), poi si completa catalogo, SEO e affiliate.
+Flusso ufficiale HotelsDrop per onboarding hotel **partendo da URL Booking.com** (o link CJ con `url=` Booking): catalogo Supabase, SEO, **deep link CJ mintati uno-a-uno**, CTA in scheda.
 
 ## Principio
 
-1. **Input:** URL `https://www.booking.com/hotel/it/<slug>.html` (pulito, senza date/query) oppure link CJ equivalente.
-2. **Metadati:** pagina Booking / sito ufficiale (JSON-LD) / Nominatim; opzionale discover Serper per ampliare il pool.
-3. **Output:** riga in `onboarding_hotels`, copy IT/EN, foto (sito o placeholder), `seo_indexable`, IndexNow, voce in `BOOKING_HOTEL_URL_BY_SLUG` → CTA CJ in produzione.
+1. **Input:** URL `https://www.booking.com/hotel/it/<slug>.html` (pulito, senza date/query).
+2. **Metadati:** pagina Booking / sito ufficiale / Nominatim; opzionale Google Places solo per foto.
+3. **Output:** `onboarding_hotels`, copy IT/EN, foto, `seo_indexable`, IndexNow, `BOOKING_HOTEL_URL_BY_SLUG`, **`CJ_MINTED_DEEP_LINK_BY_SLUG`** → CTA «Viaggia sereno, prenota su Booking.com».
 
-## Script (nomi file storici `urban-3star-*`)
+---
+
+## Runbook — lista link dall’utente (obbligatorio per agente e umano)
+
+### Cosa significa “deep link reale”
+
+| ✅ Corretto | ❌ Sbagliato |
+|------------|-------------|
+| **1 chiamata** CJ Link Search API **per hotel** → `clickUrl` unico → salvato in `lib/affiliate/cj-minted-deep-link-by-slug.ts` | Ricostruire solo `clickBase + url=` a runtime senza mint |
+| CTA legge `CJ_MINTED_DEEP_LINK_BY_SLUG[slug]` per primo (`lib/affiliate/cj-booking.ts`) | Dire “fatto” dopo import se non c’è voce in `cj-minted-deep-link-by-slug.ts` |
+| `url=` = Booking property canonico + `sid=bookinghotelsdrop` | Solo link CJ generico senza property |
+
+`import-urban-hotels.mjs` può chiamare l’API CJ in import, ma **non aggiorna** il file minted: lo step **mint** resta obbligatorio.
+
+### Ordine comandi (non invertire)
+
+```bash
+# A) URL → dataset JSON
+printf '%s\n' 'https://www.booking.com/hotel/it/foo.it.html' | \
+  node scripts/booking-urls-to-dataset.mjs \
+  --label user-batch \
+  --out data/booking-first/manual-user-YYYY-MM-DD.json
+
+# B) Tutto il batch (enrich → import → mint → verify)
+npm run booking-first:batch -- --file data/booking-first/manual-user-YYYY-MM-DD.json
+
+# C) Opzionale: foto Google se mancano (scheda 200)
+npm run booking-first:batch -- --file data/booking-first/manual-user-YYYY-MM-DD.json --places
+```
+
+| Step | Script | Effetto |
+|------|--------|---------|
+| 1 | `enrich-booking-first-manual.mjs` | Geo, copy IT/EN, immagini da Booking/sito |
+| 2 | `import-urban-hotels.mjs` | Supabase + `BOOKING_HOTEL_URL_BY_SLUG` (**senza** `--skip-cj-deep-link`) |
+| 3 | `mint-cj-deep-links-from-dataset.mjs` | **1× API CJ per slug nuovo** → `cj-minted-deep-link-by-slug.ts` |
+| 4 | `verify-booking-first-dataset.mjs` | Fallisce se manca mappa o mint |
+
+### Commit + deploy
+
+Ogni batch utente va in PR con almeno:
+
+- `data/booking-first/manual-user-*.json`
+- `lib/affiliate/booking-hotel-url-by-slug.ts`
+- `lib/affiliate/cj-minted-deep-link-by-slug.ts`
+
+Dopo merge: controllo live (es. Cecil / Colosseum):
+
+```bash
+curl -sS -o /dev/null -w '%{http_code}\n' 'https://www.hotelsdrop.com/it/hotel/<slug>'
+curl -sS 'https://www.hotelsdrop.com/it/hotel/<slug>' | grep -o 'click-[0-9]*-15734767[^"]*'
+```
+
+### CTA in produzione (`lib/affiliate/cj-booking.ts`)
+
+Per ogni slug, il bottone «prenota su Booking.com» riceve **un solo** href, in questo ordine:
+
+1. **Mint API** — voce in `CJ_MINTED_DEEP_LINK_BY_SLUG` (commissioni sulla property).
+2. **Catalogo senza mint** — hop CJ fisso HotelsDrop (`anrdoezrs.net/n9121zw41w3JLKLTOKMOTJLONTSORT?sid=bookinghotelsdrop`; override opzionale `NEXT_PUBLIC_CJ_BOOKING_UNMINTED_FALLBACK_URL`).
+3. **Slug senza URL property in mappa** — link CJ generico legacy.
+
+**Mai** ricostruire `clickBase + url=` a runtime per le property in catalogo.
+
+### Duplicati e edge case
+
+- **Stesso URL Booking già in mappa:** enrich segna `booking_url_mapped` → non re-importare; eventualmente solo mint se slug già esiste senza mint.
+- **Stesso hotel fisico, altro path Booking:** due slug possibili (es. `hotelcolosseum` vs `colosseum`) — evitare se possibile; non riusare `place_id` Google su seconda riga se collide in DB.
+- **Batch grandi:** ~30 URL per messaggio; mint ha pacing ~2,6 s tra chiamate CJ.
+
+Cartella batch: [`data/booking-first/README.md`](../data/booking-first/README.md).
+
+---
+
+## Script legacy (batch urban / città)
 
 | Step | Comando |
 |------|---------|
-| Singola struttura (manuale) | JSON in `data/booking-first/manual-*.json` o `data/urban-3star-30/manual-*.json` → `node scripts/enrich-booking-first-manual.mjs --file …` → `node scripts/import-urban-hotels.mjs --file …` |
-| Pipeline per città | `./scripts/run-urban-3star-pipeline-city.sh "Roma"` |
+| Singola struttura (manuale JSON) | `enrich-booking-first-manual.mjs` → `import-urban-hotels.mjs` → **`mint-cj-deep-links-from-dataset.mjs`** → `verify-booking-first-dataset.mjs` |
+| Pipeline per città | `./scripts/run-urban-3star-pipeline-city.sh "Roma"` (+ mint per dataset) |
 | Discover / enrich / describe | `node scripts/batch-urban-3star-30.mjs --discover \| --enrich \| --describe --city …` |
+| Mint settimana Supabase | `node scripts/mint-cj-deep-links-supabase-week.mjs` |
 | Reset tentativi | `node scripts/reset-urban-3star-skips.mjs --reason no_booking,geo_mancante` |
 
-Config batch: `data/urban-3star-centro-30-config.json` · dataset: `data/urban-3star-30/<città>-dataset.json`
+Config batch urbano: `data/urban-3star-centro-30-config.json` · dataset: `data/urban-3star-30/<città>-dataset.json`
 
-## Esempio singolo hotel (come Royal Central Room Bologna)
+## Esempio JSON manuale
 
 ```json
 {
@@ -37,19 +110,14 @@ Config batch: `data/urban-3star-centro-30-config.json` · dataset: `data/urban-3
 }
 ```
 
-Poi: copy con `--describe` o `applyUrban3StarCopy` in pipeline, import con `import-urban-hotels.mjs`.
+## Secret
 
-Dopo import: per ogni hotel viene generato il **deep link CJ** con **CJ Link Search API** (`clickUrl`) + `url=` property Booking + `sid=bookinghotelsdrop` (stesso modello di `createCjDeepLinkForCleanBookingPropertyUrl`). Richiede `CJ_PERSONAL_ACCESS_TOKEN` + `CJ_WEBSITE_PID` nei secrets agente/Vercel. In produzione la scheda SSR usa lo stesso ordine: API CJ → env `NEXT_PUBLIC_CJ_BOOKING_CLICK_BASE` → fallback.
+| Variabile | Ruolo |
+|-----------|--------|
+| `NEXT_PUBLIC_SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` | Import |
+| `CJ_PERSONAL_ACCESS_TOKEN`, `CJ_WEBSITE_PID` | **Mint obbligatorio** |
+| `SERPER_API_KEY` | Discover (opzionale) |
+| `GEMINI_API_KEY` | Altri flussi descrizioni |
+| `GOOGLE_PLACES_API_KEY` | Solo foto Places (opzionale) |
 
-`import-urban-hotels.mjs --skip-cj-deep-link` salta solo la verifica/log API in import (sconsigliato).
-
-## Secret utili
-
-- **Obbligatori:** Supabase (`NEXT_PUBLIC_SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`)
-- **CJ CTA:** `CJ_BOOKING_CLICK_URL` / sync script, mapping slug
-- **Opzionali:** `SERPER_API_KEY` (discover + resolve Booking se non hai l’URL), `GEMINI_API_KEY` (altri flussi descrizioni)
-- **Non richiesto:** `GOOGLE_PLACES_API_KEY` (Places è un’appendice opzionale, non parte del core Booking-First)
-
-## PR / branch di riferimento
-
-Batch urbano multi-città: branch `cursor/urban-3star-30-cities-6b56`, PR #178 (nome prodotto **Booking-First**, path dati `urban-3star-30`).
+Verifica agente: `node scripts/check-agent-secrets.mjs`

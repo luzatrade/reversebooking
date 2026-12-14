@@ -42,14 +42,23 @@ Pipeline import: URL Booking pulito verificato → `node scripts/build-cj-proper
 
 ## Booking-First (`booking-first`)
 
-Flusso naming ufficiale per onboarding urbano **partendo dal link Booking/CJ** (senza Google Places obbligatorio). Guida: `docs/booking-first-pipeline.md`.
+Flusso ufficiale: **URL Booking → struttura HotelsDrop → deep link CJ mintato 1× API per hotel → CTA**. Guida: `docs/booking-first-pipeline.md` · batch utente: `data/booking-first/README.md`.
+
+**Regole agente (non negoziabili)**
+
+1. Lista URL utente → `booking-urls-to-dataset.mjs` → **`npm run booking-first:batch -- --file …`** (enrich → import → **mint** → verify).
+2. **Mai** considerare completato un hotel senza voce in `lib/affiliate/cj-minted-deep-link-by-slug.ts` (commissioni property = mint; senza mint il CTA usa solo l’hop CJ fisso, non link fabbricati).
+3. **Mai** `import-urban-hotels.mjs --skip-cj-deep-link` su batch commissioni utente.
+4. PR: commit dataset + `booking-hotel-url-by-slug.ts` + `cj-minted-deep-link-by-slug.ts`; poi spot-check `https://www.hotelsdrop.com/it/hotel/<slug>`.
+5. CTA runtime: mint → hop unminted fisso → generico; **no** assembly runtime `clickBase+url=` su property in catalogo.
 
 ```bash
-# Singola struttura: data/urban-3star-30/manual-<nome>.json
-node scripts/import-urban-hotels.mjs --file data/urban-3star-30/manual-esempio.json
+# Batch link utente (ordine completo)
+npm run booking-first:batch -- --file data/booking-first/manual-user-....json
 
-# Città (enrich → describe → import)
+# Città urbano legacy
 ./scripts/run-urban-3star-pipeline-city.sh "Bologna"
+# Poi mint sul dataset città: mint-cj-deep-links-from-dataset.mjs --file ...
 ```
 
 Google Indexing API: **non usare per hotel/destinazioni** — Google accetta solo pagine con `JobPosting` o livestream (`BroadcastEvent`). Il cron `/api/cron/google-indexing` è **spento** di default (rimosso da `vercel.json`); non impostare `GOOGLE_INDEXING_CRON_ENABLED=true` salvo pagine supportate. Per Google: `sitemap.xml`, indicizzazione manuale GSC, link interni; per Bing: IndexNow (`/api/cron/indexnow`). Secrets opzionali: `GOOGLE_INDEXING_SERVICE_ACCOUNT_JSON`, `GOOGLE_INDEXING_DAILY_LIMIT`.

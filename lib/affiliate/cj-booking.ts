@@ -34,6 +34,10 @@ const GARIBALDI_SLUG_BASE = "garibaldi-rooms-reggio-calabria";
 const DEFAULT_GENERIC_BOOKING_AFFILIATE_URL =
   "https://www.kqzyfj.com/is75vpyvpxCEDEMHDFHMCEKGKDDLI";
 
+/** Property in catalogo ma senza deep link mintato (1× API): hop CJ fisso HotelsDrop. */
+const DEFAULT_UNMINTED_CATALOG_BOOKING_AFFILIATE_URL =
+  "https://www.anrdoezrs.net/n9121zw41w3JLKLTOKMOTJLONTSORT?sid=bookinghotelsdrop";
+
 export function normalizeStructureSlug(slug: string | null | undefined): string | null {
   const s = slug?.trim().toLowerCase();
   return s || null;
@@ -102,6 +106,13 @@ function genericBookingAffiliateUrl(): string {
   return (
     process.env.NEXT_PUBLIC_CJ_BOOKING_FALLBACK_URL?.trim() ||
     DEFAULT_GENERIC_BOOKING_AFFILIATE_URL
+  );
+}
+
+function unmintedCatalogBookingAffiliateUrl(): string {
+  return (
+    process.env.NEXT_PUBLIC_CJ_BOOKING_UNMINTED_FALLBACK_URL?.trim() ||
+    DEFAULT_UNMINTED_CATALOG_BOOKING_AFFILIATE_URL
   );
 }
 
@@ -281,77 +292,35 @@ function cjDeepLinkForBookingDestination(
   return buildCjBookingDeepLink(destinationUrl, { sid: affiliateSid, clickBase });
 }
 
-function getCjBookingAffiliateHrefForStructureSlugWithBase(
+/** Hotel con URL property in catalogo: il CTA non deve usare link CJ ricostruiti a runtime. */
+function structureRequiresMintedCjDeepLink(key: string): boolean {
+  return Boolean(bookingHotelUrlForStructureSlug(key)) || isGaribaldiRoomsSlug(key);
+}
+
+/**
+ * Href CTA: mint API (`CJ_MINTED_DEEP_LINK_BY_SLUG`); property in catalogo senza mint → hop CJ fisso;
+ * mai ricostruzione runtime clickBase+url=.
+ */
+export function getCjBookingAffiliateHrefForStructureSlug(
   slug: string | null | undefined,
-  sid: string | undefined,
-  clickBase: string | undefined,
-): string {
+  _sid?: string,
+): string | null {
+  const minted = mintedCjDeepLinkForSlug(slug);
+  if (minted) return minted;
+
   const key = normalizeStructureSlug(slug);
-  const clickBaseResolved = clickBase ?? syncCjBookingClickBaseFromEnv();
-  if (!key) return genericBookingAffiliateUrl();
-
-  if (isGaribaldiRoomsSlug(key)) {
-    const clean = GARIBALDI_BOOKING_HOTEL_URL.split("?")[0].split("#")[0];
-    return cjDeepLinkForBookingDestination(clean, sid ?? `hotelsdrop-${key}`, clickBaseResolved);
-  }
-
-  const bookingHotelUrl = bookingHotelUrlForStructureSlug(key);
-  if (bookingHotelUrl) {
-    const affiliateSid = sid ?? affiliateSidForStructureSlug(key);
-    const baseSlug = structureSlugBase(key);
-    if (isIconicLuxurySlug(key) || isIconicLuxurySlug(baseSlug)) {
-      const iconicSlug =
-        ICONIC_LUXURY_VERIFIED_BOOKING_QUERY_BY_SLUG[key]
-          ? key
-          : ICONIC_LUXURY_VERIFIED_BOOKING_QUERY_BY_SLUG[baseSlug]
-            ? baseSlug
-            : null;
-      if (iconicSlug) {
-        const verified = buildVerifiedIconicBookingAffiliateUrl(iconicSlug, {
-          sid: affiliateSid,
-        });
-        if (verified) {
-          return cjDeepLinkForBookingDestination(verified, affiliateSid, clickBaseResolved);
-        }
-      }
-      const propertyAffiliate = buildBookingPropertyAffiliateUrl(bookingHotelUrl, {
-        sid: affiliateSid,
-      });
-      return cjDeepLinkForBookingDestination(propertyAffiliate, affiliateSid, clickBaseResolved);
-    }
-    const cleanDestination = bookingHotelUrl.split("?")[0].split("#")[0];
-    return cjDeepLinkForBookingDestination(cleanDestination, affiliateSid, clickBaseResolved);
+  if (key && structureRequiresMintedCjDeepLink(key)) {
+    return unmintedCatalogBookingAffiliateUrl();
   }
 
   return genericBookingAffiliateUrl();
 }
 
-export function getCjBookingAffiliateHrefForStructureSlug(
-  slug: string | null | undefined,
-  sid?: string,
-): string {
-  if (!sid) {
-    const minted = mintedCjDeepLinkForSlug(slug);
-    if (minted) return minted;
-  }
-  return getCjBookingAffiliateHrefForStructureSlugWithBase(
-    slug,
-    sid,
-    syncCjBookingClickBaseFromEnv(),
-  );
-}
-
-/** Scheda hotel: href mintato via CJ Link Search, altrimenti clickUrl API a runtime. */
 export async function getCjBookingAffiliateHrefForStructureSlugAsync(
   slug: string | null | undefined,
-  sid?: string,
-): Promise<string> {
-  if (!sid) {
-    const minted = mintedCjDeepLinkForSlug(slug);
-    if (minted) return minted;
-  }
-  const clickBase = await resolveCjBookingClickBase();
-  return getCjBookingAffiliateHrefForStructureSlugWithBase(slug, sid, clickBase);
+  _sid?: string,
+): Promise<string | null> {
+  return getCjBookingAffiliateHrefForStructureSlug(slug);
 }
 
 /**
