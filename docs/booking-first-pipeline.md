@@ -62,6 +62,16 @@ curl -sS -o /dev/null -w '%{http_code}\n' 'https://www.hotelsdrop.com/it/hotel/<
 curl -sS 'https://www.hotelsdrop.com/it/hotel/<slug>' | grep -o 'click-[0-9]*-15734767[^"]*'
 ```
 
+### CTA in produzione (`lib/affiliate/cj-booking.ts`)
+
+Per ogni slug, il bottone «prenota su Booking.com» riceve **un solo** href, in questo ordine:
+
+1. **Mint API** — voce in `CJ_MINTED_DEEP_LINK_BY_SLUG` (commissioni sulla property).
+2. **Catalogo senza mint** — hop CJ fisso HotelsDrop (`anrdoezrs.net/n9121zw41w3JLKLTOKMOTJLONTSORT?sid=bookinghotelsdrop`; override opzionale `NEXT_PUBLIC_CJ_BOOKING_UNMINTED_FALLBACK_URL`).
+3. **Slug senza URL property in mappa** — link CJ generico legacy.
+
+**Mai** ricostruire `clickBase + url=` a runtime per le property in catalogo.
+
 ### Duplicati e edge case
 
 - **Stesso URL Booking già in mappa:** enrich segna `booking_url_mapped` → non re-importare; eventualmente solo mint se slug già esiste senza mint.

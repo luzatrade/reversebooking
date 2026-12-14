@@ -36,9 +36,10 @@ npm run booking-first:batch -- --file data/booking-first/manual-user-2026-12-14.
 ## Regole che non si saltano
 
 1. **Mai** `import-urban-hotels.mjs --skip-cj-deep-link` su batch utente.
-2. **Sempre** `mint-cj-deep-links-from-dataset.mjs` dopo import (il CTA in produzione legge `CJ_MINTED_DEEP_LINK_BY_SLUG`, non basta la sola chiamata API in import).
+2. **Sempre** `mint-cj-deep-links-from-dataset.mjs` dopo import (commissioni property = file `CJ_MINTED_DEEP_LINK_BY_SLUG`).
 3. **Sempre** `verify-booking-first-dataset.mjs` prima del merge.
-4. Dopo merge: spot-check `curl -sS https://www.hotelsdrop.com/it/hotel/<slug> | grep click-`.
+4. CTA live: mint API → se manca mint, hop CJ fisso (`sid=bookinghotelsdrop`); **mai** link property ricostruiti a runtime.
+5. Dopo merge: spot-check `curl -sS https://www.hotelsdrop.com/it/hotel/<slug> | grep -E 'click-|n9121zw41w3'`.
 
 ## Naming batch
 
