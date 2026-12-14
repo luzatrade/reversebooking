@@ -12,6 +12,7 @@ import {
   BOOKING_CLEAN_IT_AFFILIATE_SLUGS,
   BOOKING_HOTEL_URL_BY_SLUG,
 } from "@/lib/affiliate/booking-hotel-url-by-slug";
+import { CJ_MINTED_DEEP_LINK_BY_SLUG } from "@/lib/affiliate/cj-minted-deep-link-by-slug";
 import {
   ICONIC_LUXURY_BOOKING_SID,
   ICONIC_LUXURY_BOOKING_URL_BY_SLUG,
@@ -44,6 +45,17 @@ function structureSlugBase(slug: string): string {
 
 function isGaribaldiRoomsSlug(slug: string): boolean {
   return structureSlugBase(slug) === GARIBALDI_SLUG_BASE;
+}
+
+/** Href già creato con CJ Link Search (un clickUrl per slug). Il CTA lo usa così com'è. */
+function mintedCjDeepLinkForSlug(slug: string | null | undefined): string | null {
+  const key = normalizeStructureSlug(slug);
+  if (!key) return null;
+  const direct = CJ_MINTED_DEEP_LINK_BY_SLUG[key];
+  if (direct) return direct;
+  const base = structureSlugBase(key);
+  if (base !== key) return CJ_MINTED_DEEP_LINK_BY_SLUG[base] ?? null;
+  return null;
 }
 
 function bookingHotelUrlForStructureSlug(slug: string): string | null {
@@ -318,6 +330,10 @@ export function getCjBookingAffiliateHrefForStructureSlug(
   slug: string | null | undefined,
   sid?: string,
 ): string {
+  if (!sid) {
+    const minted = mintedCjDeepLinkForSlug(slug);
+    if (minted) return minted;
+  }
   return getCjBookingAffiliateHrefForStructureSlugWithBase(
     slug,
     sid,
@@ -325,11 +341,15 @@ export function getCjBookingAffiliateHrefForStructureSlug(
   );
 }
 
-/** Scheda hotel SSR: clickUrl da CJ Link Search API quando `CJ_PERSONAL_ACCESS_TOKEN` è configurato. */
+/** Scheda hotel: href mintato via CJ Link Search, altrimenti clickUrl API a runtime. */
 export async function getCjBookingAffiliateHrefForStructureSlugAsync(
   slug: string | null | undefined,
   sid?: string,
 ): Promise<string> {
+  if (!sid) {
+    const minted = mintedCjDeepLinkForSlug(slug);
+    if (minted) return minted;
+  }
   const clickBase = await resolveCjBookingClickBase();
   return getCjBookingAffiliateHrefForStructureSlugWithBase(slug, sid, clickBase);
 }

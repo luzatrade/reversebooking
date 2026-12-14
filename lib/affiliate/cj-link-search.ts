@@ -16,7 +16,11 @@ function websitePid(): string | null {
 }
 
 function personalAccessToken(): string | null {
-  return process.env.CJ_PERSONAL_ACCESS_TOKEN?.trim() || null;
+  return (
+    process.env.CJ_PERSONAL_ACCESS_TOKEN?.trim() ||
+    process.env.CJ_ACCESS_TOKEN?.trim() ||
+    null
+  );
 }
 
 function defaultBookingLinkId(): string {
