@@ -238,6 +238,8 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/prestige-portamaggiore.html",
   "hotel-luce-roma":
     "https://www.booking.com/hotel/it/luce.it.html",
+  "hotel-laurentia-roma":
+    "https://www.booking.com/hotel/it/laurentia-roma.it.html",
   "hotel-max-roma":
     "https://www.booking.com/hotel/it/max.it.html",
   "hotel-milo-gi-al-srl-roma":
@@ -714,6 +716,7 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "hotel-igea-roma",
   "hotel-infinito-gruppo-blam-hotels-roma",
   "hotel-luce-roma",
+  "hotel-laurentia-roma",
   "hotel-manin-milano",
   "hotel-max-roma",
   "hotel-mediolanum-milano",
