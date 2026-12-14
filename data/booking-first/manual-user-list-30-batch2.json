@@ -1,0 +1,548 @@
+{
+  "label": "user-cities-batch2-dec-2025",
+  "city": "mixed",
+  "target": 30,
+  "hotels": [
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/stadthotel-citta-bolzano.it.html",
+      "name": "Stadthotel Città",
+      "city": "Bolzano",
+      "website": null,
+      "address": "Via Argentieri 14, 39100 Bolzano",
+      "latitude": 46.4991,
+      "longitude": 11.3555,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Stadthotel Città si trova in Via Argentieri 14, 39100 Bolzano, coordinate GPS 46.4991, 11.3555. La struttura è nel cuore di Bolzano, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Stadthotel Città is at Via Argentieri 14, 39100 Bolzano, GPS coordinates 46.4991, 11.3555. The property sits in Bolzano, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Bolzano: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "stadthotel-citta-bolzano"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/corona-brixen.it.html",
+      "name": "Hotel Corona",
+      "city": "Bressanone",
+      "website": null,
+      "address": "Via Weidacher 4, 39042 Bressanone BZ",
+      "latitude": 46.7173,
+      "longitude": 11.6567,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Corona si trova in Via Weidacher 4, 39042 Bressanone BZ, coordinate GPS 46.7173, 11.6567. La struttura è nel cuore di Bressanone, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Corona is at Via Weidacher 4, 39042 Bressanone BZ, GPS coordinates 46.7173, 11.6567. The property sits in Bressanone, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Bressanone: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-corona-bressanone"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/grand-hotel-trento.it.html",
+      "name": "Grand Hotel Trento",
+      "city": "Trento",
+      "website": null,
+      "address": "Grand Hotel Trento,  20,  Piazza Dante,  Centro storico",
+      "latitude": 46.0710386,
+      "longitude": 11.1220013,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Grand Hotel Trento si trova in Grand Hotel Trento,  20,  Piazza Dante,  Centro storico, coordinate GPS 46.0710386, 11.1220013. La struttura è nel cuore di Trento, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Grand Hotel Trento is at Grand Hotel Trento,  20,  Piazza Dante,  Centro storico, GPS coordinates 46.0710386, 11.1220013. The property sits in Trento, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Trento: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "grand-hotel-trento"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/america-trento.it.html",
+      "name": "Hotel America",
+      "city": "Trento",
+      "website": null,
+      "address": "Hotel America,  52,  Via Torre Verde,  Centro storico",
+      "latitude": 46.0711429,
+      "longitude": 11.1241736,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel America si trova in Hotel America,  52,  Via Torre Verde,  Centro storico, coordinate GPS 46.0711429, 11.1241736. La struttura è nel cuore di Trento, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel America is at Hotel America,  52,  Via Torre Verde,  Centro storico, GPS coordinates 46.0711429, 11.1241736. The property sits in Trento, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Trento: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-america-trento"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/europa-tyrol.it.html",
+      "name": "Hotel Europa Tyrol",
+      "city": "Levico Terme",
+      "website": null,
+      "address": "Viale Vittorio Veneto 44, 38056 Levico Terme TN",
+      "latitude": 45.9891,
+      "longitude": 11.2935,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Europa Tyrol si trova in Viale Vittorio Veneto 44, 38056 Levico Terme TN, coordinate GPS 45.9891, 11.2935. La struttura è nel cuore di Levico Terme, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Europa Tyrol is at Viale Vittorio Veneto 44, 38056 Levico Terme TN, GPS coordinates 45.9891, 11.2935. The property sits in Levico Terme, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Levico Terme: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-europa-tyrol-levico-terme"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/cristallo-levico.it.html",
+      "name": "Hotel Cristallo",
+      "city": "Levico Terme",
+      "website": null,
+      "address": "Hotel Cristallo,  Via Gedeone de Vettorazzi,  Selva di Levico,  Levico Terme",
+      "latitude": 46.0143148,
+      "longitude": 11.3024259,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Cristallo si trova in Hotel Cristallo,  Via Gedeone de Vettorazzi,  Selva di Levico,  Levico Terme, coordinate GPS 46.0143148, 11.3024259. La struttura è nel cuore di Levico Terme, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Cristallo is at Hotel Cristallo,  Via Gedeone de Vettorazzi,  Selva di Levico,  Levico Terme, GPS coordinates 46.0143148, 11.3024259. The property sits in Levico Terme, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Levico Terme: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-cristallo-levico-terme"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/san-marco-gubbio.it.html",
+      "name": "Hotel San Marco",
+      "city": "Gubbio",
+      "website": null,
+      "address": "San Marco,  2,  Via Campo di Marte,  Sant'Ubaldo",
+      "latitude": 43.3503466,
+      "longitude": 12.577138,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel San Marco si trova in San Marco,  2,  Via Campo di Marte,  Sant'Ubaldo, coordinate GPS 43.3503466, 12.577138. La struttura è nel cuore di Gubbio, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel San Marco is at San Marco,  2,  Via Campo di Marte,  Sant'Ubaldo, GPS coordinates 43.3503466, 12.577138. The property sits in Gubbio, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Gubbio: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-san-marco-gubbio"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/grand-hotel-rimini.it.html",
+      "name": "Grand Hotel Rimini",
+      "city": "Rimini",
+      "website": null,
+      "address": "Grand Hotel di Rimini,  Lungomare Claudio Tintori,  Marina Centro,  Rimini",
+      "latitude": 44.0727287,
+      "longitude": 12.5766083,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Grand Hotel Rimini si trova in Grand Hotel di Rimini,  Lungomare Claudio Tintori,  Marina Centro,  Rimini, coordinate GPS 44.0727287, 12.5766083. La struttura è a Rimini tra lungomare, centro storico e la zona fiere/congressuale: collegamenti rapidi verso il mare e le vie dello shopping. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Grand Hotel Rimini is at Grand Hotel di Rimini,  Lungomare Claudio Tintori,  Marina Centro,  Rimini, GPS coordinates 44.0727287, 12.5766083. The property sits in Rimini between the Adriatic coast, the historic centre and the trade-fair district, with quick links to the beach and city walks. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Rimini: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "grand-hotel-rimini"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/san-carlo-torino.it.html",
+      "name": "Hotel San Carlo",
+      "city": "Torino",
+      "website": null,
+      "address": "Agriturismo San Carlo,  3,  Via San Giorgio,  Cocchi",
+      "latitude": 44.8487375,
+      "longitude": 7.7687321,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel San Carlo si trova in Agriturismo San Carlo,  3,  Via San Giorgio,  Cocchi, coordinate GPS 44.8487375, 7.7687321. La struttura è nel cuore di Torino, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel San Carlo is at Agriturismo San Carlo,  3,  Via San Giorgio,  Cocchi, GPS coordinates 44.8487375, 7.7687321. The property sits in Torino, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Torino: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-san-carlo-torino"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/starhotels-rosa-grand.it.html",
+      "name": "Starhotels Rosa Grand",
+      "city": "Milano",
+      "latitude": 45.4619,
+      "longitude": 9.1922,
+      "address": "Piazza Fontana 3, 20122 Milano",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Starhotels Rosa Grand si trova in Piazza Fontana 3, 20122 Milano, coordinate GPS 45.4619, 9.1922. La struttura è nel cuore di Milano, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Starhotels Rosa Grand is at Piazza Fontana 3, 20122 Milano, GPS coordinates 45.4619, 9.1922. The property sits in Milano, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Milano: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "starhotels-rosa-grand-milano"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/nh-collection-napoli.it.html",
+      "name": "NH Collection Napoli Piazza",
+      "city": "Napoli",
+      "latitude": 40.8393,
+      "longitude": 14.2531,
+      "address": "Piazza Giovanni Bovio 1, 80133 Napoli",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il NH Collection Napoli Piazza si trova in Piazza Giovanni Bovio 1, 80133 Napoli, coordinate GPS 40.8393, 14.2531. La struttura è nel cuore di Napoli, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "NH Collection Napoli Piazza is at Piazza Giovanni Bovio 1, 80133 Napoli, GPS coordinates 40.8393, 14.2531. The property sits in Napoli, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Napoli: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "nh-collection-napoli-piazza-napoli"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/palazzo-gatto-art-hotel.it.html",
+      "name": "Palazzo Gatto Art Hotel",
+      "city": "Novara",
+      "latitude": 45.4452,
+      "longitude": 8.6215,
+      "address": "Via Gaudenzio Ferrari 12, 28100 Novara",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Palazzo Gatto Art Hotel si trova in Via Gaudenzio Ferrari 12, 28100 Novara, coordinate GPS 45.4452, 8.6215. La struttura è nel cuore di Novara, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Palazzo Gatto Art Hotel is at Via Gaudenzio Ferrari 12, 28100 Novara, GPS coordinates 45.4452, 8.6215. The property sits in Novara, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Novara: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "palazzo-gatto-art-hotel-novara"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/savoia-excelsior-palace.it.html",
+      "name": "Savoia Excelsior Palace",
+      "city": "Trieste",
+      "latitude": 45.6531,
+      "longitude": 13.7628,
+      "address": "Riva del Mandracchio 4, 34124 Trieste",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Savoia Excelsior Palace si trova in Riva del Mandracchio 4, 34124 Trieste, coordinate GPS 45.6531, 13.7628. La struttura è nel cuore di Trieste, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Savoia Excelsior Palace is at Riva del Mandracchio 4, 34124 Trieste, GPS coordinates 45.6531, 13.7628. The property sits in Trieste, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Trieste: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "savoia-excelsior-palace-trieste"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-monaco-amp-grand-canal.it.html",
+      "name": "Albergo Monaco & Grand Canal",
+      "city": "Venezia",
+      "latitude": 45.4336,
+      "longitude": 12.3345,
+      "address": "Calle Vallaresso 374, 30124 Venezia",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Albergo Monaco & Grand Canal si trova in Calle Vallaresso 374, 30124 Venezia, coordinate GPS 45.4336, 12.3345. La struttura è nel cuore di Venezia, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Albergo Monaco & Grand Canal is at Calle Vallaresso 374, 30124 Venezia, GPS coordinates 45.4336, 12.3345. The property sits in Venezia, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Venezia: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "albergo-monaco-grand-canal-venezia"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/fr/maison-rouge.it.html",
+      "name": "Maison Rouge",
+      "city": "Strasbourg",
+      "latitude": 48.5809,
+      "longitude": 7.7474,
+      "address": "4 Rue Francs-Bourgeois, 67000 Strasbourg",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Maison Rouge si trova in 4 Rue Francs-Bourgeois, 67000 Strasbourg, coordinate GPS 48.5809, 7.7474. La struttura è nel cuore di Strasbourg, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Maison Rouge is at 4 Rue Francs-Bourgeois, 67000 Strasbourg, GPS coordinates 48.5809, 7.7474. The property sits in Strasbourg, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Strasbourg: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "maison-rouge-strasbourg"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/fr/la-maison-des-tetes.it.html",
+      "name": "La Maison des Têtes",
+      "city": "Colmar",
+      "latitude": 48.0775,
+      "longitude": 7.3584,
+      "address": "19 Rue des Têtes, 68000 Colmar",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il La Maison des Têtes si trova in 19 Rue des Têtes, 68000 Colmar, coordinate GPS 48.0775, 7.3584. La struttura è nel cuore di Colmar, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "La Maison des Têtes is at 19 Rue des Têtes, 68000 Colmar, GPS coordinates 48.0775, 7.3584. The property sits in Colmar, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Colmar: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "la-maison-des-tetes-colmar"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/fr/le-parc-obernai.it.html",
+      "name": "Le Parc Hotel Obernai",
+      "city": "Obernai",
+      "website": null,
+      "address": "169a Route de Strasbourg, 67210 Obernai",
+      "latitude": 48.4612,
+      "longitude": 7.4815,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Le Parc Hotel Obernai si trova in 169a Route de Strasbourg, 67210 Obernai, coordinate GPS 48.4612, 7.4815. La struttura è nel cuore di Obernai, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Le Parc Hotel Obernai is at 169a Route de Strasbourg, 67210 Obernai, GPS coordinates 48.4612, 7.4815. The property sits in Obernai, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Obernai: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "le-parc-hotel-obernai"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/de/platzl.it.html",
+      "name": "Hotel Platzl",
+      "city": "München",
+      "latitude": 48.1377,
+      "longitude": 11.5789,
+      "address": "Sparkassenstraße 10, 80331 München",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Platzl si trova in Sparkassenstraße 10, 80331 München, coordinate GPS 48.1377, 11.5789. La struttura è nel cuore di München, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Platzl is at Sparkassenstraße 10, 80331 München, GPS coordinates 48.1377, 11.5789. The property sits in München, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for München: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-platzl-munchen"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/de/sheraton-carlton-nuernberg.it.html",
+      "name": "Sheraton Carlton Hotel Nürnberg",
+      "city": "Nürnberg",
+      "latitude": 49.4475,
+      "longitude": 11.0847,
+      "address": "Eilgutstraße 9, 90443 Nürnberg",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Sheraton Carlton Hotel Nürnberg si trova in Eilgutstraße 9, 90443 Nürnberg, coordinate GPS 49.4475, 11.0847. La struttura è nel cuore di Nürnberg, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Sheraton Carlton Hotel Nürnberg is at Eilgutstraße 9, 90443 Nürnberg, GPS coordinates 49.4475, 11.0847. The property sits in Nürnberg, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Nürnberg: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "sheraton-carlton-hotel-nurnberg"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/de/taschenbergpalais-kempinski.it.html",
+      "name": "Hotel Taschenbergpalais Kempinski",
+      "city": "Dresden",
+      "latitude": 51.0517,
+      "longitude": 13.7357,
+      "address": "Taschenberg 3, 01067 Dresden",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Taschenbergpalais Kempinski si trova in Taschenberg 3, 01067 Dresden, coordinate GPS 51.0517, 13.7357. La struttura è nel cuore di Dresden, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Taschenbergpalais Kempinski is at Taschenberg 3, 01067 Dresden, GPS coordinates 51.0517, 13.7357. The property sits in Dresden, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Dresden: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-taschenbergpalais-kempinski-dresden"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/de/excelsior-hotel-ernst.it.html",
+      "name": "Excelsior Hotel Ernst",
+      "city": "Köln",
+      "latitude": 50.9419,
+      "longitude": 6.9556,
+      "address": "Trankgasse 1-5, 50667 Köln",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Excelsior Hotel Ernst si trova in Trankgasse 1-5, 50667 Köln, coordinate GPS 50.9419, 6.9556. La struttura è nel cuore di Köln, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Excelsior Hotel Ernst is at Trankgasse 1-5, 50667 Köln, GPS coordinates 50.9419, 6.9556. The property sits in Köln, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Köln: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "excelsior-hotel-ernst-koln"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/de/eisenhut.it.html",
+      "name": "Hotel Eisenhut",
+      "city": "Rothenburg ob der Tauber",
+      "latitude": 49.3773,
+      "longitude": 10.1794,
+      "address": "Herrngasse 3-5, 91541 Rothenburg ob der Tauber",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Eisenhut si trova in Herrngasse 3-5, 91541 Rothenburg ob der Tauber, coordinate GPS 49.3773, 10.1794. La struttura è nel cuore di Rothenburg ob der Tauber, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Eisenhut is at Herrngasse 3-5, 91541 Rothenburg ob der Tauber, GPS coordinates 49.3773, 10.1794. The property sits in Rothenburg ob der Tauber, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Rothenburg ob der Tauber: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-eisenhut-rothenburg-ob-der-tauber"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/at/hotel-sacher-wien.it.html",
+      "name": "Hotel Sacher Wien",
+      "city": "Vienna",
+      "latitude": 48.2038,
+      "longitude": 16.3696,
+      "address": "Philharmoniker Straße 4, 1010 Wien",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Sacher Wien si trova in Philharmoniker Straße 4, 1010 Wien, coordinate GPS 48.2038, 16.3696. La struttura è nel cuore di Vienna, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Sacher Wien is at Philharmoniker Straße 4, 1010 Wien, GPS coordinates 48.2038, 16.3696. The property sits in Vienna, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Vienna: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-sacher-wien-vienna"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/at/goldener-hirsch.it.html",
+      "name": "Hotel Goldener Hirsch",
+      "city": "Salzburg",
+      "latitude": 47.8003,
+      "longitude": 13.0422,
+      "address": "Getreidegasse 37, 5020 Salzburg",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Goldener Hirsch si trova in Getreidegasse 37, 5020 Salzburg, coordinate GPS 47.8003, 13.0422. La struttura è nel cuore di Salzburg, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Goldener Hirsch is at Getreidegasse 37, 5020 Salzburg, GPS coordinates 47.8003, 13.0422. The property sits in Salzburg, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Salzburg: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-goldener-hirsch-salzburg"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/ch/hotel-les-trois-rois.it.html",
+      "name": "Grand Hotel Les Trois Rois",
+      "city": "Basel",
+      "latitude": 47.5605,
+      "longitude": 7.5882,
+      "address": "Blumenrain 8, 4001 Basel",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Grand Hotel Les Trois Rois si trova in Blumenrain 8, 4001 Basel, coordinate GPS 47.5605, 7.5882. La struttura è nel cuore di Basel, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Grand Hotel Les Trois Rois is at Blumenrain 8, 4001 Basel, GPS coordinates 47.5605, 7.5882. The property sits in Basel, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Basel: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "grand-hotel-les-trois-rois-basel"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/ch/storchen-zurich.it.html",
+      "name": "Storchen Zürich",
+      "city": "Zürich",
+      "latitude": 47.3702,
+      "longitude": 8.5417,
+      "address": "Weinplatz 2, 8001 Zürich",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Storchen Zürich si trova in Weinplatz 2, 8001 Zürich, coordinate GPS 47.3702, 8.5417. La struttura è nel cuore di Zürich, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Storchen Zürich is at Weinplatz 2, 8001 Zürich, GPS coordinates 47.3702, 8.5417. The property sits in Zürich, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Zürich: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "storchen-zurich"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/be/amigo.it.html",
+      "name": "Hotel Amigo",
+      "city": "Bruxelles",
+      "latitude": 50.8476,
+      "longitude": 4.3545,
+      "address": "Rue des Bouchers 7, 1000 Bruxelles",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Amigo si trova in Rue des Bouchers 7, 1000 Bruxelles, coordinate GPS 50.8476, 4.3545. La struttura è nel cuore di Bruxelles, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Amigo is at Rue des Bouchers 7, 1000 Bruxelles, GPS coordinates 50.8476, 4.3545. The property sits in Bruxelles, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Bruxelles: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-amigo-bruxelles"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/be/de-tuilerieen.it.html",
+      "name": "Hotel de Tuilerieën",
+      "city": "Bruges",
+      "latitude": 51.2063,
+      "longitude": 3.2253,
+      "address": "Dijver 7, 8000 Brugge",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel de Tuilerieën si trova in Dijver 7, 8000 Brugge, coordinate GPS 51.2063, 3.2253. La struttura è nel cuore di Bruges, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel de Tuilerieën is at Dijver 7, 8000 Brugge, GPS coordinates 51.2063, 3.2253. The property sits in Bruges, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Bruges: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-de-tuilerieen-bruges"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/dk/nimb.it.html",
+      "name": "Nimb Hotel",
+      "city": "Copenhagen",
+      "latitude": 55.6736,
+      "longitude": 12.5681,
+      "address": "Bernstorffsgade 5, 1577 København",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Nimb Hotel si trova in Bernstorffsgade 5, 1577 København, coordinate GPS 55.6736, 12.5681. La struttura è nel cuore di Copenhagen, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Nimb Hotel is at Bernstorffsgade 5, 1577 København, GPS coordinates 55.6736, 12.5681. The property sits in Copenhagen, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Copenhagen: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "nimb-hotel-copenhagen"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/gb/the-savoy.it.html",
+      "name": "The Savoy",
+      "city": "London",
+      "latitude": 51.5104,
+      "longitude": -0.1206,
+      "address": "Strand, London WC2R 0EU",
+      "website": null,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il The Savoy si trova in Strand, London WC2R 0EU, coordinate GPS 51.5104, -0.1206. La struttura è nel cuore di London, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "The Savoy is at Strand, London WC2R 0EU, GPS coordinates 51.5104, -0.1206. The property sits in London, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for London: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "the-savoy-london"
+    }
+  ],
+  "generated_at": "2026-12-14T21:08:25.993Z"
+}
