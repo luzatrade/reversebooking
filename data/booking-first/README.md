@@ -1,0 +1,45 @@
+# Booking-First — batch link utente
+
+**Nome flusso:** `booking-first`  
+**Guida completa:** [`docs/booking-first-pipeline.md`](../../docs/booking-first-pipeline.md)
+
+## Input
+
+Lista di URL Booking puliti, uno per riga, es.:
+
+`https://www.booking.com/hotel/it/nome-struttura.it.html`
+
+## Comandi (ordine fisso)
+
+```bash
+# 1. Crea dataset da lista URL
+printf '%s\n' 'https://www.booking.com/hotel/it/esempio.it.html' | \
+  node scripts/booking-urls-to-dataset.mjs \
+  --label user-2026-12-14 \
+  --out data/booking-first/manual-user-2026-12-14.json
+
+# 2. Pipeline unica (enrich → import → mint CJ → verify)
+npm run booking-first:batch -- --file data/booking-first/manual-user-2026-12-14.json
+
+# Opzionale foto Google
+npm run booking-first:batch -- --file data/booking-first/manual-user-2026-12-14.json --places
+```
+
+## File da committare dopo ogni batch
+
+| File | Perché |
+|------|--------|
+| `data/booking-first/manual-user-*.json` | tracciabilità batch utente |
+| `lib/affiliate/booking-hotel-url-by-slug.ts` | URL property per slug |
+| `lib/affiliate/cj-minted-deep-link-by-slug.ts` | **CTA commissioni** (1 API CJ per slug) |
+
+## Regole che non si saltano
+
+1. **Mai** `import-urban-hotels.mjs --skip-cj-deep-link` su batch utente.
+2. **Sempre** `mint-cj-deep-links-from-dataset.mjs` dopo import (il CTA in produzione legge `CJ_MINTED_DEEP_LINK_BY_SLUG`, non basta la sola chiamata API in import).
+3. **Sempre** `verify-booking-first-dataset.mjs` prima del merge.
+4. Dopo merge: spot-check `curl -sS https://www.hotelsdrop.com/it/hotel/<slug> | grep click-`.
+
+## Naming batch
+
+`manual-user-YYYYMMDD-batchN.json` oppure `manual-user-list-30-<tema>.json`
