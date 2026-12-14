@@ -10,6 +10,7 @@ import dotenv from "dotenv";
 import { canonicalBookingHotelUrl } from "./lib/booking-com-url.mjs";
 import { serperSearch } from "./lib/serper-search.mjs";
 import { applyBookingFirstCopy } from "./lib/booking-first-seo-copy.mjs";
+import { BOOKING_URL_HINTS } from "./lib/booking-url-catalog-hints.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 dotenv.config({ path: resolve(__dirname, "../.env.local"), override: true });
@@ -93,12 +94,63 @@ async function fetchHtml(pageUrl) {
   return { url: res.url, status: res.status, html: await res.text() };
 }
 
-async function geocode(query) {
+function bookingPathKey(canonical) {
+  try {
+    return new URL(canonical).pathname.toLowerCase();
+  } catch {
+    return null;
+  }
+}
+
+function countryCodeFromBookingUrl(canonical) {
+  const m = canonical?.match(/\/hotel\/([a-z]{2})\//i);
+  return m ? m[1].toLowerCase() : "it";
+}
+
+function loadMappedBookingUrls() {
+  const mapped = new Set();
+  try {
+    const src = readFileSync(resolve(__dirname, "../lib/affiliate/booking-hotel-url-by-slug.ts"), "utf8");
+    for (const m of src.matchAll(/"(https:\/\/www\.booking\.com\/hotel\/[^"]+)"/g)) {
+      mapped.add(canonicalBookingHotelUrl(m[1]));
+    }
+  } catch {
+    /* ignore */
+  }
+  return mapped;
+}
+
+function bootstrapFromHints(hotel) {
+  if (!hotel.booking_com_url) return;
+  const canonical = canonicalBookingHotelUrl(hotel.booking_com_url);
+  if (!canonical) return;
+  const key = bookingPathKey(canonical);
+  const hint = key ? BOOKING_URL_HINTS[key] : null;
+  if (hint?.skip === "already_catalog") {
+    hotel.skipped = "already_catalog";
+    hotel.skip_reason = hint.skip;
+    return;
+  }
+  if (!hotel.name && hint?.name) hotel.name = hint.name;
+  if (!hotel.city && hint?.city) hotel.city = hint.city;
+  if (hotel.latitude == null && hint?.latitude != null) hotel.latitude = hint.latitude;
+  if (hotel.longitude == null && hint?.longitude != null) hotel.longitude = hint.longitude;
+  if (!hotel.address && hint?.address) hotel.address = hint.address;
+  if (!hotel.name) {
+    const slug = key?.match(/\/([^/]+)\.html$/)?.[1] ?? "";
+    hotel.name = slug
+      .replace(/-/g, " ")
+      .replace(/\b\w/g, (c) => c.toUpperCase())
+      .replace(/^/, "Hotel ");
+  }
+}
+
+async function geocode(query, countryCode = "it") {
   const u = new URL("https://nominatim.openstreetmap.org/search");
   u.searchParams.set("q", query);
   u.searchParams.set("format", "json");
   u.searchParams.set("limit", "1");
-  u.searchParams.set("countrycodes", "it");
+  u.searchParams.set("countrycodes", countryCode);
   const res = await fetch(u, {
     headers: { Accept: "application/json", "User-Agent": UA },
     signal: AbortSignal.timeout(15000),
@@ -138,13 +190,21 @@ async function discoverWebsite(hotel) {
   return null;
 }
 
-async function enrichOne(hotel) {
+async function enrichOne(hotel, mappedUrls) {
+  bootstrapFromHints(hotel);
+  if (hotel.skipped === "already_catalog") return hotel;
+
   const booking = canonicalBookingHotelUrl(hotel.booking_com_url);
   if (!booking) {
     hotel.skipped = "invalid_booking_url";
     return hotel;
   }
   hotel.booking_com_url = booking;
+  if (mappedUrls.has(booking)) {
+    hotel.skipped = "booking_url_mapped";
+    return hotel;
+  }
+  const cc = countryCodeFromBookingUrl(booking);
 
   let address = hotel.address ?? null;
   let latitude = hotel.latitude ?? null;
@@ -189,7 +249,7 @@ async function enrichOne(hotel) {
       `${hotel.name} ${hotel.city}`,
     ].filter(Boolean);
     for (const q of attempts) {
-      const geo = await geocode(q);
+      const geo = await geocode(q, cc);
       await sleep(1100);
       if (geo) {
         latitude = geo.lat;
@@ -231,12 +291,19 @@ async function enrichOne(hotel) {
 async function main() {
   const raw = JSON.parse(readFileSync(DATA_PATH, "utf8"));
   const hotels = raw.hotels ?? [];
+  const mappedUrls = loadMappedBookingUrls();
   console.log(`Enrich ${hotels.length} hotel`);
 
   for (const hotel of hotels) {
     if (hotel.imported) continue;
-    console.log(`\n=== ${hotel.name} (${hotel.city}) ===`);
-    const enriched = await enrichOne(hotel);
+    bootstrapFromHints(hotel);
+    const label = `${hotel.name ?? "?"} (${hotel.city ?? "?"})`;
+    console.log(`\n=== ${label} ===`);
+    if (hotel.skipped === "already_catalog") {
+      console.log("  Skip: già in catalogo (hint)");
+      continue;
+    }
+    const enriched = await enrichOne(hotel, mappedUrls);
     Object.assign(hotel, enriched);
   }
 
