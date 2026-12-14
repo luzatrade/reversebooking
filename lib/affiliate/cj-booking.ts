@@ -34,6 +34,10 @@ const GARIBALDI_SLUG_BASE = "garibaldi-rooms-reggio-calabria";
 const DEFAULT_GENERIC_BOOKING_AFFILIATE_URL =
   "https://www.kqzyfj.com/is75vpyvpxCEDEMHDFHMCEKGKDDLI";
 
+/** Property in catalogo ma senza deep link mintato (1× API): hop CJ fisso HotelsDrop. */
+const DEFAULT_UNMINTED_CATALOG_BOOKING_AFFILIATE_URL =
+  "https://www.anrdoezrs.net/n9121zw41w3JLKLTOKMOTJLONTSORT?sid=bookinghotelsdrop";
+
 export function normalizeStructureSlug(slug: string | null | undefined): string | null {
   const s = slug?.trim().toLowerCase();
   return s || null;
@@ -102,6 +106,13 @@ function genericBookingAffiliateUrl(): string {
   return (
     process.env.NEXT_PUBLIC_CJ_BOOKING_FALLBACK_URL?.trim() ||
     DEFAULT_GENERIC_BOOKING_AFFILIATE_URL
+  );
+}
+
+function unmintedCatalogBookingAffiliateUrl(): string {
+  return (
+    process.env.NEXT_PUBLIC_CJ_BOOKING_UNMINTED_FALLBACK_URL?.trim() ||
+    DEFAULT_UNMINTED_CATALOG_BOOKING_AFFILIATE_URL
   );
 }
 
@@ -287,8 +298,8 @@ function structureRequiresMintedCjDeepLink(key: string): boolean {
 }
 
 /**
- * Href CTA property: solo `CJ_MINTED_DEEP_LINK_BY_SLUG` (1× CJ Link Search API per slug).
- * Se la property è in catalogo ma non mintata → null (niente bottone Booking falsamente commissionabile).
+ * Href CTA: mint API (`CJ_MINTED_DEEP_LINK_BY_SLUG`); property in catalogo senza mint → hop CJ fisso;
+ * mai ricostruzione runtime clickBase+url=.
  */
 export function getCjBookingAffiliateHrefForStructureSlug(
   slug: string | null | undefined,
@@ -298,7 +309,9 @@ export function getCjBookingAffiliateHrefForStructureSlug(
   if (minted) return minted;
 
   const key = normalizeStructureSlug(slug);
-  if (key && structureRequiresMintedCjDeepLink(key)) return null;
+  if (key && structureRequiresMintedCjDeepLink(key)) {
+    return unmintedCatalogBookingAffiliateUrl();
+  }
 
   return genericBookingAffiliateUrl();
 }
