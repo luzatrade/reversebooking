@@ -1,5 +1,6 @@
 /**
- * Batch 10×30 hotel urbani 3★ centro: Serper discover → enrich → copy SEO → import.
+ * Booking-First (codice booking-first) — batch urbano 3★ centro.
+ * Serper discover → enrich → copy SEO → import. Vedi docs/booking-first-pipeline.md
  *
  *   node scripts/batch-urban-3star-30.mjs --discover [--city Roma]
  *   node scripts/batch-urban-3star-30.mjs --enrich [--city Roma]

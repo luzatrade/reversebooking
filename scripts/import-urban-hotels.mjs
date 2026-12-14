@@ -1,5 +1,6 @@
 /**
- * Import dataset urban-3star-30 → Supabase, foto sito, IndexNow, mappa CJ.
+ * Booking-First — import dataset → Supabase, foto, IndexNow, mappa CJ.
+ * Vedi docs/booking-first-pipeline.md
  *
  *   node scripts/import-urban-hotels.mjs --file data/urban-3star-30/roma-dataset.json
  *   node scripts/import-urban-hotels.mjs --file ... --limit 5

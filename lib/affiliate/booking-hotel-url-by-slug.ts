@@ -1,7 +1,7 @@
 /**
  * Pagina hotel Booking.com (URL pulito) per slug HotelsDrop → deep link CJ.
  * Origine: data/booking-affiliate-links/responses/block-001.json + blocks/block-001.json
- * Urban 3★ centro (10×30): data/urban-3star-30/*-dataset.json.
+ * Booking-First (booking-first): data/urban-3star-30/*-dataset.json.
  * Urban 3–4★ batch: data/urban-batch-50-results.json (50 slug).
  * Roma per-city batch: data/urban-per-city/roma-results.json (50 slug).
  * Milano per-city batch: data/urban-per-city/milano-results.json (45 slug).
@@ -744,6 +744,8 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/vicious.it.html",
   "royal-central-room-bologna":
     "https://www.booking.com/hotel/it/houses-in-dreams.it.html",
+  "hotel-san-felice-a-bologna-hotel-san-felice-3-stelle-in-bologna":
+    "https://www.booking.com/hotel/it/san-felice.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -975,4 +977,5 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "hotel-sole-roma",
   "hotel-3-stelle-roma",
   "royal-central-room-bologna",
+  "hotel-san-felice-a-bologna-hotel-san-felice-3-stelle-in-bologna",
 ]);

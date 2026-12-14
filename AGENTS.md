@@ -40,6 +40,18 @@ Opzionali: `GOOGLE_PLACES_PHOTOS_KEY`, `RESEND_API_KEY`, `CRON_SECRET`, `GEMINI_
 
 Pipeline import: URL Booking pulito verificato → `node scripts/build-cj-property-deep-link.mjs` → mapping slug → CTA (`createCjDeepLinkForCleanBookingPropertyUrl` in `lib/affiliate/cj-booking.ts`).
 
+## Booking-First (`booking-first`)
+
+Flusso naming ufficiale per onboarding urbano **partendo dal link Booking/CJ** (senza Google Places obbligatorio). Guida: `docs/booking-first-pipeline.md`.
+
+```bash
+# Singola struttura: data/urban-3star-30/manual-<nome>.json
+node scripts/import-urban-hotels.mjs --file data/urban-3star-30/manual-esempio.json
+
+# Città (enrich → describe → import)
+./scripts/run-urban-3star-pipeline-city.sh "Bologna"
+```
+
 Google Indexing API: **non usare per hotel/destinazioni** — Google accetta solo pagine con `JobPosting` o livestream (`BroadcastEvent`). Il cron `/api/cron/google-indexing` è **spento** di default (rimosso da `vercel.json`); non impostare `GOOGLE_INDEXING_CRON_ENABLED=true` salvo pagine supportate. Per Google: `sitemap.xml`, indicizzazione manuale GSC, link interni; per Bing: IndexNow (`/api/cron/indexnow`). Secrets opzionali: `GOOGLE_INDEXING_SERVICE_ACCOUNT_JSON`, `GOOGLE_INDEXING_DAILY_LIMIT`.
 
 `CRON_SECRET` è **obbligatorio in produzione** su Vercel (Settings → Environment Variables) per i cron job, incluso il keep-alive Supabase (`/api/cron/supabase-ping`, ogni 3 giorni via `vercel.json`). Vercel invia `Authorization: Bearer <CRON_SECRET>`; in locale/test anche `?secret=`.

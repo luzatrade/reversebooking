@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Sequential enrich → describe → import for one city (urban 3★ centro batch).
+# Booking-First — enrich → describe → import per una città (docs/booking-first-pipeline.md).
 set -euo pipefail
 cd "$(dirname "$0")/.."
 CITY="${1:?city name e.g. Roma}"
