@@ -1,0 +1,853 @@
+{
+  "generated_at": "2026-12-14T21:47:19.635Z",
+  "source": "cj_link_search_api_one_call_per_slug",
+  "count": 94,
+  "rows": [
+    {
+      "slug": "hotel-olaga-valdaora",
+      "name": "Hotel Olaga",
+      "city": "Valdaora",
+      "booking_com_url": "https://www.booking.com/hotel/it/olaga.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Folaga.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-clelia-ustica",
+      "name": "Hotel Clelia",
+      "city": "Ustica",
+      "booking_com_url": "https://www.booking.com/hotel/it/clelia-isola-di-ustica.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fclelia-isola-di-ustica.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-arcobaleno-fai-della-paganella",
+      "name": "Hotel Arcobaleno",
+      "city": "Fai della Paganella",
+      "booking_com_url": "https://www.booking.com/hotel/it/arcobaleno-fai-della-paganella.it.html",
+      "api_click_url": "https://www.kqzyfj.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Farcobaleno-fai-della-paganella.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-constellation-rimini",
+      "name": "Hotel Constellation",
+      "city": "Rimini",
+      "booking_com_url": "https://www.booking.com/hotel/it/constellation-rimini.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fconstellation-rimini.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-enzo-moro-sutrio",
+      "name": "Hotel Enzo Moro",
+      "city": "Sutrio",
+      "booking_com_url": "https://www.booking.com/hotel/it/enzo-moro-sutrio.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fenzo-moro-sutrio.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-cortina-cortina-d-ampezzo-2",
+      "name": "Hotel Cortina",
+      "city": "Cortina d'Ampezzo",
+      "booking_com_url": "https://www.booking.com/hotel/it/cortina-cortina-d-ampezzo.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcortina-cortina-d-ampezzo.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-touring-livigno",
+      "name": "Hotel Touring",
+      "city": "Livigno",
+      "booking_com_url": "https://www.booking.com/hotel/it/touring-livigno.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftouring-livigno.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-val-selva-di-val-gardena",
+      "name": "Hotel Val",
+      "city": "Selva di Val Gardena",
+      "booking_com_url": "https://www.booking.com/hotel/it/val.it.html",
+      "api_click_url": "https://www.kqzyfj.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fval.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-courmayeur",
+      "name": "Hotel Courmayeur",
+      "city": "Courmayeur",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelcourmayeur.it.html",
+      "api_click_url": "https://www.tkqlhce.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelcourmayeur.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-funivia-bardonecchia",
+      "name": "Hotel Funivia",
+      "city": "Bardonecchia",
+      "booking_com_url": "https://www.booking.com/hotel/it/funivia.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffunivia.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "grand-hotel-sestriere",
+      "name": "Grand Hotel Sestriere",
+      "city": "Sestriere",
+      "booking_com_url": "https://www.booking.com/hotel/it/grand-sestriere.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-sestriere.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-breuil-breuil-cervinia",
+      "name": "Hotel Breuil",
+      "city": "Breuil-Cervinia",
+      "booking_com_url": "https://www.booking.com/hotel/it/breuil.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbreuil.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "albergo-canazei",
+      "name": "Albergo Canazei",
+      "city": "Canazei",
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-canazei.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-canazei.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-san-martino-san-martino-di-castrozza",
+      "name": "Hotel San Martino",
+      "city": "San Martino di Castrozza",
+      "booking_com_url": "https://www.booking.com/hotel/it/san-martino-san-martino-di-castrozza.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-martino-san-martino-di-castrozza.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "relais-roccaraso",
+      "name": "Relais Roccaraso",
+      "city": "Roccaraso",
+      "booking_com_url": "https://www.booking.com/hotel/it/roccaraso-relais.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Froccaraso-relais.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-camigliatello-camigliatello-silano",
+      "name": "Hotel Camigliatello",
+      "city": "Camigliatello Silano",
+      "booking_com_url": "https://www.booking.com/hotel/it/camigliatello-camigliatello-silano.it.html",
+      "api_click_url": "https://www.kqzyfj.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcamigliatello-camigliatello-silano.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "therme-meran-merano",
+      "name": "Therme Meran",
+      "city": "Merano",
+      "booking_com_url": "https://www.booking.com/hotel/it/therme-meran.it.html",
+      "api_click_url": "https://www.tkqlhce.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftherme-meran.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-bus-bolzano",
+      "name": "Hotel Bus",
+      "city": "Bolzano",
+      "booking_com_url": "https://www.booking.com/hotel/it/bus.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbus.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "b-b-bolzano",
+      "name": "B&B Bolzano",
+      "city": "Bolzano",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-bolzano.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-bolzano.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-post-bruneck-brunico",
+      "name": "Hotel Post Bruneck",
+      "city": "Brunico",
+      "booking_com_url": "https://www.booking.com/hotel/it/bruneck.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbruneck.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-klammer-fie-allo-sciliar",
+      "name": "Hotel Klammer",
+      "city": "Fiè allo Sciliar",
+      "booking_com_url": "https://www.booking.com/hotel/it/klammer.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fklammer.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "terme-di-saturnia",
+      "name": "Terme di Saturnia",
+      "city": "Saturnia",
+      "booking_com_url": "https://www.booking.com/hotel/it/terme-di-saturnia-srl.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fterme-di-saturnia-srl.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-firenze-capitale-firenze",
+      "name": "Hotel Firenze Capitale",
+      "city": "Firenze",
+      "booking_com_url": "https://www.booking.com/hotel/it/firenze-capitale.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffirenze-capitale.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "suite-armony-firenze",
+      "name": "Suite Armony",
+      "city": "Firenze",
+      "booking_com_url": "https://www.booking.com/hotel/it/suite-armony.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsuite-armony.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-innsbruck",
+      "name": "Hotel Innsbruck",
+      "city": "Innsbruck",
+      "booking_com_url": "https://www.booking.com/hotel/at/hotelinnsbruck.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fat%2Fhotelinnsbruck.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "nh-collection-salzburg-city-salzburg",
+      "name": "NH Collection Salzburg City",
+      "city": "Salzburg",
+      "booking_com_url": "https://www.booking.com/hotel/at/nhsalzburg.it.html",
+      "api_click_url": "https://www.kqzyfj.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fat%2Fnhsalzburg.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "parkhotel-beau-site-zermatt",
+      "name": "Parkhotel Beau Site",
+      "city": "Zermatt",
+      "booking_com_url": "https://www.booking.com/hotel/ch/parkhotel-beau-site.it.html",
+      "api_click_url": "https://www.kqzyfj.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fparkhotel-beau-site.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "la-folie-douce-chamonix-chamonix-mont-blanc",
+      "name": "La Folie Douce Chamonix",
+      "city": "Chamonix-Mont-Blanc",
+      "booking_com_url": "https://www.booking.com/hotel/fr/la-folie-douce-chamonix.it.html",
+      "api_click_url": "https://www.tkqlhce.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fla-folie-douce-chamonix.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "santa-claus-holiday-village-rovaniemi",
+      "name": "Santa Claus Holiday Village",
+      "city": "Rovaniemi",
+      "booking_com_url": "https://www.booking.com/hotel/fi/santa-claus-holiday-village.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffi%2Fsanta-claus-holiday-village.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "troms-camping-troms",
+      "name": "Tromsø Camping",
+      "city": "Tromsø",
+      "booking_com_url": "https://www.booking.com/hotel/no/tromso-camping.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fno%2Ftromso-camping.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "reykjavik-lights-reykjavik",
+      "name": "Reykjavik Lights",
+      "city": "Reykjavík",
+      "booking_com_url": "https://www.booking.com/hotel/is/reykjavik-lights.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fis%2Freykjavik-lights.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "vienna-suites-vienna",
+      "name": "Vienna Suites",
+      "city": "Vienna",
+      "booking_com_url": "https://www.booking.com/hotel/at/vienna-suites.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fat%2Fvienna-suites.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "prague-centre-plaza-prague",
+      "name": "Prague Centre Plaza",
+      "city": "Prague",
+      "booking_com_url": "https://www.booking.com/hotel/cz/praguecentreplaza.it.html",
+      "api_click_url": "https://www.kqzyfj.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fcz%2Fpraguecentreplaza.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "tenerife-holidays-playa-de-las-americas",
+      "name": "Tenerife Holidays",
+      "city": "Playa de las Américas",
+      "booking_com_url": "https://www.booking.com/hotel/es/tenerife-holidays.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fes%2Ftenerife-holidays.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "stadthotel-citta-bolzano",
+      "name": "Stadthotel Città",
+      "city": "Bolzano",
+      "booking_com_url": "https://www.booking.com/hotel/it/stadthotel-citta-bolzano.it.html",
+      "api_click_url": "https://www.kqzyfj.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fstadthotel-citta-bolzano.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-corona-bressanone",
+      "name": "Hotel Corona",
+      "city": "Bressanone",
+      "booking_com_url": "https://www.booking.com/hotel/it/corona-brixen.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorona-brixen.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "grand-hotel-trento",
+      "name": "Grand Hotel Trento",
+      "city": "Trento",
+      "booking_com_url": "https://www.booking.com/hotel/it/grand-hotel-trento.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-hotel-trento.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-america-trento",
+      "name": "Hotel America",
+      "city": "Trento",
+      "booking_com_url": "https://www.booking.com/hotel/it/america-trento.it.html",
+      "api_click_url": "https://www.kqzyfj.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Famerica-trento.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-europa-tyrol-levico-terme",
+      "name": "Hotel Europa Tyrol",
+      "city": "Levico Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/europa-tyrol.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Feuropa-tyrol.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-cristallo-levico-terme",
+      "name": "Hotel Cristallo",
+      "city": "Levico Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/cristallo-levico.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcristallo-levico.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-san-marco-gubbio",
+      "name": "Hotel San Marco",
+      "city": "Gubbio",
+      "booking_com_url": "https://www.booking.com/hotel/it/san-marco-gubbio.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-marco-gubbio.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "grand-hotel-rimini",
+      "name": "Grand Hotel Rimini",
+      "city": "Rimini",
+      "booking_com_url": "https://www.booking.com/hotel/it/grand-hotel-rimini.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-hotel-rimini.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-san-carlo-torino",
+      "name": "Hotel San Carlo",
+      "city": "Torino",
+      "booking_com_url": "https://www.booking.com/hotel/it/san-carlo-torino.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-carlo-torino.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "starhotels-rosa-grand-milano",
+      "name": "Starhotels Rosa Grand",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/starhotels-rosa-grand.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fstarhotels-rosa-grand.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "nh-collection-napoli-piazza-napoli",
+      "name": "NH Collection Napoli Piazza",
+      "city": "Napoli",
+      "booking_com_url": "https://www.booking.com/hotel/it/nh-collection-napoli.it.html",
+      "api_click_url": "https://www.tkqlhce.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnh-collection-napoli.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "palazzo-gatto-art-hotel-novara",
+      "name": "Palazzo Gatto Art Hotel",
+      "city": "Novara",
+      "booking_com_url": "https://www.booking.com/hotel/it/palazzo-gatto-art-hotel.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-gatto-art-hotel.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "savoia-excelsior-palace-trieste",
+      "name": "Savoia Excelsior Palace",
+      "city": "Trieste",
+      "booking_com_url": "https://www.booking.com/hotel/it/savoia-excelsior-palace.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsavoia-excelsior-palace.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "albergo-monaco-grand-canal-venezia",
+      "name": "Albergo Monaco & Grand Canal",
+      "city": "Venezia",
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-monaco-amp-grand-canal.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-monaco-amp-grand-canal.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "maison-rouge-strasbourg",
+      "name": "Maison Rouge",
+      "city": "Strasbourg",
+      "booking_com_url": "https://www.booking.com/hotel/fr/maison-rouge.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fmaison-rouge.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "la-maison-des-tetes-colmar",
+      "name": "La Maison des Têtes",
+      "city": "Colmar",
+      "booking_com_url": "https://www.booking.com/hotel/fr/la-maison-des-tetes.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fla-maison-des-tetes.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "le-parc-hotel-obernai",
+      "name": "Le Parc Hotel Obernai",
+      "city": "Obernai",
+      "booking_com_url": "https://www.booking.com/hotel/fr/le-parc-obernai.it.html",
+      "api_click_url": "https://www.kqzyfj.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fle-parc-obernai.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-platzl-munchen",
+      "name": "Hotel Platzl",
+      "city": "München",
+      "booking_com_url": "https://www.booking.com/hotel/de/platzl.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fde%2Fplatzl.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "sheraton-carlton-hotel-nurnberg",
+      "name": "Sheraton Carlton Hotel Nürnberg",
+      "city": "Nürnberg",
+      "booking_com_url": "https://www.booking.com/hotel/de/sheraton-carlton-nuernberg.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fde%2Fsheraton-carlton-nuernberg.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-taschenbergpalais-kempinski-dresden",
+      "name": "Hotel Taschenbergpalais Kempinski",
+      "city": "Dresden",
+      "booking_com_url": "https://www.booking.com/hotel/de/taschenbergpalais-kempinski.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fde%2Ftaschenbergpalais-kempinski.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "excelsior-hotel-ernst-koln",
+      "name": "Excelsior Hotel Ernst",
+      "city": "Köln",
+      "booking_com_url": "https://www.booking.com/hotel/de/excelsior-hotel-ernst.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fde%2Fexcelsior-hotel-ernst.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-eisenhut-rothenburg-ob-der-tauber",
+      "name": "Hotel Eisenhut",
+      "city": "Rothenburg ob der Tauber",
+      "booking_com_url": "https://www.booking.com/hotel/de/eisenhut.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fde%2Feisenhut.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-sacher-wien-vienna",
+      "name": "Hotel Sacher Wien",
+      "city": "Vienna",
+      "booking_com_url": "https://www.booking.com/hotel/at/hotel-sacher-wien.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fat%2Fhotel-sacher-wien.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-goldener-hirsch-salzburg",
+      "name": "Hotel Goldener Hirsch",
+      "city": "Salzburg",
+      "booking_com_url": "https://www.booking.com/hotel/at/goldener-hirsch.it.html",
+      "api_click_url": "https://www.tkqlhce.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fat%2Fgoldener-hirsch.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "grand-hotel-les-trois-rois-basel",
+      "name": "Grand Hotel Les Trois Rois",
+      "city": "Basel",
+      "booking_com_url": "https://www.booking.com/hotel/ch/hotel-les-trois-rois.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fhotel-les-trois-rois.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "storchen-zurich",
+      "name": "Storchen Zürich",
+      "city": "Zürich",
+      "booking_com_url": "https://www.booking.com/hotel/ch/storchen-zurich.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fstorchen-zurich.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-amigo-bruxelles",
+      "name": "Hotel Amigo",
+      "city": "Bruxelles",
+      "booking_com_url": "https://www.booking.com/hotel/be/amigo.it.html",
+      "api_click_url": "https://www.tkqlhce.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fbe%2Famigo.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-de-tuilerieen-bruges",
+      "name": "Hotel de Tuilerieën",
+      "city": "Bruges",
+      "booking_com_url": "https://www.booking.com/hotel/be/de-tuilerieen.it.html",
+      "api_click_url": "https://www.tkqlhce.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fbe%2Fde-tuilerieen.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "nimb-hotel-copenhagen",
+      "name": "Nimb Hotel",
+      "city": "Copenhagen",
+      "booking_com_url": "https://www.booking.com/hotel/dk/nimb.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fdk%2Fnimb.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "the-savoy-london",
+      "name": "The Savoy",
+      "city": "London",
+      "booking_com_url": "https://www.booking.com/hotel/gb/the-savoy.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgb%2Fthe-savoy.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "grand-hotel-excelsior-reggio-calabria-2",
+      "name": "Grand Hotel Excelsior",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/grand-excelsior-reggio-calabria.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-excelsior-reggio-calabria.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-continental-reggio-calabria-2",
+      "name": "Hotel Continental",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/continental-reggio-di-calabria.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcontinental-reggio-di-calabria.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-torrione-reggio-calabria",
+      "name": "Hotel Torrione",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/torrione.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftorrione.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "palace-mascara-reggio-calabria",
+      "name": "Palace Mascara",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/palace-mascara.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalace-mascara.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "medinblu-hotel-reggio-calabria",
+      "name": "Medinblu Hotel",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/medinblu.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmedinblu.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-lungomare-reggio-calabria",
+      "name": "Hotel Lungomare",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/lungomare-reggio-calabria.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flungomare-reggio-calabria.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-albanuova-reggio-calabria-2",
+      "name": "Hotel Albanuova",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/albanuova.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbanuova.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "e-hotel-reggio-calabria",
+      "name": "E-Hotel",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/e-hotel.it.html",
+      "api_click_url": "https://www.kqzyfj.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fe-hotel.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-lido-reggio-calabria",
+      "name": "Hotel Lido",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/lido-reggio-calabria.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flido-reggio-calabria.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "hotel-miramare-reggio-calabria",
+      "name": "Hotel Miramare",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/miramare-reggio-calabria.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmiramare-reggio-calabria.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "residence-lido-reggio-calabria",
+      "name": "Residence Lido",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/residencelido.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidencelido.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "casa-lagana-reggio-calabria",
+      "name": "Casa Lagana",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/casa-lagana-reggio-calabria.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasa-lagana-reggio-calabria.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "la-casa-di-giu-reggio-calabria",
+      "name": "La Casa di Giu",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-casa-di-giu-reggio-di-calabria.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-casa-di-giu-reggio-di-calabria.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "town-house-cavour-reggio-calabria",
+      "name": "Town House Cavour",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/town-house-cavour.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftown-house-cavour.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "rhegion-b-b-reggio-calabria",
+      "name": "Rhegion B&B",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/rhegion-b-amp-b.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frhegion-b-amp-b.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "b-b-del-corso-reggio-calabria",
+      "name": "B&B del Corso",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-del-corso-reggio-calabria.it.html",
+      "api_click_url": "https://www.kqzyfj.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-del-corso-reggio-calabria.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "via-marina-62-reggio-calabria",
+      "name": "Via Marina 62",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/via-marina-62.it.html",
+      "api_click_url": "https://www.kqzyfj.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvia-marina-62.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "sunset-suites-reggio-calabria",
+      "name": "Sunset Suites",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/sunset-suites-reggio-calabria.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsunset-suites-reggio-calabria.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "dimora-dei-bronzi-reggio-calabria",
+      "name": "Dimora dei Bronzi",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/dimora-dei-bronzi.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fdimora-dei-bronzi.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "a-due-passi-dal-mare-reggio-calabria",
+      "name": "A Due Passi dal Mare",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/a-due-passi-dal-mare-reggio-calabria.it.html",
+      "api_click_url": "https://www.tkqlhce.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-due-passi-dal-mare-reggio-calabria.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "central-station-rooms-reggio-calabria",
+      "name": "Central Station Rooms",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/central-station-rooms-reggio-calabria.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcentral-station-rooms-reggio-calabria.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "royal-palace-reggio-calabria",
+      "name": "Royal Palace",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/royal-palace-reggio-calabria.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Froyal-palace-reggio-calabria.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "la-terrazza-sullo-stretto-reggio-calabria",
+      "name": "La Terrazza sullo Stretto",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-terrazza-sullo-stretto-reggio-calabria.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-terrazza-sullo-stretto-reggio-calabria.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "porto-bolaro-rooms-reggio-calabria",
+      "name": "Porto Bolaro Rooms",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/porto-bolaro-rooms.it.html",
+      "api_click_url": "https://www.anrdoezrs.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fporto-bolaro-rooms.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "altafiumara-resort-spa-villa-san-giovanni-2",
+      "name": "Altafiumara Resort & Spa",
+      "city": "Villa San Giovanni",
+      "booking_com_url": "https://www.booking.com/hotel/it/altafiumara-resort-amp-spa.it.html",
+      "api_click_url": "https://www.tkqlhce.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faltafiumara-resort-amp-spa.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "principe-di-scilla",
+      "name": "Principe di Scilla",
+      "city": "Scilla",
+      "booking_com_url": "https://www.booking.com/hotel/it/principe-di-scilla.it.html",
+      "api_click_url": "https://www.kqzyfj.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fprincipe-di-scilla.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "il-casato-dimore-storiche-scilla",
+      "name": "Il Casato Dimore Storiche",
+      "city": "Scilla",
+      "booking_com_url": "https://www.booking.com/hotel/it/il-casato-dimore-storiche.it.html",
+      "api_click_url": "https://www.kqzyfj.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-casato-dimore-storiche.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "le-terrazze-di-scilla",
+      "name": "Le Terrazze di Scilla",
+      "city": "Scilla",
+      "booking_com_url": "https://www.booking.com/hotel/it/le-terrazze-di-scilla.it.html",
+      "api_click_url": "https://www.tkqlhce.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-terrazze-di-scilla.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "b-b-chianalea-54-scilla",
+      "name": "B&B Chianalea 54",
+      "city": "Scilla",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-chianalea-54.it.html",
+      "api_click_url": "https://www.dpbolvw.net/click-101940249-15734767",
+      "cj_deep_link": "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-chianalea-54.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    },
+    {
+      "slug": "capo-sperone-resort-scilla",
+      "name": "Capo Sperone Resort",
+      "city": "Scilla",
+      "booking_com_url": "https://www.booking.com/hotel/it/capo-sperone-resort.it.html",
+      "api_click_url": "https://www.jdoqocy.com/click-101940249-15734767",
+      "cj_deep_link": "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcapo-sperone-resort.it.html&sid=bookinghotelsdrop",
+      "click_base_source": "cj_link_search_api"
+    }
+  ]
+}
