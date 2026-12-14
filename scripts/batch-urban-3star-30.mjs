@@ -442,11 +442,9 @@ async function enrich() {
     let readyCount = data.hotels.filter(
       (h) => !h.skipped && !h.imported && h.latitude != null && h.booking_com_url && h.address,
     ).length;
-
     for (const [i, hotel] of data.hotels.entries()) {
       if (hotel.imported) continue;
       if (hotel.skipped && !process.argv.includes("--retry-skipped")) continue;
-      if (readyCount >= CONFIG.per_city) break;
 
       const bUrl = hotel.booking_com_url ? canonicalBookingHotelUrl(hotel.booking_com_url) : null;
       if (bUrl && existing.bookingUrls.has(bUrl)) {

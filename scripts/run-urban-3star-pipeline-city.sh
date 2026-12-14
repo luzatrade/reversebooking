@@ -6,7 +6,7 @@ CITY="${1:?city name e.g. Roma}"
 SLUG="$(node -e "console.log(process.argv[1].normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,'-'))" "$CITY")"
 FILE="data/urban-3star-30/${SLUG}-dataset.json"
 echo "=== PIPELINE $CITY ($FILE) ==="
-node scripts/batch-urban-3star-30.mjs --enrich --city "$CITY"
+node scripts/batch-urban-3star-30.mjs --enrich --city "$CITY" --retry-skipped
 node scripts/batch-urban-3star-30.mjs --describe --city "$CITY"
 node scripts/import-urban-hotels.mjs --file "$FILE"
 node -e "
