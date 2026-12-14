@@ -251,12 +251,12 @@ function isIconicLuxurySlug(slug: string): boolean {
  * Sempre definito (generico se slug assente o non Garibaldi).
  */
 const resolveCjBookingClickBase = cache(async (): Promise<string> => {
+  const fromApi = await fetchCjBookingClickBase();
+  if (fromApi) return fromApi;
   const fromEnv =
     process.env.CJ_BOOKING_CLICK_URL?.trim() ||
     process.env.NEXT_PUBLIC_CJ_BOOKING_CLICK_BASE?.trim();
   if (fromEnv) return fromEnv.replace(/\?$/, "");
-  const fromApi = await fetchCjBookingClickBase();
-  if (fromApi) return fromApi;
   return evergreenClickBase();
 });
 

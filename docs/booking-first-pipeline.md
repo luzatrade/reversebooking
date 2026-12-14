@@ -39,6 +39,10 @@ Config batch: `data/urban-3star-centro-30-config.json` · dataset: `data/urban-3
 
 Poi: copy con `--describe` o `applyUrban3StarCopy` in pipeline, import con `import-urban-hotels.mjs`.
 
+Dopo import: per ogni hotel viene generato il **deep link CJ** con **CJ Link Search API** (`clickUrl`) + `url=` property Booking + `sid=bookinghotelsdrop` (stesso modello di `createCjDeepLinkForCleanBookingPropertyUrl`). Richiede `CJ_PERSONAL_ACCESS_TOKEN` + `CJ_WEBSITE_PID` nei secrets agente/Vercel. In produzione la scheda SSR usa lo stesso ordine: API CJ → env `NEXT_PUBLIC_CJ_BOOKING_CLICK_BASE` → fallback.
+
+`import-urban-hotels.mjs --skip-cj-deep-link` salta solo la verifica/log API in import (sconsigliato).
+
 ## Secret utili
 
 - **Obbligatori:** Supabase (`NEXT_PUBLIC_SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`)

@@ -13,6 +13,7 @@ import dotenv from "dotenv";
 import { downloadResizeJpeg, storagePathForHotel } from "./lib/wikimedia-photos.mjs";
 import { isOnboardingSeoIndexable, resolveUniqueSlug, buildStructureSlugBase } from "./lib/seo-slug.mjs";
 import { canonicalBookingHotelUrl } from "./lib/booking-com-url.mjs";
+import { createCjDeepLinkForBookingPropertyUrl } from "./lib/cj-property-deep-link.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 dotenv.config({ path: resolve(__dirname, "../.env.local"), override: true });
@@ -313,6 +314,27 @@ async function main() {
     await submitIndexNow(imported.map((r) => r.slug));
     const added = patchBookingMap(imported);
     console.log(`Mappa +${added.length} slug`);
+
+    const requireCjApi = !process.argv.includes("--skip-cj-deep-link");
+    let clickBaseLogged = false;
+    for (const row of imported) {
+      try {
+        const { deepLink, clickBase, clickBaseSource } =
+          await createCjDeepLinkForBookingPropertyUrl(row.booking_com_url, {
+            requireApi: requireCjApi && Boolean(process.env.CJ_PERSONAL_ACCESS_TOKEN?.trim()),
+          });
+        row.cj_deep_link = deepLink;
+        if (!clickBaseLogged) {
+          console.log(`CJ clickBase (${clickBaseSource}): ${clickBase}`);
+          clickBaseLogged = true;
+        }
+        console.log(`  CJ deep link ${row.slug}: ${deepLink.slice(0, 96)}…`);
+      } catch (e) {
+        console.error(`  CJ deep link FAIL ${row.slug}:`, e.message ?? e);
+        if (requireCjApi) throw e;
+      }
+    }
+    writeFileSync(DATA_FILE, `${JSON.stringify(raw, null, 2)}\n`);
   }
 }
 
