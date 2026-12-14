@@ -1,6 +1,7 @@
 /**
  * Pagina hotel Booking.com (URL pulito) per slug HotelsDrop → deep link CJ.
  * Origine: data/booking-affiliate-links/responses/block-001.json + blocks/block-001.json
+ * Urban 3★ centro (10×30): data/urban-3star-30/*-dataset.json.
  * Urban 3–4★ batch: data/urban-batch-50-results.json (50 slug).
  * Roma per-city batch: data/urban-per-city/roma-results.json (50 slug).
  * Milano per-city batch: data/urban-per-city/milano-results.json (45 slug).
