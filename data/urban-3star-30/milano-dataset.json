@@ -1,0 +1,637 @@
+{
+  "city": "Milano",
+  "hotels": [
+    {
+      "name": "Albergo 3 stelle Milano Piazza Duomo",
+      "city": "Milano",
+      "website": "https://www.hotellamadonninamilano.it/it/index.php",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano centro Duomo",
+      "serper_title": "Albergo 3 stelle Milano Piazza Duomo | Sito Ufficiale - Hotel La Madonnina"
+    },
+    {
+      "name": "Hotel 3 stelle Milano centro vicino Duomo",
+      "city": "Milano",
+      "website": "https://www.hotelgardamilan.com/hotel-3-stelle-milano-centro-vicino-duomo/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano centro Duomo",
+      "serper_title": "Hotel 3 stelle Milano centro vicino Duomo"
+    },
+    {
+      "name": "Hotel Vecchia Milano - Albergo 3 Stelle Milano",
+      "city": "Milano",
+      "website": "https://www.hotelvecchiamilan.com/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano centro Duomo",
+      "serper_title": "Hotel Vecchia Milano - Albergo 3 Stelle Milano"
+    },
+    {
+      "name": "Hotel nel centro di Milano 3 stelle al miglior prezzo",
+      "city": "Milano",
+      "website": "https://www.hotel-bb.com/it/hotel-centro-di-milano",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano centro Duomo",
+      "serper_title": "Hotel nel centro di Milano 3 stelle al miglior prezzo",
+      "latitude": null,
+      "longitude": null,
+      "photo_urls": []
+    },
+    {
+      "name": "Hotel 3 Stelle Milano Centro",
+      "city": "Milano",
+      "website": "https://lancasterhotel.it/hotel",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano centro Duomo",
+      "serper_title": "Hotel 3 Stelle Milano Centro | Lancaster Hotel"
+    },
+    {
+      "name": "Hotel Ritter - Milano Brera: Hotel in centro a Milano, zona Brera",
+      "city": "Milano",
+      "website": "https://www.ritter-hotel.com/it",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Brera",
+      "serper_title": "Hotel Ritter - Milano Brera: Hotel in centro a Milano, zona Brera"
+    },
+    {
+      "name": "I Migliori Hotel a Brera, Milano (2026)",
+      "city": "Milano",
+      "website": "https://www.thehotelguru.com/it-it/best-hotels/italy/milan-brera",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Brera",
+      "serper_title": "I Migliori Hotel a Brera, Milano (2026)"
+    },
+    {
+      "name": "Hotel Milano Stazione Centrale 3 stelle",
+      "city": "Milano",
+      "website": "https://www.hotelgardamilan.com/hotel-milano-stazione-centrale-3-stelle/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Stazione Centrale",
+      "serper_title": "Hotel Milano Stazione Centrale 3 stelle"
+    },
+    {
+      "name": "Heart Hotel Milano - Posizione ideale per il tuo soggiorno a Milano",
+      "city": "Milano",
+      "website": "https://hearthotelmilano.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Porta Garibaldi",
+      "serper_title": "Heart Hotel Milano - Posizione ideale per il tuo soggiorno a Milano"
+    },
+    {
+      "name": "Hotel Milano Navigli Sito Ufficiale - Hotel Porta Ticinese, Hotel 3 stelle",
+      "city": "Milano",
+      "website": "https://www.hotelmilanonavigli.it/it",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Navigli centro",
+      "serper_title": "Hotel Milano Navigli Sito Ufficiale - Hotel Porta Ticinese, Hotel 3 stelle"
+    },
+    {
+      "name": "Hotel Milano Navigli - Google",
+      "city": "Milano",
+      "website": "https://www.google.it/travel/hotels/entity/ChkIo9idiaSu_NGOARoML2cvMWhkenhjampqEAE",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Navigli centro",
+      "serper_title": "Hotel Milano Navigli - Google"
+    },
+    {
+      "name": "Hotel Milano Navigli: offerte e recensioni 2026",
+      "city": "Milano",
+      "website": "https://it.trip.com/hotels/milan-hotel-detail-2544814/hotel-milano-navigli/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Navigli centro",
+      "serper_title": "Hotel Milano Navigli: offerte e recensioni 2026"
+    },
+    {
+      "name": "Hotel 7BA",
+      "city": "Milano",
+      "website": "https://7bahotelmilano.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Corso Buenos Aires",
+      "serper_title": "Hotel 7BA | Hotel 4 stelle a Porta Venezia – Milano"
+    },
+    {
+      "name": "Hotel Cinque Giornate Milano Alberghi",
+      "city": "Milano",
+      "website": "https://www.hotelcinquegiornate.it/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Cinque Giornate",
+      "serper_title": "Hotel Cinque Giornate Milano Alberghi | Sito Ufficiale | tre 3 stelle ..."
+    },
+    {
+      "name": "Hotel Cinque Giornate: offerte e recensioni 2026",
+      "city": "Milano",
+      "website": "https://it.trip.com/hotels/milan-hotel-detail-2544785/hotel-cinque-giornate/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Cinque Giornate",
+      "serper_title": "Hotel Cinque Giornate: offerte e recensioni 2026"
+    },
+    {
+      "name": "B&B Hotel MILANO Sant'Ambrogio",
+      "city": "Milano",
+      "website": "https://www.hotel-bb.com/it/hotel/milano-sant-ambrogio",
+      "address": "B&B Hotel Milano Sant'Ambrogio,  4,  Via degli Olivetani",
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "B&B Hotel MILANO Sant'Ambrogio | Nel centro di Milano e vicino alla M2",
+      "km_from_center": 1.6018102013398035,
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-milano-sant-39-ambrogio.it.html",
+      "latitude": 45.4628112,
+      "longitude": 9.1695565,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "Il B&B Hotel MILANO Sant'Ambrogio si trova in B&B Hotel Milano Sant'Ambrogio,  4,  Via degli Olivetani, coordinate GPS 45.4628112, 9.1695565. La struttura è nell'hub Milano centro, tra Duomo, Galleria e i quartieri di Brera, Porta Garibaldi e la zona Stazione Centrale, ideale per business e visite in giornata. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "B&B Hotel MILANO Sant'Ambrogio is at B&B Hotel Milano Sant'Ambrogio,  4,  Via degli Olivetani, GPS coordinates 45.4628112, 9.1695565. The property sits in central Milano between the Duomo, Brera and Stazione Centrale, suited to city breaks and short business stays. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Milano: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "b-b-hotel-milano-sant-ambrogio-milano"
+    },
+    {
+      "name": "B&B HOTEL Milano Sant'Ambrogio - Google",
+      "city": "Milano",
+      "website": "https://www.google.it/travel/hotels/entity/CgsI0PWMvMaehrXYARAB",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "B&B HOTEL Milano Sant'Ambrogio - Google"
+    },
+    {
+      "name": "Palazzo Loreto Hotel Milano: Homepage",
+      "city": "Milano",
+      "website": "https://palazzoloretohotelmilano.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Loreto",
+      "serper_title": "Palazzo Loreto Hotel Milano: Homepage"
+    },
+    {
+      "name": "Hotel Loreto - Milano presso HRS con servizi gratuiti",
+      "city": "Milano",
+      "website": "https://www.hrs.com/it/hotel/547065",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Loreto",
+      "serper_title": "Hotel Loreto - Milano presso HRS con servizi gratuiti"
+    },
+    {
+      "name": "Hotel Montecarlo Sito Ufficiale",
+      "city": "Milano",
+      "website": "https://www.hotelmontecarlomilano.it/it/index.php",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Loreto",
+      "serper_title": "Hotel Montecarlo Sito Ufficiale | Hotel vicino Piazzale Loreto Milano"
+    },
+    {
+      "name": "Best Western Hotel City",
+      "city": "Milano",
+      "website": "https://www.hotelcitymilano.it/",
+      "address": "20124 Milano (MI)",
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Corso Buenos Aires",
+      "serper_title": "Best Western Hotel City | Corso Buenos Aires Milano",
+      "km_from_center": 2.295150874535906,
+      "booking_com_url": "https://www.booking.com/hotel/it/bestwesternhotelcitymilano.it.html",
+      "latitude": 45.4792133,
+      "longitude": 9.2101991,
+      "photo_urls": [
+        "https://www.hotelcitymilano.it/wp-content/uploads/sites/152/2026/02/Banner-terrazza.webp"
+      ],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "Il Best Western Hotel City si trova in 20124 Milano (MI), coordinate GPS 45.4792133, 9.2101991. La struttura è nell'hub Milano centro, tra Duomo, Galleria e i quartieri di Brera, Porta Garibaldi e la zona Stazione Centrale, ideale per business e visite in giornata. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Best Western Hotel City is at 20124 Milano (MI), GPS coordinates 45.4792133, 9.2101991. The property sits in central Milano between the Duomo, Brera and Stazione Centrale, suited to city breaks and short business stays. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Milano: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "best-western-hotel-city-milano"
+    },
+    {
+      "name": "Hotel vicino a Corso Buenos Aires - Milano",
+      "city": "Milano",
+      "website": "https://www.doriagrandhotel.it/it/places/corso-buenos-aires/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Corso Buenos Aires",
+      "serper_title": "Hotel vicino a Corso Buenos Aires - Milano"
+    },
+    {
+      "name": "B&B Hotel Milano Sant'Ambrogio a Milano, Italia da 98",
+      "city": "Milano",
+      "website": "https://www.momondo.it/hotel/milano/B-B-Hotel-Milano-Sant-Ambrogio.mhd2278575.ksp",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "B&B Hotel Milano Sant'Ambrogio a Milano, Italia da 98"
+    },
+    {
+      "name": "Hotel vicino Sant'Ambrogio Milano",
+      "city": "Milano",
+      "website": "https://www.hotelpierremilano.it/it/hotel-vicino-sant%E2%80%99ambrogio-milano",
+      "address": "Best Western,  95,  Via Valassina",
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "Hotel vicino Sant'Ambrogio Milano",
+      "km_from_center": 12.975307946756068,
+      "latitude": 45.5802916,
+      "longitude": 9.1731582,
+      "photo_urls": [
+        "https://cdn.blastness.biz/cdn-cgi/image/format=auto,w=1024/storage/575/top/milano_navigli.jpg"
+      ]
+    },
+    {
+      "name": "25 Boutique Hotel a Milano Brera Italia",
+      "city": "Milano",
+      "website": "https://www.myboutiquehotel.com/it/boutique-hotels-milano/brera/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Brera",
+      "serper_title": "25 Boutique Hotel a Milano Brera Italia"
+    },
+    {
+      "name": "Palazzo Loreto (@palazzoloreto_hotelmilano)",
+      "city": "Milano",
+      "website": "https://www.instagram.com/palazzoloreto_hotelmilano/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Loreto",
+      "serper_title": "Palazzo Loreto (@palazzoloreto_hotelmilano)"
+    },
+    {
+      "name": "Palazzo Loreto Hotel Milano: offerte e recensioni 2026",
+      "city": "Milano",
+      "website": "https://it.trip.com/hotels/milan-hotel-detail-133245780/palazzo-loreto-hotel-milano/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Loreto",
+      "serper_title": "Palazzo Loreto Hotel Milano: offerte e recensioni 2026"
+    },
+    {
+      "name": "Hotel di Porta Romana",
+      "city": "Milano",
+      "website": "https://www.hotelportaromanamilan.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Porta Romana",
+      "serper_title": "Hotel di Porta Romana | Hotel 3 stelle in centro a Milano"
+    },
+    {
+      "name": "Hotel Milano Porta Romana",
+      "city": "Milano",
+      "website": "https://www.hotelfive.it/it/",
+      "address": "YellowSquare Milano,  Via Serviliano Lattuada,  Porta Romana",
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Porta Romana",
+      "serper_title": "Hotel Milano Porta Romana | Hotel Five Milano Sito Ufficiale |",
+      "km_from_center": 1.7171046556936254,
+      "booking_com_url": "https://www.booking.com/hotel/it/portaromana.it.html",
+      "latitude": 45.4529524,
+      "longitude": 9.2050849,
+      "photo_urls": [
+        "https://www.hotelfive.it/wp-content/uploads/2021/12/14Hotel-Five-1.jpg"
+      ],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Milano Porta Romana si trova in YellowSquare Milano,  Via Serviliano Lattuada,  Porta Romana, coordinate GPS 45.4529524, 9.2050849. La struttura è nell'hub Milano centro, tra Duomo, Galleria e i quartieri di Brera, Porta Garibaldi e la zona Stazione Centrale, ideale per business e visite in giornata. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Milano Porta Romana is at YellowSquare Milano,  Via Serviliano Lattuada,  Porta Romana, GPS coordinates 45.4529524, 9.2050849. The property sits in central Milano between the Duomo, Brera and Stazione Centrale, suited to city breaks and short business stays. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Milano: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-milano-porta-romana-milano"
+    },
+    {
+      "name": "Home - Hotel Palladio Milano - Porta Romana - a pochi passi dal centro ...",
+      "city": "Milano",
+      "website": "https://www.hotelpalladio.net/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Porta Romana",
+      "serper_title": "Home - Hotel Palladio Milano - Porta Romana - a pochi passi dal centro ..."
+    },
+    {
+      "name": "Aparthotel Isola Milano - Google Hotel",
+      "city": "Milano",
+      "website": "https://www.google.it/travel/hotels/entity/ChoIjeXP9JDxlZqdARoNL2cvMTFnN253cnczNxAB?utm_campaign=sharing&utm_medium=link&utm_source=htls&ts=CAEaIgoCGgASHBIUCgcI6g8QCRgeEgcI6g8QChgFGAUyAhAAOAEqBAoAGgA&rp=OAHCAhwiGg0AAJ5CEhMIr_DrtLrahwMVN4mrBx2evQvY&ei=yS5NatjVFpK_8LAPsO7iuAc&sa=X&ved=2ahUKEwiY3qC5g8GVAxWSHxwAHTC3GHcQyvcEegUIBBCwAQ",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Isola",
+      "serper_title": "Aparthotel Isola Milano - Google Hotel"
+    },
+    {
+      "name": "Hotel a Milano vicino zone Isola e Garibaldi Hotel Ares Sito Ufficiale",
+      "city": "Milano",
+      "website": "https://hotelaresmilano.it/it/index.php",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Isola",
+      "serper_title": "Hotel a Milano vicino zone Isola e Garibaldi Hotel Ares Sito Ufficiale"
+    },
+    {
+      "name": "Hotel a Milano Porta Venezia",
+      "city": "Milano",
+      "website": "https://www.calimalamilano.com/it/hotel-milano-porta-venezia",
+      "address": "Aurora,  18,  Corso Buenos Aires",
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Porta Venezia",
+      "serper_title": "Hotel a Milano Porta Venezia | Hotel Calimala, 4 stelle",
+      "km_from_center": 2.025189207508334,
+      "booking_com_url": "https://www.booking.com/hotel/it/milano-milano6.it.html",
+      "latitude": 45.477236,
+      "longitude": 9.2081371,
+      "photo_urls": [
+        "https://calimalamilano.cms.wa.qntdev.com/assets/755ba677-c56f-494e-a7d8-4234fa584fff?width=1200"
+      ],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel a Milano Porta Venezia si trova in Aurora,  18,  Corso Buenos Aires, coordinate GPS 45.477236, 9.2081371. La struttura è nell'hub Milano centro, tra Duomo, Galleria e i quartieri di Brera, Porta Garibaldi e la zona Stazione Centrale, ideale per business e visite in giornata. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel a Milano Porta Venezia is at Aurora,  18,  Corso Buenos Aires, GPS coordinates 45.477236, 9.2081371. The property sits in central Milano between the Duomo, Brera and Stazione Centrale, suited to city breaks and short business stays. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Milano: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-a-milano-porta-venezia-milano"
+    },
+    {
+      "name": "Hotel Fenice Milano Sito Ufficiale",
+      "city": "Milano",
+      "website": "https://www.hotelfenice.it/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Porta Venezia",
+      "serper_title": "Hotel Fenice Milano Sito Ufficiale | Hotel Vicino Porta Venezia a Milano"
+    },
+    {
+      "name": "Hotel a Milano con 3 stelle - Prezzi e recensioni",
+      "city": "Milano",
+      "website": "https://it.trip.com/hotels/star3/city/it/milan.html",
+      "address": "Via Carlo Goldoni, 84\",\"zoneName\":\"Città Studi\",\"zoneId\":13822",
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "albergo 3 stelle Milano centro",
+      "serper_title": "Hotel a Milano con 3 stelle - Prezzi e recensioni",
+      "latitude": null,
+      "longitude": null,
+      "photo_urls": [
+        "https://ak-d.tripcdn.com/images/0105t12000aq7c06oD470.jpg"
+      ]
+    },
+    {
+      "name": "Hotel Repubblica a Milano Via Carlo Tenca 12 adiacente stazione ...",
+      "city": "Milano",
+      "website": "https://www.hotelrepubblicamilano.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Repubblica",
+      "serper_title": "Hotel Repubblica a Milano Via Carlo Tenca 12 adiacente stazione ..."
+    },
+    {
+      "name": "HOTEL REPUBBLICA MILANO (@hotel_repubblica) · Milan",
+      "city": "Milano",
+      "website": "https://www.instagram.com/hotel_repubblica/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Repubblica",
+      "serper_title": "HOTEL REPUBBLICA MILANO (@hotel_repubblica) · Milan"
+    },
+    {
+      "name": "Hotel Città Studi: Hotel Milano",
+      "city": "Milano",
+      "website": "https://hotelcittastudimilano.it/",
+      "address": "Hotel Citta' Studi,  24,  Via Cesare Saldini",
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Città Studi centro",
+      "serper_title": "Hotel Città Studi: Hotel Milano",
+      "km_from_center": 3.0392922461811027,
+      "booking_com_url": "https://www.booking.com/hotel/it/citta-studi.it.html",
+      "latitude": 45.4715874,
+      "longitude": 9.2275238,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Città Studi: Hotel Milano si trova in Hotel Citta' Studi,  24,  Via Cesare Saldini, coordinate GPS 45.4715874, 9.2275238. La struttura è nell'hub Milano centro, tra Duomo, Galleria e i quartieri di Brera, Porta Garibaldi e la zona Stazione Centrale, ideale per business e visite in giornata. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Città Studi: Hotel Milano is at Hotel Citta' Studi,  24,  Via Cesare Saldini, GPS coordinates 45.4715874, 9.2275238. The property sits in central Milano between the Duomo, Brera and Stazione Centrale, suited to city breaks and short business stays. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Milano: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-citta-studi-hotel-milano"
+    },
+    {
+      "name": "Hotel Città Studi, Milano",
+      "city": "Milano",
+      "website": "https://www.it.lastminute.com/hotel/italia/milano/hotel-citta-studi_hid-93770",
+      "address": "Hotel Citta' Studi,  24,  Via Cesare Saldini",
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Città Studi centro",
+      "serper_title": "Hotel Città Studi, Milano | Offerte top",
+      "km_from_center": 3.0392922461811027,
+      "booking_com_url": "https://www.booking.com/hotel/it/citta-studi.it.html",
+      "latitude": 45.4715874,
+      "longitude": 9.2275238,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Città Studi, Milano si trova in Hotel Citta' Studi,  24,  Via Cesare Saldini, coordinate GPS 45.4715874, 9.2275238. La struttura è nell'hub Milano centro, tra Duomo, Galleria e i quartieri di Brera, Porta Garibaldi e la zona Stazione Centrale, ideale per business e visite in giornata. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Città Studi, Milano is at Hotel Citta' Studi,  24,  Via Cesare Saldini, GPS coordinates 45.4715874, 9.2275238. The property sits in central Milano between the Duomo, Brera and Stazione Centrale, suited to city breaks and short business stays. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Milano: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-citta-studi-milano"
+    },
+    {
+      "name": "Hotel Città Studi - Milano",
+      "city": "Milano",
+      "website": "https://www.hotelcittastudi.it/",
+      "address": "Via Cesare Saldini, 24, 20133",
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Città Studi centro",
+      "serper_title": "Hotel Città Studi - Milano",
+      "km_from_center": 3.0392922461811027,
+      "booking_com_url": "https://www.booking.com/hotel/it/citta-studi.it.html",
+      "latitude": 45.4715874,
+      "longitude": 9.2275238,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Città Studi - Milano si trova in Via Cesare Saldini, 24, 20133, coordinate GPS 45.4715874, 9.2275238. La struttura è nell'hub Milano centro, tra Duomo, Galleria e i quartieri di Brera, Porta Garibaldi e la zona Stazione Centrale, ideale per business e visite in giornata. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Città Studi - Milano is at Via Cesare Saldini, 24, 20133, GPS coordinates 45.4715874, 9.2275238. The property sits in central Milano between the Duomo, Brera and Stazione Centrale, suited to city breaks and short business stays. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Milano: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-citta-studi-milano"
+    },
+    {
+      "name": "Hotel Sant Ambroeus, nel cuore di Milano, il miglior prezzo online",
+      "city": "Milano",
+      "website": "https://www.hotelsantambroeus.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "Hotel Sant Ambroeus, nel cuore di Milano, il miglior prezzo online"
+    },
+    {
+      "name": "B&B Hotel Milano Sant'Ambrogio: offerte e recensioni 2026",
+      "city": "Milano",
+      "website": "https://it.trip.com/hotels/milan-hotel-detail-2803943/bandb-hotel-milano-sant-ambrogio/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "B&B Hotel Milano Sant'Ambrogio: offerte e recensioni 2026"
+    },
+    {
+      "name": "Hotel Sant'Ambrogio, Milano",
+      "city": "Milano",
+      "website": "https://www.skyscanner.it/hotel/italia/milano-hotel/sant-ambrogio/ht-203962934",
+      "address": "B&B Hotel Milano Sant'Ambrogio,  4,  Via degli Olivetani",
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "Hotel Sant'Ambrogio, Milano",
+      "km_from_center": 1.6018102013398035,
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-milano-sant-39-ambrogio.it.html",
+      "latitude": 45.4628112,
+      "longitude": 9.1695565,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Sant'Ambrogio, Milano si trova in B&B Hotel Milano Sant'Ambrogio,  4,  Via degli Olivetani, coordinate GPS 45.4628112, 9.1695565. La struttura è nell'hub Milano centro, tra Duomo, Galleria e i quartieri di Brera, Porta Garibaldi e la zona Stazione Centrale, ideale per business e visite in giornata. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Sant'Ambrogio, Milano is at B&B Hotel Milano Sant'Ambrogio,  4,  Via degli Olivetani, GPS coordinates 45.4628112, 9.1695565. The property sits in central Milano between the Duomo, Brera and Stazione Centrale, suited to city breaks and short business stays. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Milano: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-sant-ambrogio-milano"
+    },
+    {
+      "name": "Hotel Milano Sant'Ambrogio",
+      "city": "Milano",
+      "website": "https://www.hotelpierremilano.it/dove-siamo/visitare-milano",
+      "address": "King Mokinba Hotel,  19,  Corso Magenta",
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "Hotel Milano Sant'Ambrogio",
+      "km_from_center": 0.9610467268611573,
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-milano-sant-39-ambrogio.it.html",
+      "latitude": 45.4656506,
+      "longitude": 9.1778515,
+      "photo_urls": [
+        "https://cdn.blastness.biz/cdn-cgi/image/format=auto,w=1024/storage/575/aec_gallery_top/HP_top19_milano.jpg"
+      ],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Milano Sant'Ambrogio si trova in King Mokinba Hotel,  19,  Corso Magenta, coordinate GPS 45.4656506, 9.1778515. La struttura è nell'hub Milano centro, tra Duomo, Galleria e i quartieri di Brera, Porta Garibaldi e la zona Stazione Centrale, ideale per business e visite in giornata. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Milano Sant'Ambrogio is at King Mokinba Hotel,  19,  Corso Magenta, GPS coordinates 45.4656506, 9.1778515. The property sits in central Milano between the Duomo, Brera and Stazione Centrale, suited to city breaks and short business stays. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Milano: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-milano-sant-ambrogio-milano"
+    },
+    {
+      "name": "Hotel di Porta Romana: offerte e recensioni 2026",
+      "city": "Milano",
+      "website": "https://it.trip.com/hotels/milan-hotel-detail-771468/hotel-di-porta-romana/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Porta Romana",
+      "serper_title": "Hotel di Porta Romana: offerte e recensioni 2026"
+    },
+    {
+      "name": "Hotel 3 stelle a Milano vicino a Isola",
+      "city": "Milano",
+      "website": "https://it.readytotrip.com/hotels/Italia/Lombardia/Milano/milan-isola-subway/stars-3/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Isola",
+      "serper_title": "Hotel 3 stelle a Milano vicino a Isola"
+    },
+    {
+      "name": "Best Hotels in Brera, Milano",
+      "city": "Milano",
+      "website": "https://it.trip.com/hotels/milan-hotels-list-361/zone11073/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Brera",
+      "serper_title": "Best Hotels in Brera, Milano"
+    },
+    {
+      "name": "3 star hotel near milan central station",
+      "city": "Milano",
+      "website": "https://www.hotelgardamilan.com/en/3-star-hotel-near-milan-central-station/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Stazione Centrale",
+      "serper_title": "3 star hotel near milan central station"
+    },
+    {
+      "name": "I Migliori Hotel a Porta Venezia, Milano",
+      "city": "Milano",
+      "website": "https://www.thehotelguru.com/it-it/best-hotels/italy/milan-porta-venezia",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Porta Venezia",
+      "serper_title": "I Migliori Hotel a Porta Venezia, Milano"
+    }
+  ],
+  "generated_at": "2026-12-14T07:56:30.776Z",
+  "target": 30,
+  "ready_count": 9
+}
