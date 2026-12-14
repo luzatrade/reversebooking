@@ -50,7 +50,11 @@ export async function downloadResizeJpeg(url) {
   if (!res.ok) return null;
   const buf = Buffer.from(await res.arrayBuffer());
   if (buf.length < 8000) return null;
-  return sharp(buf).rotate().jpeg({ quality: 84, mozjpeg: true }).toBuffer();
+  try {
+    return await sharp(buf).rotate().jpeg({ quality: 84, mozjpeg: true }).toBuffer();
+  } catch {
+    return null;
+  }
 }
 
 export function storagePathForHotel(cityName, hotelName) {

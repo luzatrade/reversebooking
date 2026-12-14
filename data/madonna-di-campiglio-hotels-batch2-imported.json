@@ -1,0 +1,117 @@
+{
+  "imported": [
+    {
+      "id": "1acabcf2-019f-428b-bd00-eaaf44cd04ca",
+      "slug": "hotel-cristallo-madonna-di-campiglio",
+      "nome": "Hotel Cristallo",
+      "booking_com_url": "https://www.booking.com/hotel/it/cristallo-madonna-di-campiglio1.it.html",
+      "seo_indexable": true,
+      "photos": 2,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/hotel-cristallo-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/hotel-cristallo-madonna-di-campiglio"
+    },
+    {
+      "id": "74bd3767-1ebb-4585-aca9-ee602cb2996e",
+      "slug": "nira-montana-madonna-di-campiglio",
+      "nome": "Nira Montana",
+      "booking_com_url": "https://www.booking.com/hotel/it/nira-montana.it.html",
+      "seo_indexable": true,
+      "photos": 5,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/nira-montana-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/nira-montana-madonna-di-campiglio"
+    },
+    {
+      "id": "c92f5ce5-71b8-4645-9d11-d0aba640ddaa",
+      "slug": "club-relais-des-alpes-madonna-di-campiglio",
+      "nome": "Club Relais Des Alpes",
+      "booking_com_url": "https://www.booking.com/hotel/it/club-relais-des-alpes.it.html",
+      "seo_indexable": true,
+      "photos": 2,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/club-relais-des-alpes-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/club-relais-des-alpes-madonna-di-campiglio"
+    },
+    {
+      "id": "5f00e3be-e6fa-4cd7-8188-a4e7539f6f49",
+      "slug": "hotel-diana-madonna-di-campiglio",
+      "nome": "Hotel Diana",
+      "booking_com_url": "https://www.booking.com/hotel/it/diana-madonna-di-campiglio.it.html",
+      "seo_indexable": true,
+      "photos": 5,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/hotel-diana-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/hotel-diana-madonna-di-campiglio"
+    },
+    {
+      "id": "37027c86-5b0b-492c-8d1c-e4534f75359e",
+      "slug": "cristal-palace-hotel-madonna-di-campiglio",
+      "nome": "Cristal Palace Hotel",
+      "booking_com_url": "https://www.booking.com/hotel/it/cristal-palace-madonna-di-campiglio-tn.it.html",
+      "seo_indexable": true,
+      "photos": 5,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/cristal-palace-hotel-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/cristal-palace-hotel-madonna-di-campiglio"
+    },
+    {
+      "id": "307c7c38-8e33-4dea-a4d2-150d1936ed5a",
+      "slug": "hotel-garni-arnica-madonna-di-campiglio",
+      "nome": "Hotel Garnì Arnica",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotel-garni-arnica.it.html",
+      "seo_indexable": true,
+      "photos": 5,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/hotel-garni-arnica-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/hotel-garni-arnica-madonna-di-campiglio"
+    },
+    {
+      "id": "67c9173d-a634-4319-96c9-f292f9bb2cd4",
+      "slug": "pineta-palace-hotel-madonna-di-campiglio",
+      "nome": "Pineta Palace Hotel",
+      "booking_com_url": "https://www.booking.com/hotel/it/pineta-palace.it.html",
+      "seo_indexable": true,
+      "photos": 5,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/pineta-palace-hotel-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/pineta-palace-hotel-madonna-di-campiglio"
+    },
+    {
+      "id": "f346a294-0318-412d-8546-3dd11ed98b67",
+      "slug": "hotel-montana-madonna-di-campiglio",
+      "nome": "Hotel Montana",
+      "booking_com_url": "https://www.booking.com/hotel/it/montana-madonna-di-campiglio.it.html",
+      "seo_indexable": true,
+      "photos": 2,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/hotel-montana-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/hotel-montana-madonna-di-campiglio"
+    },
+    {
+      "id": "808033b4-8977-41db-aabd-a9cf85407f10",
+      "slug": "hotel-orso-grigio-madonna-di-campiglio",
+      "nome": "Hotel Orso Grigio",
+      "booking_com_url": "https://www.booking.com/hotel/it/orso-grigio.it.html",
+      "seo_indexable": true,
+      "photos": 5,
+      "hotelsdrop_url_it": "https://www.hotelsdrop.com/it/hotel/hotel-orso-grigio-madonna-di-campiglio",
+      "hotelsdrop_url_en": "https://www.hotelsdrop.com/en/hotel/hotel-orso-grigio-madonna-di-campiglio"
+    }
+  ],
+  "indexnow": {
+    "status": 200,
+    "urls": [
+      "https://www.hotelsdrop.com/it/hotel/hotel-cristallo-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/hotel-cristallo-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/nira-montana-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/nira-montana-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/club-relais-des-alpes-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/club-relais-des-alpes-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/hotel-diana-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/hotel-diana-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/cristal-palace-hotel-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/cristal-palace-hotel-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/hotel-garni-arnica-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/hotel-garni-arnica-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/pineta-palace-hotel-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/pineta-palace-hotel-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/hotel-montana-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/hotel-montana-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/it/hotel/hotel-orso-grigio-madonna-di-campiglio",
+      "https://www.hotelsdrop.com/en/hotel/hotel-orso-grigio-madonna-di-campiglio"
+    ]
+  }
+}

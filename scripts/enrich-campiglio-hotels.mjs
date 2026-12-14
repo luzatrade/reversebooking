@@ -10,7 +10,21 @@ import { dirname, resolve } from "path";
 import { fileURLToPath } from "url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const DATA_FILE = resolve(__dirname, "../data/madonna-di-campiglio-hotels.json");
+
+function argValue(flag) {
+  const eq = process.argv.find((a) => a.startsWith(`${flag}=`));
+  if (eq) return eq.slice(flag.length + 1);
+  const idx = process.argv.indexOf(flag);
+  if (idx !== -1 && process.argv[idx + 1] && !process.argv[idx + 1].startsWith("--")) {
+    return process.argv[idx + 1];
+  }
+  return null;
+}
+
+const dataArg = argValue("--file");
+const DATA_FILE = dataArg
+  ? resolve(process.cwd(), dataArg)
+  : resolve(__dirname, "../data/madonna-di-campiglio-hotels.json");
 const UA = "HotelsDropCatalogBot/1.0 (onboarding; https://www.hotelsdrop.com)";
 
 function sleep(ms) {
