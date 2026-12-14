@@ -9,7 +9,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna centro",
-      "serper_title": "Hotel San Felice a Bologna: Hotel San Felice 3 stelle in centro a Bologna"
+      "serper_title": "Hotel San Felice a Bologna: Hotel San Felice 3 stelle in centro a Bologna",
+      "booking_com_url": "https://www.booking.com/hotel/it/san-felice.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel 3 Stelle Bologna centro al Miglior Prezzo 2026/2027",
@@ -19,7 +21,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna centro",
-      "serper_title": "Hotel 3 Stelle Bologna centro al Miglior Prezzo 2026/2027"
+      "serper_title": "Hotel 3 Stelle Bologna centro al Miglior Prezzo 2026/2027",
+      "booking_com_url": "https://www.booking.com/hotel/it/best-western-plus-tower-hotel-bologna.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel 3 stelle a Bologna",
@@ -29,7 +33,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna centro",
-      "serper_title": "Hotel 3 stelle a Bologna"
+      "serper_title": "Hotel 3 stelle a Bologna",
+      "booking_com_url": "https://www.booking.com/hotel/it/reenzo.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel 3 stelle a Bologna a prezzo conveniente",
@@ -39,7 +45,12 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna centro",
-      "serper_title": "Hotel 3 stelle a Bologna a prezzo conveniente"
+      "serper_title": "Hotel 3 stelle a Bologna a prezzo conveniente",
+      "booking_com_url": null,
+      "skipped": "no_booking",
+      "latitude": null,
+      "longitude": null,
+      "photo_urls": []
     },
     {
       "name": "Hotel Palace 3 Stelle Bologna",
@@ -49,7 +60,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Piazza Maggiore",
-      "serper_title": "Hotel Palace 3 Stelle Bologna"
+      "serper_title": "Hotel Palace 3 Stelle Bologna",
+      "booking_com_url": "https://www.booking.com/hotel/it/palace-bologna.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Maggiore Bologna - Comfort business hotel",
@@ -59,7 +72,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Piazza Maggiore",
-      "serper_title": "Hotel Maggiore Bologna - Comfort business hotel"
+      "serper_title": "Hotel Maggiore Bologna - Comfort business hotel",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotel-maggiore.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Palace 3-Star Bologna",
@@ -69,17 +84,32 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Piazza Maggiore",
-      "serper_title": "Hotel Palace 3-Star Bologna"
+      "serper_title": "Hotel Palace 3-Star Bologna",
+      "booking_com_url": "https://www.booking.com/hotel/it/palace-bologna.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Maggiore Bologna",
       "city": "Bologna",
       "website": "https://maggiore.bolognahotel24.com/it/",
-      "address": null,
+      "address": "Hotel Maggiore,  Viale Sandro Pertini,  Santa Viola",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Piazza Maggiore",
-      "serper_title": "Hotel Maggiore Bologna"
+      "serper_title": "Hotel Maggiore Bologna",
+      "km_from_center": 2.9403922406576095,
+      "booking_com_url": "https://www.booking.com/hotel/it/hotel-maggiore.it.html",
+      "latitude": 44.5052051,
+      "longitude": 11.3084563,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Maggiore Bologna si trova in Hotel Maggiore,  Viale Sandro Pertini,  Santa Viola, coordinate GPS 44.5052051, 11.3084563. La struttura è nell'hub Bologna centro, sotto le Due Torri e vicino a Piazza Maggiore, all'Università e alla stazione per la Fiera. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Maggiore Bologna is at Hotel Maggiore,  Viale Sandro Pertini,  Santa Viola, GPS coordinates 44.5052051, 11.3084563. The property sits in Bologna under the Two Towers, close to Piazza Maggiore, the university and the station for Fiera access. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Bologna: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-maggiore-bologna"
     },
     {
       "name": "Millenn Hotel Bologna centro",
@@ -89,7 +119,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna stazione",
-      "serper_title": "Millenn Hotel Bologna centro | Hotel Bologna 3 stelle superior vicino alla ..."
+      "serper_title": "Millenn Hotel Bologna centro | Hotel Bologna 3 stelle superior vicino alla ...",
+      "booking_com_url": "https://www.booking.com/hotel/it/millennhotel.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel 3 stelle Bologna, Hotel 3 stelle vicino alla stazione centrale ...",
@@ -99,17 +131,24 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna stazione",
-      "serper_title": "Hotel 3 stelle Bologna, Hotel 3 stelle vicino alla stazione centrale ..."
+      "serper_title": "Hotel 3 stelle Bologna, Hotel 3 stelle vicino alla stazione centrale ...",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelparadisebologna.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Albergo 3 Stelle Bologna",
       "city": "Bologna",
       "website": "https://www.hoteluniversitybologna.com/italiano/",
-      "address": null,
+      "address": "Via Mentana, 7 -&nbsp;40126",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna università",
-      "serper_title": "Albergo 3 Stelle Bologna"
+      "serper_title": "Albergo 3 Stelle Bologna",
+      "booking_com_url": null,
+      "skipped": "no_booking",
+      "latitude": null,
+      "longitude": null,
+      "photo_urls": []
     },
     {
       "name": "Hotel a Bologna Centro Storico in zona Università",
@@ -119,7 +158,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna università",
-      "serper_title": "Hotel a Bologna Centro Storico in zona Università | Hotel Accademia"
+      "serper_title": "Hotel a Bologna Centro Storico in zona Università | Hotel Accademia",
+      "booking_com_url": "https://www.booking.com/hotel/it/universita-e-centro-storico-mascarella-apartment-x4.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel University - Bologna",
@@ -129,7 +170,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna università",
-      "serper_title": "Hotel University - Bologna"
+      "serper_title": "Hotel University - Bologna",
+      "booking_com_url": "https://www.booking.com/hotel/it/university.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Bologna Centro 3 Stelle Albergo con Parcheggio",
@@ -139,7 +182,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Sant Orsola",
-      "serper_title": "Hotel Bologna Centro 3 Stelle Albergo con Parcheggio"
+      "serper_title": "Hotel Bologna Centro 3 Stelle Albergo con Parcheggio",
+      "booking_com_url": "https://www.booking.com/hotel/it/holidayinnbologna.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Vicino al Policlinico Sant'Orsola - Bologna",
@@ -149,7 +194,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Sant Orsola",
-      "serper_title": "Hotel Vicino al Policlinico Sant'Orsola - Bologna"
+      "serper_title": "Hotel Vicino al Policlinico Sant'Orsola - Bologna",
+      "booking_com_url": "https://www.booking.com/hotel/it/sant-orsola.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Liberty",
@@ -159,7 +206,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Sant Orsola",
-      "serper_title": "Hotel Liberty: Hotel 3 Stelle per Soggiorni di Relax e di Lavoro a ..."
+      "serper_title": "Hotel Liberty: Hotel 3 Stelle per Soggiorni di Relax e di Lavoro a ...",
+      "booking_com_url": "https://www.booking.com/hotel/it/bologna-bologna.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Albergo Centrale Bologna > Accogliamo i nostri ospiti nel cuore ...",
@@ -169,17 +218,32 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Piazza Maggiore",
-      "serper_title": "Albergo Centrale Bologna > Accogliamo i nostri ospiti nel cuore ..."
+      "serper_title": "Albergo Centrale Bologna > Accogliamo i nostri ospiti nel cuore ...",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelparadisebologna.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Sant'Orsola - Bologna",
       "city": "Bologna",
       "website": "https://hotelsantorsola.it/",
-      "address": null,
+      "address": "Via Gianni Palmieri, 25, 40138",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Sant Orsola",
-      "serper_title": "Hotel Sant'Orsola - Bologna"
+      "serper_title": "Hotel Sant'Orsola - Bologna",
+      "km_from_center": 1.7023368218002313,
+      "booking_com_url": "https://www.booking.com/hotel/it/albergogiardinettobologna.html",
+      "latitude": 44.4939221,
+      "longitude": 11.3640185,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Sant'Orsola - Bologna si trova in Via Gianni Palmieri, 25, 40138, coordinate GPS 44.4939221, 11.3640185. La struttura è nell'hub Bologna centro, sotto le Due Torri e vicino a Piazza Maggiore, all'Università e alla stazione per la Fiera. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Sant'Orsola - Bologna is at Via Gianni Palmieri, 25, 40138, GPS coordinates 44.4939221, 11.3640185. The property sits in Bologna under the Two Towers, close to Piazza Maggiore, the university and the station for Fiera access. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Bologna: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-sant-orsola-bologna"
     },
     {
       "name": "• Hotel La Corte del Sant'Orsola Bologna a 3*",
@@ -189,7 +253,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Sant Orsola",
-      "serper_title": "• Hotel La Corte del Sant'Orsola Bologna a 3*"
+      "serper_title": "• Hotel La Corte del Sant'Orsola Bologna a 3*",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-corte-del-sant-39-orsola.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Sant'Orsola City House Collection by Gsa Hotels",
@@ -199,7 +265,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Sant Orsola",
-      "serper_title": "Hotel Sant'Orsola City House Collection by Gsa Hotels"
+      "serper_title": "Hotel Sant'Orsola City House Collection by Gsa Hotels",
+      "booking_com_url": "https://www.booking.com/hotel/it/sant-orsola.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Contatti Hotel Maggiore",
@@ -209,7 +277,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Piazza Maggiore",
-      "serper_title": "Contatti Hotel Maggiore – Hotel 3 Stelle Superior a Bologna"
+      "serper_title": "Contatti Hotel Maggiore – Hotel 3 Stelle Superior a Bologna",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotel-maggiore.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hc3 Hotel Bologna",
@@ -219,7 +289,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna stazione",
-      "serper_title": "Hc3 Hotel Bologna | Sito Ufficiale"
+      "serper_title": "Hc3 Hotel Bologna | Sito Ufficiale",
+      "booking_com_url": "https://www.booking.com/hotel/it/hc3.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel University SITO UFFICIALE, Hotel Bologna centro storico",
@@ -229,7 +301,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna università",
-      "serper_title": "Hotel University SITO UFFICIALE, Hotel Bologna centro storico"
+      "serper_title": "Hotel University SITO UFFICIALE, Hotel Bologna centro storico",
+      "booking_com_url": "https://www.booking.com/hotel/it/university.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel - Terme San Petronio-Antalgik, Bologna",
@@ -239,7 +313,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna San Petronio",
-      "serper_title": "Hotel - Terme San Petronio-Antalgik, Bologna"
+      "serper_title": "Hotel - Terme San Petronio-Antalgik, Bologna",
+      "booking_com_url": "https://www.booking.com/hotel/it/san-petronio-central-studio.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel a Bologna",
@@ -249,7 +325,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Via Indipendenza",
-      "serper_title": "Hotel a Bologna | Centro Storico | Vicino Via Indipendenza"
+      "serper_title": "Hotel a Bologna | Centro Storico | Vicino Via Indipendenza",
+      "booking_com_url": "https://www.booking.com/hotel/it/alcappellorossohotelbologna.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Zanhotel Regina",
@@ -259,7 +337,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Via Indipendenza",
-      "serper_title": "Zanhotel Regina | Hotel Bologna Centro Storico 3 Stelle"
+      "serper_title": "Zanhotel Regina | Hotel Bologna Centro Storico 3 Stelle",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelreginabologna.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel a Bologna vicino a Via Indipendenza",
@@ -269,7 +349,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Via Indipendenza",
-      "serper_title": "Hotel a Bologna vicino a Via Indipendenza"
+      "serper_title": "Hotel a Bologna vicino a Via Indipendenza",
+      "booking_com_url": "https://www.booking.com/hotel/it/internazionale.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel a Bologna in Santo Stefano",
@@ -279,19 +361,79 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Santo Stefano",
-      "serper_title": "Hotel a Bologna in Santo Stefano"
+      "serper_title": "Hotel a Bologna in Santo Stefano",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-santo-stefano.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel in zona Santo Stefano, Bologna",
       "city": "Bologna",
       "website": "https://www.momondo.it/hotel/bologna-santo-stefano-quartiere.ksp",
-      "address": null,
+      "address": "Hotel Cavour,  Via Goito,  Ghetto ebraico",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Santo Stefano",
-      "serper_title": "Hotel in zona Santo Stefano, Bologna"
+      "serper_title": "Hotel in zona Santo Stefano, Bologna",
+      "km_from_center": 0.25476556226413993,
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-santo-stefano.it.html",
+      "latitude": 44.4970386,
+      "longitude": 11.3437525,
+      "photo_urls": [
+        "https://content.r9cdn.net/rimg/dimg/a7/27/c7ae4cb9-city-4001-1714e77c244.jpg?width=1200&amp;height=630&amp;crop=true"
+      ],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel in zona Santo Stefano, Bologna si trova in Hotel Cavour,  Via Goito,  Ghetto ebraico, coordinate GPS 44.4970386, 11.3437525. La struttura è nell'hub Bologna centro, sotto le Due Torri e vicino a Piazza Maggiore, all'Università e alla stazione per la Fiera. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel in zona Santo Stefano, Bologna is at Hotel Cavour,  Via Goito,  Ghetto ebraico, GPS coordinates 44.4970386, 11.3437525. The property sits in Bologna under the Two Towers, close to Piazza Maggiore, the university and the station for Fiera access. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Bologna: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-in-zona-santo-stefano-bologna"
+    },
+    {
+      "name": "Hotel a Basilica di San Petronio - Italia - Bluepillow",
+      "city": "Bologna",
+      "website": "https://www.bluepillow.it/italia/bologna-basilica-di-san-petronio/hotel",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna San Petronio",
+      "serper_title": "Hotel a Basilica di San Petronio - Italia - Bluepillow",
+      "booking_com_url": "https://www.booking.com/hotel/it/san-petronio-room-and-suite-bolognacentro-luxuryh.it.html",
+      "skipped": "geo_mancante"
+    },
+    {
+      "name": "Hotel 3 Stelle a Bologna Vicino Bologna Fiera",
+      "city": "Bologna",
+      "website": "https://www.astor-hotel.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna stazione",
+      "serper_title": "Hotel 3 Stelle a Bologna Vicino Bologna Fiera | Hotel Astor"
+    },
+    {
+      "name": "Hotel Sant'Orsola City House Collection By Gsa a Bologna (Italia), bolognaapartments.net",
+      "city": "Bologna",
+      "website": "https://hotel-santorsola-city-house-collection-by-gsa-hotels.bolognaapartments.net/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Sant Orsola",
+      "serper_title": "Hotel Sant'Orsola City House Collection By Gsa a Bologna (Italia), bolognaapartments.net"
+    },
+    {
+      "name": "Zanhotel Regina - Bologna - HOTEL DE",
+      "city": "Bologna",
+      "website": "https://www.hotel.info/it/hotel/71664",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Via Indipendenza",
+      "serper_title": "Zanhotel Regina - Bologna - HOTEL DE"
     }
   ],
-  "generated_at": "2026-12-14T07:13:20.252Z",
-  "target": 30
+  "generated_at": "2026-12-14T07:40:55.752Z",
+  "target": 30,
+  "ready_count": 3
 }

@@ -9,7 +9,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze centro storico",
-      "serper_title": "Hotel Firenze centro 3 stelle booking miglior hotel Firenze centro storico"
+      "serper_title": "Hotel Firenze centro 3 stelle booking miglior hotel Firenze centro storico",
+      "booking_com_url": "https://www.booking.com/hotel/it/centro-firenze.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel 3 Stelle Firenze Vicino Stazione",
@@ -19,17 +21,27 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze centro storico",
-      "serper_title": "Hotel 3 Stelle Firenze Vicino Stazione | Hotel Fiorita Sito Ufficiale"
+      "serper_title": "Hotel 3 Stelle Firenze Vicino Stazione | Hotel Fiorita Sito Ufficiale",
+      "booking_com_url": null,
+      "skipped": "no_booking",
+      "latitude": null,
+      "longitude": null,
+      "photo_urls": []
     },
     {
       "name": "Albergo 3 stelle Firenze centro",
       "city": "Firenze",
       "website": "https://www.hoteldellasignoria.com/it/hotel-a-firenze/albergo-3-stelle-firenze-centro",
-      "address": null,
+      "address": "Via delle Terme, 1 50123 Firenze, Italia | P.IVA: 04350070480",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze centro storico",
-      "serper_title": "Albergo 3 stelle Firenze centro"
+      "serper_title": "Albergo 3 stelle Firenze centro",
+      "booking_com_url": null,
+      "skipped": "no_booking",
+      "latitude": null,
+      "longitude": null,
+      "photo_urls": []
     },
     {
       "name": "Hotel 3 Stelle Firenze Centro Storico",
@@ -39,7 +51,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze centro storico",
-      "serper_title": "Hotel 3 Stelle Firenze Centro Storico | Hotel Vasari Palace Sito Ufficiale"
+      "serper_title": "Hotel 3 Stelle Firenze Centro Storico | Hotel Vasari Palace Sito Ufficiale",
+      "booking_com_url": "https://www.booking.com/hotel/it/firenze-assenza-di-brenzone.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel 3 stelle zona Duomo - Firenze",
@@ -49,17 +63,34 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Duomo",
-      "serper_title": "Hotel 3 stelle zona Duomo - Firenze"
+      "serper_title": "Hotel 3 stelle zona Duomo - Firenze",
+      "booking_com_url": "https://www.booking.com/hotel/it/appartamento-duomo-firenze.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Albergo Firenze",
       "city": "Firenze",
       "website": "https://www.hotelfirenze-fi.it/",
-      "address": null,
+      "address": "Albergo Firenze,  4,  Piazza dei Donati",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Duomo",
-      "serper_title": "Albergo Firenze | il tuo soggiorno a due passi dal Duomo"
+      "serper_title": "Albergo Firenze | il tuo soggiorno a due passi dal Duomo",
+      "km_from_center": 0.2053373668346473,
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-firenze.it.html",
+      "latitude": 43.7713211,
+      "longitude": 11.2567268,
+      "photo_urls": [
+        "https://www.hotelfirenze-fi.it/wp-content/uploads/2025/09/The-One-Hotel-Firenze-servizi-2.jpg"
+      ],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Albergo Firenze si trova in Albergo Firenze,  4,  Piazza dei Donati, coordinate GPS 43.7713211, 11.2567268. La struttura è nell'hub Firenze centro storico, a distanza pedonale dal Duomo, da Santa Maria Novella e dalle piazze tra San Lorenzo e l'Oltrarno. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Albergo Firenze is at Albergo Firenze,  4,  Piazza dei Donati, GPS coordinates 43.7713211, 11.2567268. The property sits in historic Firenze within walking distance of the Duomo, Santa Maria Novella and the lanes between San Lorenzo and Oltrarno. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Firenze: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "albergo-firenze"
     },
     {
       "name": "Hotel Santa Maria Novella - Google",
@@ -69,17 +100,32 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Santa Maria Novella",
-      "serper_title": "Hotel Santa Maria Novella - Google"
+      "serper_title": "Hotel Santa Maria Novella - Google",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelsantamarianovella.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Piazza Santa Maria Novella",
       "city": "Firenze",
       "website": "https://www.hotelsantamarianovella.it/",
-      "address": null,
+      "address": "Hotel Universo,  20,  Piazza Santa Maria Novella",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Santa Maria Novella",
-      "serper_title": "Hotel Piazza Santa Maria Novella - Sito Ufficiale"
+      "serper_title": "Hotel Piazza Santa Maria Novella - Sito Ufficiale",
+      "km_from_center": 0.6850579242029095,
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelsantamarianovella.it.html",
+      "latitude": 43.7741505,
+      "longitude": 11.2500484,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Piazza Santa Maria Novella si trova in Hotel Universo,  20,  Piazza Santa Maria Novella, coordinate GPS 43.7741505, 11.2500484. La struttura è nell'hub Firenze centro storico, a distanza pedonale dal Duomo, da Santa Maria Novella e dalle piazze tra San Lorenzo e l'Oltrarno. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Piazza Santa Maria Novella is at Hotel Universo,  20,  Piazza Santa Maria Novella, GPS coordinates 43.7741505, 11.2500484. The property sits in historic Firenze within walking distance of the Duomo, Santa Maria Novella and the lanes between San Lorenzo and Oltrarno. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Firenze: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-piazza-santa-maria-novella-firenze"
     },
     {
       "name": "Hotel Centro a FIRENZE Sito Ufficiale",
@@ -89,7 +135,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze San Lorenzo",
-      "serper_title": "Hotel Centro a FIRENZE Sito Ufficiale"
+      "serper_title": "Hotel Centro a FIRENZE Sito Ufficiale",
+      "booking_com_url": "https://www.booking.com/hotel/it/centro-firenze.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Accademia Firenze",
@@ -99,7 +147,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze San Lorenzo",
-      "serper_title": "Hotel Accademia Firenze: Hotel 3 Stelle a Firenze"
+      "serper_title": "Hotel Accademia Firenze: Hotel 3 Stelle a Firenze",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelaccademia.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel San Lorenzo a Firenze, Italia da 70 €: offerte, recensioni, foto",
@@ -109,7 +159,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze San Lorenzo",
-      "serper_title": "Hotel San Lorenzo a Firenze, Italia da 70 €: offerte, recensioni, foto"
+      "serper_title": "Hotel San Lorenzo a Firenze, Italia da 70 €: offerte, recensioni, foto",
+      "booking_com_url": "https://www.booking.com/hotel/it/san-lorenzo.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel 3 Stelle Firenze centro al Miglior Prezzo 2026/2027",
@@ -119,17 +171,32 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze San Lorenzo",
-      "serper_title": "Hotel 3 Stelle Firenze centro al Miglior Prezzo 2026/2027"
+      "serper_title": "Hotel 3 Stelle Firenze centro al Miglior Prezzo 2026/2027",
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-firenze.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Santa Croce, Firenze",
       "city": "Firenze",
       "website": "https://www.it.lastminute.com/hotel/italia/firenze/hotel-santa-croce_hid-2086157",
-      "address": null,
+      "address": "Santa Croce,  Via dei Bentaccordi,  Quartiere 1",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Santa Croce",
-      "serper_title": "Hotel Santa Croce, Firenze | Offerte top"
+      "serper_title": "Hotel Santa Croce, Firenze | Offerte top",
+      "km_from_center": 0.28023048960641583,
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelsantacroce.it.html",
+      "latitude": 43.7692594,
+      "longitude": 11.2592579,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Santa Croce, Firenze si trova in Santa Croce,  Via dei Bentaccordi,  Quartiere 1, coordinate GPS 43.7692594, 11.2592579. La struttura è nell'hub Firenze centro storico, a distanza pedonale dal Duomo, da Santa Maria Novella e dalle piazze tra San Lorenzo e l'Oltrarno. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Santa Croce, Firenze is at Santa Croce,  Via dei Bentaccordi,  Quartiere 1, GPS coordinates 43.7692594, 11.2592579. The property sits in historic Firenze within walking distance of the Duomo, Santa Maria Novella and the lanes between San Lorenzo and Oltrarno. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Firenze: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-santa-croce-firenze-2"
     },
     {
       "name": "Hotel San Marco: offerte e recensioni 2026",
@@ -139,17 +206,24 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze San Marco",
-      "serper_title": "Hotel San Marco: offerte e recensioni 2026"
+      "serper_title": "Hotel San Marco: offerte e recensioni 2026",
+      "booking_com_url": "https://www.booking.com/hotel/it/sanmarcolucca.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Bargain 3 Star Hotels Firenze Italy",
       "city": "Firenze",
       "website": "https://www.florencehotelsdirect.com/three-star-hotels-florence.php",
-      "address": null,
+      "address": "Via Sant'Antonino, 3 - 50123",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze San Marco",
-      "serper_title": "Bargain 3 Star Hotels Firenze Italy"
+      "serper_title": "Bargain 3 Star Hotels Firenze Italy",
+      "booking_com_url": null,
+      "skipped": "no_booking",
+      "latitude": null,
+      "longitude": null,
+      "photo_urls": []
     },
     {
       "name": "21 Boutique Hotels in Florence San Marco Italy",
@@ -159,7 +233,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze San Marco",
-      "serper_title": "21 Boutique Hotels in Florence San Marco Italy"
+      "serper_title": "21 Boutique Hotels in Florence San Marco Italy",
+      "booking_com_url": "https://www.booking.com/hotel/it/cavour-boutique-home-in-florence.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel 3 Stelle Firenze",
@@ -169,7 +245,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze centro storico",
-      "serper_title": "Hotel 3 Stelle Firenze | Hotel Beatrice Sito Ufficiale"
+      "serper_title": "Hotel 3 Stelle Firenze | Hotel Beatrice Sito Ufficiale",
+      "booking_com_url": "https://www.booking.com/hotel/it/firenze-assenza-di-brenzone.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel con vista Duomo a Firenze",
@@ -179,7 +257,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Duomo",
-      "serper_title": "Hotel con vista Duomo a Firenze | Hotel Duomo Firenze, Piazza del Duomo 1"
+      "serper_title": "Hotel con vista Duomo a Firenze | Hotel Duomo Firenze, Piazza del Duomo 1",
+      "booking_com_url": "https://www.booking.com/hotel/it/duomo-view.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Santa Croce Firenze",
@@ -189,17 +269,34 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Santa Croce",
-      "serper_title": "Hotel Santa Croce Firenze"
+      "serper_title": "Hotel Santa Croce Firenze",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelsantacroce.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Duomo Firenze",
       "city": "Firenze",
       "website": "https://www.facebook.com/hotelduomofirenze/",
-      "address": null,
+      "address": "Hotel Duomo,  Piazza del Duomo,  Quartiere 1",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Duomo",
-      "serper_title": "Hotel Duomo Firenze | Florence"
+      "serper_title": "Hotel Duomo Firenze | Florence",
+      "km_from_center": 0.44465426339490144,
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelduomofirenze.it.html",
+      "latitude": 43.7735832,
+      "longitude": 11.2562898,
+      "photo_urls": [
+        "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/911528755_1881366880013667_1490586013774056205_n.avif?stp=dst-jpg_tt6&amp;cstp=mx184x184&amp;ctp=s184x184&amp;_nc_cat=106&amp;_nc_map=urlgen_bucketless&amp;ccb=1-7&amp;_nc_sid=3ab345&amp;_nc_ohc=06wwKP5VH2AQ7kNvwGtLLrj&amp;_nc_oc=AdoN-UA-jhcLmhyuNu4BnZb3AqNwb60OYbcxJYF7WdebJiLec6Bpw8PD7pA14Zwekic&amp;_nc_zt=24&amp;_nc_ht=scontent-iad6-1.xx&amp;_nc_gid=1Ao29kstvYTYJ_jm1je29g&amp;_nc_ss=7c389&amp;oh=00_AQXYpBgyjL7awCh8eDSh_UIY4xq_k0NqMBV7Z9SWv2bIsg&amp;oe=6B2564B9"
+      ],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Duomo Firenze si trova in Hotel Duomo,  Piazza del Duomo,  Quartiere 1, coordinate GPS 43.7735832, 11.2562898. La struttura è nell'hub Firenze centro storico, a distanza pedonale dal Duomo, da Santa Maria Novella e dalle piazze tra San Lorenzo e l'Oltrarno. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Duomo Firenze is at Hotel Duomo,  Piazza del Duomo,  Quartiere 1, GPS coordinates 43.7735832, 11.2562898. The property sits in historic Firenze within walking distance of the Duomo, Santa Maria Novella and the lanes between San Lorenzo and Oltrarno. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Firenze: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-duomo-firenze-2"
     },
     {
       "name": "Hotel Duomo Firenze (@hotelduomofirenze) · Florence",
@@ -209,7 +306,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Duomo",
-      "serper_title": "Hotel Duomo Firenze (@hotelduomofirenze) · Florence"
+      "serper_title": "Hotel Duomo Firenze (@hotelduomofirenze) · Florence",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelduomofirenze.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Duomo Firenze a 3* • Servizio di concierge - Florence hotels",
@@ -219,7 +318,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Duomo",
-      "serper_title": "Hotel Duomo Firenze a 3* • Servizio di concierge - Florence hotels"
+      "serper_title": "Hotel Duomo Firenze a 3* • Servizio di concierge - Florence hotels",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelduomofirenze.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel 3 Stelle Firenze Santa Maria Novella",
@@ -229,7 +330,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Santa Maria Novella",
-      "serper_title": "Hotel 3 Stelle Firenze Santa Maria Novella"
+      "serper_title": "Hotel 3 Stelle Firenze Santa Maria Novella",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelsantamarianovella.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Lorenzo Il Magnifico Hotel Boutique: recensione 8.80 piu che ottimo",
@@ -239,7 +342,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze San Lorenzo",
-      "serper_title": "Lorenzo Il Magnifico Hotel Boutique: recensione 8.80 piu che ottimo"
+      "serper_title": "Lorenzo Il Magnifico Hotel Boutique: recensione 8.80 piu che ottimo",
+      "booking_com_url": "https://www.booking.com/hotel/it/palazzolorenzohotelboutique.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "54 Boutique Hotels in Florence San Lorenzo Italy",
@@ -249,7 +354,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze San Lorenzo",
-      "serper_title": "54 Boutique Hotels in Florence San Lorenzo Italy"
+      "serper_title": "54 Boutique Hotels in Florence San Lorenzo Italy",
+      "booking_com_url": "https://www.booking.com/hotel/it/san-lorenzo-boutique-suites.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Colline di Firenze - Hotel Relais di Lusso - Marignolle Sito Ufficiale",
@@ -259,7 +366,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Porta Romana",
-      "serper_title": "Hotel Colline di Firenze - Hotel Relais di Lusso - Marignolle Sito Ufficiale"
+      "serper_title": "Hotel Colline di Firenze - Hotel Relais di Lusso - Marignolle Sito Ufficiale",
+      "booking_com_url": "https://www.booking.com/hotel/it/marignollerelaischarme.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel 3 stelle Firenze vicino al centro",
@@ -269,17 +378,24 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Fortezza da Basso",
-      "serper_title": "Hotel 3 stelle Firenze vicino al centro | Hotel La Fortezza Firenze"
+      "serper_title": "Hotel 3 stelle Firenze vicino al centro | Hotel La Fortezza Firenze",
+      "booking_com_url": "https://www.booking.com/hotel/it/firenze-assenza-di-brenzone.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Firenze Fortezza da Basso e Palazzo dei Congressi",
       "city": "Firenze",
       "website": "https://hotelmarios.com/hotel-firenze-fortezza-da-basso-e-palazzo-dei-congressi.htm",
-      "address": null,
+      "address": "Via Faenza 89, 50123 Florence, Italy - P.I. 05540370482",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Fortezza da Basso",
-      "serper_title": "Hotel Firenze Fortezza da Basso e Palazzo dei Congressi"
+      "serper_title": "Hotel Firenze Fortezza da Basso e Palazzo dei Congressi",
+      "booking_com_url": null,
+      "skipped": "no_booking",
+      "latitude": null,
+      "longitude": null,
+      "photo_urls": []
     },
     {
       "name": "Hotel Duomo Firenze in breve: 3 stelle in Piazza del Duomo 1",
@@ -289,7 +405,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel tre stelle Firenze Duomo",
-      "serper_title": "Hotel Duomo Firenze in breve: 3 stelle in Piazza del Duomo 1"
+      "serper_title": "Hotel Duomo Firenze in breve: 3 stelle in Piazza del Duomo 1",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelduomofirenze.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Duomo Firenze Review: What To REALLY Expect If You Stay",
@@ -299,7 +417,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel tre stelle Firenze Duomo",
-      "serper_title": "Hotel Duomo Firenze Review: What To REALLY Expect If You Stay"
+      "serper_title": "Hotel Duomo Firenze Review: What To REALLY Expect If You Stay",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelduomofirenze.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "THE HOTEL — Firenze Number Nine - Family owned Boutique Hotel & SPA",
@@ -309,7 +429,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel tre stelle Firenze Duomo",
-      "serper_title": "THE HOTEL — Firenze Number Nine - Family owned Boutique Hotel & SPA"
+      "serper_title": "THE HOTEL — Firenze Number Nine - Family owned Boutique Hotel & SPA",
+      "booking_com_url": "https://www.booking.com/hotel/it/firenze-number-nine.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel della Signoria",
@@ -319,7 +441,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Piazza della Signoria",
-      "serper_title": "Hotel della Signoria | Prenota l'hotel 3 stelle a Firenze sul Sito Web"
+      "serper_title": "Hotel della Signoria | Prenota l'hotel 3 stelle a Firenze sul Sito Web",
+      "booking_com_url": "https://www.booking.com/hotel/it/della-signoria.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel 3 stelle vicino Piazza della Signoria Firenze",
@@ -329,7 +453,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Piazza della Signoria",
-      "serper_title": "Hotel 3 stelle vicino Piazza della Signoria Firenze"
+      "serper_title": "Hotel 3 stelle vicino Piazza della Signoria Firenze",
+      "booking_com_url": "https://www.booking.com/hotel/it/della-signoria.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel vicino a Piazza della Signoria, Firenze - Offerte Incredibili",
@@ -339,9 +465,65 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Piazza della Signoria",
-      "serper_title": "Hotel vicino a Piazza della Signoria, Firenze - Offerte Incredibili"
+      "serper_title": "Hotel vicino a Piazza della Signoria, Firenze - Offerte Incredibili",
+      "booking_com_url": "https://www.booking.com/hotel/it/relais-piazza-signoria.it.html",
+      "skipped": "geo_mancante"
+    },
+    {
+      "name": "Top 10 Hotels Closest to Piazza San Marco",
+      "city": "Firenze",
+      "website": "https://www.hoteles.com/en/de10612869/hotels-near-piazza-san-marco-florence-italy/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze San Marco",
+      "serper_title": "Top 10 Hotels Closest to Piazza San Marco",
+      "enrich_error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "Fortezza da Basso: hotel nelle vicinanze",
+      "city": "Firenze",
+      "website": "https://www.airbnb.it/fortezza-da-basso-firenze-italy/stays/hotels",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze Fortezza da Basso",
+      "serper_title": "Fortezza da Basso: hotel nelle vicinanze",
+      "booking_com_url": "https://www.booking.com/hotel/it/appartamenti-fortezza-da-basso-florence.it.html",
+      "skipped": "geo_mancante"
+    },
+    {
+      "name": "Hotel vicino a Fortezza da Basso a Firenze",
+      "city": "Firenze",
+      "website": "https://it.trip.com/hotels/florence-fortezza-da-basso/hotels-c687m8909372/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze Fortezza da Basso",
+      "serper_title": "Hotel vicino a Fortezza da Basso a Firenze"
+    },
+    {
+      "name": "3 star Hotel in Florence Italy city center B&B best hotels in Florence city ...",
+      "city": "Firenze",
+      "website": "https://www.hotelsilla.eu/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "albergo 3 stelle Firenze centro",
+      "serper_title": "3 star Hotel in Florence Italy city center B&B best hotels in Florence city ..."
+    },
+    {
+      "name": "Prenota con Hotel della Signoria e visita Firenze!",
+      "city": "Firenze",
+      "website": "https://www.dimoredellasignoria.com/it/hotel-della-signoria/dove-siamo-hotel-piazza-signoria-firenze",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze Piazza della Signoria",
+      "serper_title": "Prenota con Hotel della Signoria e visita Firenze!"
     }
   ],
-  "generated_at": "2026-12-14T07:12:24.245Z",
-  "target": 30
+  "generated_at": "2026-12-14T07:34:32.068Z",
+  "target": 30,
+  "ready_count": 4
 }

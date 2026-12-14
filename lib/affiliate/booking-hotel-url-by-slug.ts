@@ -638,6 +638,68 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/hotelbarberiniroma.it.html",
   "princeps-boutique-hotel-roma":
     "https://www.booking.com/hotel/it/princeps.it.html",
+  "hotel-fontana-trevi-roma":
+    "https://www.booking.com/hotel/it/fontana.it.html",
+  "hotel-san-giovanni-roma":
+    "https://www.booking.com/hotel/it/san-giovanni-roma.it.html",
+  "b-b-hotel-milano-sant-ambrogio-milano":
+    "https://www.booking.com/hotel/it/b-amp-b-milano-sant-39-ambrogio.it.html",
+  "best-western-hotel-city-milano":
+    "https://www.booking.com/hotel/it/bestwesternhotelcitymilano.it.html",
+  "hotel-milano-porta-romana-milano":
+    "https://www.booking.com/hotel/it/portaromana.it.html",
+  "hotel-a-milano-porta-venezia-milano":
+    "https://www.booking.com/hotel/it/milano-milano6.it.html",
+  "hotel-citta-studi-milano":
+    "https://www.booking.com/hotel/it/citta-studi.it.html",
+  "hotel-sant-ambrogio-milano":
+    "https://www.booking.com/hotel/it/b-amp-b-milano-sant-39-ambrogio.it.html",
+  "hotel-milano-sant-ambrogio-milano":
+    "https://www.booking.com/hotel/it/b-amp-b-milano-sant-39-ambrogio.it.html",
+  "b-b-hotel-napoli":
+    "https://www.booking.com/hotel/it/b-and-b-napoli.it.html",
+  "hotel-garibaldi-napoli":
+    "https://www.booking.com/hotel/it/garibaldi-136.it.html",
+  "napolit-amo-hotel-principe-napoli":
+    "https://www.booking.com/hotel/it/principe-napolit-amo.it.html",
+  "hotel-toledo-napoli":
+    "https://www.booking.com/hotel/it/toledonapoli.it.html",
+  "hotel-maggiore-bologna":
+    "https://www.booking.com/hotel/it/hotel-maggiore.it.html",
+  "hotel-sant-orsola-bologna":
+    "https://www.booking.com/hotel/it/albergogiardinettobologna.html",
+  "hotel-in-zona-santo-stefano-bologna":
+    "https://www.booking.com/hotel/it/b-amp-b-santo-stefano.it.html",
+  "hotel-brignole-genova":
+    "https://www.booking.com/hotel/it/brignole.it.html",
+  "hotel-brignole-genova-2":
+    "https://www.booking.com/hotel/it/brignole.html",
+  "albergo-firenze":
+    "https://www.booking.com/hotel/it/albergo-firenze.it.html",
+  "hotel-piazza-santa-maria-novella-firenze":
+    "https://www.booking.com/hotel/it/hotelsantamarianovella.it.html",
+  "hotel-santa-croce-firenze-2":
+    "https://www.booking.com/hotel/it/hotelsantacroce.it.html",
+  "hotel-duomo-firenze-2":
+    "https://www.booking.com/hotel/it/hotelduomofirenze.it.html",
+  "hotel-a-dorsoduro-venezia":
+    "https://www.booking.com/hotel/it/sestiere-dorsoduro-venezia-a-due-passi-dal-ponte-dei-pugni.it.html",
+  "hotel-pensione-accademia-venezia":
+    "https://www.booking.com/hotel/it/pensione-accademia-villa-maravege.it.html",
+  "hotel-olimpia-venezia-2":
+    "https://www.booking.com/hotel/it/olimpia.it.html",
+  "albergo-mazzanti-verona-2":
+    "https://www.booking.com/hotel/it/albergo-mazzanti.it.html",
+  "hotel-verona-centro-verona":
+    "https://www.booking.com/hotel/it/hotelveronaverona.it.html",
+  "hotel-mastino-verona-2":
+    "https://www.booking.com/hotel/it/hotelmastino.it.html",
+  "sole-hotel-verona-2":
+    "https://www.booking.com/hotel/it/sole-verona-verona.it.html",
+  "hotel-politeama-palermo-2":
+    "https://www.booking.com/hotel/it/politeama-palace.it.html",
+  "hotel-del-centro-palermo-2":
+    "https://www.booking.com/hotel/it/centropalermo.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -816,4 +878,35 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "hotel-orso-grigio-madonna-di-campiglio",
   "hotel-barberini-roma",
   "princeps-boutique-hotel-roma",
+  "hotel-fontana-trevi-roma",
+  "hotel-san-giovanni-roma",
+  "b-b-hotel-milano-sant-ambrogio-milano",
+  "best-western-hotel-city-milano",
+  "hotel-milano-porta-romana-milano",
+  "hotel-a-milano-porta-venezia-milano",
+  "hotel-citta-studi-milano",
+  "hotel-sant-ambrogio-milano",
+  "hotel-milano-sant-ambrogio-milano",
+  "b-b-hotel-napoli",
+  "hotel-garibaldi-napoli",
+  "napolit-amo-hotel-principe-napoli",
+  "hotel-toledo-napoli",
+  "hotel-maggiore-bologna",
+  "hotel-sant-orsola-bologna",
+  "hotel-in-zona-santo-stefano-bologna",
+  "hotel-brignole-genova",
+  "hotel-brignole-genova-2",
+  "albergo-firenze",
+  "hotel-piazza-santa-maria-novella-firenze",
+  "hotel-santa-croce-firenze-2",
+  "hotel-duomo-firenze-2",
+  "hotel-a-dorsoduro-venezia",
+  "hotel-pensione-accademia-venezia",
+  "hotel-olimpia-venezia-2",
+  "albergo-mazzanti-verona-2",
+  "hotel-verona-centro-verona",
+  "hotel-mastino-verona-2",
+  "sole-hotel-verona-2",
+  "hotel-politeama-palermo-2",
+  "hotel-del-centro-palermo-2",
 ]);

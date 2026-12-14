@@ -10,13 +10,13 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle centro storico Roma",
       "serper_title": "Hotel 3 Stelle Roma Centro | Hotel Tirreno Sito Ufficiale",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
       "photo_urls": [
         "https://hoteltirrenoroma.it/wp-content/uploads/2026/10/10917884_2.jpg"
-      ]
+      ],
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-stelle-di-roma.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Laurentia",
@@ -47,11 +47,11 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Termini centro",
       "serper_title": "Nuovo Hotel Roma Termini: Hotel 3 Stelle | Hotel Tex Sito Ufficiale",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": "https://www.booking.com/hotel/it/termini.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel dei Mille Roma",
@@ -73,13 +73,13 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Termini centro",
       "serper_title": "Albergo 3 Stelle Roma Stazione Termini, Metropolitana, Colosseo",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
       "photo_urls": [
         "https://www.hotelcorot.com/live/wp-content/uploads/2017/01/LOGO-CENTRALE.png"
-      ]
+      ],
+      "booking_com_url": null,
+      "skipped": "no_booking"
     },
     {
       "name": "Albergo 3 stelle a Roma in zona Stazione Termini",
@@ -90,11 +90,11 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Termini centro",
       "serper_title": "Albergo 3 stelle a Roma in zona Stazione Termini",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": null,
+      "skipped": "no_booking"
     },
     {
       "name": "Hotel Colosseum Roma",
@@ -147,11 +147,11 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Prati Vaticano",
       "serper_title": "Hotel Roma Vaticano — Boutique Hotel nel cuore di Roma",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": "https://www.booking.com/hotel/it/hrv-deluxe.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Prati Roma",
@@ -174,11 +174,11 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Prati Vaticano",
       "serper_title": "Home - The Boutique Hotel | Sito Ufficiale | Hotel 3 Stella a Roma",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": "https://www.booking.com/hotel/it/joli-roma.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Barberini Retreat Boutique Hotel",
@@ -213,11 +213,11 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Repubblica",
       "serper_title": "Home - hotel a tre stelle nel cuore del centro di Roma in Via Nazionale",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": "https://www.booking.com/hotel/it/nazionale-roma.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Novecento Roma 3 Stelle Roma centro San Giovanni Colosseo",
@@ -228,11 +228,11 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma San Giovanni",
       "serper_title": "Hotel Novecento Roma 3 Stelle Roma centro San Giovanni Colosseo",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": "https://www.booking.com/hotel/it/san-giovanni-al-colosseo.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Flavio Roma",
@@ -255,13 +255,13 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Esquilino",
       "serper_title": "Hotel Esquilino, a Roma: Offerte Economiche per ...",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
       "photo_urls": [
         "https://content.r9cdn.net/rimg/dimg/91/c0/150b34f7-lm-8392-172e9ca1748.jpg?width=1200&amp;height=630&amp;crop=true"
-      ]
+      ],
+      "booking_com_url": "https://www.booking.com/hotel/it/princeps.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel di lusso con terrazza panoramica Piazza Navona Roma",
@@ -272,11 +272,11 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Piazza Navona",
       "serper_title": "Hotel di lusso con terrazza panoramica Piazza Navona Roma",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": "https://www.booking.com/hotel/it/bdb-luxury-rooms-navona-cielo.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Biohotel Raphaël a Roma, Lazio, Italia",
@@ -287,14 +287,14 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Piazza Navona",
       "serper_title": "Biohotel Raphaël a Roma, Lazio, Italia | BIO HOTELS",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
       "photo_urls": [
         "https://cst-media4.viomassl.com/3705/487259/1024x0",
         "https://cst-media1.viomassl.com/3705/504808/480x0"
-      ]
+      ],
+      "booking_com_url": "https://www.booking.com/hotel/it/raphael.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Boutique Hotel Campo De' Fiori Roma",
@@ -329,13 +329,13 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Trevi",
       "serper_title": "Hotel Trevi Roma: Home",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
       "photo_urls": [
         "https://hoteltrevirome.com/wp-content/uploads/2025/12/DSC2237-605x465.webp"
-      ]
+      ],
+      "booking_com_url": "https://www.booking.com/hotel/it/trevi.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Trevi 41 Hotel Roma",
@@ -359,11 +359,18 @@
       "discovery_query": "hotel 3 stelle Roma Trevi",
       "serper_title": "Hotel Fontana Trevi",
       "km_from_center": 1.1163657018233921,
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": 41.9007018,
       "longitude": 12.4832089,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": "https://www.booking.com/hotel/it/fontana.it.html",
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Fontana Trevi si trova in Hotel Fontana,  Piazza di Trevi,  Trevi, coordinate GPS 41.9007018, 12.4832089. La struttura è nell'hub partner Roma centro: da qui si raggiungono a piedi o con pochi minuti di metro Termini, il Colosseo, Piazza Navona e i quartieri storici tra Esquilino, Monti e Prati verso San Pietro. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Fontana Trevi is at Hotel Fontana,  Piazza di Trevi,  Trevi, GPS coordinates 41.9007018, 12.4832089. The property sits in the Roma city-centre partner hub, with quick metro links to Termini, the Colosseum, Piazza Navona and historic districts from Esquilino and Monti to Prati near the Vatican. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.",
+      "imported": true,
+      "slug": "hotel-fontana-trevi-roma"
     },
     {
       "name": "Business Hotel 3 stelle Roma centro Hotel Lazio",
@@ -386,13 +393,13 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Monti Colosseo",
       "serper_title": "Hotel al Colosseo | Hotel Valle Roma | Sito Ufficiale",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
       "photo_urls": [
         "https://www.hotelvalle.it/data/png/logo_global.png"
-      ]
+      ],
+      "booking_com_url": "https://www.booking.com/hotel/it/colosseo-roma.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Santa Maria - Roma",
@@ -455,7 +462,7 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Piazza Navona",
       "serper_title": "Navona Essence Hotel Roma",
-      "booking_com_url": "https://www.booking.com/hotel/it/navona-esssence.it.html",
+      "booking_com_url": "https://www.booking.com/hotel/it/navona-esssence.html",
       "skipped": "geo_mancante"
     },
     {
@@ -467,13 +474,13 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Trevi",
       "serper_title": "Hotel 3 Stelle a Roma | Hotel vicino Fontana di Trevi",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
       "photo_urls": [
         "https://www.accademiahotel.com/files/hotel/city-a/hotel-rome-city-centre-02.jpg"
-      ]
+      ],
+      "booking_com_url": "https://www.booking.com/hotel/it/la-casa-delle-stelle-roma.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Tre Stelle, Roma - Reserving",
@@ -484,11 +491,11 @@
       "discovery_source": "serper",
       "discovery_query": "hotel tre stelle Roma centro storico",
       "serper_title": "Hotel Tre Stelle, Roma - Reserving",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-stelle-di-roma.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel 3 Stella a Roma (Lazio, Italia)",
@@ -499,11 +506,11 @@
       "discovery_source": "serper",
       "discovery_query": "hotel tre stelle Roma centro storico",
       "serper_title": "Hotel 3 Stella a Roma (Lazio, Italia)",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": null,
+      "skipped": "no_booking"
     },
     {
       "name": "Hotel 3 stelle a ROMA prezzi economici ed offerte",
@@ -514,11 +521,11 @@
       "discovery_source": "serper",
       "discovery_query": "hotel economico 3 stelle Roma centro",
       "serper_title": "Hotel 3 stelle a ROMA prezzi economici ed offerte| B&B HOTELS",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": null,
+      "skipped": "no_booking"
     },
     {
       "name": "Hotel a 3 stelle a Roma",
@@ -529,13 +536,13 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle centro storico Roma",
       "serper_title": "Hotel a 3 stelle a Roma",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
       "photo_urls": [
         "https://www.skyscanner.it/images/opengraph_v1.png"
-      ]
+      ],
+      "booking_com_url": null,
+      "skipped": "no_booking"
     },
     {
       "name": "Hotel San Giovanni Roma Rome - Hotel Price, Reviews, Photos",
@@ -557,11 +564,11 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma San Giovanni",
       "serper_title": "Hotel San Giovanni Roma - You'll Remember This Stay | Rome, Italy",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": "https://www.booking.com/hotel/it/san-giovanni-roma.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel San Giovanni Roma",
@@ -573,11 +580,18 @@
       "discovery_query": "hotel 3 stelle Roma San Giovanni",
       "serper_title": "Hotel San Giovanni Roma",
       "km_from_center": 2.6282675482101845,
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": 41.8796764,
       "longitude": 12.5029792,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": "https://www.booking.com/hotel/it/san-giovanni-roma.it.html",
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel San Giovanni Roma si trova in Hotel San Giovanni,  7,  Via Licia, coordinate GPS 41.8796764, 12.5029792. La struttura è nell'hub partner Roma centro: da qui si raggiungono a piedi o con pochi minuti di metro Termini, il Colosseo, Piazza Navona e i quartieri storici tra Esquilino, Monti e Prati verso San Pietro. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel San Giovanni Roma is at Hotel San Giovanni,  7,  Via Licia, GPS coordinates 41.8796764, 12.5029792. The property sits in the Roma city-centre partner hub, with quick metro links to Termini, the Colosseum, Piazza Navona and historic districts from Esquilino and Monti to Prati near the Vatican. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.",
+      "imported": true,
+      "slug": "hotel-san-giovanni-roma"
     },
     {
       "name": "https://www.sanremoroma.com/it/hotel-3-stelle-roma...",
@@ -588,7 +602,7 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma San Giovanni",
       "serper_title": "https://www.sanremoroma.com/it/hotel-3-stelle-roma...",
-      "booking_com_url": "https://www.booking.com/hotel/it/castel-gandolfo.it.html",
+      "booking_com_url": "https://www.booking.com/hotel/it/san-remo.it.html",
       "skipped": "geo_mancante"
     },
     {
@@ -625,13 +639,13 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Campo de Fiori",
       "serper_title": "Hotel vicino a Campo de' Fiori, Roma - Offerte Incredibili",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
       "photo_urls": [
         "https://content.r9cdn.net/rimg/dimg/7f/2e/d82165ea-city-25465-16e7e83889a.jpg?width=1200&amp;height=630&amp;crop=true"
-      ]
+      ],
+      "booking_com_url": "https://www.booking.com/hotel/it/campo-de-fiori.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Posizione - Campo De Fiori 34 - Hotel nel centro di Roma",
@@ -642,11 +656,11 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Campo de Fiori",
       "serper_title": "Posizione - Campo De Fiori 34 - Hotel nel centro di Roma",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": "https://www.booking.com/hotel/it/campo-de-39-fiori-34.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Quartiere Testaccio Roma - Crossroad Hotel",
@@ -657,11 +671,11 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Testaccio",
       "serper_title": "Quartiere Testaccio Roma - Crossroad Hotel",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": "https://www.booking.com/hotel/it/cross-road.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel in zona Testaccio, Roma",
@@ -672,13 +686,13 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Testaccio",
       "serper_title": "Hotel in zona Testaccio, Roma",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
       "photo_urls": [
         "https://content.r9cdn.net/rimg/provider-logos/common/socialmedia/momondo-logo.png?width=1200&amp;height=630&amp;crop=false"
-      ]
+      ],
+      "booking_com_url": "https://www.booking.com/hotel/it/piazza-testaccio-home.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Crossroad Hotel",
@@ -704,13 +718,13 @@
       "discovery_source": "serper",
       "discovery_query": "bed and breakfast 3 stelle Roma centro",
       "serper_title": "B&B La Casa di Clementina Roma",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
       "photo_urls": [
         "https://dhqbz5vfue3y3.cloudfront.net/fotobbit/21965/4/z_20230316_082045497_4397182.jpg?rfh=1&amp;size=social"
-      ]
+      ],
+      "booking_com_url": "https://www.booking.com/hotel/it/clementina-rome.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Arcangelo Roma",
@@ -720,7 +734,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Prati Vaticano",
-      "serper_title": "Hotel Arcangelo Roma | Hotel 3 stelle in Prati, Vaticano"
+      "serper_title": "Hotel Arcangelo Roma | Hotel 3 stelle in Prati, Vaticano",
+      "booking_com_url": "https://www.booking.com/hotel/it/arcangelo-roma.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel San Giovanni Roma · @hotelsangiovanniroma",
@@ -730,7 +746,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma San Giovanni",
-      "serper_title": "Hotel San Giovanni Roma · @hotelsangiovanniroma"
+      "serper_title": "Hotel San Giovanni Roma · @hotelsangiovanniroma",
+      "booking_com_url": "https://www.booking.com/hotel/it/san-giovanni-roma.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel in Esquilino a Roma",
@@ -740,7 +758,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Esquilino",
-      "serper_title": "Hotel in Esquilino a Roma"
+      "serper_title": "Hotel in Esquilino a Roma",
+      "booking_com_url": "https://www.booking.com/hotel/it/princeps.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel nel Quartiere Rione Esquilino a Roma",
@@ -750,7 +770,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Esquilino",
-      "serper_title": "Hotel nel Quartiere Rione Esquilino a Roma"
+      "serper_title": "Hotel nel Quartiere Rione Esquilino a Roma",
+      "booking_com_url": "https://www.booking.com/hotel/it/princeps.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Roma Testaccio — in the heart of authentic Rome",
@@ -760,10 +782,42 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Roma Testaccio",
-      "serper_title": "Hotel Roma Testaccio — in the heart of authentic Rome"
+      "serper_title": "Hotel Roma Testaccio — in the heart of authentic Rome",
+      "booking_com_url": "https://www.booking.com/hotel/it/testaccio-stay-your-home-in-the-heart-of-rome-roma.it.html",
+      "skipped": "geo_mancante"
+    },
+    {
+      "name": "THE TOP 10 BEST 3-star Rome Hotels",
+      "city": "Roma",
+      "website": "https://www.skyscanner.net/hotels/italy/rome-hotels/three-star/ci-27539793/sr-3",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel economico 3 stelle Roma centro",
+      "serper_title": "THE TOP 10 BEST 3-star Rome Hotels"
+    },
+    {
+      "name": "Best 3 Star Hotels in Central Rome: Affordable Stays with Top Locations",
+      "city": "Roma",
+      "website": "https://romehotels.it.com/3-star-hotels-in-central-rome/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel economico 3 stelle Roma centro",
+      "serper_title": "Best 3 Star Hotels in Central Rome: Affordable Stays with Top Locations"
+    },
+    {
+      "name": "Bed and Breakfast Roma A Due Passi dal Centro - Google Hotel",
+      "city": "Roma",
+      "website": "https://www.google.it/travel/hotels/entity/ChoIwIydgpn6mO-2ARoNL2cvMTFiNnJ0eWptYhAB",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "bed and breakfast 3 stelle Roma centro",
+      "serper_title": "Bed and Breakfast Roma A Due Passi dal Centro - Google Hotel"
     }
   ],
-  "generated_at": "2026-12-14T07:15:54.441Z",
+  "generated_at": "2026-12-14T07:21:54.287Z",
   "target": 30,
-  "ready_count": 2
+  "ready_count": 4
 }

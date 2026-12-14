@@ -5,11 +5,24 @@
       "name": "Albergo Mazzanti",
       "city": "Verona",
       "website": "https://www.albergomazzanti.it/",
-      "address": null,
+      "address": "Via Mazzanti, 6, 37121",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona centro",
-      "serper_title": "Albergo Mazzanti: Hotel 3 Stelle Verona Centro Storico"
+      "serper_title": "Albergo Mazzanti: Hotel 3 Stelle Verona Centro Storico",
+      "km_from_center": 0.7346777844546879,
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-mazzanti.it.html",
+      "latitude": 45.4436243,
+      "longitude": 10.9973648,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Albergo Mazzanti si trova in Via Mazzanti, 6, 37121, coordinate GPS 45.4436243, 10.9973648. La struttura è nell'hub Verona centro, dall'Arena al fiume Adige, tra Piazza Bra e le vie dello shopping verso Porta Nuova. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Albergo Mazzanti is at Via Mazzanti, 6, 37121, GPS coordinates 45.4436243, 10.9973648. The property sits in Verona city centre from the Arena to the Adige, Piazza Bra and walks toward Porta Nuova. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Verona: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "albergo-mazzanti-verona-2"
     },
     {
       "name": "Hotel Verona Centro Storico - Albergo 3 Stelle Piazza Erbe",
@@ -19,37 +32,72 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona centro",
-      "serper_title": "Hotel Verona Centro Storico - Albergo 3 Stelle Piazza Erbe | Aurora"
+      "serper_title": "Hotel Verona Centro Storico - Albergo 3 Stelle Piazza Erbe | Aurora",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelveronaverona.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Marco Polo Verona",
       "city": "Verona",
       "website": "https://hotelmarcopoloverona.it/",
-      "address": null,
+      "address": "Hotel Marco Polo,  Via San Carlo,  Garda",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona centro",
-      "serper_title": "Hotel Marco Polo Verona | 3 stelle con Centro Benessere"
+      "serper_title": "Hotel Marco Polo Verona | 3 stelle con Centro Benessere",
+      "km_from_center": 27.729705733009236,
+      "skipped": "fuori_centro",
+      "latitude": 45.5780993,
+      "longitude": 10.696829,
+      "photo_urls": [
+        "https://hotelmarcopoloverona.it/wp-content/uploads/sites/9/2018/01/Reception1920x1080.jpg"
+      ]
     },
     {
       "name": "Hotel Verona centro",
       "city": "Verona",
       "website": "https://hotelmastino.it/",
-      "address": null,
+      "address": "Verona,  47,  Corso Porta Nuova",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona centro",
-      "serper_title": "Hotel Verona centro | Hotel Mastino Verona – Hotel Verona centro ..."
+      "serper_title": "Hotel Verona centro | Hotel Mastino Verona – Hotel Verona centro ...",
+      "km_from_center": 0.33975210927269534,
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelveronaverona.it.html",
+      "latitude": 45.435453,
+      "longitude": 10.9904501,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Verona centro si trova in Verona,  47,  Corso Porta Nuova, coordinate GPS 45.435453, 10.9904501. La struttura è nell'hub Verona centro, dall'Arena al fiume Adige, tra Piazza Bra e le vie dello shopping verso Porta Nuova. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Verona centro is at Verona,  47,  Corso Porta Nuova, GPS coordinates 45.435453, 10.9904501. The property sits in Verona city centre from the Arena to the Adige, Piazza Bra and walks toward Porta Nuova. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Verona: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-verona-centro-verona"
     },
     {
       "name": "Hotel Mastino Verona",
       "city": "Verona",
       "website": "https://hotelmastino.it/",
-      "address": null,
+      "address": "Hotel Mastino,  16,  Corso Porta Nuova",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona arena",
-      "serper_title": "Hotel Mastino Verona"
+      "serper_title": "Hotel Mastino Verona",
+      "km_from_center": 0.14561281005147828,
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelmastino.it.html",
+      "latitude": 45.4372194,
+      "longitude": 10.9907925,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Mastino Verona si trova in Hotel Mastino,  16,  Corso Porta Nuova, coordinate GPS 45.4372194, 10.9907925. La struttura è nell'hub Verona centro, dall'Arena al fiume Adige, tra Piazza Bra e le vie dello shopping verso Porta Nuova. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Mastino Verona is at Hotel Mastino,  16,  Corso Porta Nuova, GPS coordinates 45.4372194, 10.9907925. The property sits in Verona city centre from the Arena to the Adige, Piazza Bra and walks toward Porta Nuova. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Verona: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-mastino-verona-2"
     },
     {
       "name": "Hotel Verona: Home",
@@ -59,7 +107,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Porta Nuova",
-      "serper_title": "Hotel Verona: Home"
+      "serper_title": "Hotel Verona: Home",
+      "booking_com_url": "https://www.booking.com/hotel/it/verona-roma.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Novo Hotel Rossi: Home",
@@ -69,7 +119,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Porta Nuova",
-      "serper_title": "Novo Hotel Rossi: Home"
+      "serper_title": "Novo Hotel Rossi: Home",
+      "booking_com_url": "https://www.booking.com/hotel/it/novohotelrossi.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Adige Rooms Porta Vittoria Verona - Hotels-veneto",
@@ -79,7 +131,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Adige",
-      "serper_title": "Adige Rooms Porta Vittoria Verona - Hotels-veneto"
+      "serper_title": "Adige Rooms Porta Vittoria Verona - Hotels-veneto",
+      "booking_com_url": "https://www.booking.com/hotel/it/vittoria-sull-adige.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Residence all'Adige, Verona",
@@ -89,7 +143,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Adige",
-      "serper_title": "Hotel Residence all'Adige, Verona"
+      "serper_title": "Hotel Residence all'Adige, Verona",
+      "booking_com_url": "https://www.booking.com/hotel/it/residence-all-adige.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Residence ANTICO SAN ZENO centro storico, Verona",
@@ -99,7 +155,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona San Zeno",
-      "serper_title": "Residence ANTICO SAN ZENO centro storico, Verona | Offerte top"
+      "serper_title": "Residence ANTICO SAN ZENO centro storico, Verona | Offerte top",
+      "booking_com_url": "https://www.booking.com/hotel/it/ranticosanzenoverona.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel 3 stelle S in centro a Verona",
@@ -109,7 +167,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Piazza Bra",
-      "serper_title": "Hotel 3 stelle S in centro a Verona | Giulietta e Romeo"
+      "serper_title": "Hotel 3 stelle S in centro a Verona | Giulietta e Romeo",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelveronaverona.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Brà Guest House Verona - Affittacamere - Hotels-veneto",
@@ -119,7 +179,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Piazza Bra",
-      "serper_title": "Brà Guest House Verona - Affittacamere - Hotels-veneto"
+      "serper_title": "Brà Guest House Verona - Affittacamere - Hotels-veneto",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-piazza-bra.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Verona Porta Nuova 47/49 - Home",
@@ -129,7 +191,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Porta Nuova",
-      "serper_title": "Hotel Verona Porta Nuova 47/49 - Home"
+      "serper_title": "Hotel Verona Porta Nuova 47/49 - Home",
+      "booking_com_url": "https://www.booking.com/hotel/it/casa-porta-nuova-verona.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Residence Hotel Castelvecchio Verona - Hotels-veneto",
@@ -139,7 +203,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Castelvecchio",
-      "serper_title": "Residence Hotel Castelvecchio Verona - Hotels-veneto"
+      "serper_title": "Residence Hotel Castelvecchio Verona - Hotels-veneto",
+      "booking_com_url": "https://www.booking.com/hotel/it/rooms-castelvecchio.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel a Verona con 3 stelle - Prezzi e recensioni",
@@ -149,7 +215,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Via Mazzini",
-      "serper_title": "Hotel a Verona con 3 stelle - Prezzi e recensioni"
+      "serper_title": "Hotel a Verona con 3 stelle - Prezzi e recensioni",
+      "booking_com_url": "https://www.booking.com/hotel/it/marco-polo-verona.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Bologna Verona -Home page",
@@ -159,17 +227,35 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Via Mazzini",
-      "serper_title": "Hotel Bologna Verona -Home page"
+      "serper_title": "Hotel Bologna Verona -Home page",
+      "booking_com_url": null,
+      "skipped": "no_booking",
+      "latitude": null,
+      "longitude": null,
+      "photo_urls": []
     },
     {
       "name": "Sole hotel Verona",
       "city": "Verona",
       "website": "https://www.solehotelverona.com/",
-      "address": null,
+      "address": "Sole hotel Verona,  4b,  Piazzale Venticinque Aprile",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "albergo 3 stelle Verona centro",
-      "serper_title": "Sole hotel Verona"
+      "serper_title": "Sole hotel Verona",
+      "km_from_center": 1.368800084893242,
+      "booking_com_url": "https://www.booking.com/hotel/it/sole-verona-verona.it.html",
+      "latitude": 45.4289988,
+      "longitude": 10.9802755,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "Il Sole hotel Verona si trova in Sole hotel Verona,  4b,  Piazzale Venticinque Aprile, coordinate GPS 45.4289988, 10.9802755. La struttura è nell'hub Verona centro, dall'Arena al fiume Adige, tra Piazza Bra e le vie dello shopping verso Porta Nuova. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Sole hotel Verona is at Sole hotel Verona,  4b,  Piazzale Venticinque Aprile, GPS coordinates 45.4289988, 10.9802755. The property sits in Verona city centre from the Arena to the Adige, Piazza Bra and walks toward Porta Nuova. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Verona: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "sole-hotel-verona-2"
     },
     {
       "name": "Albergo Arena Verona-Italy",
@@ -179,9 +265,34 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel tre stelle Verona arena",
-      "serper_title": "Albergo Arena Verona-Italy | a pochi passi dal centro di Verona | a few ..."
+      "serper_title": "Albergo Arena Verona-Italy | a pochi passi dal centro di Verona | a few ...",
+      "booking_com_url": "https://www.booking.com/hotel/it/arena.html",
+      "skipped": "geo_mancante"
+    },
+    {
+      "name": "Cheap hotels near Verona Arena, Verona",
+      "city": "Verona",
+      "website": "https://www.skyscanner.net/hotels/italy/verona-hotels/near-verona-arena/pl-206570692",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel tre stelle Verona arena",
+      "serper_title": "Cheap hotels near Verona Arena, Verona",
+      "booking_com_url": "https://www.booking.com/hotel/it/quattro-passi-in-arena.html",
+      "skipped": "geo_mancante"
+    },
+    {
+      "name": "Bed and Breakfast Al Giardino Giusti Verona Veronetta, b&b ...",
+      "city": "Verona",
+      "website": "https://www.bbplanet.it/bed-and-breakfast-al-giardino-giusti-verona_s52538/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona Giardino Giusti",
+      "serper_title": "Bed and Breakfast Al Giardino Giusti Verona Veronetta, b&b ..."
     }
   ],
-  "generated_at": "2026-12-14T07:14:27.205Z",
-  "target": 30
+  "generated_at": "2026-12-14T07:48:05.420Z",
+  "target": 30,
+  "ready_count": 4
 }

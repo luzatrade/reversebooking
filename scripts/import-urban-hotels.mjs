@@ -90,12 +90,24 @@ async function attachPhotos(sb, hotel, row, cityIstat) {
 }
 
 async function loadUsedSlugs(sb) {
-  const { data: slugRows } = await sb.from("onboarding_hotels").select("slug").not("slug", "is", null);
-  const { data: hotelSlugRows } = await sb.from("hotel_accounts").select("slug").not("slug", "is", null);
-  return new Set([
-    ...(slugRows ?? []).map((r) => r.slug).filter(Boolean),
-    ...(hotelSlugRows ?? []).map((r) => r.slug).filter(Boolean),
-  ]);
+  const used = new Set();
+  for (const table of ["onboarding_hotels", "hotel_accounts"]) {
+    let from = 0;
+    while (true) {
+      const { data, error } = await sb
+        .from(table)
+        .select("slug")
+        .not("slug", "is", null)
+        .range(from, from + 999);
+      if (error) throw error;
+      for (const row of data ?? []) {
+        if (row.slug) used.add(row.slug);
+      }
+      if (!data || data.length < 1000) break;
+      from += 1000;
+    }
+  }
+  return used;
 }
 
 function pickSlug(hotel, used) {

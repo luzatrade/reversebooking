@@ -65,7 +65,9 @@ Le camere offrono bagno privato e comfort essenziali per il city break. Servizi 
 
   const description_en = `${nome} is at ${addr}, GPS coordinates ${lat}, ${lng}. The property sits ${hubEn}. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.
 
-Rooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include ${feats.replace(/ e /g, " and ")}. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.`;
+Rooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include ${feats.replace(/ e /g, " and ")}. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.
+
+On HotelsDrop the listing highlights direct-booking intent for ${city}: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.`;
 
   return { description, description_en };
 }

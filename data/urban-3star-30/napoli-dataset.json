@@ -9,7 +9,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli centro storico",
-      "serper_title": "Grand Hotel Europa, elegante hotel 3 stelle vicino Napoli centrale"
+      "serper_title": "Grand Hotel Europa, elegante hotel 3 stelle vicino Napoli centrale",
+      "booking_com_url": "https://www.booking.com/hotel/it/grandeuropa.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel 3 stelle a Napoli",
@@ -19,7 +21,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli centro storico",
-      "serper_title": "Hotel 3 stelle a Napoli"
+      "serper_title": "Hotel 3 stelle a Napoli",
+      "booking_com_url": "https://www.booking.com/hotel/it/stelle.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel a 3 stelle a Napoli",
@@ -29,7 +33,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli centro storico",
-      "serper_title": "Hotel a 3 stelle a Napoli"
+      "serper_title": "Hotel a 3 stelle a Napoli",
+      "booking_com_url": "https://www.booking.com/hotel/it/stelle.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Albergo a 3 Stelle a Napoli",
@@ -39,27 +45,55 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Piazza Garibaldi",
-      "serper_title": "Albergo a 3 Stelle a Napoli"
+      "serper_title": "Albergo a 3 Stelle a Napoli",
+      "booking_com_url": "https://www.booking.com/hotel/it/stelle.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "B&B Hotel Napoli",
       "city": "Napoli",
       "website": "https://www.hotel-bb.com/it/hotel/napoli",
-      "address": null,
+      "address": "B&B Hotel Napoli,  32,  Piazza Giuseppe Garibaldi",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Piazza Garibaldi",
-      "serper_title": "B&B Hotel Napoli | vicino alla stazione di Napoli"
+      "serper_title": "B&B Hotel Napoli | vicino alla stazione di Napoli",
+      "km_from_center": 0.14533031475299377,
+      "booking_com_url": "https://www.booking.com/hotel/it/b-and-b-napoli.it.html",
+      "latitude": 40.8530811,
+      "longitude": 14.2684422,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "Il B&B Hotel Napoli si trova in B&B Hotel Napoli,  32,  Piazza Giuseppe Garibaldi, coordinate GPS 40.8530811, 14.2684422. La struttura è nell'hub Napoli centro, tra Spaccanapoli, il lungomare di Chiaia e la zona della stazione: base per musei, gastronomia e gite verso il Golfo. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "B&B Hotel Napoli is at B&B Hotel Napoli,  32,  Piazza Giuseppe Garibaldi, GPS coordinates 40.8530811, 14.2684422. The property sits in central Napoli between Spaccanapoli, Chiaia and the main station, ideal for food, museums and Gulf day trips. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Napoli: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "b-b-hotel-napoli"
     },
     {
       "name": "Hotel Garibaldi Napoli",
       "city": "Napoli",
       "website": "https://www.hotelgaribaldinapoli.com/it/",
-      "address": null,
+      "address": "Hotel Garibaldi,  11,  Via Pasquale Stanislao Mancini",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Piazza Garibaldi",
-      "serper_title": "Hotel Garibaldi Napoli – Sito Ufficiale"
+      "serper_title": "Hotel Garibaldi Napoli – Sito Ufficiale",
+      "km_from_center": 0.10374123101137038,
+      "booking_com_url": "https://www.booking.com/hotel/it/garibaldi-136.it.html",
+      "latitude": 40.8519393,
+      "longitude": 14.2668804,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Garibaldi Napoli si trova in Hotel Garibaldi,  11,  Via Pasquale Stanislao Mancini, coordinate GPS 40.8519393, 14.2668804. La struttura è nell'hub Napoli centro, tra Spaccanapoli, il lungomare di Chiaia e la zona della stazione: base per musei, gastronomia e gite verso il Golfo. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Garibaldi Napoli is at Hotel Garibaldi,  11,  Via Pasquale Stanislao Mancini, GPS coordinates 40.8519393, 14.2668804. The property sits in central Napoli between Spaccanapoli, Chiaia and the main station, ideal for food, museums and Gulf day trips. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Napoli: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-garibaldi-napoli"
     },
     {
       "name": "Hotel 3 stelle Napoli - Hotel Toledo Official Web Site",
@@ -69,17 +103,32 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Toledo",
-      "serper_title": "Hotel 3 stelle Napoli - Hotel Toledo Official Web Site"
+      "serper_title": "Hotel 3 stelle Napoli - Hotel Toledo Official Web Site",
+      "booking_com_url": "https://www.booking.com/hotel/it/toledonapoli.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Napolit'amo Hotel Principe",
       "city": "Napoli",
       "website": "https://www.napolitamo.it/principe",
-      "address": null,
+      "address": "Hotel Principe Napolit'Amo,  148,  Via Toledo",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Toledo",
-      "serper_title": "Napolit'amo Hotel Principe | Hotel 3 stelle Via Toledo, Napoli"
+      "serper_title": "Napolit'amo Hotel Principe | Hotel 3 stelle Via Toledo, Napoli",
+      "km_from_center": 1.9593405503562933,
+      "booking_com_url": "https://www.booking.com/hotel/it/principe-napolit-amo.it.html",
+      "latitude": 40.8417842,
+      "longitude": 14.2489352,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "Il Napolit'amo Hotel Principe si trova in Hotel Principe Napolit'Amo,  148,  Via Toledo, coordinate GPS 40.8417842, 14.2489352. La struttura è nell'hub Napoli centro, tra Spaccanapoli, il lungomare di Chiaia e la zona della stazione: base per musei, gastronomia e gite verso il Golfo. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Napolit'amo Hotel Principe is at Hotel Principe Napolit'Amo,  148,  Via Toledo, GPS coordinates 40.8417842, 14.2489352. The property sits in central Napoli between Spaccanapoli, Chiaia and the main station, ideal for food, museums and Gulf day trips. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Napoli: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "napolit-amo-hotel-principe-napoli"
     },
     {
       "name": "Hotel Toledo Napoli - Hotels in Naples",
@@ -89,7 +138,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Toledo",
-      "serper_title": "Hotel Toledo Napoli - Hotels in Naples"
+      "serper_title": "Hotel Toledo Napoli - Hotels in Naples",
+      "booking_com_url": "https://www.booking.com/hotel/it/toledonapoli.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Grand Hotel Santa Lucia",
@@ -99,7 +150,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Lungomare",
-      "serper_title": "Grand Hotel Santa Lucia"
+      "serper_title": "Grand Hotel Santa Lucia",
+      "booking_com_url": "https://www.booking.com/hotel/it/grand-santa-lucia.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Vomero High Hotel, Napoli",
@@ -109,7 +162,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Vomero centro",
-      "serper_title": "Vomero High Hotel, Napoli | Sito Ufficiale"
+      "serper_title": "Vomero High Hotel, Napoli | Sito Ufficiale",
+      "booking_com_url": "https://www.booking.com/hotel/it/vomero-high.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "• Hotel Panorama Al Vomero Napoli a 3 stelle - Hotels-in-naples",
@@ -119,7 +174,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Vomero centro",
-      "serper_title": "• Hotel Panorama Al Vomero Napoli a 3 stelle - Hotels-in-naples"
+      "serper_title": "• Hotel Panorama Al Vomero Napoli a 3 stelle - Hotels-in-naples",
+      "booking_com_url": "https://www.booking.com/hotel/it/panorama-napoli2.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel B&B Spaccanapoli: offerte e recensioni 2026",
@@ -129,7 +186,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Spaccanapoli",
-      "serper_title": "Hotel B&B Spaccanapoli: offerte e recensioni 2026"
+      "serper_title": "Hotel B&B Spaccanapoli: offerte e recensioni 2026",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-spaccanapoli-56.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Garibaldi Naples - Official Website",
@@ -139,7 +198,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Piazza Garibaldi",
-      "serper_title": "Hotel Garibaldi Naples - Official Website"
+      "serper_title": "Hotel Garibaldi Naples - Official Website",
+      "booking_com_url": "https://www.booking.com/hotel/it/napoli-garibaldi-square.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Garibaldi Napoli - Napoli, Italia",
@@ -149,17 +210,32 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Piazza Garibaldi",
-      "serper_title": "Hotel Garibaldi Napoli - Napoli, Italia"
+      "serper_title": "Hotel Garibaldi Napoli - Napoli, Italia",
+      "booking_com_url": "https://www.booking.com/hotel/it/garibaldi-suite.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Toledo, Napoli",
       "city": "Napoli",
       "website": "https://www.it.lastminute.com/hotel/italia/napoli/toledo-hotel_hid-2627021",
-      "address": null,
+      "address": "Hotel Toledo,  15,  Via Montecalvario",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Toledo",
-      "serper_title": "Hotel Toledo, Napoli | Offerte top"
+      "serper_title": "Hotel Toledo, Napoli | Offerte top",
+      "km_from_center": 2.016264165037503,
+      "booking_com_url": "https://www.booking.com/hotel/it/toledonapoli.it.html",
+      "latitude": 40.8424001,
+      "longitude": 14.2476018,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Toledo, Napoli si trova in Hotel Toledo,  15,  Via Montecalvario, coordinate GPS 40.8424001, 14.2476018. La struttura è nell'hub Napoli centro, tra Spaccanapoli, il lungomare di Chiaia e la zona della stazione: base per musei, gastronomia e gite verso il Golfo. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Toledo, Napoli is at Hotel Toledo,  15,  Via Montecalvario, GPS coordinates 40.8424001, 14.2476018. The property sits in central Napoli between Spaccanapoli, Chiaia and the main station, ideal for food, museums and Gulf day trips. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Napoli: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-toledo-napoli"
     },
     {
       "name": "Domus Municipio - Napoli - HOTEL DE",
@@ -169,7 +245,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Municipio",
-      "serper_title": "Domus Municipio - Napoli - HOTEL DE"
+      "serper_title": "Domus Municipio - Napoli - HOTEL DE",
+      "booking_com_url": "https://www.booking.com/hotel/it/domus-municipio.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "HOTEL SLEEPIN MONTESANTO NAPOLI",
@@ -179,7 +257,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Montesanto",
-      "serper_title": "HOTEL SLEEPIN MONTESANTO NAPOLI | ALLOGGIO 3 STELLE A ..."
+      "serper_title": "HOTEL SLEEPIN MONTESANTO NAPOLI | ALLOGGIO 3 STELLE A ...",
+      "booking_com_url": "https://www.booking.com/hotel/it/montesanto-station.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Mergellina Napoli",
@@ -189,7 +269,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Mergellina",
-      "serper_title": "Hotel Mergellina Napoli"
+      "serper_title": "Hotel Mergellina Napoli",
+      "booking_com_url": "https://www.booking.com/hotel/it/mergellina.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel tre stelle al centro di Napoli · Hotel Bella Napoli",
@@ -199,7 +281,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "albergo 3 stelle Napoli centro",
-      "serper_title": "Hotel tre stelle al centro di Napoli · Hotel Bella Napoli"
+      "serper_title": "Hotel tre stelle al centro di Napoli · Hotel Bella Napoli",
+      "booking_com_url": "https://www.booking.com/hotel/it/hoteldellenazioninapoli.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Tre camere al centro di Napoli a 3 stelle - Hotels-in-naples",
@@ -209,7 +293,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel tre stelle Napoli centro storico",
-      "serper_title": "Hotel Tre camere al centro di Napoli a 3 stelle - Hotels-in-naples"
+      "serper_title": "Hotel Tre camere al centro di Napoli a 3 stelle - Hotels-in-naples",
+      "booking_com_url": "https://www.booking.com/hotel/it/tre-camere-al-centro-di-napoli.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel a Napoli con 3 stelle - Prezzi e recensioni",
@@ -219,7 +305,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel tre stelle Napoli centro storico",
-      "serper_title": "Hotel a Napoli con 3 stelle - Prezzi e recensioni"
+      "serper_title": "Hotel a Napoli con 3 stelle - Prezzi e recensioni",
+      "booking_com_url": "https://www.booking.com/hotel/it/smart-napoli.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Federico Ii a Napoli a partire da 35",
@@ -229,9 +317,182 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Università Federico II",
-      "serper_title": "Hotel Federico Ii a Napoli a partire da 35"
+      "serper_title": "Hotel Federico Ii a Napoli a partire da 35",
+      "booking_com_url": "https://www.booking.com/hotel/it/green-park.it.html",
+      "skipped": "geo_mancante"
+    },
+    {
+      "name": "Toledo - Napoli - HOTEL DE",
+      "city": "Napoli",
+      "website": "https://www.hotel.info/it/hotel/376557",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Toledo",
+      "serper_title": "Toledo - Napoli - HOTEL DE",
+      "booking_com_url": "https://www.booking.com/hotel/it/toledonapoli.it.html",
+      "skipped": "geo_mancante"
+    },
+    {
+      "name": "Hotel Toledo Official Web Site -",
+      "city": "Napoli",
+      "website": "https://www.hoteltoledo.com/it/news",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Toledo",
+      "serper_title": "Hotel Toledo Official Web Site -",
+      "booking_com_url": "https://www.booking.com/hotel/it/toledonapoli.it.html",
+      "skipped": "geo_mancante"
+    },
+    {
+      "name": "B&B Oasi - Metro Montesanto, Centro Storico, Napoli, da 65 € a notte",
+      "city": "Napoli",
+      "website": "https://www.skyscanner.it/hotel/italia/napoli-hotel/b%26b-oasi-metro-montesanto%2C-centro-storico/ht-219997921",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Montesanto",
+      "serper_title": "B&B Oasi - Metro Montesanto, Centro Storico, Napoli, da 65 € a notte",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-oasi-montesanto.it.html",
+      "skipped": "geo_mancante"
+    },
+    {
+      "name": "Hotel a Università degli Studi di Napoli Federico II - Bluepillow",
+      "city": "Napoli",
+      "website": "https://www.bluepillow.it/italia/naples-universita-degli-studi-di-napoli-federico-ii/hotel",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Università Federico II",
+      "serper_title": "Hotel a Università degli Studi di Napoli Federico II - Bluepillow",
+      "booking_com_url": "https://www.booking.com/hotel/it/federico-ii-napoli1.it.html",
+      "skipped": "geo_mancante"
+    },
+    {
+      "name": "Hotel Federico II: offerte e recensioni 2026",
+      "city": "Napoli",
+      "website": "https://it.trip.com/hotels/naples-hotel-detail-772045/green-park-hotel/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Università Federico II",
+      "serper_title": "Hotel Federico II: offerte e recensioni 2026",
+      "booking_com_url": "https://www.booking.com/hotel/it/green-park.it.html",
+      "skipped": "geo_mancante"
+    },
+    {
+      "name": "Chiaia Hotel de Charme a Via Chiaia nel cuore di Napoli",
+      "city": "Napoli",
+      "website": "https://www.hotelchiaia.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Chiaia",
+      "serper_title": "Chiaia Hotel de Charme a Via Chiaia nel cuore di Napoli"
+    },
+    {
+      "name": "HOTEL TOLEDO3 NAPOLI",
+      "city": "Napoli",
+      "website": "https://toledo3.hotelsnaples.net/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Toledo",
+      "serper_title": "HOTEL TOLEDO3 NAPOLI | PREZZO MIGLIORE, NESSUN COSTO ..."
+    },
+    {
+      "name": "Vomero High Hotel, Naples",
+      "city": "Napoli",
+      "website": "https://www.vomerohighhotel.it/en/home-en",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Vomero centro",
+      "serper_title": "Vomero High Hotel, Naples | Official Website"
+    },
+    {
+      "name": "Hotel in Naples",
+      "city": "Napoli",
+      "website": "https://www.albergovomero.it/en",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Vomero centro",
+      "serper_title": "Hotel in Naples | Napoli | Vomero High Hotel - albergovomero.it"
+    },
+    {
+      "name": "Vomero High Hotel Napoli - Napoli, Italia",
+      "city": "Napoli",
+      "website": "https://vomerohigh.hotelnapoli.org/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Vomero centro",
+      "serper_title": "Vomero High Hotel Napoli - Napoli, Italia"
+    },
+    {
+      "name": "Vomero High Hotel - Hotel a Napoli - www.visitnaples.eu/",
+      "city": "Napoli",
+      "website": "https://www.visitnaples.eu/dove-dormire/hotel-a-napoli/vomero-high-hotel",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Vomero centro",
+      "serper_title": "Vomero High Hotel - Hotel a Napoli - www.visitnaples.eu/"
+    },
+    {
+      "name": "Dante Maison De Luxe B&B: Ospiti e non clienti",
+      "city": "Napoli",
+      "website": "https://www.dantemaisondeluxe.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Dante",
+      "serper_title": "Dante Maison De Luxe B&B: Ospiti e non clienti"
+    },
+    {
+      "name": "Hotel Dcr Dante Napoli a 3 stelle - Hotels-in-naples",
+      "city": "Napoli",
+      "website": "https://www.hotels-in-naples.com/it/property/dcr-dante/photos.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Dante",
+      "serper_title": "Hotel Dcr Dante Napoli a 3 stelle - Hotels-in-naples"
+    },
+    {
+      "name": "MAIN Napoli - Municipio - Google Hotel",
+      "city": "Napoli",
+      "website": "https://www.google.it/travel/hotels/entity/ChoI7YiHjdqeuO-dARoNL2cvMTFoNm5rOXgxbhAB?g2lb=2502405,2502548,4208993,4254308,4258168,4260007,4270442,4274032,4285990,4289525,4291318,4301054,4305595,4308216,4308227,4313006,4314836,4315873,4317816,4317915,4324289,4329288,4333188,4333694,4270859,4284970,4291517,4292955,4316256&hl=it&gl=it&un=1&ictx=1&sa=X&tcfs=EhoaGAoKMjAxOS0xMi0wORIKMjAxOS0xMi0xMSIYCgoyMDE5LTEyLTA5EgoyMDE5LTEyLTExUgA&utm_campaign=sharing&utm_medium=link&utm_source=htls&ts=CAEaBAoCGgAqBAoAGgA&ap=MAC6AQZwcmljZXM&rp=OAHCAhwiGg0AAGhCEhMIxdWd8dOxhgMVcD7UAR10-AsZ&ei=HpFcaviSNZ7j8LAPkMSC4A8&ei=_BdfarGfFqOm3ugPsOmPeA&ved=2ahUKEwixjfqdmOOVAxUjkxcHHbD0Aw8QkdkIegUIBBC3AQ",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Municipio",
+      "serper_title": "MAIN Napoli - Municipio - Google Hotel"
+    },
+    {
+      "name": "MUNICIPIO SUITE NAPOLI - PREZZI DA 115 € - Hotels in Naples",
+      "city": "Napoli",
+      "website": "https://municipiosuite.hotelsnaples.net/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Municipio",
+      "serper_title": "MUNICIPIO SUITE NAPOLI - PREZZI DA 115 € - Hotels in Naples"
+    },
+    {
+      "name": "Hotel Federico II Napoli - Zona Ospedaliera - Parcheggio gratuito",
+      "city": "Napoli",
+      "website": "https://www.hotelfedericonapoli.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Università Federico II",
+      "serper_title": "Hotel Federico II Napoli - Zona Ospedaliera - Parcheggio gratuito"
     }
   ],
-  "generated_at": "2026-12-14T07:11:50.208Z",
-  "target": 30
+  "generated_at": "2026-12-14T07:29:53.465Z",
+  "target": 30,
+  "ready_count": 4
 }

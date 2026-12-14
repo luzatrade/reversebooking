@@ -9,7 +9,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova centro storico",
-      "serper_title": "Camere hotel 3 stelle nel centro di Genova"
+      "serper_title": "Camere hotel 3 stelle nel centro di Genova",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-genova-city-center.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel vittoria - hotel 3 stelle nel centro di Genova",
@@ -19,7 +21,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova centro storico",
-      "serper_title": "Hotel vittoria - hotel 3 stelle nel centro di Genova"
+      "serper_title": "Hotel vittoria - hotel 3 stelle nel centro di Genova",
+      "booking_com_url": "https://www.booking.com/hotel/it/vittoria-rooms.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Genova centro 3 stelle porto antico acquario",
@@ -29,7 +33,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova centro storico",
-      "serper_title": "Hotel Genova centro 3 stelle porto antico acquario"
+      "serper_title": "Hotel Genova centro 3 stelle porto antico acquario",
+      "booking_com_url": "https://www.booking.com/hotel/it/best-western-porto-antico.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel 3 stelle a Genova",
@@ -39,7 +45,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova centro storico",
-      "serper_title": "Hotel 3 stelle a Genova"
+      "serper_title": "Hotel 3 stelle a Genova",
+      "booking_com_url": "https://www.booking.com/hotel/it/stella-genova.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "BW Hotel Porto Antico Genova: prenota online",
@@ -49,7 +57,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Porto Antico",
-      "serper_title": "BW Hotel Porto Antico Genova: prenota online"
+      "serper_title": "BW Hotel Porto Antico Genova: prenota online",
+      "booking_com_url": "https://www.booking.com/hotel/it/best-western-porto-antico.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Best Western Hotel 3 Stelle nel Centro di Genova vicino all'Acquario",
@@ -59,7 +69,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Porto Antico",
-      "serper_title": "Best Western Hotel 3 Stelle nel Centro di Genova vicino all'Acquario"
+      "serper_title": "Best Western Hotel 3 Stelle nel Centro di Genova vicino all'Acquario",
+      "booking_com_url": "https://www.booking.com/hotel/it/best-western-porto-antico.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Porto Antico",
@@ -69,7 +81,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Porto Antico",
-      "serper_title": "Hotel Porto Antico - Sito Ufficiale"
+      "serper_title": "Hotel Porto Antico - Sito Ufficiale",
+      "booking_com_url": "https://www.booking.com/hotel/it/casa-del-molo.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "B&B Hotel GENOVA PRINCIPE vicino alla stazione",
@@ -79,7 +93,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova stazione Principe",
-      "serper_title": "B&B Hotel GENOVA PRINCIPE vicino alla stazione"
+      "serper_title": "B&B Hotel GENOVA PRINCIPE vicino alla stazione",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-genova.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Cairoli 3 stelle Genova Centro Albergo Genova Hotel Acquario",
@@ -89,7 +105,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova stazione Principe",
-      "serper_title": "Hotel Cairoli 3 stelle Genova Centro Albergo Genova Hotel Acquario"
+      "serper_title": "Hotel Cairoli 3 stelle Genova Centro Albergo Genova Hotel Acquario",
+      "booking_com_url": "https://www.booking.com/hotel/it/cairoli.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel vicino all'Acquario di Genova",
@@ -99,7 +117,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova caruggi",
-      "serper_title": "Hotel vicino all'Acquario di Genova"
+      "serper_title": "Hotel vicino all'Acquario di Genova",
+      "booking_com_url": "https://www.booking.com/hotel/it/il-mezzero-genova.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Assarotti: L'Hotel nel Cuore di Genova",
@@ -109,7 +129,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova caruggi",
-      "serper_title": "Hotel Assarotti: L'Hotel nel Cuore di Genova"
+      "serper_title": "Hotel Assarotti: L'Hotel nel Cuore di Genova",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelassarotti.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel vicino Piazza De Ferrari, Genova",
@@ -119,7 +141,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Piazza De Ferrari",
-      "serper_title": "Hotel vicino Piazza De Ferrari, Genova"
+      "serper_title": "Hotel vicino Piazza De Ferrari, Genova",
+      "booking_com_url": "https://www.booking.com/hotel/it/de-ferrari-famyly.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Palazzo Durazzo, l'albergo più straordinario di Genova",
@@ -129,7 +153,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova via del Campo",
-      "serper_title": "Palazzo Durazzo, l'albergo più straordinario di Genova"
+      "serper_title": "Palazzo Durazzo, l'albergo più straordinario di Genova",
+      "booking_com_url": "https://www.booking.com/hotel/it/palazzo-durazzo-suites.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Best Western Hotel Porto Antico - Google",
@@ -139,7 +165,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Porto Antico",
-      "serper_title": "Best Western Hotel Porto Antico - Google"
+      "serper_title": "Best Western Hotel Porto Antico - Google",
+      "booking_com_url": "https://www.booking.com/hotel/it/best-western-porto-antico.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "BW Hotel Metropoli Genova: prenota online",
@@ -149,7 +177,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova caruggi",
-      "serper_title": "BW Hotel Metropoli Genova: prenota online"
+      "serper_title": "BW Hotel Metropoli Genova: prenota online",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelmetropoligenova.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Albergo Boccadasse - Google Hotel",
@@ -159,27 +189,57 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Boccadasse",
-      "serper_title": "Albergo Boccadasse - Google Hotel"
+      "serper_title": "Albergo Boccadasse - Google Hotel",
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-boccadasse.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Brignole",
       "city": "Genova",
       "website": "https://www.hotelbrignole.it/",
-      "address": null,
+      "address": "Brignole,  13r,  Vico del Corallo",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Brignole",
-      "serper_title": "Hotel Brignole: Hotel 3 stelle a Genova"
+      "serper_title": "Hotel Brignole: Hotel 3 stelle a Genova",
+      "km_from_center": 0.20336447372160024,
+      "booking_com_url": "https://www.booking.com/hotel/it/brignole.it.html",
+      "latitude": 44.4070347,
+      "longitude": 8.9447123,
+      "photo_urls": [],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Brignole si trova in Brignole,  13r,  Vico del Corallo, coordinate GPS 44.4070347, 8.9447123. La struttura è nell'hub Genova centro storico, tra i caruggi, Porto Antico e Piazza De Ferrari, a pochi passi dalla stazione Principe. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Brignole is at Brignole,  13r,  Vico del Corallo, GPS coordinates 44.4070347, 8.9447123. The property sits in Genova old town between the caruggi, Porto Antico and Piazza De Ferrari near Principe station. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Genova: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-brignole-genova"
     },
     {
       "name": "Hotel Brignole, Genova",
       "city": "Genova",
       "website": "https://www.hotelscombined.it/Hotel/Hotel_Brignole.htm",
-      "address": null,
+      "address": "Brignole,  13r,  Vico del Corallo",
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Brignole",
-      "serper_title": "Hotel Brignole, Genova"
+      "serper_title": "Hotel Brignole, Genova",
+      "km_from_center": 0.20336447372160024,
+      "booking_com_url": "https://www.booking.com/hotel/it/brignole.html",
+      "latitude": 44.4070347,
+      "longitude": 8.9447123,
+      "photo_urls": [
+        "https://content.r9cdn.net/rimg/kimg/7b/46/c35b227d4c80412d.jpg?width=1200&amp;height=630&amp;crop=true"
+      ],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata"
+      ],
+      "description": "L'Hotel Brignole, Genova si trova in Brignole,  13r,  Vico del Corallo, coordinate GPS 44.4070347, 8.9447123. La struttura è nell'hub Genova centro storico, tra i caruggi, Porto Antico e Piazza De Ferrari, a pochi passi dalla stazione Principe. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi e aria condizionata. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Hotel Brignole, Genova is at Brignole,  13r,  Vico del Corallo, GPS coordinates 44.4070347, 8.9447123. The property sits in Genova old town between the caruggi, Porto Antico and Piazza De Ferrari near Principe station. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi and aria condizionata. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Genova: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-brignole-genova-2"
     },
     {
       "name": "Hotel vicino a Via XX Settembre a Genova",
@@ -189,7 +249,9 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Via XX Settembre",
-      "serper_title": "Hotel vicino a Via XX Settembre a Genova"
+      "serper_title": "Hotel vicino a Via XX Settembre a Genova",
+      "booking_com_url": "https://www.booking.com/hotel/it/centro-genova-via-xx-settembre.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Hotel Suisse Genova: Home",
@@ -199,9 +261,64 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Via XX Settembre",
-      "serper_title": "Hotel Suisse Genova: Home"
+      "serper_title": "Hotel Suisse Genova: Home",
+      "booking_com_url": "https://www.booking.com/hotel/it/meuble-suisse.it.html",
+      "skipped": "geo_mancante"
+    },
+    {
+      "name": "Genova Hotel Acquario 3 stelle Genova Hotel Porto Antico Stazione",
+      "city": "Genova",
+      "website": "https://www.hotelcairoligenova.com/it/hotel-pieno-centro-genova.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "albergo 3 stelle Genova centro",
+      "serper_title": "Genova Hotel Acquario 3 stelle Genova Hotel Porto Antico Stazione",
+      "booking_com_url": "https://www.booking.com/hotel/it/best-western-porto-antico.it.html",
+      "skipped": "geo_mancante"
+    },
+    {
+      "name": "3-star hotel in Genoa",
+      "city": "Genova",
+      "website": "https://www.hotelbrignole.it/en/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Brignole",
+      "serper_title": "3-star hotel in Genoa"
+    },
+    {
+      "name": "• Hotel Brignole Genova a 3 stelle - Hotels-genoa",
+      "city": "Genova",
+      "website": "https://www.hotels-genoa.com/it/property/brignole/location.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Brignole",
+      "serper_title": "• Hotel Brignole Genova a 3 stelle - Hotels-genoa"
+    },
+    {
+      "name": "Hotel Brignole, Genoa",
+      "city": "Genova",
+      "website": "https://www.lastminute.com/hotels/italy/genova/hotel-brignole_hid-482724",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Brignole",
+      "serper_title": "Hotel Brignole, Genoa | Best deals"
+    },
+    {
+      "name": "Hotel Bel Soggiorno Genova",
+      "city": "Genova",
+      "website": "https://www.belsoggiornohotel.com/hotel-genova-centro/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Via XX Settembre",
+      "serper_title": "Hotel Bel Soggiorno Genova | Elegante Albergo in Via XX Settembre"
     }
   ],
-  "generated_at": "2026-12-14T07:14:03.258Z",
-  "target": 30
+  "generated_at": "2026-12-14T07:46:00.641Z",
+  "target": 30,
+  "ready_count": 2
 }
