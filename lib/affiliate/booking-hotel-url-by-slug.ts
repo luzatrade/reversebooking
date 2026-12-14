@@ -700,6 +700,50 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/politeama-palace.it.html",
   "hotel-del-centro-palermo-2":
     "https://www.booking.com/hotel/it/centropalermo.it.html",
+  "hotel-trastevere-rome-roma":
+    "https://www.booking.com/hotel/it/trastevere-roma.it.html",
+  "hotel-citta-studi-hotel-milano":
+    "https://www.booking.com/hotel/it/citta-studi.it.html",
+  "hotel-unicorno-firenze-2":
+    "https://www.booking.com/hotel/it/hotelunicornofirenze.it.html",
+  "albergo-3-stelle-a-roma-in-zona-stazione-termini-roma":
+    "https://www.booking.com/hotel/it/termini.it.html",
+  "hotel-roma-vaticano-boutique-hotel-nel-cuore-di-roma":
+    "https://www.booking.com/hotel/it/hrv-deluxe.it.html",
+  "hotel-prati-roma":
+    "https://www.booking.com/hotel/it/prati-roma.it.html",
+  "home-the-boutique-hotel-roma":
+    "https://www.booking.com/hotel/it/joli-roma.it.html",
+  "hotel-flavio-roma":
+    "https://www.booking.com/hotel/it/mamiani.it.html",
+  "hotel-esquilino-a-roma-offerte-economiche-per-roma":
+    "https://www.booking.com/hotel/it/esquilino-confort-roma.it.html",
+  "hotel-di-lusso-con-terrazza-panoramica-piazza-navona-rom-roma":
+    "https://www.booking.com/hotel/it/palazzo-navona-roma.it.html",
+  "business-hotel-3-stelle-roma-centro-hotel-lazio-roma":
+    "https://www.booking.com/hotel/it/lazio.it.html",
+  "hotel-al-colosseo-roma":
+    "https://www.booking.com/hotel/it/colosseo-roma.it.html",
+  "https-www-sanremoroma-com-it-hotel-3-stelle-roma":
+    "https://www.booking.com/hotel/it/san-remo.it.html",
+  "hotel-vicino-a-campo-de-fiori-roma-offerte-incredibili-roma":
+    "https://www.booking.com/hotel/it/campo-de-fiori.it.html",
+  "hotel-arcangelo-roma":
+    "https://www.booking.com/hotel/it/arcangelo-roma.it.html",
+  "hotel-in-esquilino-a-roma":
+    "https://www.booking.com/hotel/it/princeps.it.html",
+  "hotel-roma-testaccio-in-the-heart-of-authentic-rome-roma":
+    "https://www.booking.com/hotel/it/testaccios-heart.it.html",
+  "recensione-dell-hotel-campo-de-fiori-roma":
+    "https://www.booking.com/hotel/it/campo-de-fiori.it.html",
+  "hotel-repubblica-hotel-roma-italia-prenota-ora-2026-prez-roma":
+    "https://www.booking.com/hotel/it/anantara-palazzo-naiadi-rome-hotel.it.html",
+  "hotel-sole-roma":
+    "https://www.booking.com/hotel/it/il-sole-roma.it.html",
+  "hotel-3-stelle-roma":
+    "https://www.booking.com/hotel/it/vicious.it.html",
+  "royal-central-room-bologna":
+    "https://www.booking.com/hotel/it/houses-in-dreams.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -909,4 +953,26 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "sole-hotel-verona-2",
   "hotel-politeama-palermo-2",
   "hotel-del-centro-palermo-2",
+  "hotel-trastevere-rome-roma",
+  "hotel-citta-studi-hotel-milano",
+  "hotel-unicorno-firenze-2",
+  "albergo-3-stelle-a-roma-in-zona-stazione-termini-roma",
+  "hotel-roma-vaticano-boutique-hotel-nel-cuore-di-roma",
+  "hotel-prati-roma",
+  "home-the-boutique-hotel-roma",
+  "hotel-flavio-roma",
+  "hotel-esquilino-a-roma-offerte-economiche-per-roma",
+  "hotel-di-lusso-con-terrazza-panoramica-piazza-navona-rom-roma",
+  "business-hotel-3-stelle-roma-centro-hotel-lazio-roma",
+  "hotel-al-colosseo-roma",
+  "https-www-sanremoroma-com-it-hotel-3-stelle-roma",
+  "hotel-vicino-a-campo-de-fiori-roma-offerte-incredibili-roma",
+  "hotel-arcangelo-roma",
+  "hotel-in-esquilino-a-roma",
+  "hotel-roma-testaccio-in-the-heart-of-authentic-rome-roma",
+  "recensione-dell-hotel-campo-de-fiori-roma",
+  "hotel-repubblica-hotel-roma-italia-prenota-ora-2026-prez-roma",
+  "hotel-sole-roma",
+  "hotel-3-stelle-roma",
+  "royal-central-room-bologna",
 ]);

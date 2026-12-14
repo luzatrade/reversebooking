@@ -1,0 +1,27 @@
+{
+  "city": "Bologna",
+  "target": 1,
+  "hotels": [
+    {
+      "name": "Royal Central Room",
+      "city": "Bologna",
+      "address": "Via Nazario Sauro, 26, 40121 Bologna",
+      "latitude": 44.4978674,
+      "longitude": 11.3395606,
+      "booking_com_url": "https://www.booking.com/hotel/it/houses-in-dreams.it.html",
+      "website": null,
+      "photo_urls": [
+        "https://r-xx.bstatic.com/xdata/images/hotel/max1280x900/425196546.jpg"
+      ],
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "aria condizionata",
+        "cucina condivisa"
+      ],
+      "description": "Il Royal Central Room si trova in Via Nazario Sauro, 26, 40121 Bologna, coordinate GPS 44.4978674, 11.3395606. La struttura è nell'hub Bologna centro, sotto le Due Torri e vicino a Piazza Maggiore, all'Università e alla stazione per la Fiera. L'hotel si rivolge a coppie e viaggiatori che vogliono soggiornare in hotel a tre stelle in zona centrale, con collegamenti comodi a piedi e con i mezzi pubblici.\n\nLe camere offrono bagno privato e comfort essenziali per il city break. Servizi confermati includono Wi-Fi, aria condizionata e cucina condivisa. Dove previsto, la colazione o la reception guidano l'arrivo senza commissioni per il viaggiatore sulla prenotazione diretta. Il soggiorno unisce cammino urbano, musei e ristorazione locale partendo da una base compatta in centro città.",
+      "description_en": "Royal Central Room is at Via Nazario Sauro, 26, 40121 Bologna, GPS coordinates 44.4978674, 11.3395606. The property sits in Bologna under the Two Towers, close to Piazza Maggiore, the university and the station for Fiera access. Couples and city-break guests choose it as a three-star base in the central area, with public transport and walks linking the main sights.\n\nRooms provide a private bathroom and essential comforts for short urban stays. Confirmed services include Wi-Fi, aria condizionata and cucina condivisa. Where offered, breakfast or reception support arrival without traveller commission on direct booking intent. The stay combines museums, local dining and compact neighbourhood walks from a central address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Bologna: compare this three-star address with other central properties in the same hub, then complete the stay on the hotel's official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "royal-central-room-bologna"
+    }
+  ]
+}
