@@ -179,7 +179,9 @@ async function loadExistingKeys() {
           const c = (h.city ?? h.city_name ?? "").toLowerCase();
           if (n) names.add(`${n}|${c}`);
           if (h.place_id) placeIds.add(h.place_id);
-          if (h.booking_com_url) bookingUrls.add(canonicalBookingHotelUrl(h.booking_com_url));
+          if (h.booking_com_url && h.imported) {
+            bookingUrls.add(canonicalBookingHotelUrl(h.booking_com_url));
+          }
         }
       } catch {
         /* ignore */
@@ -235,6 +237,38 @@ async function discoverPlacesForCity(cityCfg, seenNames, bucket) {
       });
     }
     await sleep(300);
+  }
+}
+
+function discoverLegacyFromPerCity(cityCfg, seenNames, placeIds, bucket) {
+  const legacyPath = resolve(
+    __dirname,
+    `../data/urban-per-city/${citySlug(cityCfg.name)}-candidates.json`,
+  );
+  if (!existsSync(legacyPath)) return;
+  let file;
+  try {
+    file = JSON.parse(readFileSync(legacyPath, "utf8"));
+  } catch {
+    return;
+  }
+  for (const c of file.candidates ?? []) {
+    if (bucket.length >= CONFIG.per_city * 2) break;
+    if (!c.place_id || placeIds.has(c.place_id)) continue;
+    if (!(c.discovery_query ?? "").includes("3 stelle")) continue;
+    if (excludedName(c.name ?? "")) continue;
+    const key = `${(c.name ?? "").toLowerCase()}|${cityCfg.name.toLowerCase()}`;
+    if (seenNames.has(key)) continue;
+    seenNames.add(key);
+    bucket.push({
+      name: c.name,
+      city: cityCfg.name,
+      address: c.address ?? null,
+      place_id: c.place_id,
+      website: null,
+      discovery_source: "urban-per-city-candidates",
+      discovery_query: c.discovery_query,
+    });
   }
 }
 
@@ -372,6 +406,7 @@ async function discover() {
     const bucket = [];
     console.log(`\n=== Discover ${cityCfg.name} ===`);
     await discoverSerperForCity(cityCfg, seenNames, bucket);
+    discoverLegacyFromPerCity(cityCfg, seenNames, existing.placeIds, bucket);
     await discoverPlacesForCity(cityCfg, seenNames, bucket);
     console.log(`  Candidati grezzi: ${bucket.length}`);
 

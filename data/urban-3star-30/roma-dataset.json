@@ -815,9 +815,99 @@
       "discovery_source": "serper",
       "discovery_query": "bed and breakfast 3 stelle Roma centro",
       "serper_title": "Bed and Breakfast Roma A Due Passi dal Centro - Google Hotel"
+    },
+    {
+      "name": "Hotel Trastevere Rome",
+      "city": "Roma",
+      "website": "https://www.hoteltrastevere.it/en/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Trastevere",
+      "serper_title": "Hotel Trastevere Rome | Official Site | 3 Stars Hotel Rome"
+    },
+    {
+      "name": "Recensione dell'Hotel Campo de 'Fiori, Roma",
+      "city": "Roma",
+      "website": "https://www.thehotelguru.com/it-it/hotel/hotel-campo-de-fiori-rome",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Campo de Fiori",
+      "serper_title": "Recensione dell'Hotel Campo de 'Fiori, Roma"
+    },
+    {
+      "name": "Campo De' Fiori 34 - Finest Guest House nel centro di Roma",
+      "city": "Roma",
+      "website": "https://www.campodefiori34.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Campo de Fiori",
+      "serper_title": "Campo De' Fiori 34 - Finest Guest House nel centro di Roma"
+    },
+    {
+      "name": "Boutique Hotel Trevi a Roma Sito Ufficiale",
+      "city": "Roma",
+      "website": "https://www.boutiquehoteltrevi.it/it/m2/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Trevi",
+      "serper_title": "Boutique Hotel Trevi a Roma Sito Ufficiale"
+    },
+    {
+      "name": "Hotel Testaccio Roma, Italia - prenota ora, 2026 prezzi - Rome",
+      "city": "Roma",
+      "website": "https://www.romehotelstart.com/it/property/testaccio-sonder-by-marriott-bonvoy.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Testaccio",
+      "serper_title": "Hotel Testaccio Roma, Italia - prenota ora, 2026 prezzi - Rome"
+    },
+    {
+      "name": "Hotel Vicino alla Metro Piramide Roma - Crossroad Hotel",
+      "city": "Roma",
+      "website": "https://www.crossroadhotel.it/hotel-3-stelle-roma/hotel-vicino-alla-metro-piramide-roma/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Piramide",
+      "serper_title": "Hotel Vicino alla Metro Piramide Roma - Crossroad Hotel"
+    },
+    {
+      "name": "B&B Piramide Terrace: offerte e recensioni 2026",
+      "city": "Roma",
+      "website": "https://it.trip.com/hotels/rome-hotel-detail-3723633/piramide-terrace/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Piramide",
+      "serper_title": "B&B Piramide Terrace: offerte e recensioni 2026"
+    },
+    {
+      "name": "Hotel Repubblica Hotel Roma, Italia - prenota ora, 2026 prezzi - Rome",
+      "city": "Roma",
+      "website": "https://www.romehotelstart.com/it/property/repubblica.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Repubblica",
+      "serper_title": "Hotel Repubblica Hotel Roma, Italia - prenota ora, 2026 prezzi - Rome"
+    },
+    {
+      "name": "ROMA SUITE PIRAMIDE - Google Hotel",
+      "city": "Roma",
+      "website": "https://www.google.it/travel/hotels/entity/ChoIt5HshI--4YbsARoNL2cvMTFyZ2dwMG10eBAB",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Piramide",
+      "serper_title": "ROMA SUITE PIRAMIDE - Google Hotel"
     }
   ],
-  "generated_at": "2026-12-14T07:21:54.287Z",
+  "generated_at": "2026-12-14T07:58:20.572Z",
   "target": 30,
   "ready_count": 4
 }
