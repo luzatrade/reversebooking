@@ -80,7 +80,9 @@ export function StructureExploreActionSheet({
           </Link>
         ) : null}
       </div>
-      <BookingPartnerCta href={bookingAffiliateHref} locale={locale} variant="card" className="mt-2" />
+      {bookingAffiliateHref ? (
+        <BookingPartnerCta href={bookingAffiliateHref} locale={locale} variant="card" className="mt-2" />
+      ) : null}
     </div>
   );
 }

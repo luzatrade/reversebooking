@@ -5,7 +5,7 @@ import type { Locale } from "@/lib/i18n/translations";
 type Variant = "card" | "hero";
 
 type Props = {
-  href: string;
+  href: string | null;
   locale: Locale;
   variant?: Variant;
   className?: string;
@@ -28,6 +28,8 @@ const logoImgCard = "h-[0.75rem] min-h-[0.7rem] w-auto max-w-[4.75rem] object-co
 const logoImgHero = "h-[0.9rem] min-h-[0.8rem] w-auto max-w-[5.5rem] object-contain sm:min-h-[0.95rem] sm:max-w-[6.25rem]";
 
 export function BookingPartnerCta({ href, locale, variant = "card", className = "" }: Props) {
+  if (!href?.trim()) return null;
+
   const c = copy[locale === "en" ? "en" : "it"];
   const aria =
     locale === "en"
