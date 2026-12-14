@@ -277,9 +277,22 @@ async function discoverSerperForCity(cityCfg, seenNames, bucket) {
 async function resolveBooking(hotel) {
   if (hotel.booking_com_url) return hotel.booking_com_url;
   const structure = { name: hotel.name, city_name: hotel.city };
-  const q = buildBookingSerperQuery(structure);
-  const data = await serperSearch(q, { num: 10 });
-  return pickBookingHotelUrlFromOrganic(data.organic, { ...structure, slug: "probe" });
+  const queries = [
+    buildBookingSerperQuery(structure),
+    `${hotel.name} ${hotel.city} prenota booking hotel`,
+    `${hotel.name.replace(/hotel\s*/i, "").trim()} ${hotel.city} booking`,
+  ];
+  for (const q of queries) {
+    try {
+      const data = await serperSearch(q, { num: 12 });
+      const picked = pickBookingHotelUrlFromOrganic(data.organic, { ...structure, slug: "probe" });
+      if (picked) return picked;
+    } catch {
+      /* next query */
+    }
+    await sleep(350);
+  }
+  return null;
 }
 
 async function enrichHotel(hotel, cityCfg) {

@@ -59,7 +59,7 @@ async function uploadPhoto(sb, cityName, hotelName, buffer) {
   return sb.storage.from(BUCKET).getPublicUrl(path).data.publicUrl;
 }
 
-async function attachPhotos(sb, hotel, row) {
+async function attachPhotos(sb, hotel, row, cityIstat) {
   const cap = 5;
   const galleryCap = cap - 1;
   let mainPhoto = row.main_photo_url;
@@ -80,8 +80,9 @@ async function attachPhotos(sb, hotel, row) {
   }
 
   if (!mainPhoto) {
-    const { setPlaceholderPhotoForHotel } = await import("./lib/onboarding-placeholder-photo.mjs");
-    mainPhoto = await setPlaceholderPhotoForHotel(sb, hotel.city, hotel.name);
+    const { downloadPlaceholderBuffer, uploadPlaceholderPhoto } = await import("./lib/onboarding-placeholder-photo.mjs");
+    const buffer = await downloadPlaceholderBuffer(hotel.city, cityIstat ?? null);
+    mainPhoto = await uploadPlaceholderPhoto(sb, hotel.city, hotel.name, buffer);
     console.log("  Foto placeholder città");
   }
 
@@ -258,8 +259,13 @@ async function main() {
       upserted = data;
     }
 
-    const photos = await attachPhotos(sb, hotel, upserted);
-    const slug = upserted.slug?.trim() || pickSlug(hotel, usedSlugs);
+    const photos = await attachPhotos(sb, hotel, upserted, cityIstat);
+  const baseForSlug = buildStructureSlugBase(hotel.name, hotel.city);
+    let slug =
+      existing?.slug?.trim() && existing.slug.length > 3
+        ? existing.slug.trim()
+        : resolveUniqueSlug(baseForSlug, usedSlugs, null);
+    usedSlugs.add(slug);
     const seo_indexable = isOnboardingSeoIndexable({
       ...upserted,
       ...photos,
