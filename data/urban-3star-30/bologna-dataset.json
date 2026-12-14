@@ -200,8 +200,98 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Bologna Sant Orsola",
       "serper_title": "Hotel Sant'Orsola City House Collection by Gsa Hotels"
+    },
+    {
+      "name": "Contatti Hotel Maggiore",
+      "city": "Bologna",
+      "website": "https://www.hotelmaggiore.net/contatti-hotel-maggiore",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Piazza Maggiore",
+      "serper_title": "Contatti Hotel Maggiore – Hotel 3 Stelle Superior a Bologna"
+    },
+    {
+      "name": "Hc3 Hotel Bologna",
+      "city": "Bologna",
+      "website": "https://www.hc3.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna stazione",
+      "serper_title": "Hc3 Hotel Bologna | Sito Ufficiale"
+    },
+    {
+      "name": "Hotel University SITO UFFICIALE, Hotel Bologna centro storico",
+      "city": "Bologna",
+      "website": "https://www.hoteluniversitybologna.it/it/index.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna università",
+      "serper_title": "Hotel University SITO UFFICIALE, Hotel Bologna centro storico"
+    },
+    {
+      "name": "Hotel - Terme San Petronio-Antalgik, Bologna",
+      "city": "Bologna",
+      "website": "https://www.maretermalebolognese.it/terme-san-petronio-hotel-benessere-bologna",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna San Petronio",
+      "serper_title": "Hotel - Terme San Petronio-Antalgik, Bologna"
+    },
+    {
+      "name": "Hotel a Bologna",
+      "city": "Bologna",
+      "website": "https://www.albergodrapperie.com/hotel-a-bologna-in-pieno-centro-storico/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Via Indipendenza",
+      "serper_title": "Hotel a Bologna | Centro Storico | Vicino Via Indipendenza"
+    },
+    {
+      "name": "Zanhotel Regina",
+      "city": "Bologna",
+      "website": "https://www.zanhotel.it/hotel-regina-bologna",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Via Indipendenza",
+      "serper_title": "Zanhotel Regina | Hotel Bologna Centro Storico 3 Stelle"
+    },
+    {
+      "name": "Hotel a Bologna vicino a Via Indipendenza",
+      "city": "Bologna",
+      "website": "https://www.bologna-hotels.org/it/near-via-indipendenza-320098/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Via Indipendenza",
+      "serper_title": "Hotel a Bologna vicino a Via Indipendenza"
+    },
+    {
+      "name": "Hotel a Bologna in Santo Stefano",
+      "city": "Bologna",
+      "website": "https://www.bologna-hotels.org/it/near-santo-stefano-dr132834/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Santo Stefano",
+      "serper_title": "Hotel a Bologna in Santo Stefano"
+    },
+    {
+      "name": "Hotel in zona Santo Stefano, Bologna",
+      "city": "Bologna",
+      "website": "https://www.momondo.it/hotel/bologna-santo-stefano-quartiere.ksp",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Santo Stefano",
+      "serper_title": "Hotel in zona Santo Stefano, Bologna"
     }
   ],
-  "generated_at": "2026-12-14T07:11:00.385Z",
+  "generated_at": "2026-12-14T07:13:20.252Z",
   "target": 30
 }

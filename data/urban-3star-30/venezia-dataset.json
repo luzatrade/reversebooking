@@ -150,8 +150,78 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Venezia Piazzale Roma",
       "serper_title": "Hotel Canal Venezia Sito Ufficiale I Hotel sul Canal Grande vicino a ..."
+    },
+    {
+      "name": "Il tuo albergo a Venezia centro con vista su Piazza San Marco",
+      "city": "Venezia",
+      "website": "https://www.hotelconcordia.com/it/4-stelle-venezia/hotel-a-venezia-centro",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia San Marco",
+      "serper_title": "Il tuo albergo a Venezia centro con vista su Piazza San Marco"
+    },
+    {
+      "name": "Hotel a Venezia centro: i 10 migliori vicino a Piazza San Marco",
+      "city": "Venezia",
+      "website": "https://www.alloggionline.com/blog-viaggio/hotel-centro-venezia.asp",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia centro storico",
+      "serper_title": "Hotel a Venezia centro: i 10 migliori vicino a Piazza San Marco"
+    },
+    {
+      "name": "Hotelcastello",
+      "city": "Venezia",
+      "website": "https://hotelcastello.it/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia Castello",
+      "serper_title": "Hotelcastello"
+    },
+    {
+      "name": "Hotel Castello",
+      "city": "Venezia",
+      "website": "https://venezia.net/hotel/hotel-castello/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia Castello",
+      "serper_title": "Hotel Castello"
+    },
+    {
+      "name": "Top 10 Hotel a Venezia 3 stelle",
+      "city": "Venezia",
+      "website": "https://www.viaggiarevenezia.it/dove-dormire-a-venezia/hotel-a-venezia-3-stelle/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia Giudecca centro",
+      "serper_title": "Top 10 Hotel a Venezia 3 stelle"
+    },
+    {
+      "name": "Hotel San Luca Venezia, Italia - prenota ora, 2026 prezzi - Venice Hotels",
+      "city": "Venezia",
+      "website": "https://www.best-venice-hotel.com/it/property/san-luca-2.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel tre stelle Venezia San Marco",
+      "serper_title": "Hotel San Luca Venezia, Italia - prenota ora, 2026 prezzi - Venice Hotels"
+    },
+    {
+      "name": "Hotel San Marco Venezia finalmente aperto!!! #hotelsanmarcovenice",
+      "city": "Venezia",
+      "website": "https://www.instagram.com/reel/C-adjw3p54l/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel tre stelle Venezia San Marco",
+      "serper_title": "Hotel San Marco Venezia finalmente aperto!!! #hotelsanmarcovenice"
     }
   ],
-  "generated_at": "2026-12-14T07:10:48.865Z",
+  "generated_at": "2026-12-14T07:12:56.628Z",
   "target": 30
 }

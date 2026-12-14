@@ -150,8 +150,48 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Mole Antonelliana",
       "serper_title": "Hotel vicino a Mole Antonelliana a Torino"
+    },
+    {
+      "name": "Hotel GuestHost - Quadrilatero Romano! Elegant Flat, Torino",
+      "city": "Torino",
+      "website": "https://www.skyscanner.it/hotel/italia/torino-hotel/guesthost-quadrilatero-romano%21-elegant-flat/ht-218581307",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino Quadrilatero",
+      "serper_title": "Hotel GuestHost - Quadrilatero Romano! Elegant Flat, Torino"
+    },
+    {
+      "name": "Hotel Torino Porta Susa: Home",
+      "city": "Torino",
+      "website": "https://www.hoteltorinoportasusa.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino Porta Susa",
+      "serper_title": "Hotel Torino Porta Susa: Home"
+    },
+    {
+      "name": "crocetta hotels - Ricerca di hotel su Google",
+      "city": "Torino",
+      "website": "https://www.google.it/travel/hotels/crocetta-hotels",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino Crocetta",
+      "serper_title": "crocetta hotels - Ricerca di hotel su Google"
+    },
+    {
+      "name": "Hotel Torino Centro 3 Stelle con Spa",
+      "city": "Torino",
+      "website": "https://hotellibertytorino.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino Crocetta",
+      "serper_title": "Hotel Torino Centro 3 Stelle con Spa | Hotel Residence Liberty"
     }
   ],
-  "generated_at": "2026-12-14T07:11:11.337Z",
+  "generated_at": "2026-12-14T07:13:42.240Z",
   "target": 30
 }

@@ -70,8 +70,168 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Palermo stazione",
       "serper_title": "Hotel Joli - 3 stelle a Palermo centro"
+    },
+    {
+      "name": "Albergo vicino alla stazione ferroviaria a Palermo",
+      "city": "Palermo",
+      "website": "https://www.paginegialle.it/sicilia/palermo/alberghi~stazione_fs.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo stazione",
+      "serper_title": "Albergo vicino alla stazione ferroviaria a Palermo"
+    },
+    {
+      "name": "President Hotel Palermo - Alberghi - Dove Dormire - Portale del Turismo",
+      "city": "Palermo",
+      "website": "https://turismo.comune.palermo.it/palermo-welcome-accoglienza-dettaglio.php?tp=69&det=26&id=60",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo porto",
+      "serper_title": "President Hotel Palermo - Alberghi - Dove Dormire - Portale del Turismo"
+    },
+    {
+      "name": "Hotel centro storico di Palermo, Ristorante, Bar - Albergo La Comodità",
+      "city": "Palermo",
+      "website": "https://www.allwebitaly.it/v/camere-ristorante-bar-hotelcentrostorico-palermo",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo porto",
+      "serper_title": "Hotel centro storico di Palermo, Ristorante, Bar - Albergo La Comodità"
+    },
+    {
+      "name": "Visita il sito ufficiale di Massimo Plaza Hotel e prenota!",
+      "city": "Palermo",
+      "website": "https://www.massimoplazahotel.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Teatro Massimo",
+      "serper_title": "Visita il sito ufficiale di Massimo Plaza Hotel e prenota!"
+    },
+    {
+      "name": "Hotel Politeama - Palermo (@hotelpoliteama)",
+      "city": "Palermo",
+      "website": "https://www.instagram.com/hotelpoliteama/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Politeama",
+      "serper_title": "Hotel Politeama - Palermo (@hotelpoliteama)"
+    },
+    {
+      "name": "Il Giardino di Ballarò: B&B Palermo centro storico",
+      "city": "Palermo",
+      "website": "https://www.ilgiardinodiballaro.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Ballarò",
+      "serper_title": "Il Giardino di Ballarò: B&B Palermo centro storico"
+    },
+    {
+      "name": "Ballarò Hotel",
+      "city": "Palermo",
+      "website": "https://www.ballarohotel.it/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Ballarò",
+      "serper_title": "Ballarò Hotel | budget hotel in centro storico a Palermo"
+    },
+    {
+      "name": "Ballarò Hotel: offerte e recensioni 2026",
+      "city": "Palermo",
+      "website": "https://it.trip.com/hotels/palermo-hotel-detail-35474034/ballar/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Ballarò",
+      "serper_title": "Ballarò Hotel: offerte e recensioni 2026"
+    },
+    {
+      "name": "Hotel in zona Kalsa, Palermo",
+      "city": "Palermo",
+      "website": "https://www.momondo.it/hotel/palermo-kalsa.ksp",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Kalsa",
+      "serper_title": "Hotel in zona Kalsa, Palermo"
+    },
+    {
+      "name": "Ambasciatori Hotel",
+      "city": "Palermo",
+      "website": "https://www.facebook.com/H.ambasciatori/?locale=it_IT",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Via Roma",
+      "serper_title": "Ambasciatori Hotel | Palermo"
+    },
+    {
+      "name": "Ambasciatori Hotel Palermo",
+      "city": "Palermo",
+      "website": "https://ambasciatorihotelpalermo.com/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Via Roma",
+      "serper_title": "Ambasciatori Hotel Palermo - Sito Ufficiale"
+    },
+    {
+      "name": "Ambasciatori Hotel a Palermo, Italia da 128 €: offerte, recensioni, foto",
+      "city": "Palermo",
+      "website": "https://www.momondo.it/hotel/palermo/Hotel-Ambasciatori.mhd130766.ksp",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Via Roma",
+      "serper_title": "Ambasciatori Hotel a Palermo, Italia da 128 €: offerte, recensioni, foto"
+    },
+    {
+      "name": "Hotel 38 Aira",
+      "city": "Palermo",
+      "website": "https://www.airahotels.it/hotel-38-aira/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Via Roma",
+      "serper_title": "Hotel 38 Aira | Hotel 3 Stelle in Centro a Palermo"
+    },
+    {
+      "name": "Hotel Liberta Palermo",
+      "city": "Palermo",
+      "website": "https://www.hotels-sicily.net/it/h/liberta.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Libertà",
+      "serper_title": "Hotel Liberta Palermo"
+    },
+    {
+      "name": "Hotel Liberta Palermo, Italia - prenota ora, 2026 prezzi",
+      "city": "Palermo",
+      "website": "https://liberta.hotelsonsicily.com/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Libertà",
+      "serper_title": "Hotel Liberta Palermo, Italia - prenota ora, 2026 prezzi"
+    },
+    {
+      "name": "Giardino Inglese Hotel - Alberghi - Dove Dormire - Palermo Welcome",
+      "city": "Palermo",
+      "website": "https://turismo.comune.palermo.it/palermo-welcome-accoglienza-dettaglio.php?tp=69&det=26&id=42",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Libertà",
+      "serper_title": "Giardino Inglese Hotel - Alberghi - Dove Dormire - Palermo Welcome"
     }
   ],
-  "generated_at": "2026-12-14T07:11:46.779Z",
+  "generated_at": "2026-12-14T07:14:53.466Z",
   "target": 30
 }

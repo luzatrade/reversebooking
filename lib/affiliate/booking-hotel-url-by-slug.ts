@@ -634,6 +634,10 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/montana-madonna-di-campiglio.it.html",
   "hotel-orso-grigio-madonna-di-campiglio":
     "https://www.booking.com/hotel/it/orso-grigio.it.html",
+  "hotel-barberini-roma":
+    "https://www.booking.com/hotel/it/hotelbarberiniroma.it.html",
+  "princeps-boutique-hotel-roma":
+    "https://www.booking.com/hotel/it/princeps.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -810,4 +814,6 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "pineta-palace-hotel-madonna-di-campiglio",
   "hotel-montana-madonna-di-campiglio",
   "hotel-orso-grigio-madonna-di-campiglio",
+  "hotel-barberini-roma",
+  "princeps-boutique-hotel-roma",
 ]);

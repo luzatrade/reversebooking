@@ -150,8 +150,58 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova caruggi",
       "serper_title": "BW Hotel Metropoli Genova: prenota online"
+    },
+    {
+      "name": "Albergo Boccadasse - Google Hotel",
+      "city": "Genova",
+      "website": "https://www.google.it/travel/hotels/entity/ChgIm_vK17WGxLy4ARoLL2cvMXRndjlqZjkQAQ",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Boccadasse",
+      "serper_title": "Albergo Boccadasse - Google Hotel"
+    },
+    {
+      "name": "Hotel Brignole",
+      "city": "Genova",
+      "website": "https://www.hotelbrignole.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Brignole",
+      "serper_title": "Hotel Brignole: Hotel 3 stelle a Genova"
+    },
+    {
+      "name": "Hotel Brignole, Genova",
+      "city": "Genova",
+      "website": "https://www.hotelscombined.it/Hotel/Hotel_Brignole.htm",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Brignole",
+      "serper_title": "Hotel Brignole, Genova"
+    },
+    {
+      "name": "Hotel vicino a Via XX Settembre a Genova",
+      "city": "Genova",
+      "website": "https://it.trip.com/hotels/genoa-via-xx-settembre/hotels-c1433m8819928/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Via XX Settembre",
+      "serper_title": "Hotel vicino a Via XX Settembre a Genova"
+    },
+    {
+      "name": "Hotel Suisse Genova: Home",
+      "city": "Genova",
+      "website": "https://hotelsuissegenova.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Via XX Settembre",
+      "serper_title": "Hotel Suisse Genova: Home"
     }
   ],
-  "generated_at": "2026-12-14T07:11:23.418Z",
+  "generated_at": "2026-12-14T07:14:03.258Z",
   "target": 30
 }

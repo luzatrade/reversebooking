@@ -190,8 +190,158 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Firenze Santa Croce",
       "serper_title": "Hotel Santa Croce Firenze"
+    },
+    {
+      "name": "Hotel Duomo Firenze",
+      "city": "Firenze",
+      "website": "https://www.facebook.com/hotelduomofirenze/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze Duomo",
+      "serper_title": "Hotel Duomo Firenze | Florence"
+    },
+    {
+      "name": "Hotel Duomo Firenze (@hotelduomofirenze) · Florence",
+      "city": "Firenze",
+      "website": "https://www.instagram.com/hotelduomofirenze/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze Duomo",
+      "serper_title": "Hotel Duomo Firenze (@hotelduomofirenze) · Florence"
+    },
+    {
+      "name": "Hotel Duomo Firenze a 3* • Servizio di concierge - Florence hotels",
+      "city": "Firenze",
+      "website": "https://www.florencehotelsit.com/it/property/duomo-firenze.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze Duomo",
+      "serper_title": "Hotel Duomo Firenze a 3* • Servizio di concierge - Florence hotels"
+    },
+    {
+      "name": "Hotel 3 Stelle Firenze Santa Maria Novella",
+      "city": "Firenze",
+      "website": "https://www.laresidenzafiorentina.it/hotel-3-stelle-firenze-santa-maria-novella",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze Santa Maria Novella",
+      "serper_title": "Hotel 3 Stelle Firenze Santa Maria Novella"
+    },
+    {
+      "name": "Lorenzo Il Magnifico Hotel Boutique: recensione 8.80 piu che ottimo",
+      "city": "Firenze",
+      "website": "https://www.viaggiaedormi.it/hotel/lorenzo-il-magnifico-firenze.php",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze San Lorenzo",
+      "serper_title": "Lorenzo Il Magnifico Hotel Boutique: recensione 8.80 piu che ottimo"
+    },
+    {
+      "name": "54 Boutique Hotels in Florence San Lorenzo Italy",
+      "city": "Firenze",
+      "website": "https://www.myboutiquehotel.com/en/boutique-hotels-florence/san-lorenzo/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze San Lorenzo",
+      "serper_title": "54 Boutique Hotels in Florence San Lorenzo Italy"
+    },
+    {
+      "name": "Hotel Colline di Firenze - Hotel Relais di Lusso - Marignolle Sito Ufficiale",
+      "city": "Firenze",
+      "website": "https://www.marignolle.com/italiano/location.php",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze Porta Romana",
+      "serper_title": "Hotel Colline di Firenze - Hotel Relais di Lusso - Marignolle Sito Ufficiale"
+    },
+    {
+      "name": "Hotel 3 stelle Firenze vicino al centro",
+      "city": "Firenze",
+      "website": "https://www.hotelfortezza.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze Fortezza da Basso",
+      "serper_title": "Hotel 3 stelle Firenze vicino al centro | Hotel La Fortezza Firenze"
+    },
+    {
+      "name": "Hotel Firenze Fortezza da Basso e Palazzo dei Congressi",
+      "city": "Firenze",
+      "website": "https://hotelmarios.com/hotel-firenze-fortezza-da-basso-e-palazzo-dei-congressi.htm",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze Fortezza da Basso",
+      "serper_title": "Hotel Firenze Fortezza da Basso e Palazzo dei Congressi"
+    },
+    {
+      "name": "Hotel Duomo Firenze in breve: 3 stelle in Piazza del Duomo 1",
+      "city": "Firenze",
+      "website": "https://www.hotelduomofirenze.it/it/hotel-in-breve/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel tre stelle Firenze Duomo",
+      "serper_title": "Hotel Duomo Firenze in breve: 3 stelle in Piazza del Duomo 1"
+    },
+    {
+      "name": "Hotel Duomo Firenze Review: What To REALLY Expect If You Stay",
+      "city": "Firenze",
+      "website": "https://www.oyster.com/it/florence/hotels/hotel-duomo-firenze/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel tre stelle Firenze Duomo",
+      "serper_title": "Hotel Duomo Firenze Review: What To REALLY Expect If You Stay"
+    },
+    {
+      "name": "THE HOTEL — Firenze Number Nine - Family owned Boutique Hotel & SPA",
+      "city": "Firenze",
+      "website": "https://it.firenzenumbernine.com/the-hotel",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel tre stelle Firenze Duomo",
+      "serper_title": "THE HOTEL — Firenze Number Nine - Family owned Boutique Hotel & SPA"
+    },
+    {
+      "name": "Hotel della Signoria",
+      "city": "Firenze",
+      "website": "https://www.hoteldellasignoria.com/it",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze Piazza della Signoria",
+      "serper_title": "Hotel della Signoria | Prenota l'hotel 3 stelle a Firenze sul Sito Web"
+    },
+    {
+      "name": "Hotel 3 stelle vicino Piazza della Signoria Firenze",
+      "city": "Firenze",
+      "website": "https://www.hoteldellasignoria.com/it/hotel-a-firenze/hotel-3-stelle-vicino-piazza-della-signoria-firenze",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze Piazza della Signoria",
+      "serper_title": "Hotel 3 stelle vicino Piazza della Signoria Firenze"
+    },
+    {
+      "name": "Hotel vicino a Piazza della Signoria, Firenze - Offerte Incredibili",
+      "city": "Firenze",
+      "website": "https://www.hotelscombined.it/Place/Piazza_della_Signoria.htm",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Firenze Piazza della Signoria",
+      "serper_title": "Hotel vicino a Piazza della Signoria, Firenze - Offerte Incredibili"
     }
   ],
-  "generated_at": "2026-12-14T07:10:36.643Z",
+  "generated_at": "2026-12-14T07:12:24.245Z",
   "target": 30
 }

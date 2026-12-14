@@ -400,8 +400,48 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Milano Città Studi centro",
       "serper_title": "Hotel Città Studi - Milano"
+    },
+    {
+      "name": "Hotel Sant Ambroeus, nel cuore di Milano, il miglior prezzo online",
+      "city": "Milano",
+      "website": "https://www.hotelsantambroeus.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "Hotel Sant Ambroeus, nel cuore di Milano, il miglior prezzo online"
+    },
+    {
+      "name": "B&B Hotel Milano Sant'Ambrogio: offerte e recensioni 2026",
+      "city": "Milano",
+      "website": "https://it.trip.com/hotels/milan-hotel-detail-2803943/bandb-hotel-milano-sant-ambrogio/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "B&B Hotel Milano Sant'Ambrogio: offerte e recensioni 2026"
+    },
+    {
+      "name": "Hotel Sant'Ambrogio, Milano",
+      "city": "Milano",
+      "website": "https://www.skyscanner.it/hotel/italia/milano-hotel/sant-ambrogio/ht-203962934",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "Hotel Sant'Ambrogio, Milano"
+    },
+    {
+      "name": "Hotel Milano Sant'Ambrogio",
+      "city": "Milano",
+      "website": "https://www.hotelpierremilano.it/dove-siamo/visitare-milano",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "Hotel Milano Sant'Ambrogio"
     }
   ],
-  "generated_at": "2026-12-14T07:11:04.653Z",
+  "generated_at": "2026-12-14T07:16:30.598Z",
   "target": 30
 }

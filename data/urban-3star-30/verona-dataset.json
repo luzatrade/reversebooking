@@ -100,8 +100,88 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona San Zeno",
       "serper_title": "Residence ANTICO SAN ZENO centro storico, Verona | Offerte top"
+    },
+    {
+      "name": "Hotel 3 stelle S in centro a Verona",
+      "city": "Verona",
+      "website": "https://www.giuliettaeromeo.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona Piazza Bra",
+      "serper_title": "Hotel 3 stelle S in centro a Verona | Giulietta e Romeo"
+    },
+    {
+      "name": "Brà Guest House Verona - Affittacamere - Hotels-veneto",
+      "city": "Verona",
+      "website": "https://www.hotels-veneto.com/it/h/housebra.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona Piazza Bra",
+      "serper_title": "Brà Guest House Verona - Affittacamere - Hotels-veneto"
+    },
+    {
+      "name": "Hotel Verona Porta Nuova 47/49 - Home",
+      "city": "Verona",
+      "website": "https://m.facebook.com/pages/Hotel-Verona-Porta-Nuova-4749/634082207066614",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona Porta Nuova",
+      "serper_title": "Hotel Verona Porta Nuova 47/49 - Home"
+    },
+    {
+      "name": "Residence Hotel Castelvecchio Verona - Hotels-veneto",
+      "city": "Verona",
+      "website": "https://www.hotels-veneto.com/it/h/residencecastelvecchio.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona Castelvecchio",
+      "serper_title": "Residence Hotel Castelvecchio Verona - Hotels-veneto"
+    },
+    {
+      "name": "Hotel a Verona con 3 stelle - Prezzi e recensioni",
+      "city": "Verona",
+      "website": "https://it.trip.com/hotels/star3/city/it/verona.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona Via Mazzini",
+      "serper_title": "Hotel a Verona con 3 stelle - Prezzi e recensioni"
+    },
+    {
+      "name": "Hotel Bologna Verona -Home page",
+      "city": "Verona",
+      "website": "https://www.hotelbologna.vr.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona Via Mazzini",
+      "serper_title": "Hotel Bologna Verona -Home page"
+    },
+    {
+      "name": "Sole hotel Verona",
+      "city": "Verona",
+      "website": "https://www.solehotelverona.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "albergo 3 stelle Verona centro",
+      "serper_title": "Sole hotel Verona"
+    },
+    {
+      "name": "Albergo Arena Verona-Italy",
+      "city": "Verona",
+      "website": "https://www.albergoarena.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel tre stelle Verona arena",
+      "serper_title": "Albergo Arena Verona-Italy | a pochi passi dal centro di Verona | a few ..."
     }
   ],
-  "generated_at": "2026-12-14T07:11:36.252Z",
+  "generated_at": "2026-12-14T07:14:27.205Z",
   "target": 30
 }
