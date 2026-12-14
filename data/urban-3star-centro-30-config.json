@@ -30,7 +30,11 @@
         "hotel 3 stelle Roma Testaccio",
         "hotel 3 stelle Roma Piramide",
         "albergo tre stelle Roma centro",
-        "bed and breakfast 3 stelle Roma centro"
+        "bed and breakfast 3 stelle Roma centro",
+        "sito ufficiale hotel 3 stelle Roma centro storico",
+        "prenota hotel tre stelle Roma Termini",
+        "hotel 3 stelle Roma Monti sito ufficiale",
+        "albergo 3 stelle Roma Trastevere centro"
       ]
     },
     {
@@ -53,7 +57,10 @@
         "albergo 3 stelle Milano centro",
         "hotel tre stelle Milano centro Duomo",
         "hotel 3 stelle Milano Repubblica",
-        "hotel 3 stelle Milano Città Studi centro"
+        "hotel 3 stelle Milano Città Studi centro",
+        "sito ufficiale hotel 3 stelle Milano centro",
+        "prenota hotel tre stelle Milano Duomo",
+        "albergo 3 stelle Milano Brera sito ufficiale"
       ]
     },
     {
@@ -74,7 +81,10 @@
         "albergo 3 stelle Napoli centro",
         "hotel tre stelle Napoli centro storico",
         "hotel 3 stelle Napoli Castel dell Ovo",
-        "hotel 3 stelle Napoli Università Federico II"
+        "hotel 3 stelle Napoli Università Federico II",
+        "sito ufficiale hotel 3 stelle Napoli centro",
+        "prenota hotel tre stelle Napoli Toledo",
+        "albergo 3 stelle Napoli Chiaia sito ufficiale"
       ]
     },
     {
@@ -93,7 +103,10 @@
         "albergo 3 stelle Firenze centro",
         "hotel tre stelle Firenze Duomo",
         "hotel 3 stelle Firenze Piazza della Signoria",
-        "hotel 3 stelle Firenze Santissima Annunziata"
+        "hotel 3 stelle Firenze Santissima Annunziata",
+        "sito ufficiale hotel 3 stelle Firenze centro",
+        "prenota hotel tre stelle Firenze Santa Maria Novella",
+        "albergo 3 stelle Firenze Duomo sito ufficiale"
       ]
     },
     {
@@ -111,7 +124,10 @@
         "hotel 3 stelle Venezia Giudecca centro",
         "albergo 3 stelle Venezia centro",
         "hotel tre stelle Venezia San Marco",
-        "hotel 3 stelle Venezia Fondamenta Nuove"
+        "hotel 3 stelle Venezia Fondamenta Nuove",
+        "sito ufficiale hotel 3 stelle Venezia centro",
+        "prenota hotel tre stelle Venezia San Marco",
+        "albergo 3 stelle Venezia Santa Lucia"
       ]
     },
     {
@@ -128,7 +144,10 @@
         "hotel 3 stelle Bologna Via Indipendenza",
         "albergo 3 stelle Bologna centro",
         "hotel tre stelle Bologna Piazza Maggiore",
-        "hotel 3 stelle Bologna Santo Stefano"
+        "hotel 3 stelle Bologna Santo Stefano",
+        "sito ufficiale hotel 3 stelle Bologna centro",
+        "prenota hotel tre stelle Bologna stazione",
+        "albergo 3 stelle Bologna Piazza Maggiore"
       ]
     },
     {
@@ -145,7 +164,10 @@
         "hotel 3 stelle Torino Vittorio Veneto",
         "hotel 3 stelle Torino Crocetta",
         "albergo 3 stelle Torino centro",
-        "hotel tre stelle Torino Piazza Castello"
+        "hotel tre stelle Torino Piazza Castello",
+        "sito ufficiale hotel 3 stelle Torino centro",
+        "prenota hotel tre stelle Torino Porta Nuova",
+        "albergo 3 stelle Torino centro storico"
       ]
     },
     {
@@ -162,7 +184,10 @@
         "hotel 3 stelle Genova Brignole",
         "albergo 3 stelle Genova centro",
         "hotel tre stelle Genova centro storico",
-        "hotel 3 stelle Genova Via XX Settembre"
+        "hotel 3 stelle Genova Via XX Settembre",
+        "sito ufficiale hotel 3 stelle Genova centro",
+        "prenota hotel tre stelle Genova Porto Antico",
+        "albergo 3 stelle Genova caruggi"
       ]
     },
     {
@@ -179,7 +204,10 @@
         "hotel 3 stelle Verona Via Mazzini",
         "hotel 3 stelle Verona Giardino Giusti",
         "albergo 3 stelle Verona centro",
-        "hotel tre stelle Verona arena"
+        "hotel tre stelle Verona arena",
+        "sito ufficiale hotel 3 stelle Verona centro",
+        "prenota hotel tre stelle Verona arena",
+        "albergo 3 stelle Verona Porta Nuova"
       ]
     },
     {
@@ -197,7 +225,10 @@
         "hotel 3 stelle Palermo Via Roma",
         "albergo 3 stelle Palermo centro",
         "hotel tre stelle Palermo centro storico",
-        "hotel 3 stelle Palermo Libertà"
+        "hotel 3 stelle Palermo Libertà",
+        "sito ufficiale hotel 3 stelle Palermo centro",
+        "prenota hotel tre stelle Palermo Teatro Massimo",
+        "albergo 3 stelle Palermo Quattro Canti"
       ]
     }
   ],
