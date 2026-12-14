@@ -1,0 +1,107 @@
+{
+  "city": "Verona",
+  "hotels": [
+    {
+      "name": "Albergo Mazzanti",
+      "city": "Verona",
+      "website": "https://www.albergomazzanti.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona centro",
+      "serper_title": "Albergo Mazzanti: Hotel 3 Stelle Verona Centro Storico"
+    },
+    {
+      "name": "Hotel Verona Centro Storico - Albergo 3 Stelle Piazza Erbe",
+      "city": "Verona",
+      "website": "https://hotelaurora.biz/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona centro",
+      "serper_title": "Hotel Verona Centro Storico - Albergo 3 Stelle Piazza Erbe | Aurora"
+    },
+    {
+      "name": "Hotel Marco Polo Verona",
+      "city": "Verona",
+      "website": "https://hotelmarcopoloverona.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona centro",
+      "serper_title": "Hotel Marco Polo Verona | 3 stelle con Centro Benessere"
+    },
+    {
+      "name": "Hotel Verona centro",
+      "city": "Verona",
+      "website": "https://hotelmastino.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona centro",
+      "serper_title": "Hotel Verona centro | Hotel Mastino Verona – Hotel Verona centro ..."
+    },
+    {
+      "name": "Hotel Mastino Verona",
+      "city": "Verona",
+      "website": "https://hotelmastino.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona arena",
+      "serper_title": "Hotel Mastino Verona"
+    },
+    {
+      "name": "Hotel Verona: Home",
+      "city": "Verona",
+      "website": "https://www.hotelverona.it/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona Porta Nuova",
+      "serper_title": "Hotel Verona: Home"
+    },
+    {
+      "name": "Novo Hotel Rossi: Home",
+      "city": "Verona",
+      "website": "https://www.novohotelrossi.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona Porta Nuova",
+      "serper_title": "Novo Hotel Rossi: Home"
+    },
+    {
+      "name": "Adige Rooms Porta Vittoria Verona - Hotels-veneto",
+      "city": "Verona",
+      "website": "https://www.hotels-veneto.com/it/h/adigeroomsvittoria.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona Adige",
+      "serper_title": "Adige Rooms Porta Vittoria Verona - Hotels-veneto"
+    },
+    {
+      "name": "Hotel Residence all'Adige, Verona",
+      "city": "Verona",
+      "website": "https://www.skyscanner.it/hotel/italia/verona-hotel/residence-all-adige/ht-71810865",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona Adige",
+      "serper_title": "Hotel Residence all'Adige, Verona"
+    },
+    {
+      "name": "Residence ANTICO SAN ZENO centro storico, Verona",
+      "city": "Verona",
+      "website": "https://www.it.lastminute.com/hotel/italia/verona/aparthotel-antico-san-zeno_hid-31812",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona San Zeno",
+      "serper_title": "Residence ANTICO SAN ZENO centro storico, Verona | Offerte top"
+    }
+  ],
+  "generated_at": "2026-12-14T07:11:36.252Z",
+  "target": 30
+}

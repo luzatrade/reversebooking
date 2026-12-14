@@ -1,0 +1,467 @@
+{
+  "city": "Roma",
+  "hotels": [
+    {
+      "name": "Hotel 3 Stelle Roma Centro",
+      "city": "Roma",
+      "website": "https://www.hoteltirrenoroma.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle centro storico Roma",
+      "serper_title": "Hotel 3 Stelle Roma Centro | Hotel Tirreno Sito Ufficiale"
+    },
+    {
+      "name": "Hotel Laurentia",
+      "city": "Roma",
+      "website": "https://www.hotellaurentia.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle centro storico Roma",
+      "serper_title": "Hotel Laurentia: Hotel 3 stelle a Roma, San Lorenzo"
+    },
+    {
+      "name": "Nuovo Hotel Roma Termini",
+      "city": "Roma",
+      "website": "https://www.hoteltexroma.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Termini centro",
+      "serper_title": "Nuovo Hotel Roma Termini: Hotel 3 Stelle | Hotel Tex Sito Ufficiale"
+    },
+    {
+      "name": "Hotel dei Mille Roma",
+      "city": "Roma",
+      "website": "https://www.hoteldeimille.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Termini centro",
+      "serper_title": "Hotel dei Mille Roma | Sito Ufficiale | Hotel 3 Stelle Roma Termini"
+    },
+    {
+      "name": "Albergo 3 Stelle Roma Stazione Termini, Metropolitana, Colosseo",
+      "city": "Roma",
+      "website": "https://www.hotelrimini.com/it/hotel-vicino-termini/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Termini centro",
+      "serper_title": "Albergo 3 Stelle Roma Stazione Termini, Metropolitana, Colosseo"
+    },
+    {
+      "name": "Albergo 3 stelle a Roma in zona Stazione Termini",
+      "city": "Roma",
+      "website": "https://www.hotelcontilia.com/hotel-roma-centro/hotel-3-stelle-roma-centro-stazione-termini.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Termini centro",
+      "serper_title": "Albergo 3 stelle a Roma in zona Stazione Termini"
+    },
+    {
+      "name": "Hotel Colosseum Roma",
+      "city": "Roma",
+      "website": "https://www.hotelcolosseum.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Monti Colosseo",
+      "serper_title": "Hotel Colosseum Roma | Sito Ufficiale | Hotel 3 Stelle"
+    },
+    {
+      "name": "Hotel Trastevere Roma",
+      "city": "Roma",
+      "website": "https://www.hoteltrastevere.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Trastevere",
+      "serper_title": "Hotel Trastevere Roma | Sito Ufficiale | Hotel 3 Stelle Roma"
+    },
+    {
+      "name": "Hotel Roma Vaticano — Boutique Hotel nel cuore di Roma",
+      "city": "Roma",
+      "website": "https://www.romavaticanohotel.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Prati Vaticano",
+      "serper_title": "Hotel Roma Vaticano — Boutique Hotel nel cuore di Roma"
+    },
+    {
+      "name": "Hotel Prati Roma",
+      "city": "Roma",
+      "website": "https://www.hotelprati.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Prati Vaticano",
+      "serper_title": "Hotel Prati Roma | 2 Stelle vicino al Vaticano"
+    },
+    {
+      "name": "Home - The Boutique Hotel",
+      "city": "Roma",
+      "website": "https://theboutiquehotel.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Prati Vaticano",
+      "serper_title": "Home - The Boutique Hotel | Sito Ufficiale | Hotel 3 Stella a Roma"
+    },
+    {
+      "name": "Barberini Retreat Boutique Hotel",
+      "city": "Roma",
+      "website": "https://barberiniretreat.com/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Barberini",
+      "serper_title": "Barberini Retreat Boutique Hotel – Sito Ufficiale – da BZAR hotels"
+    },
+    {
+      "name": "Hotel Barberini Roma",
+      "city": "Roma",
+      "website": "https://www.hotelbarberini.com/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Barberini",
+      "serper_title": "Hotel Barberini Roma | Hotel Centro Storico | Fontana di Trevi"
+    },
+    {
+      "name": "Home - hotel a tre stelle nel cuore del centro di Roma in Via Nazionale",
+      "city": "Roma",
+      "website": "https://www.hotelrepubblicarome.com/italiano/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Repubblica",
+      "serper_title": "Home - hotel a tre stelle nel cuore del centro di Roma in Via Nazionale"
+    },
+    {
+      "name": "Hotel Novecento Roma 3 Stelle Roma centro San Giovanni Colosseo",
+      "city": "Roma",
+      "website": "https://www.novecentohotel.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma San Giovanni",
+      "serper_title": "Hotel Novecento Roma 3 Stelle Roma centro San Giovanni Colosseo"
+    },
+    {
+      "name": "Hotel Flavio Roma",
+      "city": "Roma",
+      "website": "http://www.hotelflavio.it/italiano/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "serper_title": "Hotel Flavio Roma - Sito Ufficiale – Albergo 3 Stelle Roma Esquilino"
+    },
+    {
+      "name": "Hotel Esquilino, a Roma: Offerte Economiche per ...",
+      "city": "Roma",
+      "website": "https://www.hotelscombined.it/Place/Esquilino.htm",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "serper_title": "Hotel Esquilino, a Roma: Offerte Economiche per ..."
+    },
+    {
+      "name": "Hotel di lusso con terrazza panoramica Piazza Navona Roma",
+      "city": "Roma",
+      "website": "https://www.palazzonavonahotel.com/hotel-di-lusso-con-terrazza-panoramica-piazza-navona-roma",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Piazza Navona",
+      "serper_title": "Hotel di lusso con terrazza panoramica Piazza Navona Roma"
+    },
+    {
+      "name": "Biohotel Raphaël a Roma, Lazio, Italia",
+      "city": "Roma",
+      "website": "https://www.biohotels.info/it/categorie/hotel-raphael",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Piazza Navona",
+      "serper_title": "Biohotel Raphaël a Roma, Lazio, Italia | BIO HOTELS"
+    },
+    {
+      "name": "Boutique Hotel Campo De' Fiori Roma",
+      "city": "Roma",
+      "website": "https://www.hotelcampodefiori.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Campo de Fiori",
+      "serper_title": "Boutique Hotel Campo De' Fiori Roma | Sito Ufficiale"
+    },
+    {
+      "name": "Boutique Hotel Campo de' Fiori",
+      "city": "Roma",
+      "website": "https://www.facebook.com/hotelcampodefiori/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Campo de Fiori",
+      "serper_title": "Boutique Hotel Campo de' Fiori | Rome"
+    },
+    {
+      "name": "Hotel Trevi Roma: Home",
+      "city": "Roma",
+      "website": "https://hoteltrevirome.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Trevi",
+      "serper_title": "Hotel Trevi Roma: Home"
+    },
+    {
+      "name": "Trevi 41 Hotel Roma",
+      "city": "Roma",
+      "website": "https://www.trevi41.com/italiano/index.php",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Trevi",
+      "serper_title": "Trevi 41 Hotel Roma – Sito Ufficiale – Albergo 3 Stelle Roma"
+    },
+    {
+      "name": "Hotel Fontana Trevi",
+      "city": "Roma",
+      "website": "https://www.hotelfontana-trevi.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Trevi",
+      "serper_title": "Hotel Fontana Trevi"
+    },
+    {
+      "name": "Business Hotel 3 stelle Roma centro Hotel Lazio",
+      "city": "Roma",
+      "website": "https://gruppoalberghieroraeli.it/hotel-lazio-roma/hotel-business/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle centro storico Roma",
+      "serper_title": "Business Hotel 3 stelle Roma centro Hotel Lazio"
+    },
+    {
+      "name": "Hotel al Colosseo",
+      "city": "Roma",
+      "website": "https://www.hotelvalle.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Monti Colosseo",
+      "serper_title": "Hotel al Colosseo | Hotel Valle Roma | Sito Ufficiale"
+    },
+    {
+      "name": "Hotel Santa Maria - Roma",
+      "city": "Roma",
+      "website": "https://www.hotelsantamariatrastevere.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Trastevere",
+      "serper_title": "Hotel Santa Maria - Roma"
+    },
+    {
+      "name": "Hotel Casa Tra Noi Roma",
+      "city": "Roma",
+      "website": "https://www.hotelcasatranoiroma.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Prati Vaticano",
+      "serper_title": "Hotel Casa Tra Noi Roma | Sito Ufficiale | Hotel 3 Stelle Roma"
+    },
+    {
+      "name": "Hotel Barberini****",
+      "city": "Roma",
+      "website": "https://www.facebook.com/hotelbarberiniRoma/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Barberini",
+      "serper_title": "Hotel Barberini**** | Rome"
+    },
+    {
+      "name": "Navona Essence Hotel Roma",
+      "city": "Roma",
+      "website": "https://www.navonaessencehotel.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Piazza Navona",
+      "serper_title": "Navona Essence Hotel Roma"
+    },
+    {
+      "name": "Hotel 3 Stelle a Roma",
+      "city": "Roma",
+      "website": "https://www.accademiahotel.com/it/hotel-fontana-di-trevi/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Trevi",
+      "serper_title": "Hotel 3 Stelle a Roma | Hotel vicino Fontana di Trevi"
+    },
+    {
+      "name": "Hotel Tre Stelle, Roma - Reserving",
+      "city": "Roma",
+      "website": "https://it.reserving.com/hotel/europa/italia/lazio/roma/roma/hotel-tre-stelle",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel tre stelle Roma centro storico",
+      "serper_title": "Hotel Tre Stelle, Roma - Reserving"
+    },
+    {
+      "name": "Hotel 3 Stella a Roma (Lazio, Italia)",
+      "city": "Roma",
+      "website": "https://destinia.com/it/hotel/europa/italia/roma/roma/ht-49658/3-stelle",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel tre stelle Roma centro storico",
+      "serper_title": "Hotel 3 Stella a Roma (Lazio, Italia)"
+    },
+    {
+      "name": "Hotel 3 stelle a ROMA prezzi economici ed offerte",
+      "city": "Roma",
+      "website": "https://www.hotel-bb.com/it/citta/hotel-roma",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel economico 3 stelle Roma centro",
+      "serper_title": "Hotel 3 stelle a ROMA prezzi economici ed offerte| B&B HOTELS"
+    },
+    {
+      "name": "Hotel a 3 stelle a Roma",
+      "city": "Roma",
+      "website": "https://www.skyscanner.it/hotel/italia/roma-hotel/tre-stelle/ci-27539793/sr-3",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle centro storico Roma",
+      "serper_title": "Hotel a 3 stelle a Roma"
+    },
+    {
+      "name": "Hotel San Giovanni Roma Rome - Hotel Price, Reviews, Photos",
+      "city": "Roma",
+      "website": "https://www.adanione.com/international-hotels/hotel-san-giovanni-roma-via-licia-rome-italy-3992898",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma San Giovanni",
+      "serper_title": "Hotel San Giovanni Roma Rome - Hotel Price, Reviews, Photos"
+    },
+    {
+      "name": "Hotel San Giovanni Roma - You'll Remember This Stay",
+      "city": "Roma",
+      "website": "https://www.youtube.com/watch?v=jMWxSaiIed4",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma San Giovanni",
+      "serper_title": "Hotel San Giovanni Roma - You'll Remember This Stay | Rome, Italy"
+    },
+    {
+      "name": "Hotel San Giovanni Roma",
+      "city": "Roma",
+      "website": "https://www.pricetravel.com/es/hotel/hotel-san-giovanni-roma_a483199",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma San Giovanni",
+      "serper_title": "Hotel San Giovanni Roma"
+    },
+    {
+      "name": "https://www.sanremoroma.com/it/hotel-3-stelle-roma...",
+      "city": "Roma",
+      "website": "https://www.sanremoroma.com/it/hotel-3-stelle-roma-zona-centrale",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma San Giovanni",
+      "serper_title": "https://www.sanremoroma.com/it/hotel-3-stelle-roma..."
+    },
+    {
+      "name": "Princeps Boutique Hotel Roma",
+      "city": "Roma",
+      "website": "https://www.princepshotel.com/camere/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Esquilino",
+      "serper_title": "Princeps Boutique Hotel Roma | Le Nostre Camere"
+    },
+    {
+      "name": "Hotel vicino a Campo de' Fiori, Roma - Offerte Incredibili",
+      "city": "Roma",
+      "website": "https://www.hotelscombined.it/Place/Campo_de_Fiori.htm",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Campo de Fiori",
+      "serper_title": "Hotel vicino a Campo de' Fiori, Roma - Offerte Incredibili"
+    },
+    {
+      "name": "Posizione - Campo De Fiori 34 - Hotel nel centro di Roma",
+      "city": "Roma",
+      "website": "https://www.campodefiori34.com/posizione/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Campo de Fiori",
+      "serper_title": "Posizione - Campo De Fiori 34 - Hotel nel centro di Roma"
+    },
+    {
+      "name": "Quartiere Testaccio Roma - Crossroad Hotel",
+      "city": "Roma",
+      "website": "https://www.crossroadhotel.it/hotel-3-stelle-roma/quartiere-testaccio-roma/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Testaccio",
+      "serper_title": "Quartiere Testaccio Roma - Crossroad Hotel"
+    },
+    {
+      "name": "Hotel in zona Testaccio, Roma",
+      "city": "Roma",
+      "website": "https://www.momondo.it/hotel/rome-testaccio.ksp",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Testaccio",
+      "serper_title": "Hotel in zona Testaccio, Roma"
+    },
+    {
+      "name": "Crossroad Hotel",
+      "city": "Roma",
+      "website": "https://www.crossroadhotel.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Roma Piramide",
+      "serper_title": "Crossroad Hotel | Hotel 3 Stelle a Roma in zona Piramide e Ostiense"
+    },
+    {
+      "name": "B&B La Casa di Clementina Roma",
+      "city": "Roma",
+      "website": "https://beb.it/lacasadiclementina/en/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "bed and breakfast 3 stelle Roma centro",
+      "serper_title": "B&B La Casa di Clementina Roma"
+    }
+  ],
+  "generated_at": "2026-12-14T07:10:22.516Z",
+  "target": 30
+}

@@ -1,0 +1,238 @@
+{
+  "per_city": 30,
+  "min_user_rating_count": 0,
+  "max_centro_km": 3.2,
+  "max_centro_km_by_city": {
+    "Venezia": 1.8,
+    "Firenze": 2.5,
+    "Genova": 2.8
+  },
+  "cities": [
+    {
+      "name": "Roma",
+      "center": { "lat": 41.9028, "lng": 12.4964 },
+      "queries": [
+        "hotel 3 stelle centro storico Roma",
+        "hotel 3 stelle Roma Termini centro",
+        "hotel 3 stelle Roma Monti Colosseo",
+        "hotel 3 stelle Roma Trastevere",
+        "hotel 3 stelle Roma Prati Vaticano",
+        "hotel 3 stelle Roma Barberini",
+        "hotel 3 stelle Roma Repubblica",
+        "hotel 3 stelle Roma San Giovanni",
+        "hotel 3 stelle Roma Esquilino",
+        "hotel 3 stelle Roma Piazza Navona",
+        "hotel 3 stelle Roma Campo de Fiori",
+        "hotel 3 stelle Roma Trevi",
+        "albergo 3 stelle Roma centro",
+        "hotel tre stelle Roma centro storico",
+        "hotel economico 3 stelle Roma centro",
+        "hotel 3 stelle Roma Testaccio",
+        "hotel 3 stelle Roma Piramide",
+        "albergo tre stelle Roma centro",
+        "bed and breakfast 3 stelle Roma centro"
+      ]
+    },
+    {
+      "name": "Milano",
+      "center": { "lat": 45.4642, "lng": 9.19 },
+      "queries": [
+        "hotel 3 stelle Milano centro Duomo",
+        "hotel 3 stelle Milano Brera",
+        "hotel 3 stelle Milano Stazione Centrale",
+        "hotel 3 stelle Milano Porta Garibaldi",
+        "hotel 3 stelle Milano Navigli centro",
+        "hotel 3 stelle Milano Corso Buenos Aires",
+        "hotel 3 stelle Milano Cinque Giornate",
+        "hotel 3 stelle Milano Sant Ambrogio",
+        "hotel 3 stelle Milano Loreto",
+        "hotel 3 stelle Milano Cadorna",
+        "hotel 3 stelle Milano Porta Romana",
+        "hotel 3 stelle Milano Isola",
+        "hotel 3 stelle Milano Porta Venezia",
+        "albergo 3 stelle Milano centro",
+        "hotel tre stelle Milano centro Duomo",
+        "hotel 3 stelle Milano Repubblica",
+        "hotel 3 stelle Milano Città Studi centro"
+      ]
+    },
+    {
+      "name": "Napoli",
+      "center": { "lat": 40.8518, "lng": 14.2681 },
+      "queries": [
+        "hotel 3 stelle Napoli centro storico",
+        "hotel 3 stelle Napoli Chiaia",
+        "hotel 3 stelle Napoli Piazza Garibaldi",
+        "hotel 3 stelle Napoli Toledo",
+        "hotel 3 stelle Napoli Lungomare",
+        "hotel 3 stelle Napoli Vomero centro",
+        "hotel 3 stelle Napoli Dante",
+        "hotel 3 stelle Napoli Spaccanapoli",
+        "hotel 3 stelle Napoli Municipio",
+        "hotel 3 stelle Napoli Montesanto",
+        "hotel 3 stelle Napoli Mergellina",
+        "albergo 3 stelle Napoli centro",
+        "hotel tre stelle Napoli centro storico",
+        "hotel 3 stelle Napoli Castel dell Ovo",
+        "hotel 3 stelle Napoli Università Federico II"
+      ]
+    },
+    {
+      "name": "Firenze",
+      "center": { "lat": 43.7696, "lng": 11.2558 },
+      "queries": [
+        "hotel 3 stelle Firenze centro storico",
+        "hotel 3 stelle Firenze Duomo",
+        "hotel 3 stelle Firenze Santa Maria Novella",
+        "hotel 3 stelle Firenze San Lorenzo",
+        "hotel 3 stelle Firenze Oltrarno",
+        "hotel 3 stelle Firenze Santa Croce",
+        "hotel 3 stelle Firenze San Marco",
+        "hotel 3 stelle Firenze Porta Romana",
+        "hotel 3 stelle Firenze Fortezza da Basso",
+        "albergo 3 stelle Firenze centro",
+        "hotel tre stelle Firenze Duomo",
+        "hotel 3 stelle Firenze Piazza della Signoria",
+        "hotel 3 stelle Firenze Santissima Annunziata"
+      ]
+    },
+    {
+      "name": "Venezia",
+      "center": { "lat": 45.4408, "lng": 12.3155 },
+      "queries": [
+        "hotel 3 stelle Venezia San Marco",
+        "hotel 3 stelle Venezia Rialto",
+        "hotel 3 stelle Venezia Santa Lucia",
+        "hotel 3 stelle Venezia Cannaregio",
+        "hotel 3 stelle Venezia Dorsoduro",
+        "hotel 3 stelle Venezia centro storico",
+        "hotel 3 stelle Venezia Piazzale Roma",
+        "hotel 3 stelle Venezia Castello",
+        "hotel 3 stelle Venezia Giudecca centro",
+        "albergo 3 stelle Venezia centro",
+        "hotel tre stelle Venezia San Marco",
+        "hotel 3 stelle Venezia Fondamenta Nuove"
+      ]
+    },
+    {
+      "name": "Bologna",
+      "center": { "lat": 44.4949, "lng": 11.3426 },
+      "queries": [
+        "hotel 3 stelle Bologna centro",
+        "hotel 3 stelle Bologna Piazza Maggiore",
+        "hotel 3 stelle Bologna stazione",
+        "hotel 3 stelle Bologna università",
+        "hotel 3 stelle Bologna Sant Orsola",
+        "hotel 3 stelle Bologna Due Torri",
+        "hotel 3 stelle Bologna San Petronio",
+        "hotel 3 stelle Bologna Via Indipendenza",
+        "albergo 3 stelle Bologna centro",
+        "hotel tre stelle Bologna Piazza Maggiore",
+        "hotel 3 stelle Bologna Santo Stefano"
+      ]
+    },
+    {
+      "name": "Torino",
+      "center": { "lat": 45.0703, "lng": 7.6869 },
+      "queries": [
+        "hotel 3 stelle Torino centro",
+        "hotel 3 stelle Torino Porta Nuova",
+        "hotel 3 stelle Torino Piazza Castello",
+        "hotel 3 stelle Torino San Carlo",
+        "hotel 3 stelle Torino Quadrilatero",
+        "hotel 3 stelle Torino Mole Antonelliana",
+        "hotel 3 stelle Torino Porta Susa",
+        "hotel 3 stelle Torino Vittorio Veneto",
+        "hotel 3 stelle Torino Crocetta",
+        "albergo 3 stelle Torino centro",
+        "hotel tre stelle Torino Piazza Castello"
+      ]
+    },
+    {
+      "name": "Genova",
+      "center": { "lat": 44.4056, "lng": 8.9463 },
+      "queries": [
+        "hotel 3 stelle Genova centro storico",
+        "hotel 3 stelle Genova Porto Antico",
+        "hotel 3 stelle Genova stazione Principe",
+        "hotel 3 stelle Genova caruggi",
+        "hotel 3 stelle Genova Piazza De Ferrari",
+        "hotel 3 stelle Genova via del Campo",
+        "hotel 3 stelle Genova Boccadasse",
+        "hotel 3 stelle Genova Brignole",
+        "albergo 3 stelle Genova centro",
+        "hotel tre stelle Genova centro storico",
+        "hotel 3 stelle Genova Via XX Settembre"
+      ]
+    },
+    {
+      "name": "Verona",
+      "center": { "lat": 45.4384, "lng": 10.9916 },
+      "queries": [
+        "hotel 3 stelle Verona centro",
+        "hotel 3 stelle Verona arena",
+        "hotel 3 stelle Verona Piazza Bra",
+        "hotel 3 stelle Verona Porta Nuova",
+        "hotel 3 stelle Verona Adige",
+        "hotel 3 stelle Verona San Zeno",
+        "hotel 3 stelle Verona Castelvecchio",
+        "hotel 3 stelle Verona Via Mazzini",
+        "hotel 3 stelle Verona Giardino Giusti",
+        "albergo 3 stelle Verona centro",
+        "hotel tre stelle Verona arena"
+      ]
+    },
+    {
+      "name": "Palermo",
+      "center": { "lat": 38.1157, "lng": 13.3615 },
+      "queries": [
+        "hotel 3 stelle Palermo centro storico",
+        "hotel 3 stelle Palermo Quattro Canti",
+        "hotel 3 stelle Palermo stazione",
+        "hotel 3 stelle Palermo porto",
+        "hotel 3 stelle Palermo Teatro Massimo",
+        "hotel 3 stelle Palermo Politeama",
+        "hotel 3 stelle Palermo Ballarò",
+        "hotel 3 stelle Palermo Kalsa",
+        "hotel 3 stelle Palermo Via Roma",
+        "albergo 3 stelle Palermo centro",
+        "hotel tre stelle Palermo centro storico",
+        "hotel 3 stelle Palermo Libertà"
+      ]
+    }
+  ],
+  "exclude_link_patterns": [
+    "booking\\.com",
+    "tripadvisor",
+    "expedia",
+    "trivago",
+    "agoda",
+    "kayak",
+    "hotels\\.com",
+    "hostelworld",
+    "migliori",
+    "guida",
+    "filtro",
+    "top\\s*10",
+    "wikipedia"
+  ],
+  "exclude_name_keywords": [
+    "4 stelle",
+    "5 stelle",
+    "quattro stelle",
+    "cinque stelle",
+    "four star",
+    "five star",
+    "luxury",
+    "mandarin",
+    "bulgari",
+    "hilton",
+    "marriott",
+    "sheraton",
+    "hyatt",
+    "radisson",
+    "intercontinental",
+    "nh collection",
+    "melia"
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "city": "Milano",
+  "hotels": [
+    {
+      "name": "Albergo 3 stelle Milano Piazza Duomo",
+      "city": "Milano",
+      "website": "https://www.hotellamadonninamilano.it/it/index.php",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano centro Duomo",
+      "serper_title": "Albergo 3 stelle Milano Piazza Duomo | Sito Ufficiale - Hotel La Madonnina"
+    },
+    {
+      "name": "Hotel 3 stelle Milano centro vicino Duomo",
+      "city": "Milano",
+      "website": "https://www.hotelgardamilan.com/hotel-3-stelle-milano-centro-vicino-duomo/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano centro Duomo",
+      "serper_title": "Hotel 3 stelle Milano centro vicino Duomo"
+    },
+    {
+      "name": "Hotel Vecchia Milano - Albergo 3 Stelle Milano",
+      "city": "Milano",
+      "website": "https://www.hotelvecchiamilan.com/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano centro Duomo",
+      "serper_title": "Hotel Vecchia Milano - Albergo 3 Stelle Milano"
+    },
+    {
+      "name": "Hotel nel centro di Milano 3 stelle al miglior prezzo",
+      "city": "Milano",
+      "website": "https://www.hotel-bb.com/it/hotel-centro-di-milano",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano centro Duomo",
+      "serper_title": "Hotel nel centro di Milano 3 stelle al miglior prezzo"
+    },
+    {
+      "name": "Hotel 3 Stelle Milano Centro",
+      "city": "Milano",
+      "website": "https://lancasterhotel.it/hotel",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano centro Duomo",
+      "serper_title": "Hotel 3 Stelle Milano Centro | Lancaster Hotel"
+    },
+    {
+      "name": "Hotel Ritter - Milano Brera: Hotel in centro a Milano, zona Brera",
+      "city": "Milano",
+      "website": "https://www.ritter-hotel.com/it",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Brera",
+      "serper_title": "Hotel Ritter - Milano Brera: Hotel in centro a Milano, zona Brera"
+    },
+    {
+      "name": "I Migliori Hotel a Brera, Milano (2026)",
+      "city": "Milano",
+      "website": "https://www.thehotelguru.com/it-it/best-hotels/italy/milan-brera",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Brera",
+      "serper_title": "I Migliori Hotel a Brera, Milano (2026)"
+    },
+    {
+      "name": "Hotel Milano Stazione Centrale 3 stelle",
+      "city": "Milano",
+      "website": "https://www.hotelgardamilan.com/hotel-milano-stazione-centrale-3-stelle/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Stazione Centrale",
+      "serper_title": "Hotel Milano Stazione Centrale 3 stelle"
+    },
+    {
+      "name": "Heart Hotel Milano - Posizione ideale per il tuo soggiorno a Milano",
+      "city": "Milano",
+      "website": "https://hearthotelmilano.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Porta Garibaldi",
+      "serper_title": "Heart Hotel Milano - Posizione ideale per il tuo soggiorno a Milano"
+    },
+    {
+      "name": "Hotel Milano Navigli Sito Ufficiale - Hotel Porta Ticinese, Hotel 3 stelle",
+      "city": "Milano",
+      "website": "https://www.hotelmilanonavigli.it/it",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Navigli centro",
+      "serper_title": "Hotel Milano Navigli Sito Ufficiale - Hotel Porta Ticinese, Hotel 3 stelle"
+    },
+    {
+      "name": "Hotel Milano Navigli - Google",
+      "city": "Milano",
+      "website": "https://www.google.it/travel/hotels/entity/ChkIo9idiaSu_NGOARoML2cvMWhkenhjampqEAE",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Navigli centro",
+      "serper_title": "Hotel Milano Navigli - Google"
+    },
+    {
+      "name": "Hotel Milano Navigli: offerte e recensioni 2026",
+      "city": "Milano",
+      "website": "https://it.trip.com/hotels/milan-hotel-detail-2544814/hotel-milano-navigli/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Navigli centro",
+      "serper_title": "Hotel Milano Navigli: offerte e recensioni 2026"
+    },
+    {
+      "name": "Hotel 7BA",
+      "city": "Milano",
+      "website": "https://7bahotelmilano.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Corso Buenos Aires",
+      "serper_title": "Hotel 7BA | Hotel 4 stelle a Porta Venezia – Milano"
+    },
+    {
+      "name": "Hotel Cinque Giornate Milano Alberghi",
+      "city": "Milano",
+      "website": "https://www.hotelcinquegiornate.it/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Cinque Giornate",
+      "serper_title": "Hotel Cinque Giornate Milano Alberghi | Sito Ufficiale | tre 3 stelle ..."
+    },
+    {
+      "name": "Hotel Cinque Giornate: offerte e recensioni 2026",
+      "city": "Milano",
+      "website": "https://it.trip.com/hotels/milan-hotel-detail-2544785/hotel-cinque-giornate/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Cinque Giornate",
+      "serper_title": "Hotel Cinque Giornate: offerte e recensioni 2026"
+    },
+    {
+      "name": "B&B Hotel MILANO Sant'Ambrogio",
+      "city": "Milano",
+      "website": "https://www.hotel-bb.com/it/hotel/milano-sant-ambrogio",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "B&B Hotel MILANO Sant'Ambrogio | Nel centro di Milano e vicino alla M2"
+    },
+    {
+      "name": "B&B HOTEL Milano Sant'Ambrogio - Google",
+      "city": "Milano",
+      "website": "https://www.google.it/travel/hotels/entity/CgsI0PWMvMaehrXYARAB",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "B&B HOTEL Milano Sant'Ambrogio - Google"
+    },
+    {
+      "name": "Palazzo Loreto Hotel Milano: Homepage",
+      "city": "Milano",
+      "website": "https://palazzoloretohotelmilano.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Loreto",
+      "serper_title": "Palazzo Loreto Hotel Milano: Homepage"
+    },
+    {
+      "name": "Hotel Loreto - Milano presso HRS con servizi gratuiti",
+      "city": "Milano",
+      "website": "https://www.hrs.com/it/hotel/547065",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Loreto",
+      "serper_title": "Hotel Loreto - Milano presso HRS con servizi gratuiti"
+    },
+    {
+      "name": "Hotel Montecarlo Sito Ufficiale",
+      "city": "Milano",
+      "website": "https://www.hotelmontecarlomilano.it/it/index.php",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Loreto",
+      "serper_title": "Hotel Montecarlo Sito Ufficiale | Hotel vicino Piazzale Loreto Milano"
+    },
+    {
+      "name": "Best Western Hotel City",
+      "city": "Milano",
+      "website": "https://www.hotelcitymilano.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Corso Buenos Aires",
+      "serper_title": "Best Western Hotel City | Corso Buenos Aires Milano"
+    },
+    {
+      "name": "Hotel vicino a Corso Buenos Aires - Milano",
+      "city": "Milano",
+      "website": "https://www.doriagrandhotel.it/it/places/corso-buenos-aires/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Corso Buenos Aires",
+      "serper_title": "Hotel vicino a Corso Buenos Aires - Milano"
+    },
+    {
+      "name": "B&B Hotel Milano Sant'Ambrogio a Milano, Italia da 98",
+      "city": "Milano",
+      "website": "https://www.momondo.it/hotel/milano/B-B-Hotel-Milano-Sant-Ambrogio.mhd2278575.ksp",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "B&B Hotel Milano Sant'Ambrogio a Milano, Italia da 98"
+    },
+    {
+      "name": "Hotel vicino Sant'Ambrogio Milano",
+      "city": "Milano",
+      "website": "https://www.hotelpierremilano.it/it/hotel-vicino-sant%E2%80%99ambrogio-milano",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Sant Ambrogio",
+      "serper_title": "Hotel vicino Sant'Ambrogio Milano"
+    },
+    {
+      "name": "25 Boutique Hotel a Milano Brera Italia",
+      "city": "Milano",
+      "website": "https://www.myboutiquehotel.com/it/boutique-hotels-milano/brera/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Brera",
+      "serper_title": "25 Boutique Hotel a Milano Brera Italia"
+    },
+    {
+      "name": "Palazzo Loreto (@palazzoloreto_hotelmilano)",
+      "city": "Milano",
+      "website": "https://www.instagram.com/palazzoloreto_hotelmilano/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Loreto",
+      "serper_title": "Palazzo Loreto (@palazzoloreto_hotelmilano)"
+    },
+    {
+      "name": "Palazzo Loreto Hotel Milano: offerte e recensioni 2026",
+      "city": "Milano",
+      "website": "https://it.trip.com/hotels/milan-hotel-detail-133245780/palazzo-loreto-hotel-milano/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Loreto",
+      "serper_title": "Palazzo Loreto Hotel Milano: offerte e recensioni 2026"
+    },
+    {
+      "name": "Hotel di Porta Romana",
+      "city": "Milano",
+      "website": "https://www.hotelportaromanamilan.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Porta Romana",
+      "serper_title": "Hotel di Porta Romana | Hotel 3 stelle in centro a Milano"
+    },
+    {
+      "name": "Hotel Milano Porta Romana",
+      "city": "Milano",
+      "website": "https://www.hotelfive.it/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Porta Romana",
+      "serper_title": "Hotel Milano Porta Romana | Hotel Five Milano Sito Ufficiale |"
+    },
+    {
+      "name": "Home - Hotel Palladio Milano - Porta Romana - a pochi passi dal centro ...",
+      "city": "Milano",
+      "website": "https://www.hotelpalladio.net/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Porta Romana",
+      "serper_title": "Home - Hotel Palladio Milano - Porta Romana - a pochi passi dal centro ..."
+    },
+    {
+      "name": "Aparthotel Isola Milano - Google Hotel",
+      "city": "Milano",
+      "website": "https://www.google.it/travel/hotels/entity/ChoIjeXP9JDxlZqdARoNL2cvMTFnN253cnczNxAB?utm_campaign=sharing&utm_medium=link&utm_source=htls&ts=CAEaIgoCGgASHBIUCgcI6g8QCRgeEgcI6g8QChgFGAUyAhAAOAEqBAoAGgA&rp=OAHCAhwiGg0AAJ5CEhMIr_DrtLrahwMVN4mrBx2evQvY&ei=yS5NatjVFpK_8LAPsO7iuAc&sa=X&ved=2ahUKEwiY3qC5g8GVAxWSHxwAHTC3GHcQyvcEegUIBBCwAQ",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Isola",
+      "serper_title": "Aparthotel Isola Milano - Google Hotel"
+    },
+    {
+      "name": "Hotel a Milano vicino zone Isola e Garibaldi Hotel Ares Sito Ufficiale",
+      "city": "Milano",
+      "website": "https://hotelaresmilano.it/it/index.php",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Isola",
+      "serper_title": "Hotel a Milano vicino zone Isola e Garibaldi Hotel Ares Sito Ufficiale"
+    },
+    {
+      "name": "Hotel a Milano Porta Venezia",
+      "city": "Milano",
+      "website": "https://www.calimalamilano.com/it/hotel-milano-porta-venezia",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Porta Venezia",
+      "serper_title": "Hotel a Milano Porta Venezia | Hotel Calimala, 4 stelle"
+    },
+    {
+      "name": "Hotel Fenice Milano Sito Ufficiale",
+      "city": "Milano",
+      "website": "https://www.hotelfenice.it/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Porta Venezia",
+      "serper_title": "Hotel Fenice Milano Sito Ufficiale | Hotel Vicino Porta Venezia a Milano"
+    },
+    {
+      "name": "Hotel a Milano con 3 stelle - Prezzi e recensioni",
+      "city": "Milano",
+      "website": "https://it.trip.com/hotels/star3/city/it/milan.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "albergo 3 stelle Milano centro",
+      "serper_title": "Hotel a Milano con 3 stelle - Prezzi e recensioni"
+    },
+    {
+      "name": "Hotel Repubblica a Milano Via Carlo Tenca 12 adiacente stazione ...",
+      "city": "Milano",
+      "website": "https://www.hotelrepubblicamilano.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Repubblica",
+      "serper_title": "Hotel Repubblica a Milano Via Carlo Tenca 12 adiacente stazione ..."
+    },
+    {
+      "name": "HOTEL REPUBBLICA MILANO (@hotel_repubblica) · Milan",
+      "city": "Milano",
+      "website": "https://www.instagram.com/hotel_repubblica/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Repubblica",
+      "serper_title": "HOTEL REPUBBLICA MILANO (@hotel_repubblica) · Milan"
+    },
+    {
+      "name": "Hotel Città Studi: Hotel Milano",
+      "city": "Milano",
+      "website": "https://hotelcittastudimilano.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Città Studi centro",
+      "serper_title": "Hotel Città Studi: Hotel Milano"
+    },
+    {
+      "name": "Hotel Città Studi, Milano",
+      "city": "Milano",
+      "website": "https://www.it.lastminute.com/hotel/italia/milano/hotel-citta-studi_hid-93770",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Città Studi centro",
+      "serper_title": "Hotel Città Studi, Milano | Offerte top"
+    },
+    {
+      "name": "Hotel Città Studi - Milano",
+      "city": "Milano",
+      "website": "https://www.hotelcittastudi.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Milano Città Studi centro",
+      "serper_title": "Hotel Città Studi - Milano"
+    }
+  ],
+  "generated_at": "2026-12-14T07:11:04.653Z",
+  "target": 30
+}

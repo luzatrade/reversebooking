@@ -1,0 +1,77 @@
+{
+  "city": "Palermo",
+  "hotels": [
+    {
+      "name": "B&B Hotel Palermo Quattro Canti",
+      "city": "Palermo",
+      "website": "https://www.hotel-bb.com/it/hotel/palermo-quattro-canti",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo centro storico",
+      "serper_title": "B&B Hotel Palermo Quattro Canti"
+    },
+    {
+      "name": "B&B HOTEL Palermo Quattro Canti - Google",
+      "city": "Palermo",
+      "website": "https://www.google.it/travel/hotels/entity/CgoIh6KDl6LFiNpoEAE?utm_campaign=sharing&utm_medium=link&utm_source=htls&ts=CAEaBAoCGgAqBAoAGgA&rp=OAHCAhwiGg0AAOpCEhMIyfeC17relQMVFIhaBR11RA9V&ei=CVtsauGVLKSXrcUP972a-Qs&sa=X&ei=gDl1asQ2h5-txQ_rx_f4DQ&ved=2ahUKEwjE9oWls42WAxWHT6sCHevjHd8QkP8FegUIBBDHAQ",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Quattro Canti",
+      "serper_title": "B&B HOTEL Palermo Quattro Canti - Google"
+    },
+    {
+      "name": "B&B Hotels - Hotel Palermo Quattro Canti",
+      "city": "Palermo",
+      "website": "https://www.facebook.com/BBHotelPalermoQuattroCanti/?locale=it_IT",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Quattro Canti",
+      "serper_title": "B&B Hotels - Hotel Palermo Quattro Canti"
+    },
+    {
+      "name": "Hotel a Palermo con 3 stelle - Prezzi e recensioni",
+      "city": "Palermo",
+      "website": "https://it.trip.com/hotels/star3/city/it/palermo.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo stazione",
+      "serper_title": "Hotel a Palermo con 3 stelle - Prezzi e recensioni"
+    },
+    {
+      "name": "Massimo Plaza Hotel Scopri l'hotel a Palermo - Far Hotels",
+      "city": "Palermo",
+      "website": "https://www.farhotels.it/massimo-plaza-hotel/hotel-4-stelle-palermo",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Teatro Massimo",
+      "serper_title": "Massimo Plaza Hotel Scopri l'hotel a Palermo - Far Hotels"
+    },
+    {
+      "name": "Hotel Politeama",
+      "city": "Palermo",
+      "website": "https://www.facebook.com/hotelpoliteama/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo Politeama",
+      "serper_title": "Hotel Politeama | Palermo"
+    },
+    {
+      "name": "Hotel Joli - 3 stelle a Palermo centro",
+      "city": "Palermo",
+      "website": "https://www.hoteljoli.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Palermo stazione",
+      "serper_title": "Hotel Joli - 3 stelle a Palermo centro"
+    }
+  ],
+  "generated_at": "2026-12-14T07:11:46.779Z",
+  "target": 30
+}

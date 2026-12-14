@@ -1,0 +1,157 @@
+{
+  "city": "Torino",
+  "hotels": [
+    {
+      "name": "Hotel Residence Torino Centro, Hotel Torino Porta Susa, Metro Stazione ...",
+      "city": "Torino",
+      "website": "https://www.hoteltorinocentro.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino centro",
+      "serper_title": "Hotel Residence Torino Centro, Hotel Torino Porta Susa, Metro Stazione ..."
+    },
+    {
+      "name": "Hotel Astoria Torino: Home",
+      "city": "Torino",
+      "website": "https://www.hotelastoriatorino.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino centro",
+      "serper_title": "Hotel Astoria Torino: Home"
+    },
+    {
+      "name": "Hotel Italia Torino - Vicino alla Stazione di Porta Nuova e Politecnico",
+      "city": "Torino",
+      "website": "https://www.hotelitaliatorino.it/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino Porta Nuova",
+      "serper_title": "Hotel Italia Torino - Vicino alla Stazione di Porta Nuova e Politecnico"
+    },
+    {
+      "name": "Hotel 3 Stella a Torino",
+      "city": "Torino",
+      "website": "https://destinia.com/it/hotel/europa/italia/torino/torino/ht-49197/3-stelle",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino Piazza Castello",
+      "serper_title": "Hotel 3 Stella a Torino"
+    },
+    {
+      "name": "Piazza Castello Suite a Torino, Italia da 45 - Offerte hotel",
+      "city": "Torino",
+      "website": "https://www.momondo.it/hotel/torino/Piazza-Castello-Suite.mhd2460708.ksp",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino Piazza Castello",
+      "serper_title": "Piazza Castello Suite a Torino, Italia da 45 - Offerte hotel"
+    },
+    {
+      "name": "Hotel vicino a Piazza San Carlo a Torino",
+      "city": "Torino",
+      "website": "https://it.trip.com/hotels/turin-piazza-san-carlo/hotels-c32159m6730290/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino San Carlo",
+      "serper_title": "Hotel vicino a Piazza San Carlo a Torino"
+    },
+    {
+      "name": "Hotel Monolocale Quadrilatero Romano, Torino",
+      "city": "Torino",
+      "website": "https://www.skyscanner.it/hotel/italia/torino-hotel/monolocale-quadrilatero-romano/ht-227401869",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino Quadrilatero",
+      "serper_title": "Hotel Monolocale Quadrilatero Romano, Torino"
+    },
+    {
+      "name": "Hotel a Torino, Hotel vicino Porta Nuova e Lingotto Torino - EDEN ...",
+      "city": "Torino",
+      "website": "https://www.hoteledentorino.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino Quadrilatero",
+      "serper_title": "Hotel a Torino, Hotel vicino Porta Nuova e Lingotto Torino - EDEN ..."
+    },
+    {
+      "name": "Hotel 3 stelle a Torino",
+      "city": "Torino",
+      "website": "https://www.it.lastminute.com/3-stelle/it_italia/torino-d17131704",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino Quadrilatero",
+      "serper_title": "Hotel 3 stelle a Torino"
+    },
+    {
+      "name": "Hotel a Torino con 3 stelle - Prezzi e recensioni",
+      "city": "Torino",
+      "website": "https://it.trip.com/hotels/star3/city/it/turin.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino Mole Antonelliana",
+      "serper_title": "Hotel a Torino con 3 stelle - Prezzi e recensioni"
+    },
+    {
+      "name": "Hotel Castello Torino",
+      "city": "Torino",
+      "website": "https://www.hotelcastellotorino.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino Piazza Castello",
+      "serper_title": "Hotel Castello Torino – Hotel 3 stelle in Torino"
+    },
+    {
+      "name": "Albergo San Carlo - Torino presso HRS con servizi gratuiti",
+      "city": "Torino",
+      "website": "https://www.hrs.com/it/hotel/566957",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino San Carlo",
+      "serper_title": "Albergo San Carlo - Torino presso HRS con servizi gratuiti"
+    },
+    {
+      "name": "10 Best Hotels in Quadrilatero Romano Turin 2026",
+      "city": "Torino",
+      "website": "https://www.trip.com/hot/hotels-in-quadrilatero-romano-turin/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino Quadrilatero",
+      "serper_title": "10 Best Hotels in Quadrilatero Romano Turin 2026"
+    },
+    {
+      "name": "Dormire in Hotel a Quadrilatero Romano - Italia - Bluepillow",
+      "city": "Torino",
+      "website": "https://www.bluepillow.it/italia/torino-quadrilatero-romano/hotel",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino Quadrilatero",
+      "serper_title": "Dormire in Hotel a Quadrilatero Romano - Italia - Bluepillow"
+    },
+    {
+      "name": "Hotel vicino a Mole Antonelliana a Torino",
+      "city": "Torino",
+      "website": "https://it.trip.com/hotels/turin-mole-antonelliana/hotels-c32159m9539083/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Torino Mole Antonelliana",
+      "serper_title": "Hotel vicino a Mole Antonelliana a Torino"
+    }
+  ],
+  "generated_at": "2026-12-14T07:11:11.337Z",
+  "target": 30
+}

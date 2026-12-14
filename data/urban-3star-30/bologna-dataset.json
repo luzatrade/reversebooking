@@ -1,0 +1,207 @@
+{
+  "city": "Bologna",
+  "hotels": [
+    {
+      "name": "Hotel San Felice a Bologna: Hotel San Felice 3 stelle in centro a Bologna",
+      "city": "Bologna",
+      "website": "https://www.hotelsanfelice.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna centro",
+      "serper_title": "Hotel San Felice a Bologna: Hotel San Felice 3 stelle in centro a Bologna"
+    },
+    {
+      "name": "Hotel 3 Stelle Bologna centro al Miglior Prezzo 2026/2027",
+      "city": "Bologna",
+      "website": "https://www.alberghi.it/emilia-romagna/bologna/3-stelle",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna centro",
+      "serper_title": "Hotel 3 Stelle Bologna centro al Miglior Prezzo 2026/2027"
+    },
+    {
+      "name": "Hotel 3 stelle a Bologna",
+      "city": "Bologna",
+      "website": "https://www.it.lastminute.com/3-stelle/it_italia/bologna-d17131690",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna centro",
+      "serper_title": "Hotel 3 stelle a Bologna"
+    },
+    {
+      "name": "Hotel 3 stelle a Bologna a prezzo conveniente",
+      "city": "Bologna",
+      "website": "https://www.hotel-bb.com/it/citta/hotel-bologna",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna centro",
+      "serper_title": "Hotel 3 stelle a Bologna a prezzo conveniente"
+    },
+    {
+      "name": "Hotel Palace 3 Stelle Bologna",
+      "city": "Bologna",
+      "website": "https://www.hotelpalacebologna.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Piazza Maggiore",
+      "serper_title": "Hotel Palace 3 Stelle Bologna"
+    },
+    {
+      "name": "Hotel Maggiore Bologna - Comfort business hotel",
+      "city": "Bologna",
+      "website": "https://www.hotelmaggiore.net/en/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Piazza Maggiore",
+      "serper_title": "Hotel Maggiore Bologna - Comfort business hotel"
+    },
+    {
+      "name": "Hotel Palace 3-Star Bologna",
+      "city": "Bologna",
+      "website": "https://www.hotelpalacebologna.com/en/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Piazza Maggiore",
+      "serper_title": "Hotel Palace 3-Star Bologna"
+    },
+    {
+      "name": "Hotel Maggiore Bologna",
+      "city": "Bologna",
+      "website": "https://maggiore.bolognahotel24.com/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Piazza Maggiore",
+      "serper_title": "Hotel Maggiore Bologna"
+    },
+    {
+      "name": "Millenn Hotel Bologna centro",
+      "city": "Bologna",
+      "website": "https://www.millennhotelbologna.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna stazione",
+      "serper_title": "Millenn Hotel Bologna centro | Hotel Bologna 3 stelle superior vicino alla ..."
+    },
+    {
+      "name": "Hotel 3 stelle Bologna, Hotel 3 stelle vicino alla stazione centrale ...",
+      "city": "Bologna",
+      "website": "http://www.nuovohoteldelporto.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna stazione",
+      "serper_title": "Hotel 3 stelle Bologna, Hotel 3 stelle vicino alla stazione centrale ..."
+    },
+    {
+      "name": "Albergo 3 Stelle Bologna",
+      "city": "Bologna",
+      "website": "https://www.hoteluniversitybologna.com/italiano/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna università",
+      "serper_title": "Albergo 3 Stelle Bologna"
+    },
+    {
+      "name": "Hotel a Bologna Centro Storico in zona Università",
+      "city": "Bologna",
+      "website": "https://www.hotelaccademia.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna università",
+      "serper_title": "Hotel a Bologna Centro Storico in zona Università | Hotel Accademia"
+    },
+    {
+      "name": "Hotel University - Bologna",
+      "city": "Bologna",
+      "website": "https://www.alberghi.it/emilia-romagna/bologna/hotel-university",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna università",
+      "serper_title": "Hotel University - Bologna"
+    },
+    {
+      "name": "Hotel Bologna Centro 3 Stelle Albergo con Parcheggio",
+      "city": "Bologna",
+      "website": "https://www.hotelpedrini.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Sant Orsola",
+      "serper_title": "Hotel Bologna Centro 3 Stelle Albergo con Parcheggio"
+    },
+    {
+      "name": "Hotel Vicino al Policlinico Sant'Orsola - Bologna",
+      "city": "Bologna",
+      "website": "https://www.savhotel.com/aemilia/hotel-vicino-al-policlinico-santorsola-malpighi/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Sant Orsola",
+      "serper_title": "Hotel Vicino al Policlinico Sant'Orsola - Bologna"
+    },
+    {
+      "name": "Hotel Liberty",
+      "city": "Bologna",
+      "website": "https://www.hotellibertybologna.eu/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Sant Orsola",
+      "serper_title": "Hotel Liberty: Hotel 3 Stelle per Soggiorni di Relax e di Lavoro a ..."
+    },
+    {
+      "name": "Albergo Centrale Bologna > Accogliamo i nostri ospiti nel cuore ...",
+      "city": "Bologna",
+      "website": "https://www.albergocentralebologna.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Piazza Maggiore",
+      "serper_title": "Albergo Centrale Bologna > Accogliamo i nostri ospiti nel cuore ..."
+    },
+    {
+      "name": "Hotel Sant'Orsola - Bologna",
+      "city": "Bologna",
+      "website": "https://hotelsantorsola.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Sant Orsola",
+      "serper_title": "Hotel Sant'Orsola - Bologna"
+    },
+    {
+      "name": "• Hotel La Corte del Sant'Orsola Bologna a 3*",
+      "city": "Bologna",
+      "website": "https://www.bologna-hotels.org/it/property/la-corte-del-santorsola-hotel/location.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Sant Orsola",
+      "serper_title": "• Hotel La Corte del Sant'Orsola Bologna a 3*"
+    },
+    {
+      "name": "Hotel Sant'Orsola City House Collection by Gsa Hotels",
+      "city": "Bologna",
+      "website": "https://it.trip.com/hotels/bologna-hotel-detail-4359258/hotel-sant-orsola-city-house-collection-by-gsa-hotels/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Bologna Sant Orsola",
+      "serper_title": "Hotel Sant'Orsola City House Collection by Gsa Hotels"
+    }
+  ],
+  "generated_at": "2026-12-14T07:11:00.385Z",
+  "target": 30
+}

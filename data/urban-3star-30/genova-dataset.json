@@ -1,0 +1,157 @@
+{
+  "city": "Genova",
+  "hotels": [
+    {
+      "name": "Camere hotel 3 stelle nel centro di Genova",
+      "city": "Genova",
+      "website": "https://www.hotelassarotti.it/camere-hotel-genova/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova centro storico",
+      "serper_title": "Camere hotel 3 stelle nel centro di Genova"
+    },
+    {
+      "name": "Hotel vittoria - hotel 3 stelle nel centro di Genova",
+      "city": "Genova",
+      "website": "https://www.hotel-vittoria-genova.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova centro storico",
+      "serper_title": "Hotel vittoria - hotel 3 stelle nel centro di Genova"
+    },
+    {
+      "name": "Hotel Genova centro 3 stelle porto antico acquario",
+      "city": "Genova",
+      "website": "https://www.hotelhelvetiagenova.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova centro storico",
+      "serper_title": "Hotel Genova centro 3 stelle porto antico acquario"
+    },
+    {
+      "name": "Hotel 3 stelle a Genova",
+      "city": "Genova",
+      "website": "https://www.it.lastminute.com/3-stelle/it_italia/genova-d17131085",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova centro storico",
+      "serper_title": "Hotel 3 stelle a Genova"
+    },
+    {
+      "name": "BW Hotel Porto Antico Genova: prenota online",
+      "city": "Genova",
+      "website": "https://book.bestwestern.it/IT/hotel_a_Genova_98234.aspx",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Porto Antico",
+      "serper_title": "BW Hotel Porto Antico Genova: prenota online"
+    },
+    {
+      "name": "Best Western Hotel 3 Stelle nel Centro di Genova vicino all'Acquario",
+      "city": "Genova",
+      "website": "https://www.c-way.it/it/b/hotel/best-western-porto-antico-HCM0100001",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Porto Antico",
+      "serper_title": "Best Western Hotel 3 Stelle nel Centro di Genova vicino all'Acquario"
+    },
+    {
+      "name": "Hotel Porto Antico",
+      "city": "Genova",
+      "website": "https://www.hotelportoantico.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Porto Antico",
+      "serper_title": "Hotel Porto Antico - Sito Ufficiale"
+    },
+    {
+      "name": "B&B Hotel GENOVA PRINCIPE vicino alla stazione",
+      "city": "Genova",
+      "website": "https://www.hotel-bb.com/it/hotel/genova-principe",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova stazione Principe",
+      "serper_title": "B&B Hotel GENOVA PRINCIPE vicino alla stazione"
+    },
+    {
+      "name": "Hotel Cairoli 3 stelle Genova Centro Albergo Genova Hotel Acquario",
+      "city": "Genova",
+      "website": "https://www.hotelcairoligenova.com/it/hotel-porto-genova.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova stazione Principe",
+      "serper_title": "Hotel Cairoli 3 stelle Genova Centro Albergo Genova Hotel Acquario"
+    },
+    {
+      "name": "Hotel vicino all'Acquario di Genova",
+      "city": "Genova",
+      "website": "https://www.hotelgenzianagenova.it/it/index.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova caruggi",
+      "serper_title": "Hotel vicino all'Acquario di Genova"
+    },
+    {
+      "name": "Hotel Assarotti: L'Hotel nel Cuore di Genova",
+      "city": "Genova",
+      "website": "https://www.hotelassarotti.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova caruggi",
+      "serper_title": "Hotel Assarotti: L'Hotel nel Cuore di Genova"
+    },
+    {
+      "name": "Hotel vicino Piazza De Ferrari, Genova",
+      "city": "Genova",
+      "website": "https://www.it.lastminute.com/hotel/it_italia/piazza-de-ferrari-p77288332",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Piazza De Ferrari",
+      "serper_title": "Hotel vicino Piazza De Ferrari, Genova"
+    },
+    {
+      "name": "Palazzo Durazzo, l'albergo più straordinario di Genova",
+      "city": "Genova",
+      "website": "https://www.artribune.com/progettazione/2024/08/palazzo-durazzo-rolli-genova-albergo/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova via del Campo",
+      "serper_title": "Palazzo Durazzo, l'albergo più straordinario di Genova"
+    },
+    {
+      "name": "Best Western Hotel Porto Antico - Google",
+      "city": "Genova",
+      "website": "https://www.google.it/travel/hotels/entity/ChkI6ozrlIfZi5zQARoML2cvMWptY2ZrZnl5EAE",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Porto Antico",
+      "serper_title": "Best Western Hotel Porto Antico - Google"
+    },
+    {
+      "name": "BW Hotel Metropoli Genova: prenota online",
+      "city": "Genova",
+      "website": "https://book.bestwestern.it/IT/hotel_a_Genova_98125.aspx",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova caruggi",
+      "serper_title": "BW Hotel Metropoli Genova: prenota online"
+    }
+  ],
+  "generated_at": "2026-12-14T07:11:23.418Z",
+  "target": 30
+}

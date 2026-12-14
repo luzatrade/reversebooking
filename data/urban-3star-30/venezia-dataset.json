@@ -1,0 +1,157 @@
+{
+  "city": "Venezia",
+  "hotels": [
+    {
+      "name": "Albergo San Marco",
+      "city": "Venezia",
+      "website": "https://www.hotelsanmarcovenice.com/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia San Marco",
+      "serper_title": "Albergo San Marco: Hotel 3 stelle Venezia Centro"
+    },
+    {
+      "name": "Hotel Tre Stelle Venezia Centro: Vicino Piazza San Marco",
+      "city": "Venezia",
+      "website": "https://www.hotelmercurio.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia San Marco",
+      "serper_title": "Hotel Tre Stelle Venezia Centro: Vicino Piazza San Marco | Hotel ..."
+    },
+    {
+      "name": "Scopri l'hotel 3 stelle vicino Ponte di Rialto, Ca' Marinella Venezia",
+      "city": "Venezia",
+      "website": "https://www.camarinella.com/it/hotel-3-stelle-vicino-ponte-di-rialto-venezia",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia Rialto",
+      "serper_title": "Scopri l'hotel 3 stelle vicino Ponte di Rialto, Ca' Marinella Venezia"
+    },
+    {
+      "name": "Hotel Basilea Venezia - Hotel a Tre Stelle Stazione Santa Lucia",
+      "city": "Venezia",
+      "website": "https://www.hotelbasilea.com/italiano/posizione.php",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia Santa Lucia",
+      "serper_title": "Hotel Basilea Venezia - Hotel a Tre Stelle Stazione Santa Lucia"
+    },
+    {
+      "name": "Alberghi, Hotel 3 Stelle Venezia - Venice Hotels Direct",
+      "city": "Venezia",
+      "website": "https://www.venicehotelsdirect.com/italiano/hotel-tre-stelle-venezia.php",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia Santa Lucia",
+      "serper_title": "Alberghi, Hotel 3 Stelle Venezia - Venice Hotels Direct"
+    },
+    {
+      "name": "Hotel 3 stelle di Venezia sul Canal Grande",
+      "city": "Venezia",
+      "website": "https://www.hotelantichefigure.it/it/posizione",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia Santa Lucia",
+      "serper_title": "Hotel 3 stelle di Venezia sul Canal Grande"
+    },
+    {
+      "name": "iH Hotels Venezia Salute Palace",
+      "city": "Venezia",
+      "website": "https://venezia.net/hotel/ih-hotels-venezia-salute-palace/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia Dorsoduro",
+      "serper_title": "iH Hotels Venezia Salute Palace"
+    },
+    {
+      "name": "Hotel 1 Stella a Venezia - Dorsoduro",
+      "city": "Venezia",
+      "website": "https://www.venezia-tourism.com/hotel-venezia/hotel-1-stella-3.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia Dorsoduro",
+      "serper_title": "Hotel 1 Stella a Venezia - Dorsoduro"
+    },
+    {
+      "name": "Prenota l'hotel 3 stelle nel centro storico di Venezia, Ca' Marinella",
+      "city": "Venezia",
+      "website": "https://www.camarinella.com/it/hotel-3-stelle-venezia-centro-storico",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia centro storico",
+      "serper_title": "Prenota l'hotel 3 stelle nel centro storico di Venezia, Ca' Marinella"
+    },
+    {
+      "name": "Hotel a Venezia con 3 stelle - Prezzi e recensioni",
+      "city": "Venezia",
+      "website": "https://it.trip.com/hotels/star3/city/it/venice.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia centro storico",
+      "serper_title": "Hotel a Venezia con 3 stelle - Prezzi e recensioni"
+    },
+    {
+      "name": "Rialto Hotel & Cà Rialto House",
+      "city": "Venezia",
+      "website": "https://www.rialtohotel.com/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia Rialto",
+      "serper_title": "Rialto Hotel & Cà Rialto House"
+    },
+    {
+      "name": "Hotel Rialto - Venezia e 17 hotel selezionati nei dintorni",
+      "city": "Venezia",
+      "website": "https://www.italytraveller.com/it/z/hotel-rialto",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia Rialto",
+      "serper_title": "Hotel Rialto - Venezia e 17 hotel selezionati nei dintorni"
+    },
+    {
+      "name": "Hotel a Dorsoduro Venezia",
+      "city": "Venezia",
+      "website": "https://www.palazzoveneziano.com/it/4-stelle-venezia/hotel-dorsoduro-venezia",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia Dorsoduro",
+      "serper_title": "Hotel a Dorsoduro Venezia"
+    },
+    {
+      "name": "Hotel vicino a Piazzale Roma, Venezia - Offerte Incredibili",
+      "city": "Venezia",
+      "website": "https://www.hotelscombined.it/Place/Piazzale_Roma.htm",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia Piazzale Roma",
+      "serper_title": "Hotel vicino a Piazzale Roma, Venezia - Offerte Incredibili"
+    },
+    {
+      "name": "Hotel Canal Venezia Sito Ufficiale I Hotel sul Canal Grande vicino a ...",
+      "city": "Venezia",
+      "website": "https://hotelcanal.com/it",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Venezia Piazzale Roma",
+      "serper_title": "Hotel Canal Venezia Sito Ufficiale I Hotel sul Canal Grande vicino a ..."
+    }
+  ],
+  "generated_at": "2026-12-14T07:10:48.865Z",
+  "target": 30
+}
