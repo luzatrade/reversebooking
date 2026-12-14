@@ -876,6 +876,64 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/b-amp-b-chianalea-54.it.html",
   "capo-sperone-resort-scilla":
     "https://www.booking.com/hotel/it/capo-sperone-resort.it.html",
+  "hotel-cortina-cortina-d-ampezzo-2":
+    "https://www.booking.com/hotel/it/cortina-cortina-d-ampezzo.it.html",
+  "hotel-touring-livigno":
+    "https://www.booking.com/hotel/it/touring-livigno.it.html",
+  "hotel-val-selva-di-val-gardena":
+    "https://www.booking.com/hotel/it/val.it.html",
+  "hotel-courmayeur":
+    "https://www.booking.com/hotel/it/hotelcourmayeur.it.html",
+  "hotel-funivia-bardonecchia":
+    "https://www.booking.com/hotel/it/funivia.it.html",
+  "grand-hotel-sestriere":
+    "https://www.booking.com/hotel/it/grand-sestriere.it.html",
+  "hotel-breuil-breuil-cervinia":
+    "https://www.booking.com/hotel/it/breuil.it.html",
+  "albergo-canazei":
+    "https://www.booking.com/hotel/it/albergo-canazei.it.html",
+  "hotel-san-martino-san-martino-di-castrozza":
+    "https://www.booking.com/hotel/it/san-martino-san-martino-di-castrozza.it.html",
+  "relais-roccaraso":
+    "https://www.booking.com/hotel/it/roccaraso-relais.it.html",
+  "hotel-camigliatello-camigliatello-silano":
+    "https://www.booking.com/hotel/it/camigliatello-camigliatello-silano.it.html",
+  "therme-meran-merano":
+    "https://www.booking.com/hotel/it/therme-meran.it.html",
+  "hotel-bus-bolzano":
+    "https://www.booking.com/hotel/it/bus.it.html",
+  "b-b-bolzano":
+    "https://www.booking.com/hotel/it/b-amp-b-bolzano.it.html",
+  "hotel-post-bruneck-brunico":
+    "https://www.booking.com/hotel/it/bruneck.it.html",
+  "hotel-klammer-fie-allo-sciliar":
+    "https://www.booking.com/hotel/it/klammer.it.html",
+  "terme-di-saturnia":
+    "https://www.booking.com/hotel/it/terme-di-saturnia-srl.it.html",
+  "hotel-firenze-capitale-firenze":
+    "https://www.booking.com/hotel/it/firenze-capitale.it.html",
+  "suite-armony-firenze":
+    "https://www.booking.com/hotel/it/suite-armony.it.html",
+  "hotel-innsbruck":
+    "https://www.booking.com/hotel/at/hotelinnsbruck.it.html",
+  "nh-collection-salzburg-city-salzburg":
+    "https://www.booking.com/hotel/at/nhsalzburg.it.html",
+  "parkhotel-beau-site-zermatt":
+    "https://www.booking.com/hotel/ch/parkhotel-beau-site.it.html",
+  "la-folie-douce-chamonix-chamonix-mont-blanc":
+    "https://www.booking.com/hotel/fr/la-folie-douce-chamonix.it.html",
+  "santa-claus-holiday-village-rovaniemi":
+    "https://www.booking.com/hotel/fi/santa-claus-holiday-village.it.html",
+  "troms-camping-troms":
+    "https://www.booking.com/hotel/no/tromso-camping.it.html",
+  "reykjavik-lights-reykjavik":
+    "https://www.booking.com/hotel/is/reykjavik-lights.it.html",
+  "vienna-suites-vienna":
+    "https://www.booking.com/hotel/at/vienna-suites.it.html",
+  "prague-centre-plaza-prague":
+    "https://www.booking.com/hotel/cz/praguecentreplaza.it.html",
+  "tenerife-holidays-playa-de-las-americas":
+    "https://www.booking.com/hotel/es/tenerife-holidays.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -1173,4 +1231,33 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "le-terrazze-di-scilla",
   "b-b-chianalea-54-scilla",
   "capo-sperone-resort-scilla",
+  "hotel-cortina-cortina-d-ampezzo-2",
+  "hotel-touring-livigno",
+  "hotel-val-selva-di-val-gardena",
+  "hotel-courmayeur",
+  "hotel-funivia-bardonecchia",
+  "grand-hotel-sestriere",
+  "hotel-breuil-breuil-cervinia",
+  "albergo-canazei",
+  "hotel-san-martino-san-martino-di-castrozza",
+  "relais-roccaraso",
+  "hotel-camigliatello-camigliatello-silano",
+  "therme-meran-merano",
+  "hotel-bus-bolzano",
+  "b-b-bolzano",
+  "hotel-post-bruneck-brunico",
+  "hotel-klammer-fie-allo-sciliar",
+  "terme-di-saturnia",
+  "hotel-firenze-capitale-firenze",
+  "suite-armony-firenze",
+  "hotel-innsbruck",
+  "nh-collection-salzburg-city-salzburg",
+  "parkhotel-beau-site-zermatt",
+  "la-folie-douce-chamonix-chamonix-mont-blanc",
+  "santa-claus-holiday-village-rovaniemi",
+  "troms-camping-troms",
+  "reykjavik-lights-reykjavik",
+  "vienna-suites-vienna",
+  "prague-centre-plaza-prague",
+  "tenerife-holidays-playa-de-las-americas",
 ]);
