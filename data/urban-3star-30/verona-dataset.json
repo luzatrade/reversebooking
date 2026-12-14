@@ -32,9 +32,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona centro",
-      "serper_title": "Hotel Verona Centro Storico - Albergo 3 Stelle Piazza Erbe | Aurora",
-      "booking_com_url": "https://www.booking.com/hotel/it/hotelveronaverona.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Verona Centro Storico - Albergo 3 Stelle Piazza Erbe | Aurora"
     },
     {
       "name": "Hotel Marco Polo Verona",
@@ -46,7 +44,6 @@
       "discovery_query": "hotel 3 stelle Verona centro",
       "serper_title": "Hotel Marco Polo Verona | 3 stelle con Centro Benessere",
       "km_from_center": 27.729705733009236,
-      "skipped": "fuori_centro",
       "latitude": 45.5780993,
       "longitude": 10.696829,
       "photo_urls": [
@@ -107,9 +104,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Porta Nuova",
-      "serper_title": "Hotel Verona: Home",
-      "booking_com_url": "https://www.booking.com/hotel/it/verona-roma.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Verona: Home"
     },
     {
       "name": "Novo Hotel Rossi: Home",
@@ -119,9 +114,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Porta Nuova",
-      "serper_title": "Novo Hotel Rossi: Home",
-      "booking_com_url": "https://www.booking.com/hotel/it/novohotelrossi.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Novo Hotel Rossi: Home"
     },
     {
       "name": "Adige Rooms Porta Vittoria Verona - Hotels-veneto",
@@ -131,9 +124,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Adige",
-      "serper_title": "Adige Rooms Porta Vittoria Verona - Hotels-veneto",
-      "booking_com_url": "https://www.booking.com/hotel/it/vittoria-sull-adige.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Adige Rooms Porta Vittoria Verona - Hotels-veneto"
     },
     {
       "name": "Hotel Residence all'Adige, Verona",
@@ -143,9 +134,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Adige",
-      "serper_title": "Hotel Residence all'Adige, Verona",
-      "booking_com_url": "https://www.booking.com/hotel/it/residence-all-adige.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Residence all'Adige, Verona"
     },
     {
       "name": "Residence ANTICO SAN ZENO centro storico, Verona",
@@ -155,9 +144,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona San Zeno",
-      "serper_title": "Residence ANTICO SAN ZENO centro storico, Verona | Offerte top",
-      "booking_com_url": "https://www.booking.com/hotel/it/ranticosanzenoverona.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Residence ANTICO SAN ZENO centro storico, Verona | Offerte top"
     },
     {
       "name": "Hotel 3 stelle S in centro a Verona",
@@ -167,9 +154,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Piazza Bra",
-      "serper_title": "Hotel 3 stelle S in centro a Verona | Giulietta e Romeo",
-      "booking_com_url": "https://www.booking.com/hotel/it/hotelveronaverona.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel 3 stelle S in centro a Verona | Giulietta e Romeo"
     },
     {
       "name": "Brà Guest House Verona - Affittacamere - Hotels-veneto",
@@ -179,9 +164,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Piazza Bra",
-      "serper_title": "Brà Guest House Verona - Affittacamere - Hotels-veneto",
-      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-piazza-bra.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Brà Guest House Verona - Affittacamere - Hotels-veneto"
     },
     {
       "name": "Hotel Verona Porta Nuova 47/49 - Home",
@@ -191,9 +174,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Porta Nuova",
-      "serper_title": "Hotel Verona Porta Nuova 47/49 - Home",
-      "booking_com_url": "https://www.booking.com/hotel/it/casa-porta-nuova-verona.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Verona Porta Nuova 47/49 - Home"
     },
     {
       "name": "Residence Hotel Castelvecchio Verona - Hotels-veneto",
@@ -203,9 +184,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Castelvecchio",
-      "serper_title": "Residence Hotel Castelvecchio Verona - Hotels-veneto",
-      "booking_com_url": "https://www.booking.com/hotel/it/rooms-castelvecchio.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Residence Hotel Castelvecchio Verona - Hotels-veneto"
     },
     {
       "name": "Hotel a Verona con 3 stelle - Prezzi e recensioni",
@@ -215,9 +194,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Via Mazzini",
-      "serper_title": "Hotel a Verona con 3 stelle - Prezzi e recensioni",
-      "booking_com_url": "https://www.booking.com/hotel/it/marco-polo-verona.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel a Verona con 3 stelle - Prezzi e recensioni"
     },
     {
       "name": "Hotel Bologna Verona -Home page",
@@ -228,8 +205,6 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Via Mazzini",
       "serper_title": "Hotel Bologna Verona -Home page",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
       "photo_urls": []
@@ -265,9 +240,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel tre stelle Verona arena",
-      "serper_title": "Albergo Arena Verona-Italy | a pochi passi dal centro di Verona | a few ...",
-      "booking_com_url": "https://www.booking.com/hotel/it/arena.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Albergo Arena Verona-Italy | a pochi passi dal centro di Verona | a few ..."
     },
     {
       "name": "Cheap hotels near Verona Arena, Verona",
@@ -277,9 +250,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel tre stelle Verona arena",
-      "serper_title": "Cheap hotels near Verona Arena, Verona",
-      "booking_com_url": "https://www.booking.com/hotel/it/quattro-passi-in-arena.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Cheap hotels near Verona Arena, Verona"
     },
     {
       "name": "Bed and Breakfast Al Giardino Giusti Verona Veronetta, b&b ...",
@@ -290,9 +261,79 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Verona Giardino Giusti",
       "serper_title": "Bed and Breakfast Al Giardino Giusti Verona Veronetta, b&b ..."
+    },
+    {
+      "name": "Hotel vicino a P.za Bra a Verona",
+      "city": "Verona",
+      "website": "https://it.trip.com/hotels/verona-piazza-bra/hotels-c1420m8947532/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona Piazza Bra",
+      "serper_title": "Hotel vicino a P.za Bra a Verona"
+    },
+    {
+      "name": "Hotels Verona",
+      "city": "Verona",
+      "website": "https://www.hotelsverona.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona Porta Nuova",
+      "serper_title": "Hotels Verona"
+    },
+    {
+      "name": "Top 10 Hotels in San Zeno, Verona",
+      "city": "Verona",
+      "website": "https://www.hoteles.com/en/nh10818958/hotels-in-san-zeno-verona-italy/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona San Zeno",
+      "serper_title": "Top 10 Hotels in San Zeno, Verona"
+    },
+    {
+      "name": "HOME - Hotel San Zeno",
+      "city": "Verona",
+      "website": "https://hotellagodigardaconpiscina.it/?lang=en",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona San Zeno",
+      "serper_title": "HOME - Hotel San Zeno | Hotel con piscina sul Lago di Garda"
+    },
+    {
+      "name": "Hotel San Zeno",
+      "city": "Verona",
+      "website": "https://www.facebook.com/hotelsanzenovacanze/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona San Zeno",
+      "serper_title": "Hotel San Zeno | San Zeno di Montagna"
+    },
+    {
+      "name": "Best Hotels Near San Zeno in Verona",
+      "city": "Verona",
+      "website": "https://us.trip.com/hotels/landmark/it/san-zeno.2.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Verona San Zeno",
+      "serper_title": "Best Hotels Near San Zeno in Verona"
+    },
+    {
+      "name": "Hotel a 550 m dall'Arena di Verona",
+      "city": "Verona",
+      "website": "https://www.hotelcapuleti.it/hotel-arena-di-verona/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel tre stelle Verona arena",
+      "serper_title": "Hotel a 550 m dall'Arena di Verona"
     }
   ],
-  "generated_at": "2026-12-14T07:48:05.420Z",
+  "generated_at": "2026-12-14T07:59:44.786Z",
   "target": 30,
   "ready_count": 4
 }

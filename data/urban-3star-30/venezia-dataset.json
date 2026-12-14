@@ -27,7 +27,9 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Venezia San Marco",
       "serper_title": "Hotel Tre Stelle Venezia Centro: Vicino Piazza San Marco | Hotel ...",
-      "enrich_error": "fetch failed"
+      "enrich_error": "fetch failed",
+      "booking_com_url": "https://www.booking.com/hotel/it/sanmarco.it.html",
+      "skipped": "geo_mancante"
     },
     {
       "name": "Scopri l'hotel 3 stelle vicino Ponte di Rialto, Ca' Marinella Venezia",
@@ -146,7 +148,7 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Venezia Rialto",
       "serper_title": "Hotel Rialto - Venezia e 17 hotel selezionati nei dintorni",
-      "booking_com_url": "https://www.booking.com/hotel/it/rialto.it.html",
+      "booking_com_url": "https://www.booking.com/hotel/it/in-the-center-of-venice-near-the-rialto-bridge.it.html",
       "skipped": "geo_mancante"
     },
     {
@@ -193,7 +195,7 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Venezia Piazzale Roma",
       "serper_title": "Hotel Canal Venezia Sito Ufficiale I Hotel sul Canal Grande vicino a ...",
-      "booking_com_url": "https://www.booking.com/hotel/it/carltongrandcanal.it.html",
+      "booking_com_url": "https://www.booking.com/hotel/it/canal-grande.it.html",
       "skipped": "geo_mancante"
     },
     {
@@ -229,11 +231,11 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Venezia Castello",
       "serper_title": "Hotelcastello",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
-      "photo_urls": []
+      "photo_urls": [],
+      "booking_com_url": null,
+      "skipped": "no_booking"
     },
     {
       "name": "Hotel Castello",
@@ -261,8 +263,13 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Venezia Giudecca centro",
       "serper_title": "Top 10 Hotel a Venezia 3 stelle",
-      "booking_com_url": "https://www.booking.com/hotel/it/best-windovs.it.html",
-      "skipped": "geo_mancante"
+      "booking_com_url": null,
+      "skipped": "no_booking",
+      "latitude": null,
+      "longitude": null,
+      "photo_urls": [
+        "https://www.viaggiarevenezia.it/wp-content/uploads/2019/03/Screen-Shot-2019-03-18-at-14.56.36-1-1024x686.png"
+      ]
     },
     {
       "name": "Hotel San Luca Venezia, Italia - prenota ora, 2026 prezzi - Venice Hotels",
@@ -321,7 +328,7 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Venezia Cannaregio",
       "serper_title": "Hotel di design a Venezia Cannaregio 3 stelle",
-      "booking_com_url": "https://www.booking.com/hotel/it/eden-venezia.it.html",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotiday-venezia-lista-di-spagna.it.html",
       "skipped": "geo_mancante"
     },
     {
@@ -380,9 +387,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Venezia Piazzale Roma",
-      "serper_title": "Basilea Hotel Tre Stelle Venezia",
-      "booking_com_url": "https://www.booking.com/hotel/it/albergo-basilea.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Basilea Hotel Tre Stelle Venezia"
     },
     {
       "name": "Hotel Lux, 3 stelle vicino Piazza San Marco, Venezia",
@@ -392,9 +397,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Venezia Castello",
-      "serper_title": "Hotel Lux, 3 stelle vicino Piazza San Marco, Venezia",
-      "booking_com_url": "https://www.booking.com/hotel/it/lux.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Lux, 3 stelle vicino Piazza San Marco, Venezia"
     },
     {
       "name": "Castello: I migliori Hotel 3 stelle",
@@ -405,8 +408,6 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Venezia Castello",
       "serper_title": "Castello: I migliori Hotel 3 stelle | ITW",
-      "booking_com_url": null,
-      "skipped": "no_booking",
       "latitude": null,
       "longitude": null,
       "photo_urls": [
@@ -436,9 +437,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Venezia Giudecca centro",
-      "serper_title": "Hotel Giudecca Venezia Venice, Italy - Veneto",
-      "booking_com_url": "https://www.booking.com/hotel/it/hotel-giudecca-venezia.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Giudecca Venezia Venice, Italy - Veneto"
     },
     {
       "name": "Uvet Hotel Giudecca - Venezia",
@@ -448,12 +447,20 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Venezia Giudecca centro",
-      "serper_title": "Uvet Hotel Giudecca - Venezia | Venice",
-      "booking_com_url": "https://www.booking.com/hotel/it/hotel-giudecca-venezia.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Uvet Hotel Giudecca - Venezia | Venice"
+    },
+    {
+      "name": "Hotel 3 stelle Venezia Centro",
+      "city": "Venezia",
+      "website": "https://www.hotelsanmarcovenice.com/it",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "albergo 3 stelle Venezia centro",
+      "serper_title": "Hotel 3 stelle Venezia Centro | Albergo San Marco"
     }
   ],
-  "generated_at": "2026-12-14T07:37:38.203Z",
+  "generated_at": "2026-12-14T07:58:08.991Z",
   "target": 30,
   "ready_count": 3
 }

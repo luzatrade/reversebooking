@@ -6,7 +6,8 @@
  *   node scripts/batch-urban-3star-30.mjs --describe [--city Roma]
  *   node scripts/batch-urban-3star-30.mjs --import [--city Roma] [--limit N]
  *
- * Opzionale Places (GOOGLE_PLACES_API_KEY): aggiunge candidati via testo Places dopo Serper.
+ * Senza Google Places: solo Serper + sito ufficiale + Nominatim + Serper Booking (foto placeholder OK).
+ * Opzionale GOOGLE_PLACES_API_KEY: discover/import aggiuntivo via Places API.
  */
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from "fs";
@@ -88,9 +89,46 @@ function normalizeHotelTitle(title) {
   let t = (title ?? "").split("|")[0].split("–")[0].trim();
   t = t.replace(/\s*-\s*Sito Ufficiale.*$/i, "").trim();
   t = t.replace(/\s*:\s*Hotel 3 Stelle.*$/i, "").trim();
+  if (/\.{3}|offerte econom|prezzi|recensioni|confronta|combined|di lusso/i.test(t)) return null;
   if (t.length < 6 || t.length > 90) return null;
   if (!/hotel|albergo|b\s*&\s*b|b&b|residence|guest house/i.test(t)) return null;
   return t;
+}
+
+function extractJsonLdBlocks(html) {
+  const blocks = [];
+  const re = /<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
+  let m;
+  while ((m = re.exec(html))) {
+    try {
+      blocks.push(JSON.parse(m[1].replace(/[\u0000-\u001f]/g, " ")));
+    } catch {
+      /* ignore */
+    }
+  }
+  return blocks.flatMap((b) => (Array.isArray(b) ? b : [b, ...(b?.["@graph"] ?? [])]));
+}
+
+function streetFromLdAddress(addr) {
+  if (!addr) return null;
+  if (typeof addr === "string") return addr.trim();
+  const parts = [addr.streetAddress, addr.postalCode, addr.addressLocality].filter(Boolean);
+  return parts.length ? parts.join(", ") : null;
+}
+
+function geoFromHotelJsonLd(html) {
+  for (const node of extractJsonLdBlocks(html)) {
+    const type = node?.["@type"];
+    const types = Array.isArray(type) ? type : [type];
+    if (!types.some((x) => /hotel|lodging/i.test(String(x ?? "")))) continue;
+    const street = streetFromLdAddress(node.address);
+    const geo = node.geo;
+    const lat = geo?.latitude != null ? Number(geo.latitude) : null;
+    const lng = geo?.longitude != null ? Number(geo.longitude) : null;
+    if (lat != null && lng != null) return { lat, lng, street };
+    if (street) return { lat: null, lng: null, street };
+  }
+  return null;
 }
 
 async function geocode(query, bbox) {
@@ -343,6 +381,12 @@ async function enrichHotel(hotel, cityCfg) {
     const { url: pageUrl, html, status } = await fetchHtml(hotel.website);
     console.log(`  GET ${status} ${pageUrl}`);
     if (html) {
+      const ld = geoFromHotelJsonLd(html);
+      if (ld?.street && !address) address = ld.street;
+      if (ld?.lat != null && latitude == null) {
+        latitude = ld.lat;
+        longitude = ld.lng;
+      }
       if (!address) address = extractAddressGuess(html);
       for (const img of extractImages(html, pageUrl)) {
         if (!photo_urls.includes(img)) photo_urls.push(img);
@@ -351,15 +395,23 @@ async function enrichHotel(hotel, cityCfg) {
     await sleep(200);
   }
 
+  const geocodeAttempts = [
+    address ? `${address}, ${hotel.city}, Italia` : null,
+    `${hotel.name}, ${hotel.city}, Italia`,
+    `${hotel.name} ${hotel.city}`,
+  ].filter(Boolean);
+
   if (latitude == null || longitude == null) {
-    const q = `${hotel.name} ${address ?? ""} ${hotel.city} Italia`;
-    const geo = await geocode(q, center);
-    await sleep(1100);
-    if (geo) {
-      latitude = geo.lat;
-      longitude = geo.lng;
-      hotel.km_from_center = geo.km_from_center;
-      if (!address && geo.display) address = geo.display.split(",").slice(0, 3).join(", ");
+    for (const q of geocodeAttempts) {
+      const geo = await geocode(q, center);
+      await sleep(1100);
+      if (geo) {
+        latitude = geo.lat;
+        longitude = geo.lng;
+        hotel.km_from_center = geo.km_from_center;
+        if (!address && geo.display) address = geo.display.split(",").slice(0, 4).join(", ");
+        break;
+      }
     }
   } else if (center) {
     hotel.km_from_center = haversineKm(center.lat, center.lng, latitude, longitude);

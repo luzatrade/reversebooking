@@ -9,9 +9,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli centro storico",
-      "serper_title": "Grand Hotel Europa, elegante hotel 3 stelle vicino Napoli centrale",
-      "booking_com_url": "https://www.booking.com/hotel/it/grandeuropa.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Grand Hotel Europa, elegante hotel 3 stelle vicino Napoli centrale"
     },
     {
       "name": "Hotel 3 stelle a Napoli",
@@ -21,9 +19,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli centro storico",
-      "serper_title": "Hotel 3 stelle a Napoli",
-      "booking_com_url": "https://www.booking.com/hotel/it/stelle.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel 3 stelle a Napoli"
     },
     {
       "name": "Hotel a 3 stelle a Napoli",
@@ -33,9 +29,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli centro storico",
-      "serper_title": "Hotel a 3 stelle a Napoli",
-      "booking_com_url": "https://www.booking.com/hotel/it/stelle.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel a 3 stelle a Napoli"
     },
     {
       "name": "Albergo a 3 Stelle a Napoli",
@@ -46,8 +40,9 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Piazza Garibaldi",
       "serper_title": "Albergo a 3 Stelle a Napoli",
-      "booking_com_url": "https://www.booking.com/hotel/it/stelle.it.html",
-      "skipped": "geo_mancante"
+      "latitude": null,
+      "longitude": null,
+      "photo_urls": []
     },
     {
       "name": "B&B Hotel Napoli",
@@ -103,9 +98,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Toledo",
-      "serper_title": "Hotel 3 stelle Napoli - Hotel Toledo Official Web Site",
-      "booking_com_url": "https://www.booking.com/hotel/it/toledonapoli.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel 3 stelle Napoli - Hotel Toledo Official Web Site"
     },
     {
       "name": "Napolit'amo Hotel Principe",
@@ -138,9 +131,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Toledo",
-      "serper_title": "Hotel Toledo Napoli - Hotels in Naples",
-      "booking_com_url": "https://www.booking.com/hotel/it/toledonapoli.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Toledo Napoli - Hotels in Naples"
     },
     {
       "name": "Grand Hotel Santa Lucia",
@@ -150,9 +141,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Lungomare",
-      "serper_title": "Grand Hotel Santa Lucia",
-      "booking_com_url": "https://www.booking.com/hotel/it/grand-santa-lucia.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Grand Hotel Santa Lucia"
     },
     {
       "name": "Vomero High Hotel, Napoli",
@@ -162,9 +151,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Vomero centro",
-      "serper_title": "Vomero High Hotel, Napoli | Sito Ufficiale",
-      "booking_com_url": "https://www.booking.com/hotel/it/vomero-high.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Vomero High Hotel, Napoli | Sito Ufficiale"
     },
     {
       "name": "• Hotel Panorama Al Vomero Napoli a 3 stelle - Hotels-in-naples",
@@ -174,9 +161,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Vomero centro",
-      "serper_title": "• Hotel Panorama Al Vomero Napoli a 3 stelle - Hotels-in-naples",
-      "booking_com_url": "https://www.booking.com/hotel/it/panorama-napoli2.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "• Hotel Panorama Al Vomero Napoli a 3 stelle - Hotels-in-naples"
     },
     {
       "name": "Hotel B&B Spaccanapoli: offerte e recensioni 2026",
@@ -186,9 +171,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Spaccanapoli",
-      "serper_title": "Hotel B&B Spaccanapoli: offerte e recensioni 2026",
-      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-spaccanapoli-56.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel B&B Spaccanapoli: offerte e recensioni 2026"
     },
     {
       "name": "Hotel Garibaldi Naples - Official Website",
@@ -198,9 +181,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Piazza Garibaldi",
-      "serper_title": "Hotel Garibaldi Naples - Official Website",
-      "booking_com_url": "https://www.booking.com/hotel/it/napoli-garibaldi-square.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Garibaldi Naples - Official Website"
     },
     {
       "name": "Hotel Garibaldi Napoli - Napoli, Italia",
@@ -210,9 +191,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Piazza Garibaldi",
-      "serper_title": "Hotel Garibaldi Napoli - Napoli, Italia",
-      "booking_com_url": "https://www.booking.com/hotel/it/garibaldi-suite.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Garibaldi Napoli - Napoli, Italia"
     },
     {
       "name": "Hotel Toledo, Napoli",
@@ -245,9 +224,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Municipio",
-      "serper_title": "Domus Municipio - Napoli - HOTEL DE",
-      "booking_com_url": "https://www.booking.com/hotel/it/domus-municipio.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Domus Municipio - Napoli - HOTEL DE"
     },
     {
       "name": "HOTEL SLEEPIN MONTESANTO NAPOLI",
@@ -257,9 +234,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Montesanto",
-      "serper_title": "HOTEL SLEEPIN MONTESANTO NAPOLI | ALLOGGIO 3 STELLE A ...",
-      "booking_com_url": "https://www.booking.com/hotel/it/montesanto-station.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "HOTEL SLEEPIN MONTESANTO NAPOLI | ALLOGGIO 3 STELLE A ..."
     },
     {
       "name": "Hotel Mergellina Napoli",
@@ -269,9 +244,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Mergellina",
-      "serper_title": "Hotel Mergellina Napoli",
-      "booking_com_url": "https://www.booking.com/hotel/it/mergellina.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Mergellina Napoli"
     },
     {
       "name": "Hotel tre stelle al centro di Napoli · Hotel Bella Napoli",
@@ -281,9 +254,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "albergo 3 stelle Napoli centro",
-      "serper_title": "Hotel tre stelle al centro di Napoli · Hotel Bella Napoli",
-      "booking_com_url": "https://www.booking.com/hotel/it/hoteldellenazioninapoli.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel tre stelle al centro di Napoli · Hotel Bella Napoli"
     },
     {
       "name": "Hotel Tre camere al centro di Napoli a 3 stelle - Hotels-in-naples",
@@ -293,9 +264,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel tre stelle Napoli centro storico",
-      "serper_title": "Hotel Tre camere al centro di Napoli a 3 stelle - Hotels-in-naples",
-      "booking_com_url": "https://www.booking.com/hotel/it/tre-camere-al-centro-di-napoli.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Tre camere al centro di Napoli a 3 stelle - Hotels-in-naples"
     },
     {
       "name": "Hotel a Napoli con 3 stelle - Prezzi e recensioni",
@@ -305,9 +274,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel tre stelle Napoli centro storico",
-      "serper_title": "Hotel a Napoli con 3 stelle - Prezzi e recensioni",
-      "booking_com_url": "https://www.booking.com/hotel/it/smart-napoli.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel a Napoli con 3 stelle - Prezzi e recensioni"
     },
     {
       "name": "Hotel Federico Ii a Napoli a partire da 35",
@@ -317,9 +284,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Università Federico II",
-      "serper_title": "Hotel Federico Ii a Napoli a partire da 35",
-      "booking_com_url": "https://www.booking.com/hotel/it/green-park.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Federico Ii a Napoli a partire da 35"
     },
     {
       "name": "Toledo - Napoli - HOTEL DE",
@@ -329,9 +294,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Toledo",
-      "serper_title": "Toledo - Napoli - HOTEL DE",
-      "booking_com_url": "https://www.booking.com/hotel/it/toledonapoli.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Toledo - Napoli - HOTEL DE"
     },
     {
       "name": "Hotel Toledo Official Web Site -",
@@ -341,9 +304,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Toledo",
-      "serper_title": "Hotel Toledo Official Web Site -",
-      "booking_com_url": "https://www.booking.com/hotel/it/toledonapoli.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Toledo Official Web Site -"
     },
     {
       "name": "B&B Oasi - Metro Montesanto, Centro Storico, Napoli, da 65 € a notte",
@@ -353,9 +314,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Montesanto",
-      "serper_title": "B&B Oasi - Metro Montesanto, Centro Storico, Napoli, da 65 € a notte",
-      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-oasi-montesanto.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "B&B Oasi - Metro Montesanto, Centro Storico, Napoli, da 65 € a notte"
     },
     {
       "name": "Hotel a Università degli Studi di Napoli Federico II - Bluepillow",
@@ -365,9 +324,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Università Federico II",
-      "serper_title": "Hotel a Università degli Studi di Napoli Federico II - Bluepillow",
-      "booking_com_url": "https://www.booking.com/hotel/it/federico-ii-napoli1.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel a Università degli Studi di Napoli Federico II - Bluepillow"
     },
     {
       "name": "Hotel Federico II: offerte e recensioni 2026",
@@ -377,9 +334,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Università Federico II",
-      "serper_title": "Hotel Federico II: offerte e recensioni 2026",
-      "booking_com_url": "https://www.booking.com/hotel/it/green-park.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Federico II: offerte e recensioni 2026"
     },
     {
       "name": "Chiaia Hotel de Charme a Via Chiaia nel cuore di Napoli",
@@ -490,9 +445,79 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Napoli Università Federico II",
       "serper_title": "Hotel Federico II Napoli - Zona Ospedaliera - Parcheggio gratuito"
+    },
+    {
+      "name": "ibis Styles Napoli Garibaldi - Google Hotel",
+      "city": "Napoli",
+      "website": "https://www.google.it/travel/hotels/entity/CgoI8O3L3tKd_dhYEAE",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Piazza Garibaldi",
+      "serper_title": "ibis Styles Napoli Garibaldi - Google Hotel"
+    },
+    {
+      "name": "Hotel 3 stars Naples - Hotel Toledo Official Web Site",
+      "city": "Napoli",
+      "website": "https://www.hoteltoledo.com/en",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Toledo",
+      "serper_title": "Hotel 3 stars Naples - Hotel Toledo Official Web Site"
+    },
+    {
+      "name": "HOTEL DANTE MAISON DE CHARME, NAPOLI",
+      "city": "Napoli",
+      "website": "https://www.hotels-in-it.com/it/h/dantemaisondecharme.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Dante",
+      "serper_title": "HOTEL DANTE MAISON DE CHARME, NAPOLI"
+    },
+    {
+      "name": "Hotel vicino a Castel dell'Ovo a Napoli",
+      "city": "Napoli",
+      "website": "https://it.trip.com/hotels/naples-ovo-castle/hotels-c1262m6742010/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Castel dell Ovo",
+      "serper_title": "Hotel vicino a Castel dell'Ovo a Napoli"
+    },
+    {
+      "name": "HOTEL FEDERICO II - Google",
+      "city": "Napoli",
+      "website": "https://www.google.it/travel/hotels/entity/CgoIsoirtZaOu4xcEAE",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Università Federico II",
+      "serper_title": "HOTEL FEDERICO II - Google"
+    },
+    {
+      "name": "HOTEL FEDERICO II - Napoli presso HRS con servizi gratuiti",
+      "city": "Napoli",
+      "website": "https://www.hrs.com/it/hotel/544036",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Università Federico II",
+      "serper_title": "HOTEL FEDERICO II - Napoli presso HRS con servizi gratuiti"
+    },
+    {
+      "name": "HOTEL FEDERICO II NAPOLI - Hotels in Naples",
+      "city": "Napoli",
+      "website": "https://greenpark.hotelsnaples.net/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Napoli Università Federico II",
+      "serper_title": "HOTEL FEDERICO II NAPOLI - Hotels in Naples"
     }
   ],
-  "generated_at": "2026-12-14T07:29:53.465Z",
+  "generated_at": "2026-12-14T07:57:05.221Z",
   "target": 30,
   "ready_count": 4
 }

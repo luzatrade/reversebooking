@@ -9,9 +9,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino centro",
-      "serper_title": "Hotel Residence Torino Centro, Hotel Torino Porta Susa, Metro Stazione ...",
-      "booking_com_url": "https://www.booking.com/hotel/it/residence-torino-centro.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Residence Torino Centro, Hotel Torino Porta Susa, Metro Stazione ..."
     },
     {
       "name": "Hotel Astoria Torino: Home",
@@ -21,9 +19,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino centro",
-      "serper_title": "Hotel Astoria Torino: Home",
-      "booking_com_url": "https://www.booking.com/hotel/it/astoria-torino.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Astoria Torino: Home"
     },
     {
       "name": "Hotel Italia Torino - Vicino alla Stazione di Porta Nuova e Politecnico",
@@ -33,9 +29,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Porta Nuova",
-      "serper_title": "Hotel Italia Torino - Vicino alla Stazione di Porta Nuova e Politecnico",
-      "booking_com_url": "https://www.booking.com/hotel/it/italia-turin.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Italia Torino - Vicino alla Stazione di Porta Nuova e Politecnico"
     },
     {
       "name": "Hotel 3 Stella a Torino",
@@ -45,9 +39,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Piazza Castello",
-      "serper_title": "Hotel 3 Stella a Torino",
-      "booking_com_url": "https://www.booking.com/hotel/it/le-stelle-su-torino-torino.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel 3 Stella a Torino"
     },
     {
       "name": "Piazza Castello Suite a Torino, Italia da 45 - Offerte hotel",
@@ -57,9 +49,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Piazza Castello",
-      "serper_title": "Piazza Castello Suite a Torino, Italia da 45 - Offerte hotel",
-      "booking_com_url": "https://www.booking.com/hotel/it/piazza-castello-suite.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Piazza Castello Suite a Torino, Italia da 45 - Offerte hotel"
     },
     {
       "name": "Hotel vicino a Piazza San Carlo a Torino",
@@ -69,9 +59,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino San Carlo",
-      "serper_title": "Hotel vicino a Piazza San Carlo a Torino",
-      "booking_com_url": "https://www.booking.com/hotel/it/splendido-appartamento-in-piazza-san-carlo.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel vicino a Piazza San Carlo a Torino"
     },
     {
       "name": "Hotel Monolocale Quadrilatero Romano, Torino",
@@ -81,9 +69,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Quadrilatero",
-      "serper_title": "Hotel Monolocale Quadrilatero Romano, Torino",
-      "booking_com_url": "https://www.booking.com/hotel/it/quadrilatero-romano-elegant-flat.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Monolocale Quadrilatero Romano, Torino"
     },
     {
       "name": "Hotel a Torino, Hotel vicino Porta Nuova e Lingotto Torino - EDEN ...",
@@ -94,8 +80,9 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Quadrilatero",
       "serper_title": "Hotel a Torino, Hotel vicino Porta Nuova e Lingotto Torino - EDEN ...",
-      "booking_com_url": "https://www.booking.com/hotel/it/casa-eden-molinette-metro-torino.it.html",
-      "skipped": "geo_mancante"
+      "latitude": null,
+      "longitude": null,
+      "photo_urls": []
     },
     {
       "name": "Hotel 3 stelle a Torino",
@@ -105,9 +92,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Quadrilatero",
-      "serper_title": "Hotel 3 stelle a Torino",
-      "booking_com_url": "https://www.booking.com/hotel/it/plaza-torino.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel 3 stelle a Torino"
     },
     {
       "name": "Hotel a Torino con 3 stelle - Prezzi e recensioni",
@@ -117,9 +102,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Mole Antonelliana",
-      "serper_title": "Hotel a Torino con 3 stelle - Prezzi e recensioni",
-      "booking_com_url": "https://www.booking.com/hotel/it/tourist-torino.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel a Torino con 3 stelle - Prezzi e recensioni"
     },
     {
       "name": "Hotel Castello Torino",
@@ -131,7 +114,6 @@
       "discovery_query": "hotel 3 stelle Torino Piazza Castello",
       "serper_title": "Hotel Castello Torino – Hotel 3 stelle in Torino",
       "km_from_center": 3.9972909938841674,
-      "skipped": "fuori_centro",
       "latitude": 45.0952336,
       "longitude": 7.6502243,
       "photo_urls": []
@@ -144,9 +126,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino San Carlo",
-      "serper_title": "Albergo San Carlo - Torino presso HRS con servizi gratuiti",
-      "booking_com_url": "https://www.booking.com/hotel/it/san-carlo-premium.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Albergo San Carlo - Torino presso HRS con servizi gratuiti"
     },
     {
       "name": "10 Best Hotels in Quadrilatero Romano Turin 2026",
@@ -156,9 +136,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Quadrilatero",
-      "serper_title": "10 Best Hotels in Quadrilatero Romano Turin 2026",
-      "booking_com_url": "https://www.booking.com/hotel/it/turin-center-quadrilatero.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "10 Best Hotels in Quadrilatero Romano Turin 2026"
     },
     {
       "name": "Dormire in Hotel a Quadrilatero Romano - Italia - Bluepillow",
@@ -168,9 +146,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Quadrilatero",
-      "serper_title": "Dormire in Hotel a Quadrilatero Romano - Italia - Bluepillow",
-      "booking_com_url": "https://www.booking.com/hotel/it/spazio-q16-quadrilatero-torino.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Dormire in Hotel a Quadrilatero Romano - Italia - Bluepillow"
     },
     {
       "name": "Hotel vicino a Mole Antonelliana a Torino",
@@ -180,9 +156,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Mole Antonelliana",
-      "serper_title": "Hotel vicino a Mole Antonelliana a Torino",
-      "booking_com_url": "https://www.booking.com/hotel/it/a-due-passi-dalla-mole-antonelliana-torino.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel vicino a Mole Antonelliana a Torino"
     },
     {
       "name": "Hotel GuestHost - Quadrilatero Romano! Elegant Flat, Torino",
@@ -192,9 +166,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Quadrilatero",
-      "serper_title": "Hotel GuestHost - Quadrilatero Romano! Elegant Flat, Torino",
-      "booking_com_url": "https://www.booking.com/hotel/it/quadrilatero-romano-elegant-flat.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel GuestHost - Quadrilatero Romano! Elegant Flat, Torino"
     },
     {
       "name": "Hotel Torino Porta Susa: Home",
@@ -204,9 +176,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Porta Susa",
-      "serper_title": "Hotel Torino Porta Susa: Home",
-      "booking_com_url": "https://www.booking.com/hotel/it/torino-porta-susa.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Torino Porta Susa: Home"
     },
     {
       "name": "crocetta hotels - Ricerca di hotel su Google",
@@ -216,9 +186,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Crocetta",
-      "serper_title": "crocetta hotels - Ricerca di hotel su Google",
-      "booking_com_url": "https://www.booking.com/hotel/it/bilo-crocetta.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "crocetta hotels - Ricerca di hotel su Google"
     },
     {
       "name": "Hotel Torino Centro 3 Stelle con Spa",
@@ -228,9 +196,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Crocetta",
-      "serper_title": "Hotel Torino Centro 3 Stelle con Spa | Hotel Residence Liberty",
-      "booking_com_url": "https://www.booking.com/hotel/it/grandhotelsitea.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Torino Centro 3 Stelle con Spa | Hotel Residence Liberty"
     },
     {
       "name": "Hotels for sale, Veneto, Italy",
@@ -240,9 +206,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Vittorio Veneto",
-      "serper_title": "Hotels for sale, Veneto, Italy",
-      "booking_com_url": "https://www.booking.com/hotel/it/piazza-vittorio-veneto-central-apartment.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotels for sale, Veneto, Italy"
     },
     {
       "name": "THE BEST cheap Vittorio Veneto hotels from £74/night in 2027",
@@ -252,9 +216,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Vittorio Veneto",
-      "serper_title": "THE BEST cheap Vittorio Veneto hotels from £74/night in 2027",
-      "booking_com_url": "https://www.booking.com/hotel/it/look-to.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "THE BEST cheap Vittorio Veneto hotels from £74/night in 2027"
     },
     {
       "name": "Tutti i tipi di camere di Crocetta 3 - Hotels-In-Turin.org",
@@ -264,9 +226,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Torino Crocetta",
-      "serper_title": "Tutti i tipi di camere di Crocetta 3 - Hotels-In-Turin.org",
-      "booking_com_url": "https://www.booking.com/hotel/it/loft-crocetta-torino.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Tutti i tipi di camere di Crocetta 3 - Hotels-In-Turin.org"
     },
     {
       "name": "Hotel Victoria Torino: offerte e recensioni 2026",
@@ -279,7 +239,7 @@
       "serper_title": "Hotel Victoria Torino: offerte e recensioni 2026"
     }
   ],
-  "generated_at": "2026-12-14T07:43:28.157Z",
+  "generated_at": "2026-12-14T07:58:53.292Z",
   "target": 30,
   "ready_count": 0
 }

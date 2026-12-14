@@ -9,9 +9,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova centro storico",
-      "serper_title": "Camere hotel 3 stelle nel centro di Genova",
-      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-genova-city-center.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Camere hotel 3 stelle nel centro di Genova"
     },
     {
       "name": "Hotel vittoria - hotel 3 stelle nel centro di Genova",
@@ -21,9 +19,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova centro storico",
-      "serper_title": "Hotel vittoria - hotel 3 stelle nel centro di Genova",
-      "booking_com_url": "https://www.booking.com/hotel/it/vittoria-rooms.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel vittoria - hotel 3 stelle nel centro di Genova"
     },
     {
       "name": "Hotel Genova centro 3 stelle porto antico acquario",
@@ -33,9 +29,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova centro storico",
-      "serper_title": "Hotel Genova centro 3 stelle porto antico acquario",
-      "booking_com_url": "https://www.booking.com/hotel/it/best-western-porto-antico.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Genova centro 3 stelle porto antico acquario"
     },
     {
       "name": "Hotel 3 stelle a Genova",
@@ -45,9 +39,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova centro storico",
-      "serper_title": "Hotel 3 stelle a Genova",
-      "booking_com_url": "https://www.booking.com/hotel/it/stella-genova.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel 3 stelle a Genova"
     },
     {
       "name": "BW Hotel Porto Antico Genova: prenota online",
@@ -57,9 +49,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Porto Antico",
-      "serper_title": "BW Hotel Porto Antico Genova: prenota online",
-      "booking_com_url": "https://www.booking.com/hotel/it/best-western-porto-antico.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "BW Hotel Porto Antico Genova: prenota online"
     },
     {
       "name": "Best Western Hotel 3 Stelle nel Centro di Genova vicino all'Acquario",
@@ -69,9 +59,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Porto Antico",
-      "serper_title": "Best Western Hotel 3 Stelle nel Centro di Genova vicino all'Acquario",
-      "booking_com_url": "https://www.booking.com/hotel/it/best-western-porto-antico.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Best Western Hotel 3 Stelle nel Centro di Genova vicino all'Acquario"
     },
     {
       "name": "Hotel Porto Antico",
@@ -81,9 +69,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Porto Antico",
-      "serper_title": "Hotel Porto Antico - Sito Ufficiale",
-      "booking_com_url": "https://www.booking.com/hotel/it/casa-del-molo.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Porto Antico - Sito Ufficiale"
     },
     {
       "name": "B&B Hotel GENOVA PRINCIPE vicino alla stazione",
@@ -93,9 +79,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova stazione Principe",
-      "serper_title": "B&B Hotel GENOVA PRINCIPE vicino alla stazione",
-      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-genova.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "B&B Hotel GENOVA PRINCIPE vicino alla stazione"
     },
     {
       "name": "Hotel Cairoli 3 stelle Genova Centro Albergo Genova Hotel Acquario",
@@ -105,9 +89,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova stazione Principe",
-      "serper_title": "Hotel Cairoli 3 stelle Genova Centro Albergo Genova Hotel Acquario",
-      "booking_com_url": "https://www.booking.com/hotel/it/cairoli.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Cairoli 3 stelle Genova Centro Albergo Genova Hotel Acquario"
     },
     {
       "name": "Hotel vicino all'Acquario di Genova",
@@ -117,9 +99,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova caruggi",
-      "serper_title": "Hotel vicino all'Acquario di Genova",
-      "booking_com_url": "https://www.booking.com/hotel/it/il-mezzero-genova.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel vicino all'Acquario di Genova"
     },
     {
       "name": "Hotel Assarotti: L'Hotel nel Cuore di Genova",
@@ -129,9 +109,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova caruggi",
-      "serper_title": "Hotel Assarotti: L'Hotel nel Cuore di Genova",
-      "booking_com_url": "https://www.booking.com/hotel/it/hotelassarotti.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Assarotti: L'Hotel nel Cuore di Genova"
     },
     {
       "name": "Hotel vicino Piazza De Ferrari, Genova",
@@ -141,9 +119,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Piazza De Ferrari",
-      "serper_title": "Hotel vicino Piazza De Ferrari, Genova",
-      "booking_com_url": "https://www.booking.com/hotel/it/de-ferrari-famyly.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel vicino Piazza De Ferrari, Genova"
     },
     {
       "name": "Palazzo Durazzo, l'albergo più straordinario di Genova",
@@ -153,9 +129,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova via del Campo",
-      "serper_title": "Palazzo Durazzo, l'albergo più straordinario di Genova",
-      "booking_com_url": "https://www.booking.com/hotel/it/palazzo-durazzo-suites.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Palazzo Durazzo, l'albergo più straordinario di Genova"
     },
     {
       "name": "Best Western Hotel Porto Antico - Google",
@@ -165,9 +139,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Porto Antico",
-      "serper_title": "Best Western Hotel Porto Antico - Google",
-      "booking_com_url": "https://www.booking.com/hotel/it/best-western-porto-antico.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Best Western Hotel Porto Antico - Google"
     },
     {
       "name": "BW Hotel Metropoli Genova: prenota online",
@@ -177,9 +149,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova caruggi",
-      "serper_title": "BW Hotel Metropoli Genova: prenota online",
-      "booking_com_url": "https://www.booking.com/hotel/it/hotelmetropoligenova.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "BW Hotel Metropoli Genova: prenota online"
     },
     {
       "name": "Albergo Boccadasse - Google Hotel",
@@ -189,9 +159,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Boccadasse",
-      "serper_title": "Albergo Boccadasse - Google Hotel",
-      "booking_com_url": "https://www.booking.com/hotel/it/albergo-boccadasse.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Albergo Boccadasse - Google Hotel"
     },
     {
       "name": "Hotel Brignole",
@@ -249,9 +217,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Via XX Settembre",
-      "serper_title": "Hotel vicino a Via XX Settembre a Genova",
-      "booking_com_url": "https://www.booking.com/hotel/it/centro-genova-via-xx-settembre.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel vicino a Via XX Settembre a Genova"
     },
     {
       "name": "Hotel Suisse Genova: Home",
@@ -261,9 +227,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Via XX Settembre",
-      "serper_title": "Hotel Suisse Genova: Home",
-      "booking_com_url": "https://www.booking.com/hotel/it/meuble-suisse.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Hotel Suisse Genova: Home"
     },
     {
       "name": "Genova Hotel Acquario 3 stelle Genova Hotel Porto Antico Stazione",
@@ -273,9 +237,7 @@
       "place_id": null,
       "discovery_source": "serper",
       "discovery_query": "albergo 3 stelle Genova centro",
-      "serper_title": "Genova Hotel Acquario 3 stelle Genova Hotel Porto Antico Stazione",
-      "booking_com_url": "https://www.booking.com/hotel/it/best-western-porto-antico.it.html",
-      "skipped": "geo_mancante"
+      "serper_title": "Genova Hotel Acquario 3 stelle Genova Hotel Porto Antico Stazione"
     },
     {
       "name": "3-star hotel in Genoa",
@@ -316,9 +278,89 @@
       "discovery_source": "serper",
       "discovery_query": "hotel 3 stelle Genova Via XX Settembre",
       "serper_title": "Hotel Bel Soggiorno Genova | Elegante Albergo in Via XX Settembre"
+    },
+    {
+      "name": "Rooms 3-star hotel in the center of Genoa",
+      "city": "Genova",
+      "website": "https://www.hotelassarotti.it/en/rooms-hotel-genoa/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova centro storico",
+      "serper_title": "Rooms 3-star hotel in the center of Genoa"
+    },
+    {
+      "name": "Hotel Le Tre Stazioni",
+      "city": "Genova",
+      "website": "https://hotelletrestazioni.it/it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova stazione Principe",
+      "serper_title": "Hotel Le Tre Stazioni – Hotel a Genova"
+    },
+    {
+      "name": "Hotel Le Tre Stazioni Genova a 2 stelle • Lounge bar - Hotels-genoa",
+      "city": "Genova",
+      "website": "https://www.hotels-genoa.com/it/property/le-tre-stazioni.html",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova caruggi",
+      "serper_title": "Hotel Le Tre Stazioni Genova a 2 stelle • Lounge bar - Hotels-genoa"
+    },
+    {
+      "name": "Sito Ufficiale di Hotel De Ville a Genova",
+      "city": "Genova",
+      "website": "https://www.hoteldeville.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova via del Campo",
+      "serper_title": "Sito Ufficiale di Hotel De Ville a Genova | Prenota ora"
+    },
+    {
+      "name": "Hotel Genova Liberty",
+      "city": "Genova",
+      "website": "https://www.hotelgenovaliberty.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Via XX Settembre",
+      "serper_title": "Hotel Genova Liberty | Centro Storico di Genova"
+    },
+    {
+      "name": "Hotel Bel Soggiorno - Hotel nel centro di Genova",
+      "city": "Genova",
+      "website": "https://www.belsoggiornohotel.com/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Via XX Settembre",
+      "serper_title": "Hotel Bel Soggiorno - Hotel nel centro di Genova"
+    },
+    {
+      "name": "Hotel Barone Genova",
+      "city": "Genova",
+      "website": "https://www.hotelbaronegenova.it/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Via XX Settembre",
+      "serper_title": "Hotel Barone Genova"
+    },
+    {
+      "name": "I migliori hotel per persone 30 in Genova (da 25 €)",
+      "city": "Genova",
+      "website": "https://tripmakery.com/it/bl/94-1202/hotel-per-30-persone-genova/",
+      "address": null,
+      "place_id": null,
+      "discovery_source": "serper",
+      "discovery_query": "hotel 3 stelle Genova Via XX Settembre",
+      "serper_title": "I migliori hotel per persone 30 in Genova (da 25 €)"
     }
   ],
-  "generated_at": "2026-12-14T07:46:00.641Z",
+  "generated_at": "2026-12-14T07:59:20.416Z",
   "target": 30,
   "ready_count": 2
 }

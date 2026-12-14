@@ -245,7 +245,16 @@
     "guida",
     "filtro",
     "top\\s*10",
-    "wikipedia"
+    "wikipedia",
+    "facebook\\.com",
+    "hotelscombined",
+    "trip\\.com",
+    "skyscanner",
+    "biohotels",
+    "youtube\\.com",
+    "google\\.com/sorry",
+    "hotel-bb\\.com/it/citta",
+    "hotels\\.fyi"
   ],
   "exclude_name_keywords": [
     "4 stelle",
