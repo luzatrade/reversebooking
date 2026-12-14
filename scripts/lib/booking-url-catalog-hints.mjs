@@ -271,4 +271,94 @@ export const BOOKING_URL_HINTS = {
     latitude: 51.5104,
     longitude: -0.1206,
   },
+  "/hotel/it/grand-excelsior-reggio-calabria.it.html": {
+    name: "Grand Hotel Excelsior",
+    city: "Reggio Calabria",
+  },
+  "/hotel/it/continental-reggio-di-calabria.it.html": {
+    name: "Hotel Continental",
+    city: "Reggio Calabria",
+  },
+  "/hotel/it/torrione.it.html": { name: "Hotel Torrione", city: "Reggio Calabria" },
+  "/hotel/it/palace-mascara.it.html": { name: "Palace Mascara", city: "Reggio Calabria" },
+  "/hotel/it/medinblu.it.html": { name: "Medinblu Hotel", city: "Reggio Calabria" },
+  "/hotel/it/lungomare-reggio-calabria.it.html": {
+    name: "Hotel Lungomare",
+    city: "Reggio Calabria",
+  },
+  "/hotel/it/albanuova.it.html": { name: "Hotel Albanuova", city: "Reggio Calabria" },
+  "/hotel/it/e-hotel.it.html": { name: "E-Hotel", city: "Reggio Calabria" },
+  "/hotel/it/lido-reggio-calabria.it.html": { name: "Hotel Lido", city: "Reggio Calabria" },
+  "/hotel/it/miramare-reggio-calabria.it.html": {
+    name: "Hotel Miramare",
+    city: "Reggio Calabria",
+  },
+  "/hotel/it/residencelido.it.html": { name: "Residence Lido", city: "Reggio Calabria" },
+  "/hotel/it/casa-lagana-reggio-calabria.it.html": {
+    name: "Casa Lagana",
+    city: "Reggio Calabria",
+  },
+  "/hotel/it/la-casa-di-giu-reggio-di-calabria.it.html": {
+    name: "La Casa di Giu",
+    city: "Reggio Calabria",
+  },
+  "/hotel/it/town-house-cavour.it.html": {
+    name: "Town House Cavour",
+    city: "Reggio Calabria",
+  },
+  "/hotel/it/rhegion-b-amp-b.it.html": { name: "Rhegion B&B", city: "Reggio Calabria" },
+  "/hotel/it/b-amp-b-del-corso-reggio-calabria.it.html": {
+    name: "B&B del Corso",
+    city: "Reggio Calabria",
+  },
+  "/hotel/it/via-marina-62.it.html": { name: "Via Marina 62", city: "Reggio Calabria" },
+  "/hotel/it/sunset-suites-reggio-calabria.it.html": {
+    name: "Sunset Suites",
+    city: "Reggio Calabria",
+  },
+  "/hotel/it/dimora-dei-bronzi.it.html": {
+    name: "Dimora dei Bronzi",
+    city: "Reggio Calabria",
+  },
+  "/hotel/it/a-due-passi-dal-mare-reggio-calabria.it.html": {
+    name: "A Due Passi dal Mare",
+    city: "Reggio Calabria",
+  },
+  "/hotel/it/central-station-rooms-reggio-calabria.it.html": {
+    name: "Central Station Rooms",
+    city: "Reggio Calabria",
+  },
+  "/hotel/it/royal-palace-reggio-calabria.it.html": {
+    name: "Royal Palace",
+    city: "Reggio Calabria",
+  },
+  "/hotel/it/la-terrazza-sullo-stretto-reggio-calabria.it.html": {
+    name: "La Terrazza sullo Stretto",
+    city: "Reggio Calabria",
+  },
+  "/hotel/it/porto-bolaro-rooms.it.html": {
+    name: "Porto Bolaro Rooms",
+    city: "Reggio Calabria",
+  },
+  "/hotel/it/altafiumara-resort-amp-spa.it.html": {
+    name: "Altafiumara Resort & Spa",
+    city: "Villa San Giovanni",
+  },
+  "/hotel/it/principe-di-scilla.it.html": {
+    name: "Principe di Scilla",
+    city: "Scilla",
+  },
+  "/hotel/it/il-casato-dimore-storiche.it.html": {
+    name: "Il Casato Dimore Storiche",
+    city: "Scilla",
+  },
+  "/hotel/it/le-terrazze-di-scilla.it.html": {
+    name: "Le Terrazze di Scilla",
+    city: "Scilla",
+  },
+  "/hotel/it/b-amp-b-chianalea-54.it.html": { name: "B&B Chianalea 54", city: "Scilla" },
+  "/hotel/it/capo-sperone-resort.it.html": {
+    name: "Capo Sperone Resort",
+    city: "Scilla",
+  },
 };

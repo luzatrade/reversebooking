@@ -14,6 +14,12 @@ const DEST_CONTEXT_IT = {
     "a Rimini tra lungomare, centro storico e la zona fiere/congressuale: collegamenti rapidi verso il mare e le vie dello shopping",
   Sutrio:
     "in alta Carnia presso Sutrio, tra boschi, malghe e i borghi di montagna del Friuli: punto di partenza per escursioni e gastronomia locale",
+  "Reggio Calabria":
+    "sul lungomare di Reggio Calabria, tra Museo Archeologico, Villa Comunale e il Lungomare Falcomatà verso la Stazione: base per il Metromare e le Grotte di Castelcucco",
+  Scilla:
+    "a Scilla sul Tirreno, tra Chianalea, il Castello Ruffo e le spiagge verso il Faro: ideale per mare, pesce spada e gite verso Reggio Calabria e la Costa Viola",
+  "Villa San Giovanni":
+    "sulla costa dello Stretto presso Villa San Giovanni, tra porto, traghettamento e le rive dell'Aspromonte: comodo per Messina e le Calabrie costiere",
 };
 
 const DEST_CONTEXT_EN = {
@@ -27,6 +33,12 @@ const DEST_CONTEXT_EN = {
     "in Rimini between the Adriatic coast, the historic centre and the trade-fair district, with quick links to the beach and city walks",
   Sutrio:
     "in Carnia at Sutrio among woodlands, alpine pastures and mountain villages in Friuli, a base for hiking and local food routes",
+  "Reggio Calabria":
+    "on Reggio Calabria's seafront near the Archaeological Museum, Villa Comunale and Falcomatà promenade toward the station, handy for Metromare and coastal walks",
+  Scilla:
+    "in Scilla on the Tyrrhenian coast between Chianalea, Ruffo Castle and beaches toward the lighthouse, ideal for seafood and trips along the Violet Coast",
+  "Villa San Giovanni":
+    "on the Strait coast at Villa San Giovanni near the ferry port and Aspromonte slopes, practical for Sicily crossings and coastal Calabria",
 };
 
 function words(t) {

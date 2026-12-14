@@ -816,6 +816,66 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/europa-tyrol.it.html",
   "le-parc-hotel-obernai":
     "https://www.booking.com/hotel/fr/le-parc-obernai.it.html",
+  "grand-hotel-excelsior-reggio-calabria-2":
+    "https://www.booking.com/hotel/it/grand-excelsior-reggio-calabria.it.html",
+  "hotel-continental-reggio-calabria-2":
+    "https://www.booking.com/hotel/it/continental-reggio-di-calabria.it.html",
+  "hotel-torrione-reggio-calabria":
+    "https://www.booking.com/hotel/it/torrione.it.html",
+  "palace-mascara-reggio-calabria":
+    "https://www.booking.com/hotel/it/palace-mascara.it.html",
+  "medinblu-hotel-reggio-calabria":
+    "https://www.booking.com/hotel/it/medinblu.it.html",
+  "hotel-lungomare-reggio-calabria":
+    "https://www.booking.com/hotel/it/lungomare-reggio-calabria.it.html",
+  "hotel-albanuova-reggio-calabria-2":
+    "https://www.booking.com/hotel/it/albanuova.it.html",
+  "e-hotel-reggio-calabria":
+    "https://www.booking.com/hotel/it/e-hotel.it.html",
+  "hotel-lido-reggio-calabria":
+    "https://www.booking.com/hotel/it/lido-reggio-calabria.it.html",
+  "hotel-miramare-reggio-calabria":
+    "https://www.booking.com/hotel/it/miramare-reggio-calabria.it.html",
+  "residence-lido-reggio-calabria":
+    "https://www.booking.com/hotel/it/residencelido.it.html",
+  "casa-lagana-reggio-calabria":
+    "https://www.booking.com/hotel/it/casa-lagana-reggio-calabria.it.html",
+  "la-casa-di-giu-reggio-calabria":
+    "https://www.booking.com/hotel/it/la-casa-di-giu-reggio-di-calabria.it.html",
+  "town-house-cavour-reggio-calabria":
+    "https://www.booking.com/hotel/it/town-house-cavour.it.html",
+  "rhegion-b-b-reggio-calabria":
+    "https://www.booking.com/hotel/it/rhegion-b-amp-b.it.html",
+  "b-b-del-corso-reggio-calabria":
+    "https://www.booking.com/hotel/it/b-amp-b-del-corso-reggio-calabria.it.html",
+  "via-marina-62-reggio-calabria":
+    "https://www.booking.com/hotel/it/via-marina-62.it.html",
+  "sunset-suites-reggio-calabria":
+    "https://www.booking.com/hotel/it/sunset-suites-reggio-calabria.it.html",
+  "dimora-dei-bronzi-reggio-calabria":
+    "https://www.booking.com/hotel/it/dimora-dei-bronzi.it.html",
+  "a-due-passi-dal-mare-reggio-calabria":
+    "https://www.booking.com/hotel/it/a-due-passi-dal-mare-reggio-calabria.it.html",
+  "central-station-rooms-reggio-calabria":
+    "https://www.booking.com/hotel/it/central-station-rooms-reggio-calabria.it.html",
+  "royal-palace-reggio-calabria":
+    "https://www.booking.com/hotel/it/royal-palace-reggio-calabria.it.html",
+  "la-terrazza-sullo-stretto-reggio-calabria":
+    "https://www.booking.com/hotel/it/la-terrazza-sullo-stretto-reggio-calabria.it.html",
+  "porto-bolaro-rooms-reggio-calabria":
+    "https://www.booking.com/hotel/it/porto-bolaro-rooms.it.html",
+  "altafiumara-resort-spa-villa-san-giovanni-2":
+    "https://www.booking.com/hotel/it/altafiumara-resort-amp-spa.it.html",
+  "principe-di-scilla":
+    "https://www.booking.com/hotel/it/principe-di-scilla.it.html",
+  "il-casato-dimore-storiche-scilla":
+    "https://www.booking.com/hotel/it/il-casato-dimore-storiche.it.html",
+  "le-terrazze-di-scilla":
+    "https://www.booking.com/hotel/it/le-terrazze-di-scilla.it.html",
+  "b-b-chianalea-54-scilla":
+    "https://www.booking.com/hotel/it/b-amp-b-chianalea-54.it.html",
+  "capo-sperone-resort-scilla":
+    "https://www.booking.com/hotel/it/capo-sperone-resort.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -1083,4 +1143,34 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "the-savoy-london",
   "hotel-europa-tyrol-levico-terme",
   "le-parc-hotel-obernai",
+  "grand-hotel-excelsior-reggio-calabria-2",
+  "hotel-continental-reggio-calabria-2",
+  "hotel-torrione-reggio-calabria",
+  "palace-mascara-reggio-calabria",
+  "medinblu-hotel-reggio-calabria",
+  "hotel-lungomare-reggio-calabria",
+  "hotel-albanuova-reggio-calabria-2",
+  "e-hotel-reggio-calabria",
+  "hotel-lido-reggio-calabria",
+  "hotel-miramare-reggio-calabria",
+  "residence-lido-reggio-calabria",
+  "casa-lagana-reggio-calabria",
+  "la-casa-di-giu-reggio-calabria",
+  "town-house-cavour-reggio-calabria",
+  "rhegion-b-b-reggio-calabria",
+  "b-b-del-corso-reggio-calabria",
+  "via-marina-62-reggio-calabria",
+  "sunset-suites-reggio-calabria",
+  "dimora-dei-bronzi-reggio-calabria",
+  "a-due-passi-dal-mare-reggio-calabria",
+  "central-station-rooms-reggio-calabria",
+  "royal-palace-reggio-calabria",
+  "la-terrazza-sullo-stretto-reggio-calabria",
+  "porto-bolaro-rooms-reggio-calabria",
+  "altafiumara-resort-spa-villa-san-giovanni-2",
+  "principe-di-scilla",
+  "il-casato-dimore-storiche-scilla",
+  "le-terrazze-di-scilla",
+  "b-b-chianalea-54-scilla",
+  "capo-sperone-resort-scilla",
 ]);
