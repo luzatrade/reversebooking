@@ -746,6 +746,16 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/houses-in-dreams.it.html",
   "hotel-san-felice-a-bologna-hotel-san-felice-3-stelle-in-bologna":
     "https://www.booking.com/hotel/it/san-felice.it.html",
+  "hotel-olaga-valdaora":
+    "https://www.booking.com/hotel/it/olaga.it.html",
+  "hotel-clelia-ustica":
+    "https://www.booking.com/hotel/it/clelia-isola-di-ustica.it.html",
+  "hotel-arcobaleno-fai-della-paganella":
+    "https://www.booking.com/hotel/it/arcobaleno-fai-della-paganella.it.html",
+  "hotel-constellation-rimini":
+    "https://www.booking.com/hotel/it/constellation-rimini.it.html",
+  "hotel-enzo-moro-sutrio":
+    "https://www.booking.com/hotel/it/enzo-moro-sutrio.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -978,4 +988,9 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "hotel-3-stelle-roma",
   "royal-central-room-bologna",
   "hotel-san-felice-a-bologna-hotel-san-felice-3-stelle-in-bologna",
+  "hotel-olaga-valdaora",
+  "hotel-clelia-ustica",
+  "hotel-arcobaleno-fai-della-paganella",
+  "hotel-constellation-rimini",
+  "hotel-enzo-moro-sutrio",
 ]);

@@ -14,7 +14,7 @@ Flusso ufficiale HotelsDrop per onboarding **hotel in centro** (batch urban 3★
 
 | Step | Comando |
 |------|---------|
-| Singola struttura (manuale) | JSON in `data/urban-3star-30/manual-*.json` → `node scripts/import-urban-hotels.mjs --file …` |
+| Singola struttura (manuale) | JSON in `data/booking-first/manual-*.json` o `data/urban-3star-30/manual-*.json` → `node scripts/enrich-booking-first-manual.mjs --file …` → `node scripts/import-urban-hotels.mjs --file …` |
 | Pipeline per città | `./scripts/run-urban-3star-pipeline-city.sh "Roma"` |
 | Discover / enrich / describe | `node scripts/batch-urban-3star-30.mjs --discover \| --enrich \| --describe --city …` |
 | Reset tentativi | `node scripts/reset-urban-3star-skips.mjs --reason no_booking,geo_mancante` |

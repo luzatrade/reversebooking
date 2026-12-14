@@ -223,11 +223,14 @@ async function main() {
 
   const sb = createClient(url, serviceKey, { auth: { persistSession: false } });
   const usedSlugs = await loadUsedSlugs(sb);
-  const cityIstat = await resolveCityIstat(sb, raw.city);
+  const defaultCityIstat =
+    raw.city && raw.city !== "mixed" ? await resolveCityIstat(sb, raw.city) : null;
   const imported = [];
 
   for (const [i, hotel] of hotels.entries()) {
     console.log(`\n[${i + 1}/${hotels.length}] ${hotel.name}`);
+    const cityIstat =
+      (await resolveCityIstat(sb, hotel.city)) ?? defaultCityIstat;
     const pid = placeId(hotel);
     const baseRow = {
       place_id: pid,
