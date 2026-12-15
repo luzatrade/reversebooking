@@ -19,9 +19,6 @@ export const RANDOM_ONBOARDING_POOL = 320;
 export const RANDOM_ONBOARDING_SHOW = 40;
 export const RANDOM_REGISTERED_SHOW = 20;
 export const SHOWCASE_REQUESTS_POOL = 1000;
-/** Rolling window for the homepage vertical “new in catalog” strip. */
-export const RECENT_SHOWCASE_DAYS = 7;
-export const RECENT_SHOWCASE_LIMIT = 48;
 
 const PUBLIC_ONBOARDING_STATUS_SET = new Set<string>([
   "unclaimed",
@@ -65,8 +62,6 @@ export type ShowcaseHomeHotel = {
 export type ShowcaseHomeInitialData = {
   requests: ShowcaseTravelRequest[];
   hotels: ShowcaseHomeHotel[];
-  /** Onboarding structures created within RECENT_SHOWCASE_DAYS (newest first). */
-  recentHotels: ShowcaseHomeHotel[];
   structureOffers: CatalogOfferListItem[];
   agencyOffers: CatalogOfferListItem[];
   catalogTotalCount: number;
@@ -324,78 +319,6 @@ export async function fetchShowcaseStructures(
   return shuffleItems([...onboardingMapped, ...registeredMapped]);
 }
 
-function recentShowcaseCutoffIso(now = new Date()) {
-  return new Date(now.getTime() - RECENT_SHOWCASE_DAYS * 24 * 60 * 60 * 1000).toISOString();
-}
-
-/** Newest onboarding structures for the vertical homepage strip (not shuffled). */
-export async function fetchRecentShowcaseStructures(
-  options: FetchShowcaseStructuresOptions = {},
-): Promise<ShowcaseHomeHotel[]> {
-  const admin = createServiceRoleClient();
-  if (!admin) return [];
-
-  const cityName = options.cityName?.trim() ?? "";
-  const hasCity = Boolean(cityName);
-  const cutoff = recentShowcaseCutoffIso();
-
-  const { error: descriptionEnProbeError } = await admin
-    .from("onboarding_hotels")
-    .select("description_en")
-    .limit(1);
-  const descriptionEnAvailable = !isMissingColumnError(descriptionEnProbeError, "description_en");
-
-  const onboardingSelect = descriptionEnAvailable ? ONBOARDING_SELECT : ONBOARDING_SELECT_LEGACY;
-
-  let query = admin
-    .from("onboarding_hotels")
-    .select(onboardingSelect)
-    .gte("created_at", cutoff)
-    .order("created_at", { ascending: false })
-    .limit(RECENT_SHOWCASE_LIMIT * 3);
-
-  if (hasCity) {
-    const names = onboardingCitySearchNames({
-      cityId: options.cityId,
-      cityName,
-      countryCode: options.countryCode,
-    });
-    query = query.or(supabaseCityNameOrFilter(names));
-  }
-
-  const { data, error } = await query;
-  if (error) {
-    console.error("[showcase] recent onboarding_hotels query failed:", error.message);
-    return [];
-  }
-
-  const { data: linkedRows } = await admin
-    .from("hotel_accounts")
-    .select("onboarding_hotel_id")
-    .eq("account_status", "active")
-    .eq("subscription_active", true)
-    .not("onboarding_hotel_id", "is", null);
-  const linkedOnboardingIds = new Set((linkedRows ?? []).map((row) => String(row.onboarding_hotel_id)));
-
-  const mapped: ShowcaseHomeHotel[] = [];
-  for (const row of (data ?? []) as unknown as Array<Parameters<typeof mapOnboardingRow>[0] & { status?: string | null }>) {
-    const status = String(row.status ?? "unclaimed").toLowerCase();
-    if (!PUBLIC_ONBOARDING_STATUS_SET.has(status)) continue;
-    if (linkedOnboardingIds.has(String(row.id))) continue;
-    if (!row.nome?.trim() || !row.city_name?.trim()) continue;
-    if (!(row as { seo_indexable?: boolean }).seo_indexable) continue;
-    mapped.push(
-      mapOnboardingRow({
-        ...row,
-        description_en: descriptionEnAvailable ? ((row as { description_en?: string | null }).description_en ?? null) : null,
-      }),
-    );
-    if (mapped.length >= RECENT_SHOWCASE_LIMIT) break;
-  }
-
-  return mapped;
-}
-
 function isShowcaseVisibleAfterAcceptance(acceptedAtIso: string, now = new Date()) {
   const until = new Date(acceptedAtIso).getTime() + 24 * 60 * 60 * 1000;
   return now.getTime() < until;
@@ -429,12 +352,11 @@ export async function fetchShowcaseHomeInitialData(): Promise<ShowcaseHomeInitia
   }
 
   try {
-    const [requests, acceptedIds, hotels, recentHotels, structureOffers, agencyOffers, catalogTotalCount, activeRequestTotalCount] =
+    const [requests, acceptedIds, hotels, structureOffers, agencyOffers, catalogTotalCount, activeRequestTotalCount] =
       await Promise.all([
         fetchShowcaseTravelRequests(SHOWCASE_REQUESTS_POOL),
         fetchRecentlyAcceptedRequestIds(),
         fetchShowcaseStructures(),
-        fetchRecentShowcaseStructures(),
         fetchRandomCatalogOffers("hotel_vacancy", 12),
         fetchRandomCatalogOffers("agency_package", 12),
         fetchCatalogStructureCount(),
@@ -452,7 +374,6 @@ export async function fetchShowcaseHomeInitialData(): Promise<ShowcaseHomeInitia
         .sort((a, b) => new Date(b.created_at).getTime() - new Date(a.created_at).getTime())
         .slice(0, SHOWCASE_REQUESTS_POOL),
       hotels,
-      recentHotels,
       structureOffers,
       agencyOffers,
       catalogTotalCount,

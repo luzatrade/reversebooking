@@ -232,9 +232,6 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
   const searchParams = useSearchParams();
   const [requests, setRequests] = useState<TravelRequest[]>(() => (initialData?.requests as TravelRequest[]) ?? []);
   const [hotels, setHotels] = useState<HotelAccount[]>(() => initialData?.hotels.map(mapInitialHotel) ?? []);
-  const [recentHotels, setRecentHotels] = useState<HotelAccount[]>(
-    () => initialData?.recentHotels?.map(mapInitialHotel) ?? [],
-  );
   const [offers, setOffers] = useState<Offer[]>([]);
   const [viewer, setViewer] = useState<Viewer>({
     userId: null,
@@ -527,15 +524,9 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
         }
         const query = params.toString();
         const res = await fetch(query ? `/api/showcase/structures?${query}` : "/api/showcase/structures");
-        const json = (await res.json()) as {
-          hotels?: ShowcaseHomeHotel[];
-          recentHotels?: ShowcaseHomeHotel[];
-          structureCount?: number;
-        };
+        const json = (await res.json()) as { hotels?: ShowcaseHomeHotel[]; structureCount?: number };
         if (cancelled) return;
         const rows = Array.isArray(json.hotels) ? json.hotels : [];
-        const recentRows = Array.isArray(json.recentHotels) ? json.recentHotels : [];
-        setRecentHotels(recentRows.map(mapInitialHotel));
         setHotels((prev) => {
           const fetched = rows.map(mapInitialHotel);
           const byId = new Map(fetched.map((hotel) => [hotel.id, hotel]));
@@ -607,10 +598,6 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
     if (!match) return visibleHotels;
     return [match, ...visibleHotels.filter((hotel) => hotel.id !== focusedHotelId)];
   }, [visibleHotels, focusedHotelId]);
-  const displayRecentHotels = useMemo(
-    () => recentHotels.filter((h) => h.provider_kind !== "agency").filter(matchesSelectedCity),
-    [recentHotels, selectedCity.city_id, selectedCity.city_name, selectedCity.country_code],
-  );
   const visibleAgencies = useMemo(() => hotels.filter((h) => h.provider_kind === "agency").filter(matchesSelectedCity), [hotels, selectedCity.city_id, selectedCity.city_name, selectedCity.country_code]);
   const isHotel = viewer.role === "hotel" && Boolean(viewer.hotelAccountId);
   const displayRequests = useMemo(() => {
@@ -731,7 +718,7 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
       });
   const structuresCatalogHref = cityDestinationHref;
 
-  function renderHotelCard(hotel: HotelAccount, layout: "compact" | "dense" | "vertical" = "compact") {
+  function renderHotelCard(hotel: HotelAccount, layout: "compact" | "dense" = "compact") {
     const bookingAffiliateHref = getCjBookingAffiliateHrefForStructureSlug(hotel.slug);
     const country = countryLabel(hotel.country_code);
     const locationLine = `${structureTypeLabels[hotel.structure_type]} · ${hotel.city_name}${country ? `, ${country}` : ""}`;
@@ -749,50 +736,6 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
       },
       locale,
     );
-
-    if (layout === "vertical") {
-      return (
-        <article
-          key={hotel.id}
-          data-showcase-recent-hotel-id={hotel.id}
-          className={cn(
-            "flex shrink-0 snap-start flex-col overflow-hidden rounded-xl border bg-white shadow-sm transition hover:shadow-md",
-            hotel.id === focusedHotelId ? "border-[#c2410c] ring-2 ring-[#c2410c]/30" : "border-zinc-200/90",
-          )}
-        >
-          <Link href={profileHref} className="block">
-            {hotel.main_photo_url ? (
-              <img
-                src={hotel.main_photo_url}
-                alt={hotel.property_name}
-                className="aspect-[3/4] w-full object-cover"
-              />
-            ) : (
-              <div className="flex aspect-[3/4] w-full items-center justify-center bg-zinc-100 text-zinc-400">
-                <Building2 className="h-8 w-8" />
-              </div>
-            )}
-          </Link>
-          <div className="flex flex-1 flex-col p-2.5 sm:p-3">
-            <Link
-              href={profileHref}
-              className="line-clamp-2 text-sm font-semibold leading-snug text-zinc-900 hover:text-[#0f4c81]"
-            >
-              {hotel.property_name}
-            </Link>
-            <p className="mt-1 line-clamp-1 text-[11px] text-zinc-500">{locationLine}</p>
-            <div className="mt-2 flex flex-wrap gap-1.5">
-              <Link href={profileHref} className="rounded-full bg-[#e8f0f8] px-2.5 py-1 text-[10px] font-bold text-[#0f4c81]">
-                {t.showcase.cardProfile}
-              </Link>
-            </div>
-            {bookingAffiliateHref ? (
-              <BookingPartnerCta href={bookingAffiliateHref} locale={locale} variant="card" className="mt-2" />
-            ) : null}
-          </div>
-        </article>
-      );
-    }
 
     if (layout === "dense") {
       return (
@@ -1053,29 +996,6 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
         ) : null}
         {!hotelsLoading ? displayHotels.map((hotel) => renderHotelCard(hotel, "dense")) : null}
       </HorizontalSlider>
-
-      {displayRecentHotels.length > 0 || hotelsLoading ? (
-        <HorizontalSlider
-          sectionId="showcase-recent-structures"
-          title={t.showcase.recentStructuresTitle}
-          subtitle={t.showcase.recentStructuresSubtitle}
-          itemCount={!hotelsLoading ? displayRecentHotels.length : 0}
-          hideNavigation
-          denseGrid
-        >
-          {hotelsLoading ? (
-            <div className="w-full rounded-2xl border border-zinc-200 bg-white p-6 text-sm text-zinc-500">
-              {t.showcase.loadingRecentStructures}
-            </div>
-          ) : null}
-          {!hotelsLoading && displayRecentHotels.length === 0 ? (
-            <div className="w-full rounded-2xl border border-dashed border-zinc-300 bg-white p-8 text-center text-sm text-zinc-500">
-              {t.showcase.noRecentStructures}
-            </div>
-          ) : null}
-          {!hotelsLoading ? displayRecentHotels.map((hotel) => renderHotelCard(hotel, "vertical")) : null}
-        </HorizontalSlider>
-      ) : null}
 
       <HorizontalSlider
         sectionId="showcase-requests"
