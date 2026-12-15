@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { fetchCatalogStructureCount } from "@/lib/showcase/catalogCounts";
-import { fetchRecentShowcaseStructures, fetchShowcaseStructures } from "@/lib/showcase/homeData";
+import { fetchShowcaseStructures } from "@/lib/showcase/homeData";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -13,12 +13,11 @@ export async function GET(request: Request) {
   const cityOptions = { cityId, cityName, countryCode };
 
   try {
-    const [hotels, recentHotels, structureCount] = await Promise.all([
+    const [hotels, structureCount] = await Promise.all([
       fetchShowcaseStructures(cityOptions),
-      fetchRecentShowcaseStructures(cityOptions),
       fetchCatalogStructureCount(cityOptions),
     ]);
-    return NextResponse.json({ hotels, recentHotels, structureCount });
+    return NextResponse.json({ hotels, structureCount });
   } catch (err) {
     return NextResponse.json(
       { error: err instanceof Error ? err.message : "Impossibile caricare le strutture" },
