@@ -44,6 +44,8 @@ import { structureProfileHref } from "@/lib/showcase/structureExploreLinks";
 import { buildDestinationSlug } from "@/lib/seo/city-canonical";
 import { mergeHubHomepageTranslations } from "@/lib/seo/hub-homepage-ui";
 import { getStructureCardSecondaryLine } from "@/lib/seo/structure-card-hint";
+import { buildCatalogListFilterSearchParams } from "@/lib/seo/catalog-filter";
+import { SHOWCASE_HOME_STRUCTURE_LIMIT } from "@/lib/showcase/home-structure-preview";
 
 function isShowcaseVisibleAfterAcceptance(acceptedAtIso: string, now = new Date()) {
   const until = new Date(acceptedAtIso).getTime() + 24 * 60 * 60 * 1000;
@@ -598,6 +600,12 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
     if (!match) return visibleHotels;
     return [match, ...visibleHotels.filter((hotel) => hotel.id !== focusedHotelId)];
   }, [visibleHotels, focusedHotelId]);
+  const previewHotels = useMemo(() => {
+    const sorted = [...displayHotels].sort((a, b) =>
+      a.property_name.localeCompare(b.property_name, "it", { sensitivity: "base" }),
+    );
+    return sorted.slice(0, SHOWCASE_HOME_STRUCTURE_LIMIT);
+  }, [displayHotels]);
   const visibleAgencies = useMemo(() => hotels.filter((h) => h.provider_kind === "agency").filter(matchesSelectedCity), [hotels, selectedCity.city_id, selectedCity.city_name, selectedCity.country_code]);
   const isHotel = viewer.role === "hotel" && Boolean(viewer.hotelAccountId);
   const displayRequests = useMemo(() => {
@@ -706,6 +714,24 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
   }
 
   const structureCatalogCount = hasSelectedCity ? (cityStructureCount ?? displayHotels.length) : catalogTotalCount;
+  const showCatalogExpandCta = !hotelsLoading && structureCatalogCount > previewHotels.length;
+  const structuresCatalogHref = useMemo(() => {
+    const base = catalogPublicPath(locale);
+    if (!hasSelectedCity) return base;
+    const params = buildCatalogListFilterSearchParams({
+      cityName: selectedCity.city_name,
+      cityId: selectedCity.city_id,
+      countryCode: selectedCity.country_code,
+    });
+    const query = params.toString();
+    return query ? `${base}?${query}` : base;
+  }, [
+    hasSelectedCity,
+    locale,
+    selectedCity.city_id,
+    selectedCity.city_name,
+    selectedCity.country_code,
+  ]);
   const structuresSliderTitle = hasSelectedCity
     ? hotelsLoading
       ? formatMessage(t.showcase.structuresAtCityLoading, { city: selectedCity.city_name })
@@ -716,7 +742,6 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
     : formatMessage(t.showcase.featuredStructuresCatalogTitle, {
         total: structureCatalogCount.toLocaleString(locale === "en" ? "en-GB" : "it-IT"),
       });
-  const structuresCatalogHref = hasSelectedCity ? cityDestinationHref : catalogPublicPath(locale);
 
   function renderHotelCard(hotel: HotelAccount, layout: "compact" | "dense" = "compact") {
     const bookingAffiliateHref = getCjBookingAffiliateHrefForStructureSlug(hotel.slug);
@@ -966,15 +991,32 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
         </section>
       </div>
 <div className="relative z-0 mx-auto flex max-w-7xl flex-col gap-6 px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
-      <HorizontalSlider
-        sectionId="showcase-structures"
-        title={structuresSliderTitle}
-        subtitle={t.showcase.featuredHotelsSubtitle}
-        itemCount={!hotelsLoading ? displayHotels.length : 0}
-        hideNavigation
-        denseGrid
-        footer={
-          !hotelsLoading && structureCatalogCount > 0 ? (
+      <section id="showcase-structures" className="space-y-4" aria-labelledby="showcase-structures-heading">
+        <header className="space-y-1">
+          <h2 id="showcase-structures-heading" className="text-xl font-bold tracking-tight text-[#0f4c81] sm:text-2xl">
+            {structuresSliderTitle}
+          </h2>
+          <p className="text-sm text-zinc-600">{t.showcase.featuredHotelsSubtitle}</p>
+        </header>
+        {hotelsLoading ? (
+          <div className="w-full rounded-2xl border border-zinc-200 bg-white p-6 text-sm text-zinc-500">
+            {t.showcase.loadingStructures}
+          </div>
+        ) : null}
+        {!hotelsLoading && previewHotels.length === 0 ? (
+          <div className="w-full rounded-2xl border border-dashed border-zinc-300 bg-white p-8 text-center text-sm text-zinc-500">
+            {hasSelectedCity
+              ? formatMessage(t.showcase.noStructuresFoundInCity, { city: selectedCity.city_name })
+              : t.showcase.noStructuresFound}
+          </div>
+        ) : null}
+        {!hotelsLoading && previewHotels.length > 0 ? (
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {previewHotels.map((hotel) => renderHotelCard(hotel, "dense"))}
+          </div>
+        ) : null}
+        {showCatalogExpandCta ? (
+          <div className="flex justify-center pt-1">
             <Link
               href={structuresCatalogHref}
               className="inline-flex items-center justify-center rounded-full bg-[#0f4c81] px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[#0d4373]"
@@ -983,19 +1025,9 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
                 ? formatMessage(t.showcase.exploreCityCatalogCta, { city: selectedCity.city_name })
                 : t.showcase.exploreCatalogCta}
             </Link>
-          ) : null
-        }
-      >
-        {hotelsLoading ? <div className="w-full rounded-2xl border border-zinc-200 bg-white p-6 text-sm text-zinc-500">{t.showcase.loadingStructures}</div> : null}
-        {!hotelsLoading && displayHotels.length === 0 ? (
-          <div className="w-full rounded-2xl border border-dashed border-zinc-300 bg-white p-8 text-center text-sm text-zinc-500">
-            {hasSelectedCity
-              ? formatMessage(t.showcase.noStructuresFoundInCity, { city: selectedCity.city_name })
-              : t.showcase.noStructuresFound}
           </div>
         ) : null}
-        {!hotelsLoading ? displayHotels.map((hotel) => renderHotelCard(hotel, "dense")) : null}
-      </HorizontalSlider>
+      </section>
 
       <HorizontalSlider
         sectionId="showcase-requests"
