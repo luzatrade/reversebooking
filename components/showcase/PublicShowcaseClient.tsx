@@ -24,7 +24,7 @@ import { RoleAlertBells } from "@/components/notifications/RoleAlertBells";
 import { topbarAuthLinkClass, topbarAuthPrimaryClass } from "@/components/navigation/topbarStyles";
 import { formatAdvertiserPublicName, oneAdvertiserProfile } from "@/lib/advertiser/publicName";
 import { formatMessage } from "@/lib/i18n/format";
-import { destinationPublicPath, localizedPath } from "@/lib/i18n/routing";
+import { catalogPublicPath, destinationPublicPath, localizedPath } from "@/lib/i18n/routing";
 import { POPULAR_DESTINATION_CITIES } from "@/lib/seo/popular-destinations";
 import { BookingPromoHomeBanner } from "@/components/partners/BookingPromoHomeBanner";
 import { DaytripHomeBanner } from "@/components/partners/DaytripHomeBanner";
@@ -716,7 +716,7 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
     : formatMessage(t.showcase.featuredStructuresCatalogTitle, {
         total: structureCatalogCount.toLocaleString(locale === "en" ? "en-GB" : "it-IT"),
       });
-  const structuresCatalogHref = cityDestinationHref;
+  const structuresCatalogHref = hasSelectedCity ? cityDestinationHref : catalogPublicPath(locale);
 
   function renderHotelCard(hotel: HotelAccount, layout: "compact" | "dense" = "compact") {
     const bookingAffiliateHref = getCjBookingAffiliateHrefForStructureSlug(hotel.slug);

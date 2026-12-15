@@ -51,10 +51,21 @@ const GLOSSARY_SEGMENT: Record<Locale, string> = {
   es: "glossary",
 };
 
+const CATALOG_SEGMENT: Record<Locale, string> = {
+  it: "catalogo",
+  en: "catalog",
+  de: "catalog",
+  zh: "catalog",
+  es: "catalog",
+};
+
+const CATALOG_SEGMENTS = new Set<string>(Object.values(CATALOG_SEGMENT));
+
 const LOCALE_PREFIX_PATTERN = new RegExp(`^/(${supportedLocales.join("|")})(/.*)?$`);
 
 const PUBLIC_SEO_PREFIXES = [
   "/destinazioni",
+  "/catalogo",
   "/hotel",
   "/cos-e-hotelsdrop",
   "/contatti",
@@ -121,6 +132,9 @@ function translateExternalSegment(segment: string, locale: Locale, toInternal: b
   if (segment === GLOSSARY_SEGMENT.it || segment === GLOSSARY_SEGMENT.en) {
     return toInternal ? GLOSSARY_SEGMENT.it : GLOSSARY_SEGMENT[locale];
   }
+  if (CATALOG_SEGMENTS.has(segment)) {
+    return toInternal ? CATALOG_SEGMENT.it : CATALOG_SEGMENT[locale];
+  }
   return segment;
 }
 
@@ -137,6 +151,8 @@ function externalPathFromInternal(internalPath: string, locale: Locale): string 
     if (parts[1]) parts[1] = guideSlugForLocale(parts[1], locale === "it" ? "it" : "en");
   } else if (parts[0] === "glossario") {
     parts[0] = GLOSSARY_SEGMENT[locale];
+  } else if (parts[0] === "catalogo") {
+    parts[0] = CATALOG_SEGMENT[locale];
   }
   return `/${parts.join("/")}`;
 }
@@ -208,6 +224,10 @@ export function switchLocalePath(pathname: string, targetLocale: Locale): string
   if (parsed) return localizedPath(targetLocale, parsed.internalPath);
   if (isPublicSeoPath(pathname)) return localizedPath(targetLocale, pathname);
   return localizedPath(targetLocale, "/");
+}
+
+export function catalogPublicPath(locale: Locale = DEFAULT_LOCALE): string {
+  return localizedPath(locale, "/catalogo");
 }
 
 export function destinationPublicPath(citySlugOrName: string, locale: Locale = DEFAULT_LOCALE): string {
