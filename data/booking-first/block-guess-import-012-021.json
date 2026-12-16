@@ -1,0 +1,1460 @@
+{
+  "imported_at": "2026-12-16T04:45:53.120Z",
+  "added": [
+    {
+      "slug": "la-maison-casamassima",
+      "url": "https://www.booking.com/hotel/it/la-maison-casamassima.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "palace-b-b-acquaviva-delle-fonti",
+      "url": "https://www.booking.com/hotel/it/palace-b-b-acquaviva-delle-fonti.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "pumo-home-apulian-luxury-rooms-acquaviva-delle-fonti",
+      "url": "https://www.booking.com/hotel/it/pumo-home-apulian-luxury-rooms-acquaviva-delle-fonti.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "supriani-luxury-bed-breakfast-acquaviva-delle-fonti",
+      "url": "https://www.booking.com/hotel/it/supriani-luxury-bed-breakfast-acquaviva-delle-fonti.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "agriturismo-aqua-viva-acquaviva-picena",
+      "url": "https://www.booking.com/hotel/it/agriturismo-aqua-viva-acquaviva-picena.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "b-b-il-giardino-mediterraneo-acquaviva-picena",
+      "url": "https://www.booking.com/hotel/it/b-b-il-giardino-mediterraneo-acquaviva-picena.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "b-b-verdemare-acquaviva-picena",
+      "url": "https://www.booking.com/hotel/it/b-b-verdemare-acquaviva-picena.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "hotel-oviv-la-dimora-del-borgo-acquaviva-picena",
+      "url": "https://www.booking.com/hotel/it/hotel-oviv-la-dimora-del-borgo-acquaviva-picena.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "b-b-acquaviva-acquaviva-platani",
+      "url": "https://www.booking.com/hotel/it/b-b-acquaviva-acquaviva-platani.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "casa-paradiso-ospitalita-diffusa-acquaviva-platani",
+      "url": "https://www.booking.com/hotel/it/casa-paradiso-ospitalita-diffusa-acquaviva-platani.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "tenuta-lanza-il-mulino-acquaviva-platani",
+      "url": "https://www.booking.com/hotel/it/tenuta-lanza-il-mulino-acquaviva-platani.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "agriturismo-antico-frantoio-salmeri-acquedolci",
+      "url": "https://www.booking.com/hotel/it/agriturismo-antico-frantoio-salmeri-acquedolci.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "agriturismo-la-valle-degli-ulivi-nebrodi-acquedolci",
+      "url": "https://www.booking.com/hotel/it/agriturismo-la-valle-degli-ulivi-nebrodi-acquedolci.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "agriturismo-villa-ortoleva-acquedolci",
+      "url": "https://www.booking.com/hotel/it/agriturismo-villa-ortoleva-acquedolci.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "assabinirica-acquedolci",
+      "url": "https://www.booking.com/hotel/it/assabinirica-acquedolci.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "beb-nonna-sicilia-acquedolci",
+      "url": "https://www.booking.com/hotel/it/beb-nonna-sicilia-acquedolci.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "hotel-bed-and-breakfast-il-geranio-acquedolci",
+      "url": "https://www.booking.com/hotel/it/hotel-bed-and-breakfast-il-geranio-acquedolci.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "le-tre-stelle-marine-acquedolci",
+      "url": "https://www.booking.com/hotel/it/le-tre-stelle-marine-acquedolci.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "palazzo-fortunato-s-r-l-acquedolci",
+      "url": "https://www.booking.com/hotel/it/palazzo-fortunato-s-r-l-acquedolci.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "syfar-palace-hotel-acquedolci",
+      "url": "https://www.booking.com/hotel/it/syfar-palace-hotel-acquedolci.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "thea-b-b-acquedolci",
+      "url": "https://www.booking.com/hotel/it/thea-b-b-acquedolci.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "agriturismo-costa-dei-platani-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/agriturismo-costa-dei-platani-acqui-terme.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "albergo-nuovo-gianduja-cassine",
+      "url": "https://www.booking.com/hotel/it/albergo-nuovo-gianduja-cassine.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "b-b-borgo-inferiore-24-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/b-b-borgo-inferiore-24-acqui-terme.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "b-b-dei-cappuccini-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/b-b-dei-cappuccini-acqui-terme.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "b-b-la-lacia-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/b-b-la-lacia-acqui-terme.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "b-b-maggiora-131-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/b-b-maggiora-131-acqui-terme.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "bed-breakfast-casa-bolla-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/bed-breakfast-casa-bolla-acqui-terme.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "cascina-marcantonio-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/cascina-marcantonio-acqui-terme.it.html",
+      "blockId": "012"
+    },
+    {
+      "slug": "giarvino-boutique-guest-house-ristorante-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/giarvino-boutique-guest-house-ristorante-acqui-terme.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "habilita-villa-igea-residence-artemisia-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/habilita-villa-igea-residence-artemisia-acqui-terme.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "hotel-acqui-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/hotel-acqui-acqui-terme.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "hotel-la-meridiana-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/hotel-la-meridiana-acqui-terme.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "hotel-valentino-acqui-terme-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/hotel-valentino-acqui-terme-acqui-terme.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "il-sambuco-innamorato-country-house-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/il-sambuco-innamorato-country-house-acqui-terme.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "la-contea-b-b-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/la-contea-b-b-acqui-terme.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "verdmont-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/verdmont-acqui-terme.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "villa-gioia-country-house-acqui-terme",
+      "url": "https://www.booking.com/hotel/it/villa-gioia-country-house-acqui-terme.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "agriturismo-3-elle-blues-of-rivers-acri",
+      "url": "https://www.booking.com/hotel/it/agriturismo-3-elle-blues-of-rivers-acri.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "b-b-sandro-pertini-acri",
+      "url": "https://www.booking.com/hotel/it/b-b-sandro-pertini-acri.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "civico-185-acri",
+      "url": "https://www.booking.com/hotel/it/civico-185-acri.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "hotel-660-acri",
+      "url": "https://www.booking.com/hotel/it/hotel-660-acri.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "hotel-ausonia-acri",
+      "url": "https://www.booking.com/hotel/it/hotel-ausonia-acri.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "hotel-tania-acri",
+      "url": "https://www.booking.com/hotel/it/hotel-tania-acri.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "la-rosa-dei-venti-acri",
+      "url": "https://www.booking.com/hotel/it/la-rosa-dei-venti-acri.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "le-stanze-di-nu-cafe-acri",
+      "url": "https://www.booking.com/hotel/it/le-stanze-di-nu-cafe-acri.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "relais-il-mulino-acri",
+      "url": "https://www.booking.com/hotel/it/relais-il-mulino-acri.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "residence-vittoria-acri",
+      "url": "https://www.booking.com/hotel/it/residence-vittoria-acri.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "supersonik-hotel-ristorante-pizzeria-acri",
+      "url": "https://www.booking.com/hotel/it/supersonik-hotel-ristorante-pizzeria-acri.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "agriturismo-cisogna-acuto",
+      "url": "https://www.booking.com/hotel/it/agriturismo-cisogna-acuto.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "agriturismo-le-valli-acuto",
+      "url": "https://www.booking.com/hotel/it/agriturismo-le-valli-acuto.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "la-panoramica-acuto",
+      "url": "https://www.booking.com/hotel/it/la-panoramica-acuto.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "ai-palmenti-b-b-adelfia",
+      "url": "https://www.booking.com/hotel/it/ai-palmenti-b-b-adelfia.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "alla-niviera-b-b-adelfia-adelfia",
+      "url": "https://www.booking.com/hotel/it/alla-niviera-b-b-adelfia-adelfia.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "b-b-aca-suite-luxury-adelfia",
+      "url": "https://www.booking.com/hotel/it/b-b-aca-suite-luxury-adelfia.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "b-b-don-franco-adelfia",
+      "url": "https://www.booking.com/hotel/it/b-b-don-franco-adelfia.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "b-b-due-rioni-adelfia",
+      "url": "https://www.booking.com/hotel/it/b-b-due-rioni-adelfia.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "b-b-san-trifone-adelfia",
+      "url": "https://www.booking.com/hotel/it/b-b-san-trifone-adelfia.it.html",
+      "blockId": "013"
+    },
+    {
+      "slug": "gilu-luxury-suite-jacuzzi-adelfia",
+      "url": "https://www.booking.com/hotel/it/gilu-luxury-suite-jacuzzi-adelfia.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "il-rifugio-adelfia",
+      "url": "https://www.booking.com/hotel/it/il-rifugio-adelfia.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "luxury-living-suite-b-b-adelfia",
+      "url": "https://www.booking.com/hotel/it/luxury-living-suite-b-b-adelfia.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "marbel-suite-adelfia",
+      "url": "https://www.booking.com/hotel/it/marbel-suite-adelfia.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "nama-stay-bed-and-breakfast-adelfia",
+      "url": "https://www.booking.com/hotel/it/nama-stay-bed-and-breakfast-adelfia.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "agriturismo-corte-aragonese-adrano",
+      "url": "https://www.booking.com/hotel/it/agriturismo-corte-aragonese-adrano.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "b-b-eurelios-adrano",
+      "url": "https://www.booking.com/hotel/it/b-b-eurelios-adrano.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "b-b-la-marica-adrano",
+      "url": "https://www.booking.com/hotel/it/b-b-la-marica-adrano.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "b-b-patty-s-house-adrano",
+      "url": "https://www.booking.com/hotel/it/b-b-patty-s-house-adrano.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "casa-romeo-adrano",
+      "url": "https://www.booking.com/hotel/it/casa-romeo-adrano.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "corten-hotel-adrano",
+      "url": "https://www.booking.com/hotel/it/corten-hotel-adrano.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "etna-morada-adrano-adrano",
+      "url": "https://www.booking.com/hotel/it/etna-morada-adrano-adrano.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "hotel-paradise-adrano",
+      "url": "https://www.booking.com/hotel/it/hotel-paradise-adrano.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "locale-dimora-rurale-adrano",
+      "url": "https://www.booking.com/hotel/it/locale-dimora-rurale-adrano.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "siculea-home-adrano",
+      "url": "https://www.booking.com/hotel/it/siculea-home-adrano.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "agriturismo-grammelot-adrara-san-martino",
+      "url": "https://www.booking.com/hotel/it/agriturismo-grammelot-adrara-san-martino.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "b-b-casa-del-nonno-adrara-san-martino",
+      "url": "https://www.booking.com/hotel/it/b-b-casa-del-nonno-adrara-san-martino.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "baita-tosca-adrara-san-martino",
+      "url": "https://www.booking.com/hotel/it/baita-tosca-adrara-san-martino.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "colletto-agribio-relais-adrara-san-martino",
+      "url": "https://www.booking.com/hotel/it/colletto-agribio-relais-adrara-san-martino.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "b-b-il-santo-pellegrino-chiuso-definitivamente-adrara-san-rocco",
+      "url": "https://www.booking.com/hotel/it/b-b-il-santo-pellegrino-chiuso-definitivamente-adrara-san-rocco.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "callort-adrara-san-rocco",
+      "url": "https://www.booking.com/hotel/it/callort-adrara-san-rocco.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "hotel-ristorante-miranda-adrara-san-rocco",
+      "url": "https://www.booking.com/hotel/it/hotel-ristorante-miranda-adrara-san-rocco.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "la-romanella-adrara-san-rocco",
+      "url": "https://www.booking.com/hotel/it/la-romanella-adrara-san-rocco.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "riviera-86-adrara-san-rocco",
+      "url": "https://www.booking.com/hotel/it/riviera-86-adrara-san-rocco.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "le-camille-ristorante-pizzeria-locanda-agna",
+      "url": "https://www.booking.com/hotel/it/le-camille-ristorante-pizzeria-locanda-agna.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "adria-bnb-nature-resort-adria",
+      "url": "https://www.booking.com/hotel/it/adria-bnb-nature-resort-adria.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "albergo-minuetto-adria",
+      "url": "https://www.booking.com/hotel/it/albergo-minuetto-adria.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "b-b-ca-bianca-adria",
+      "url": "https://www.booking.com/hotel/it/b-b-ca-bianca-adria.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "b-b-la-mandragola-adria",
+      "url": "https://www.booking.com/hotel/it/b-b-la-mandragola-adria.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "bed-breakfast-hotel-corte-zen-adria",
+      "url": "https://www.booking.com/hotel/it/bed-breakfast-hotel-corte-zen-adria.it.html",
+      "blockId": "014"
+    },
+    {
+      "slug": "hotel-adria-adria",
+      "url": "https://www.booking.com/hotel/it/hotel-adria-adria.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "hotel-adria-adria-4",
+      "url": "https://www.booking.com/hotel/it/hotel-adria-adria-4.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "hotel-adria-beach-club-adria",
+      "url": "https://www.booking.com/hotel/it/hotel-adria-beach-club-adria.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "hotel-leon-bianco-adria",
+      "url": "https://www.booking.com/hotel/it/hotel-leon-bianco-adria.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "hotel-mauro-adria",
+      "url": "https://www.booking.com/hotel/it/hotel-mauro-adria.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "hotel-stella-d-italia-adria",
+      "url": "https://www.booking.com/hotel/it/hotel-stella-d-italia-adria.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "hotel-tessarin-adria",
+      "url": "https://www.booking.com/hotel/it/hotel-tessarin-adria.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "la-bicocca-b-b-adria",
+      "url": "https://www.booking.com/hotel/it/la-bicocca-b-b-adria.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "al-lago-adro",
+      "url": "https://www.booking.com/hotel/it/al-lago-adro.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "b-b-a-due-passi-dal-lago-adro",
+      "url": "https://www.booking.com/hotel/it/b-b-a-due-passi-dal-lago-adro.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "hotel-empire-resort-adro",
+      "url": "https://www.booking.com/hotel/it/hotel-empire-resort-adro.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "relaisfranciacorta-adro",
+      "url": "https://www.booking.com/hotel/it/relaisfranciacorta-adro.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "agriturismo-ai-progni-affi",
+      "url": "https://www.booking.com/hotel/it/agriturismo-ai-progni-affi.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "agriturismo-riondel-affi",
+      "url": "https://www.booking.com/hotel/it/agriturismo-riondel-affi.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "b-b-da-patty-affi",
+      "url": "https://www.booking.com/hotel/it/b-b-da-patty-affi.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "b-b-hotel-affi-lago-di-garda-affi",
+      "url": "https://www.booking.com/hotel/it/b-b-hotel-affi-lago-di-garda-affi.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "b-b-la-corte-affi",
+      "url": "https://www.booking.com/hotel/it/b-b-la-corte-affi.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "b-b-la-magnolia-affi",
+      "url": "https://www.booking.com/hotel/it/b-b-la-magnolia-affi.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "best-western-hotel-garda-affi",
+      "url": "https://www.booking.com/hotel/it/best-western-hotel-garda-affi.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "corte-castello-affi",
+      "url": "https://www.booking.com/hotel/it/corte-castello-affi.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "corte-impero-hotel-restaurant-affi",
+      "url": "https://www.booking.com/hotel/it/corte-impero-hotel-restaurant-affi.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "hotel-fortuna-affi",
+      "url": "https://www.booking.com/hotel/it/hotel-fortuna-affi.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "il-pigno-affi",
+      "url": "https://www.booking.com/hotel/it/il-pigno-affi.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "le-cocche-affi",
+      "url": "https://www.booking.com/hotel/it/le-cocche-affi.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "nido-del-nibbio-affile",
+      "url": "https://www.booking.com/hotel/it/nido-del-nibbio-affile.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "storico-hotel-italia-affile",
+      "url": "https://www.booking.com/hotel/it/storico-hotel-italia-affile.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "amaranto-hotel-afragola",
+      "url": "https://www.booking.com/hotel/it/amaranto-hotel-afragola.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "life-hotel-afragola",
+      "url": "https://www.booking.com/hotel/it/life-hotel-afragola.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "b-b-casa-cosmano-africo",
+      "url": "https://www.booking.com/hotel/it/b-b-casa-cosmano-africo.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "hotel-lungomare-africo",
+      "url": "https://www.booking.com/hotel/it/hotel-lungomare-africo.it.html",
+      "blockId": "015"
+    },
+    {
+      "slug": "hotel-ristorante-panama-africo",
+      "url": "https://www.booking.com/hotel/it/hotel-ristorante-panama-africo.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "palazzo-reginella-hotel-residence-africo",
+      "url": "https://www.booking.com/hotel/it/palazzo-reginella-hotel-residence-africo.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "punto-verde-africo",
+      "url": "https://www.booking.com/hotel/it/punto-verde-africo.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "a-casa-di-elli-agazzano",
+      "url": "https://www.booking.com/hotel/it/a-casa-di-elli-agazzano.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "albergo-ristorante-il-cervo-agazzano",
+      "url": "https://www.booking.com/hotel/it/albergo-ristorante-il-cervo-agazzano.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "i-galli-bed-and-breakfast-agazzano",
+      "url": "https://www.booking.com/hotel/it/i-galli-bed-and-breakfast-agazzano.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "residence-luisa-agazzano",
+      "url": "https://www.booking.com/hotel/it/residence-luisa-agazzano.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "ristorante-il-calle-agazzano",
+      "url": "https://www.booking.com/hotel/it/ristorante-il-calle-agazzano.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "affittacamere-leonardo-s-agerola-costiera-amalfi-agerola",
+      "url": "https://www.booking.com/hotel/it/affittacamere-leonardo-s-agerola-costiera-amalfi-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "agriturismo-punta-san-lazzaro-agerola",
+      "url": "https://www.booking.com/hotel/it/agriturismo-punta-san-lazzaro-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "b-b-mamaral-agerola",
+      "url": "https://www.booking.com/hotel/it/b-b-mamaral-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "b-b-mon-reve-agerola-agerola",
+      "url": "https://www.booking.com/hotel/it/b-b-mon-reve-agerola-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "b-b-santa-maria-agerola-agerola",
+      "url": "https://www.booking.com/hotel/it/b-b-santa-maria-agerola-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "b-b-villa-italia-amalfi",
+      "url": "https://www.booking.com/hotel/it/b-b-villa-italia-amalfi.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "casa-torre-agerola",
+      "url": "https://www.booking.com/hotel/it/casa-torre-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "il-borgo-agerola",
+      "url": "https://www.booking.com/hotel/it/il-borgo-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "il-vigneto-di-nonno-pietro-fraz-pianillo-agerola",
+      "url": "https://www.booking.com/hotel/it/il-vigneto-di-nonno-pietro-fraz-pianillo-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "la-dolce-vita-agerola",
+      "url": "https://www.booking.com/hotel/it/la-dolce-vita-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "la-villa-carmelina-agerola",
+      "url": "https://www.booking.com/hotel/it/la-villa-carmelina-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "le-5-perle-agerola",
+      "url": "https://www.booking.com/hotel/it/le-5-perle-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "o-spritt-house-agerola",
+      "url": "https://www.booking.com/hotel/it/o-spritt-house-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "quota-646-agerola",
+      "url": "https://www.booking.com/hotel/it/quota-646-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "relais-milo-agerola",
+      "url": "https://www.booking.com/hotel/it/relais-milo-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "rossy-palace-amalficoast-suites-agerola",
+      "url": "https://www.booking.com/hotel/it/rossy-palace-amalficoast-suites-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "silvana-s-house-agerola",
+      "url": "https://www.booking.com/hotel/it/silvana-s-house-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "terrazza-72-deluxe-room-breakfast-agerola",
+      "url": "https://www.booking.com/hotel/it/terrazza-72-deluxe-room-breakfast-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "zia-adele-agerola",
+      "url": "https://www.booking.com/hotel/it/zia-adele-agerola.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "agriturismo-il-muto-di-gallura-aggius",
+      "url": "https://www.booking.com/hotel/it/agriturismo-il-muto-di-gallura-aggius.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "b-b-la-tasgia-aggius",
+      "url": "https://www.booking.com/hotel/it/b-b-la-tasgia-aggius.it.html",
+      "blockId": "016"
+    },
+    {
+      "slug": "b-b-lo-stazzo-aggius",
+      "url": "https://www.booking.com/hotel/it/b-b-lo-stazzo-aggius.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "b-b-santu-chilgu-aggius",
+      "url": "https://www.booking.com/hotel/it/b-b-santu-chilgu-aggius.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "hotel-gabbiano-aggius",
+      "url": "https://www.booking.com/hotel/it/hotel-gabbiano-aggius.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "la-casa-di-babbai-aggius",
+      "url": "https://www.booking.com/hotel/it/la-casa-di-babbai-aggius.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "la-vignaredda-residenza-di-charme-aggius",
+      "url": "https://www.booking.com/hotel/it/la-vignaredda-residenza-di-charme-aggius.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "li-manni-aggius",
+      "url": "https://www.booking.com/hotel/it/li-manni-aggius.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "stazzu-coiga-aggius",
+      "url": "https://www.booking.com/hotel/it/stazzu-coiga-aggius.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "b-b-casalbergo-la-terza-stella-agira",
+      "url": "https://www.booking.com/hotel/it/b-b-casalbergo-la-terza-stella-agira.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "case-al-borgo-albergo-diffuso-agira",
+      "url": "https://www.booking.com/hotel/it/case-al-borgo-albergo-diffuso-agira.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "case-al-borgo-food-beverage-agira",
+      "url": "https://www.booking.com/hotel/it/case-al-borgo-food-beverage-agira.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "fratelli-mazzurco-agira",
+      "url": "https://www.booking.com/hotel/it/fratelli-mazzurco-agira.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "agriturismo-saliceto-agliana",
+      "url": "https://www.booking.com/hotel/it/agriturismo-saliceto-agliana.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "albergo-la-bussola-agliana",
+      "url": "https://www.booking.com/hotel/it/albergo-la-bussola-agliana.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "b-b-buscemi-agliana",
+      "url": "https://www.booking.com/hotel/it/b-b-buscemi-agliana.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "bed-breakfast-profumo-d-estate-agliana",
+      "url": "https://www.booking.com/hotel/it/bed-breakfast-profumo-d-estate-agliana.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "hotel-richard-agliana-pt-beautiful-bedrooms-agliana",
+      "url": "https://www.booking.com/hotel/it/hotel-richard-agliana-pt-beautiful-bedrooms-agliana.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "locanda-fuoriporta-agliana",
+      "url": "https://www.booking.com/hotel/it/locanda-fuoriporta-agliana.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "osteria-hotel-bellavista-san-baronto-agliana",
+      "url": "https://www.booking.com/hotel/it/osteria-hotel-bellavista-san-baronto-agliana.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "villarte-agliana",
+      "url": "https://www.booking.com/hotel/it/villarte-agliana.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "agriturismo-le-giustizie-agliano-terme",
+      "url": "https://www.booking.com/hotel/it/agriturismo-le-giustizie-agliano-terme.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "agriturismo-c-era-una-volta-agliano-terme-agliano-terme",
+      "url": "https://www.booking.com/hotel/it/agriturismo-c-era-una-volta-agliano-terme-agliano-terme.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "agriturismo-dacapo-agliano-terme",
+      "url": "https://www.booking.com/hotel/it/agriturismo-dacapo-agliano-terme.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "agriturismo-vecchio-torchio-agliano-terme",
+      "url": "https://www.booking.com/hotel/it/agriturismo-vecchio-torchio-agliano-terme.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "casa-maria-rosa-agliano-terme",
+      "url": "https://www.booking.com/hotel/it/casa-maria-rosa-agliano-terme.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "cascina-dani-albergo-e-ristorante-agliano-terme",
+      "url": "https://www.booking.com/hotel/it/cascina-dani-albergo-e-ristorante-agliano-terme.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "cascina-tre-botti-agliano-terme",
+      "url": "https://www.booking.com/hotel/it/cascina-tre-botti-agliano-terme.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "international-camping-le-fonti-agliano-terme",
+      "url": "https://www.booking.com/hotel/it/international-camping-le-fonti-agliano-terme.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "locanda-della-luna-rossa-agliano-terme",
+      "url": "https://www.booking.com/hotel/it/locanda-della-luna-rossa-agliano-terme.it.html",
+      "blockId": "017"
+    },
+    {
+      "slug": "locanda-san-giacomo-agliano-terme",
+      "url": "https://www.booking.com/hotel/it/locanda-san-giacomo-agliano-terme.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "naturalmente-srl-agliano-terme",
+      "url": "https://www.booking.com/hotel/it/naturalmente-srl-agliano-terme.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "piemonte-country-house-agliano-terme",
+      "url": "https://www.booking.com/hotel/it/piemonte-country-house-agliano-terme.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "villa-fontana-relais-suites-spa-agliano-terme",
+      "url": "https://www.booking.com/hotel/it/villa-fontana-relais-suites-spa-agliano-terme.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "hotel-italia-agli",
+      "url": "https://www.booking.com/hotel/it/hotel-italia-agli.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "hotel-laura-agli",
+      "url": "https://www.booking.com/hotel/it/hotel-laura-agli.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "agriturismo-lu-nodu-trinita-d-aglutu-e-vignola-aglientu",
+      "url": "https://www.booking.com/hotel/it/agriturismo-lu-nodu-trinita-d-aglutu-e-vignola-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "agriturismo-lu-stabbiacciu-aglientu",
+      "url": "https://www.booking.com/hotel/it/agriturismo-lu-stabbiacciu-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "azienda-agricola-li-pireddi-aglientu",
+      "url": "https://www.booking.com/hotel/it/azienda-agricola-li-pireddi-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "b-b-rena-majore-aglientu",
+      "url": "https://www.booking.com/hotel/it/b-b-rena-majore-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "b-b-li-salcuneddi-aglientu",
+      "url": "https://www.booking.com/hotel/it/b-b-li-salcuneddi-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "bed-and-bike-antico-mulino-aglientu",
+      "url": "https://www.booking.com/hotel/it/bed-and-bike-antico-mulino-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "borgo-dei-pescatori-resort-aglientu",
+      "url": "https://www.booking.com/hotel/it/borgo-dei-pescatori-resort-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "club-esse-gallura-beach-aglientu",
+      "url": "https://www.booking.com/hotel/it/club-esse-gallura-beach-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "club-hotel-ragno-d-oro-aglientu",
+      "url": "https://www.booking.com/hotel/it/club-hotel-ragno-d-oro-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "hotel-boutique-jatika-aglientu",
+      "url": "https://www.booking.com/hotel/it/hotel-boutique-jatika-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "hotel-petri-marini-aglientu",
+      "url": "https://www.booking.com/hotel/it/hotel-petri-marini-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "hotel-ristorante-pizzeria-la-sorgente-aglientu",
+      "url": "https://www.booking.com/hotel/it/hotel-ristorante-pizzeria-la-sorgente-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "hotel-santa-maria-aglientu",
+      "url": "https://www.booking.com/hotel/it/hotel-santa-maria-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "il-mirto-appartamenti-ac-e-wifi-gallura-aglientu",
+      "url": "https://www.booking.com/hotel/it/il-mirto-appartamenti-ac-e-wifi-gallura-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "la-casa-del-poeta-aglientu",
+      "url": "https://www.booking.com/hotel/it/la-casa-del-poeta-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "on-the-beach-la-rena-beddha-aglientu",
+      "url": "https://www.booking.com/hotel/it/on-the-beach-la-rena-beddha-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "residence-baia-dei-mirti-aglientu",
+      "url": "https://www.booking.com/hotel/it/residence-baia-dei-mirti-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "residence-lu-lamoni-costa-nord-aglientu",
+      "url": "https://www.booking.com/hotel/it/residence-lu-lamoni-costa-nord-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "residence-pierre-vacances-vignola-mare-aglientu",
+      "url": "https://www.booking.com/hotel/it/residence-pierre-vacances-vignola-mare-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "sardinia-beach-apartments-aglientu",
+      "url": "https://www.booking.com/hotel/it/sardinia-beach-apartments-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "villamarina-aglientu",
+      "url": "https://www.booking.com/hotel/it/villamarina-aglientu.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "agriturismo-zennare-agna",
+      "url": "https://www.booking.com/hotel/it/agriturismo-zennare-agna.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "casa-sansovino-agna",
+      "url": "https://www.booking.com/hotel/it/casa-sansovino-agna.it.html",
+      "blockId": "018"
+    },
+    {
+      "slug": "la-gastaldia-agna",
+      "url": "https://www.booking.com/hotel/it/la-gastaldia-agna.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "la-rebosola-agna",
+      "url": "https://www.booking.com/hotel/it/la-rebosola-agna.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "b-b-cremona-la-casa-del-nonno-agnadello",
+      "url": "https://www.booking.com/hotel/it/b-b-cremona-la-casa-del-nonno-agnadello.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "il-feudo-di-agnadello-hotel-eventi-agnadello",
+      "url": "https://www.booking.com/hotel/it/il-feudo-di-agnadello-hotel-eventi-agnadello.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "albergo-ristorante-da-rocco-agnana-calabra",
+      "url": "https://www.booking.com/hotel/it/albergo-ristorante-da-rocco-agnana-calabra.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "country-house-paola-agnana-calabra",
+      "url": "https://www.booking.com/hotel/it/country-house-paola-agnana-calabra.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "fontanella-hotel-agnana-calabra",
+      "url": "https://www.booking.com/hotel/it/fontanella-hotel-agnana-calabra.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "hotel-ristorante-casa-del-gourmet-agnana-calabra",
+      "url": "https://www.booking.com/hotel/it/hotel-ristorante-casa-del-gourmet-agnana-calabra.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "hotel-ristorante-miramare-agnana-calabra",
+      "url": "https://www.booking.com/hotel/it/hotel-ristorante-miramare-agnana-calabra.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "agriturismo-masseria-santa-lucia-agnone",
+      "url": "https://www.booking.com/hotel/it/agriturismo-masseria-santa-lucia-agnone.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "albergo-italia-agnone",
+      "url": "https://www.booking.com/hotel/it/albergo-italia-agnone.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "b-b-l-abbraccio-agnone-agnone",
+      "url": "https://www.booking.com/hotel/it/b-b-l-abbraccio-agnone-agnone.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "b-b-il-tomolo-agnone",
+      "url": "https://www.booking.com/hotel/it/b-b-il-tomolo-agnone.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "b-b-ivan-agnone",
+      "url": "https://www.booking.com/hotel/it/b-b-ivan-agnone.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "b-b-la-marella-agnone",
+      "url": "https://www.booking.com/hotel/it/b-b-la-marella-agnone.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "b-b-largo-alighieri-agnone",
+      "url": "https://www.booking.com/hotel/it/b-b-largo-alighieri-agnone.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "b-b-tirassegno-agnone",
+      "url": "https://www.booking.com/hotel/it/b-b-tirassegno-agnone.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "borgo-san-pietro-agnone",
+      "url": "https://www.booking.com/hotel/it/borgo-san-pietro-agnone.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "chevalier-claudio-agnone",
+      "url": "https://www.booking.com/hotel/it/chevalier-claudio-agnone.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "hotel-il-duca-del-sannio-agnone",
+      "url": "https://www.booking.com/hotel/it/hotel-il-duca-del-sannio-agnone.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "hotel-la-rampa-agnone",
+      "url": "https://www.booking.com/hotel/it/hotel-la-rampa-agnone.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "locanda-la-campana-agnone",
+      "url": "https://www.booking.com/hotel/it/locanda-la-campana-agnone.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "masseria-acquasalsa-agnone",
+      "url": "https://www.booking.com/hotel/it/masseria-acquasalsa-agnone.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "palazzo-della-citta-agnone",
+      "url": "https://www.booking.com/hotel/it/palazzo-della-citta-agnone.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "corte-torchio-b-b-agnosine",
+      "url": "https://www.booking.com/hotel/it/corte-torchio-b-b-agnosine.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "agordo-cerbiatto-agordo",
+      "url": "https://www.booking.com/hotel/it/agordo-cerbiatto-agordo.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "agordo-suite-agordo",
+      "url": "https://www.booking.com/hotel/it/agordo-suite-agordo.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "albergo-pensione-2-angeli-agordo",
+      "url": "https://www.booking.com/hotel/it/albergo-pensione-2-angeli-agordo.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "bed-and-breakfast-montagna-antica-agordo",
+      "url": "https://www.booking.com/hotel/it/bed-and-breakfast-montagna-antica-agordo.it.html",
+      "blockId": "019"
+    },
+    {
+      "slug": "hotel-erice-agordo-agordo",
+      "url": "https://www.booking.com/hotel/it/hotel-erice-agordo-agordo.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "hotel-pineta-agordo",
+      "url": "https://www.booking.com/hotel/it/hotel-pineta-agordo.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "hotel-ristorante-pasticceria-stella-alpina-agordo",
+      "url": "https://www.booking.com/hotel/it/hotel-ristorante-pasticceria-stella-alpina-agordo.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "hotel-sporting-agordo",
+      "url": "https://www.booking.com/hotel/it/hotel-sporting-agordo.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "hotel-villa-imperina-agordo",
+      "url": "https://www.booking.com/hotel/it/hotel-villa-imperina-agordo.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "le-calecatine-agosta",
+      "url": "https://www.booking.com/hotel/it/le-calecatine-agosta.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "al-rost-b-b-agra",
+      "url": "https://www.booking.com/hotel/it/al-rost-b-b-agra.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "b-b-villa-viola-agra",
+      "url": "https://www.booking.com/hotel/it/b-b-villa-viola-agra.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "garni-viggiona-agra",
+      "url": "https://www.booking.com/hotel/it/garni-viggiona-agra.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "il-giardino-segreto-agra",
+      "url": "https://www.booking.com/hotel/it/il-giardino-segreto-agra.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "residence-eden-rock-cannobio-agra",
+      "url": "https://www.booking.com/hotel/it/residence-eden-rock-cannobio-agra.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "agriturismo-cascina-magana-agrate-brianza",
+      "url": "https://www.booking.com/hotel/it/agriturismo-cascina-magana-agrate-brianza.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "azienda-agricola-bio-e-agriturismo-brusignone-agrate-brianza",
+      "url": "https://www.booking.com/hotel/it/azienda-agricola-bio-e-agriturismo-brusignone-agrate-brianza.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "b-b-irene-affittacamere-agrate-brianza",
+      "url": "https://www.booking.com/hotel/it/b-b-irene-affittacamere-agrate-brianza.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "beat-house-apartments-agrate-brianza",
+      "url": "https://www.booking.com/hotel/it/beat-house-apartments-agrate-brianza.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "bervius-agrate-brianza",
+      "url": "https://www.booking.com/hotel/it/bervius-agrate-brianza.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "cascina-bressanella-agriturismo-ortofrutta-km0-agrate-brianza",
+      "url": "https://www.booking.com/hotel/it/cascina-bressanella-agriturismo-ortofrutta-km0-agrate-brianza.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "mercure-milano-agrate-brianza-agrate-brianza",
+      "url": "https://www.booking.com/hotel/it/mercure-milano-agrate-brianza-agrate-brianza.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "casa-violetta-b-b-agrate-conturbia",
+      "url": "https://www.booking.com/hotel/it/casa-violetta-b-b-agrate-conturbia.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "golf-hotel-castelconturbia-agrate-conturbia",
+      "url": "https://www.booking.com/hotel/it/golf-hotel-castelconturbia-agrate-conturbia.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "hotel-residence-isotta-agrate-conturbia",
+      "url": "https://www.booking.com/hotel/it/hotel-residence-isotta-agrate-conturbia.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "il-salice-b-b-agrate-conturbia",
+      "url": "https://www.booking.com/hotel/it/il-salice-b-b-agrate-conturbia.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "les-arcs-agrate-conturbia",
+      "url": "https://www.booking.com/hotel/it/les-arcs-agrate-conturbia.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "villa-letizia-agrate-conturbia",
+      "url": "https://www.booking.com/hotel/it/villa-letizia-agrate-conturbia.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "a-due-passi-dal-centro-sweet-rooms-agrigento",
+      "url": "https://www.booking.com/hotel/it/a-due-passi-dal-centro-sweet-rooms-agrigento.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "agrigento-bed-agrigento",
+      "url": "https://www.booking.com/hotel/it/agrigento-bed-agrigento.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "alcova-camere-agrigento",
+      "url": "https://www.booking.com/hotel/it/alcova-camere-agrigento.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "alloggio-della-posta-vecchia-agrigento",
+      "url": "https://www.booking.com/hotel/it/alloggio-della-posta-vecchia-agrigento.it.html",
+      "blockId": "020"
+    },
+    {
+      "slug": "b-b-a-robba-de-pupi-agrigento",
+      "url": "https://www.booking.com/hotel/it/b-b-a-robba-de-pupi-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "b-b-agrigento-agrigento",
+      "url": "https://www.booking.com/hotel/it/b-b-agrigento-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "b-b-agrigento-gioeniventidue-agrigento",
+      "url": "https://www.booking.com/hotel/it/b-b-agrigento-gioeniventidue-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "b-b-al-dammuso-agrigento",
+      "url": "https://www.booking.com/hotel/it/b-b-al-dammuso-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "b-b-dimora-di-girgenti-agrigento",
+      "url": "https://www.booking.com/hotel/it/b-b-dimora-di-girgenti-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "b-b-ercole-agrigento",
+      "url": "https://www.booking.com/hotel/it/b-b-ercole-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "b-b-eyexei-domus-bompensiere",
+      "url": "https://www.booking.com/hotel/it/b-b-eyexei-domus-bompensiere.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "b-b-il-conte-agrigento",
+      "url": "https://www.booking.com/hotel/it/b-b-il-conte-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "b-b-la-casa-di-nonna-agrigento",
+      "url": "https://www.booking.com/hotel/it/b-b-la-casa-di-nonna-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "b-b-la-citta-degli-dei-agrigento",
+      "url": "https://www.booking.com/hotel/it/b-b-la-citta-degli-dei-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "b-b-le-vie-d-arte-agrigento",
+      "url": "https://www.booking.com/hotel/it/b-b-le-vie-d-arte-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "b-b-montemare-agrigento",
+      "url": "https://www.booking.com/hotel/it/b-b-montemare-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "b-b-my-home-agrigento",
+      "url": "https://www.booking.com/hotel/it/b-b-my-home-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "b-b-ventoditramontana-agrigento",
+      "url": "https://www.booking.com/hotel/it/b-b-ventoditramontana-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "bed-breakfast-il-mandorlo-cin-it084001c1fgzqdgcs-agrigento",
+      "url": "https://www.booking.com/hotel/it/bed-breakfast-il-mandorlo-cin-it084001c1fgzqdgcs-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "bed-and-breakfast-le-casette-di-lu-cin-it084001c-agrigento",
+      "url": "https://www.booking.com/hotel/it/bed-and-breakfast-le-casette-di-lu-cin-it084001c-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "bed-and-breakfast-mielezenzero-agrigento",
+      "url": "https://www.booking.com/hotel/it/bed-and-breakfast-mielezenzero-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "bedbreakfast-portadimare-agrigento-agrigento",
+      "url": "https://www.booking.com/hotel/it/bedbreakfast-portadimare-agrigento-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "camere-a-sud-agrigento",
+      "url": "https://www.booking.com/hotel/it/camere-a-sud-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "casa-di-luca-agrigento",
+      "url": "https://www.booking.com/hotel/it/casa-di-luca-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "casa-vella-aprtament-agrigento",
+      "url": "https://www.booking.com/hotel/it/casa-vella-aprtament-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "corte-della-jbsa-agrigento",
+      "url": "https://www.booking.com/hotel/it/corte-della-jbsa-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "cortile-baronello-agrigento",
+      "url": "https://www.booking.com/hotel/it/cortile-baronello-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "dimora-fraula-casa-vacanze-agrigento",
+      "url": "https://www.booking.com/hotel/it/dimora-fraula-casa-vacanze-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "guest-house-artemide-agrigento",
+      "url": "https://www.booking.com/hotel/it/guest-house-artemide-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "hotel-akrabello-agrigento",
+      "url": "https://www.booking.com/hotel/it/hotel-akrabello-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "hotel-del-viale-agrigento",
+      "url": "https://www.booking.com/hotel/it/hotel-del-viale-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "hotel-exclusive-agrigento",
+      "url": "https://www.booking.com/hotel/it/hotel-exclusive-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "hotel-kore-agrigento",
+      "url": "https://www.booking.com/hotel/it/hotel-kore-agrigento.it.html",
+      "blockId": "021"
+    },
+    {
+      "slug": "il-giardino-dei-templi-agrigento",
+      "url": "https://www.booking.com/hotel/it/il-giardino-dei-templi-agrigento.it.html",
+      "blockId": "021"
+    }
+  ]
+}
