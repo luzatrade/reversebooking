@@ -14,6 +14,7 @@ import {
 import { fetchRandomCatalogOffers } from "@/lib/catalog-offers/queries";
 import { fetchActiveTravelRequestCount, fetchCatalogStructureCount } from "@/lib/showcase/catalogCounts";
 import { parseStoredCoords } from "@/lib/showcase/hotelMapCoords";
+import { SHOWCASE_HOME_STRUCTURE_LIMIT } from "@/lib/showcase/home-structure-preview";
 
 export const RANDOM_ONBOARDING_POOL = 320;
 export const RANDOM_ONBOARDING_SHOW = 40;
@@ -307,16 +308,28 @@ export async function fetchShowcaseStructures(
     }
   }
 
-  const onboardingMapped = shuffleItems(
-    onboardingPool.sort((a, b) => Number(Boolean(b.main_photo_url)) - Number(Boolean(a.main_photo_url))),
+  const onboardingMapped = (
+    hasCity
+      ? shuffleItems(
+          onboardingPool.sort((a, b) => Number(Boolean(b.main_photo_url)) - Number(Boolean(a.main_photo_url))),
+        ).slice(0, 200)
+      : onboardingPool.sort((a, b) =>
+          String(a.nome ?? "").localeCompare(String(b.nome ?? ""), "it", { sensitivity: "base" }),
+        )
   )
-    .slice(0, hasCity ? 200 : RANDOM_ONBOARDING_SHOW)
+    .slice(0, hasCity ? 200 : SHOWCASE_HOME_STRUCTURE_LIMIT + 12)
     .map((row) => mapOnboardingRow(row as Parameters<typeof mapOnboardingRow>[0]));
 
   const registeredPool = (registeredHotels ?? []) as unknown as Parameters<typeof mapRegisteredRow>[0][];
-  const registeredMapped = shuffleItems(registeredPool).map(mapRegisteredRow);
+  const registeredMapped = hasCity ? shuffleItems(registeredPool).map(mapRegisteredRow) : registeredPool.map(mapRegisteredRow);
 
-  return shuffleItems([...onboardingMapped, ...registeredMapped]);
+  const merged = [...onboardingMapped, ...registeredMapped];
+  merged.sort((a, b) =>
+    a.property_name.localeCompare(b.property_name, "it", { sensitivity: "base" }),
+  );
+
+  const limit = hasCity ? 200 : SHOWCASE_HOME_STRUCTURE_LIMIT;
+  return merged.slice(0, limit);
 }
 
 function isShowcaseVisibleAfterAcceptance(acceptedAtIso: string, now = new Date()) {

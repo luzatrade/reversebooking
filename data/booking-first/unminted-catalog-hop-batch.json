@@ -1,0 +1,1638 @@
+{
+  "label": "unminted-catalog-hop",
+  "generated_at": "2026-12-15T21:16:59.368Z",
+  "hotels": [
+    {
+      "slug": "a-due-passi-da-aci-sant-antonio",
+      "name": "A due passi da...",
+      "city": "Aci Sant'Antonio",
+      "booking_com_url": "https://www.booking.com/hotel/it/a-due-passi-da.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "a-fior-di-lago-abbadia-lariana",
+      "name": "A fior di lago",
+      "city": "Abbadia Lariana",
+      "booking_com_url": "https://www.booking.com/hotel/it/a-fior-di-lago.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "abano-grand-hotel-abano-terme",
+      "name": "Abano Grand Hotel",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/abano-grand.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "affittacamere-cigole-acquanegra-sul-chiese",
+      "name": "Affittacamere Cigole",
+      "city": "Acquanegra sul Chiese",
+      "booking_com_url": "https://www.booking.com/hotel/it/affittacamere-cigole.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "agriturismo-corte-d-acqua-padova",
+      "name": "Agriturismo Corte d'acqua",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/corte-d-39-acqua.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "agriturismo-i-leprotti-abbiategrasso",
+      "name": "Agriturismo i Leprotti",
+      "city": "Abbiategrasso",
+      "booking_com_url": "https://www.booking.com/hotel/it/agriturismo-i-leprotti.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "agriturismo-podernuovo-acquapendente-acquapendente",
+      "name": "Agriturismo Podernuovo Acquapendente",
+      "city": "Acquapendente",
+      "booking_com_url": "https://www.booking.com/hotel/it/agriturismo-podernuovo-acquapendente.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "al-settimo-cielo-acquaviva-collecroce",
+      "name": "Al Settimo Cielo",
+      "city": "Acquaviva Collecroce",
+      "booking_com_url": "https://www.booking.com/hotel/it/al-settimo-cielo.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "albergo-diffuso-borgo-delle-fonti-acquaviva-collecroce",
+      "name": "Albergo Diffuso \"Borgo delle Fonti\"",
+      "city": "Acquaviva Collecroce",
+      "booking_com_url": "https://www.booking.com/hotel/it/borgo-delle-fonti-acquaviva-collecroce.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "albergo-generale-cantore-monte-amiata-arcidosso",
+      "name": "Albergo Generale Cantore - Monte Amiata -",
+      "city": "Abbadia San Salvatore",
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-generale-cantore-monte-amiata.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "albergo-giulia-gonzaga-acquanegra-sul-chiese",
+      "name": "Albergo Giulia Gonzaga",
+      "city": "Acquanegra sul Chiese",
+      "booking_com_url": "https://www.booking.com/hotel/it/giulia-gonzaga.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "albergo-la-bussola-abbadia-san-salvatore",
+      "name": "Albergo La Bussola",
+      "city": "Abbadia San Salvatore",
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-la-bussola.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "albergo-leon-d-oro-acqualagna",
+      "name": "Albergo Leon D'Oro",
+      "city": "Acqualagna",
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-leon-d-39-oro-maniago.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "albergo-shine-acqualagna-acqualagna",
+      "name": "Albergo Shine Acqualagna",
+      "city": "Acqualagna",
+      "booking_com_url": "https://www.booking.com/hotel/it/albergoshineacqualagna.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "albertario-b-b-e-affittacamere-acquaviva-delle-fonti",
+      "name": "Albertario | B&B e Affittacamere",
+      "city": "Acquaviva delle Fonti",
+      "booking_com_url": "https://www.booking.com/hotel/it/albertario.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "alloggi-per-uso-turistico-a-m-acquapendente",
+      "name": "Alloggi Per Uso Turistico A&M",
+      "city": "Acquapendente",
+      "booking_com_url": "https://www.booking.com/hotel/it/alloggi-per-uso-turistico-a-amp-m.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "amiata-suite-abbadia-san-salvatore",
+      "name": "Amiata Suite",
+      "city": "Abbadia San Salvatore",
+      "booking_com_url": "https://www.booking.com/hotel/it/amiata-suite-abbadia-san-salvatore.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "aqua-letto-e-colazione-acquaviva-delle-fonti",
+      "name": "Aqua - Letto e Colazione",
+      "city": "Acquaviva delle Fonti",
+      "booking_com_url": "https://www.booking.com/hotel/it/aqua-letto-e-colazione.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "armani-hotel-milan",
+      "name": "Armani Hotel Milano",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/armani-milano.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "athena-palace-hotel-acquappesa",
+      "name": "Athena Palace Hotel",
+      "city": "Acquappesa",
+      "booking_com_url": "https://www.booking.com/hotel/it/athena-palace-acquappesa-cs.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "atlantic-terme-natural-spa-hotel-abano-terme",
+      "name": "Atlantic Terme Natural Spa & Hotel",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/atlantic-terme-natural-spa.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "aura-glamping-accettura",
+      "name": "Aura Glamping",
+      "city": "Accettura",
+      "booking_com_url": "https://www.booking.com/hotel/it/aura-glamping-experience.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-acireale-il-cavalluccio-marino-fronte-mare-acireale",
+      "name": "B&B ACIREALE- il Cavalluccio Marino fronte mare",
+      "city": "Acireale",
+      "booking_com_url": "https://www.booking.com/hotel/it/il-cavalluccio-marino-affitta-camere.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-bellini-appartamento-acquaviva-delle-fonti",
+      "name": "B&B Bellini Appartamento",
+      "city": "Acquaviva delle Fonti",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-bellini-appartamento-acquaviva-delle-fonti.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-borgo-marinaro-aci-castello",
+      "name": "b&b Borgo Marinaro",
+      "city": "Aci Castello",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-borgo-marinaro-porto-san-giorgio.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-brezza-di-mare-aci-castello",
+      "name": "B&B Brezza di Mare",
+      "city": "Aci Castello",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-brezza-di-mare-aci-castello.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-casalotto-inn-aci-sant-antonio",
+      "name": "B&B Casalotto Inn",
+      "city": "Aci Sant'Antonio",
+      "booking_com_url": "https://www.booking.com/hotel/it/casalotto-inn.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-epos-acitrezza-aci-castello",
+      "name": "B&B Epos Acitrezza",
+      "city": "Aci Castello",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-epos-acitrezza.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-gli-archi-abbadia-san-salvatore",
+      "name": "B&B Gli Archi",
+      "city": "Abbadia San Salvatore",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-gli-archi-abbadia-san-salvatore.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-goriano-valli-acciano",
+      "name": "B&B Goriano Valli",
+      "city": "Acciano",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-goriano-valli-san-pio-delle-camere8.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-il-biancospino-abbadia-san-salvatore",
+      "name": "B&B Il Biancospino",
+      "city": "Abbadia San Salvatore",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-il-biancospino-abbadia-san-salvatore.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-il-vulcano-aci-catena",
+      "name": "B&B Il Vulcano",
+      "city": "Aci Catena",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-il-vulcano.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-la-casa-sul-fiume-acquanegra-sul-chiese",
+      "name": "B&B La Casa sul Fiume",
+      "city": "Acquanegra sul Chiese",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-casa-sul-fiume-provincia-di-mantova.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-la-casetta-aci-bonaccorsi",
+      "name": "B&B La Casetta",
+      "city": "Aci Bonaccorsi",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-la-casetta-aci-bonaccorsi.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-la-castellina-abbadia-san-salvatore",
+      "name": "B&B La Castellina",
+      "city": "Abbadia San Salvatore",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-la-castellina-abbadia-san-salvatore.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-la-stazione-acquaviva-delle-fonti",
+      "name": "B&B La Stazione",
+      "city": "Acquaviva delle Fonti",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-la-stazione.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-le-colombine-abbadia-lariana",
+      "name": "B&B Le Colombine",
+      "city": "Abbadia Lariana",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-le-colombine.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-le-scalette-b-b-san-marco-abbadia-san-salvatore",
+      "name": "B&B Le Scalette | B&B San Marco",
+      "city": "Abbadia San Salvatore",
+      "booking_com_url": "https://www.booking.com/hotel/it/san-marco-abbadia-san-salvatore.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-monte-san-pietro-acqualagna",
+      "name": "B&b Monte San Pietro",
+      "city": "Acqualagna",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-monte-san-pietro.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-piazza-kolbe-acquaviva-delle-fonti",
+      "name": "B&B PIAZZA KOLBE",
+      "city": "Acquaviva delle Fonti",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-piazza-kolbe.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-pozzo-innamorato-acquaviva-collecroce",
+      "name": "B&B Pozzo Innamorato",
+      "city": "Acquaviva Collecroce",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-pozzo-innamorato.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-predio-san-fernando-acquapendente",
+      "name": "B&B Predio San Fernando",
+      "city": "Acquapendente",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-predio-san-fernando.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-reccia-luxury-rooms-frattamaggiore",
+      "name": "B&B Reccia luxury rooms",
+      "city": "Frattamaggiore",
+      "booking_com_url": "https://www.booking.com/hotel/it/luxury-suite-terrace.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-stella-marina-aci-castello",
+      "name": "B&B Stella Marina",
+      "city": "Aci Castello",
+      "booking_com_url": "https://www.booking.com/hotel/it/stella-marina-bari.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-via-del-sole-acquaro",
+      "name": "B&B Via del Sole",
+      "city": "Acquaro",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-via-del-sole.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "b-b-vicolo-del-chiostro-aci-sant-antonio",
+      "name": "B&B Vicolo del Chiostro",
+      "city": "Aci Sant'Antonio",
+      "booking_com_url": "https://www.booking.com/hotel/it/vicolo-del-chiostro.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "baviera-mokinba-hotels-milano",
+      "name": "Baviera Mokinba Hotels",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelbavieramilano.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "bed-breakfast-la-primavera-acerra",
+      "name": "Bed & Breakfast La Primavera",
+      "city": "Acerra",
+      "booking_com_url": "https://www.booking.com/hotel/it/bed-amp-breakfast-la-primavera.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "best-western-hotel-plaza-napoli",
+      "name": "Best Western Hotel Plaza",
+      "city": "Napoli",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelplazanapoli.es-ar.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "best-western-hotel-santa-caterina-acireale",
+      "name": "Best Western Hotel Santa Caterina",
+      "city": "Acireale",
+      "booking_com_url": "https://www.booking.com/hotel/it/santa-caterina.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "bettoja-hotel-massimo-d-azeglio-roma",
+      "name": "Bettoja Hotel Massimo d'Azeglio",
+      "city": "Roma",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelmassimodazeglioroma.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "borgo-majella-abbateggio",
+      "name": "Borgo Majella",
+      "city": "Abbateggio",
+      "booking_com_url": "https://www.booking.com/hotel/it/borgo-majella.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "bulgari-hotel-milano-milano",
+      "name": "Bulgari Hotel Milano",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/bulgari-resorts.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "camere-della-perla-acquanegra-sul-chiese",
+      "name": "Camere della Perla",
+      "city": "Acquanegra sul Chiese",
+      "booking_com_url": "https://www.booking.com/hotel/it/camere-della-perla.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "casa-dell-orso-abbateggio",
+      "name": "Casa dell’Orso",
+      "city": "Abbateggio",
+      "booking_com_url": "https://www.booking.com/hotel/it/casa-dell-orso-abbateggio.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "casa-della-nonna-abbadia-lariana",
+      "name": "Casa della nonna",
+      "city": "Abbadia Lariana",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-casa-della-nonna-sara.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "casa-della-seta-abbadia-lariana",
+      "name": "Casa della Seta",
+      "city": "Abbadia Lariana",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-casa-della-seta.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "casa-giulia-acerra",
+      "name": "Casa Giulia",
+      "city": "Acerra",
+      "booking_com_url": "https://www.booking.com/hotel/it/casa-giulia-bergamo4.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "casa-la-rosa-abbadia-lariana-abbadia-lariana",
+      "name": "Casa la Rosa Abbadia Lariana",
+      "city": "Abbadia Lariana",
+      "booking_com_url": "https://www.booking.com/hotel/it/casa-la-rosa-abbadia-lariana.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "casa-lu-abbadia-lariana",
+      "name": "Casa Lu'",
+      "city": "Abbadia Lariana",
+      "booking_com_url": "https://www.booking.com/hotel/it/casa-lu-abbadia-lariana.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "casa-normanna-acerenza",
+      "name": "Casa Normanna",
+      "city": "Acerenza",
+      "booking_com_url": "https://www.booking.com/hotel/it/casa-normanna-acerenza.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "casa-vacanze-da-carla-abbadia-lariana",
+      "name": "Casa vacanze da Carla",
+      "city": "Abbadia Lariana",
+      "booking_com_url": "https://www.booking.com/hotel/it/casa-vacanze-da-carla.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "cascina-poscallone-abbiategrasso",
+      "name": "Cascina Poscallone",
+      "city": "Abbiategrasso",
+      "booking_com_url": "https://www.booking.com/hotel/it/agriturismo-cascina-poscallone.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "cbh-sicitaly-group-aci-castello",
+      "name": "CBH Sicitaly Group",
+      "city": "Aci Castello",
+      "booking_com_url": "https://www.booking.com/hotel/it/cbh-sicitaly-group.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "charme-in-perillis-acciano",
+      "name": "Charme in Perillis",
+      "city": "Acciano",
+      "booking_com_url": "https://www.booking.com/hotel/it/charme-in-perillis.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "corte-manzoglio-acquanegra-sul-chiese",
+      "name": "Corte Manzoglio",
+      "city": "Acquanegra sul Chiese",
+      "booking_com_url": "https://www.booking.com/hotel/it/appartamento-manzoglio.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "corte-pioppazza-acquanegra-sul-chiese",
+      "name": "Corte Pioppazza",
+      "city": "Acquanegra sul Chiese",
+      "booking_com_url": "https://www.booking.com/hotel/it/corte-pioppazza.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "country-house-antiche-dimore-abbateggio",
+      "name": "Country House Antiche Dimore",
+      "city": "Abbateggio",
+      "booking_com_url": "https://www.booking.com/hotel/it/country-house-antiche-dimore.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "country-house-il-vecchio-ippocastano-accumoli",
+      "name": "Country House il Vecchio Ippocastano",
+      "city": "Accumoli",
+      "booking_com_url": "https://www.booking.com/hotel/it/country-house-il-vecchio-ippocastano-cascia.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "cremona-palace-hotel-acquanegra-cremonese",
+      "name": "Cremona Palace Hotel",
+      "city": "Acquanegra Cremonese",
+      "booking_com_url": "https://www.booking.com/hotel/it/cremona-palace.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "duomo-hotel-apartments-milano",
+      "name": "Duomo Hotel & Apartments",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/duomo-apartments-enjoy-palace.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "eurostars-centrale-palace-palermo",
+      "name": "Eurostars Centrale Palace",
+      "city": "Palermo",
+      "booking_com_url": "https://www.booking.com/hotel/it/eurostars-centrale-palace.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "garibaldi-house-b-b-luxury-acquaviva-delle-fonti",
+      "name": "Garibaldi House - B&B Luxury",
+      "city": "Acquaviva delle Fonti",
+      "booking_com_url": "https://www.booking.com/hotel/it/garibaldi-house-b-amp-b-luxury.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "gh-baraka-village-acate",
+      "name": "GH Baraka Village",
+      "city": "Acate",
+      "booking_com_url": "https://www.booking.com/hotel/it/gh-baraka-village-scoglitti.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "glam-hotel-milano",
+      "name": "Glam Hotel",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/glam-milano.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "gold-tower-lifestyle-hotel-napoli",
+      "name": "Gold Tower Lifestyle Hotel - Napoli",
+      "city": "Napoli",
+      "booking_com_url": "https://www.booking.com/hotel/it/gold-tower-lifestyle.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "grand-hotel-baia-verde-aci-castello",
+      "name": "Grand Hotel Baia Verde",
+      "city": "Aci Castello",
+      "booking_com_url": "https://www.booking.com/hotel/it/grand-baia-verde.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "grand-hotel-cavour-firenze",
+      "name": "Grand Hotel Cavour",
+      "city": "Firenze",
+      "booking_com_url": "https://www.booking.com/hotel/it/grandhotelcavour.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "grand-hotel-faraglioni-aci-castello",
+      "name": "GRAND HOTEL FARAGLIONI",
+      "city": "Aci Castello",
+      "booking_com_url": "https://www.booking.com/hotel/it/grand-faraglioni-aci-castello.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "grand-hotel-piazza-borsa-palermo",
+      "name": "Grand Hotel Piazza Borsa",
+      "city": "Palermo",
+      "booking_com_url": "https://www.booking.com/hotel/it/grand-piazza-borsa.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "grande-albergo-maugeri-acireale",
+      "name": "Grande Albergo Maugeri",
+      "city": "Acireale",
+      "booking_com_url": "https://www.booking.com/hotel/it/grande-albergo-maugeri.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "heart-hotel-milano",
+      "name": "Heart Hotel Milano",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/cervo.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-accademia-verona",
+      "name": "Hotel Accademia",
+      "city": "Verona",
+      "booking_com_url": "https://www.booking.com/hotel/it/accademia-verona.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-ariston-molino-buja-abano-terme",
+      "name": "Hotel Ariston Molino Buja",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/ariston-molno-terme.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-artemide-roma",
+      "name": "Hotel Artemide",
+      "city": "Roma",
+      "booking_com_url": "https://www.booking.com/hotel/it/artemide.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-brianza-milano",
+      "name": "Hotel Brianza",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/brianza.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-bristol-buja-buja",
+      "name": "Hotel Bristol Buja",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/bristolbujaabanorerme.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-brunelleschi-milano",
+      "name": "Hotel Brunelleschi",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/brunelleschi.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-california-roma",
+      "name": "Hotel California",
+      "city": "Roma",
+      "booking_com_url": "https://www.booking.com/hotel/it/california-roma.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-camelia-roma",
+      "name": "Hotel Camelia Roma",
+      "city": "Roma",
+      "booking_com_url": "https://www.booking.com/hotel/it/camelia.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-cavour-milano",
+      "name": "Hotel Cavour Milano",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/cavour.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-club-san-diego-acquafredda",
+      "name": "Hotel Club San Diego",
+      "city": "Acquafredda",
+      "booking_com_url": "https://www.booking.com/hotel/it/club-san-diego.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-colomba-d-oro-verona",
+      "name": "Hotel Colomba d'Oro",
+      "city": "Verona",
+      "booking_com_url": "https://www.booking.com/hotel/it/colomba-d-oro.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-colosseum-roma",
+      "name": "Hotel Colosseum",
+      "city": "Roma",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelcolosseum.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-columbia-terme-abano-terme",
+      "name": "Hotel Columbia Terme",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/columbia-terme.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-de-russie-rome",
+      "name": "Hotel de Russie",
+      "city": "Roma",
+      "booking_com_url": "https://www.booking.com/hotel/it/de-russie.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-degli-orafi-firenze",
+      "name": "Hotel degli Orafi",
+      "city": "Firenze",
+      "booking_com_url": "https://www.booking.com/hotel/it/hoteldegliorafi.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-dei-cavalieri-milano-duomo-milano",
+      "name": "Hotel Dei Cavalieri Milano Duomo",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/deicavalierimilano.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-duomo-firenze",
+      "name": "Hotel Duomo Firenze",
+      "city": "Firenze",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelduomofirenze.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-esperia-milano",
+      "name": "Hotel Esperia",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/esperia-rho.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-firenze-verona",
+      "name": "Hotel Firenze",
+      "city": "Verona",
+      "booking_com_url": "https://www.booking.com/hotel/it/firenze-srl.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-hassler-roma",
+      "name": "Hotel Hassler Roma",
+      "city": "Roma",
+      "booking_com_url": "https://www.booking.com/hotel/it/hassler.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-ibis-milano-centro-milano",
+      "name": "Hotel ibis Milano Centro",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/ibismilanocentromilano.pl.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-lanterna-abano-terme",
+      "name": "Hotel Lanterna",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/lanterna.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-manin-milano",
+      "name": "Hotel Manin",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/gthotelmanin.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-mediolanum-milano",
+      "name": "Hotel Mediolanum",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/mediolanum.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-mioni-pezzato-abano-terme",
+      "name": "Hotel Mioni Pezzato",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/terme-mioni-pezzato-spa.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-nh-collection-milano-porta-nuova-milano",
+      "name": "Hotel NH Collection Milano Porta Nuova",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/nh-milano-grand-hotel-verdi.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-nh-collection-milano-touring-milano",
+      "name": "Hotel NH Collection Milano Touring",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/nh-collection-milano-touring.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-nh-genova-centro-genova",
+      "name": "Hotel NH Genova Centro",
+      "city": "Genova",
+      "booking_com_url": "https://www.booking.com/hotel/it/nh-genova-plaza.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-nh-milano-machiavelli-milano",
+      "name": "Hotel NH Milano Machiavelli",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/nh-milano-machiavelli.pl.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-nh-palermo",
+      "name": "Hotel NH Palermo",
+      "city": "Palermo",
+      "booking_com_url": "https://www.booking.com/hotel/it/jolly-palermo.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-nh-torino-centro-torino",
+      "name": "Hotel NH Torino Centro",
+      "city": "Torino",
+      "booking_com_url": "https://www.booking.com/hotel/it/nh-torino-ambasciatori.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-nord-nuova-roma",
+      "name": "Hotel Nord Nuova Roma",
+      "city": "Roma",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelnordroma.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-orizzonte-acireale-acireale",
+      "name": "Hotel Orizzonte Acireale",
+      "city": "Acireale",
+      "booking_com_url": "https://www.booking.com/hotel/it/orizzonte-acireale.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-parco-delle-rose-acquappesa",
+      "name": "Hotel Parco delle Rose",
+      "city": "Acquappesa",
+      "booking_com_url": "https://www.booking.com/hotel/it/parco-delle-rose-acquappesa.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-parco-erosa-abbadia-san-salvatore",
+      "name": "Hotel Parco Erosa",
+      "city": "Abbadia San Salvatore",
+      "booking_com_url": "https://www.booking.com/hotel/it/parco-erosa.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-piccolo-mondo-acquappesa",
+      "name": "Hotel Piccolo Mondo",
+      "city": "Acquappesa",
+      "booking_com_url": "https://www.booking.com/hotel/it/piccolo-mondo.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-plaza-abano-terme-abano-terme",
+      "name": "Hotel Plaza Abano Terme",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/panoramic-plaza.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-plaza-venice-venezia",
+      "name": "Hotel Plaza Venice",
+      "city": "Venezia",
+      "booking_com_url": "https://www.booking.com/hotel/it/plaza-mestre.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-porta-san-mamolo-bologna",
+      "name": "Hotel Porta San Mamolo",
+      "city": "Bologna",
+      "booking_com_url": "https://www.booking.com/hotel/it/vicino-al-areoporto.es-mx.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-principe-terme-abano-terme",
+      "name": "Hotel Principe Terme",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/terme-principe-abano-terme.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-ristorante-stellamiata-abbadia-san-salvatore",
+      "name": "Hotel Ristorante StellAmiata",
+      "city": "Abbadia San Salvatore",
+      "booking_com_url": "https://www.booking.com/hotel/it/ristorante-stellamiata.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-rodian-acquappesa",
+      "name": "HOTEL Rodian",
+      "city": "Acquappesa",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-rodian.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-san-donato-bologna-centro-bologna",
+      "name": "Hotel San Donato - Bologna centro",
+      "city": "Bologna",
+      "booking_com_url": "https://www.booking.com/hotel/it/best-western-san-donato.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-san-giuliano-accettura",
+      "name": "Hotel San Giuliano",
+      "city": "Accettura",
+      "booking_com_url": "https://www.booking.com/hotel/it/san-giuliano.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-san-pietro-verona",
+      "name": "Hotel San Pietro",
+      "city": "Verona",
+      "booking_com_url": "https://www.booking.com/hotel/it/san-pietro-villafranca-di-verona.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-san-pietro-napoli",
+      "name": "Hotel San Pietro",
+      "city": "Napoli",
+      "booking_com_url": "https://www.booking.com/hotel/it/san-pietro.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-savoia-therm-spa-abano-terme",
+      "name": "Hotel Savoia Thermæ & SPA",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/terme-savoia.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-smeraldo-terme-abano-terme",
+      "name": "Hotel Smeraldo Terme",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/smeraldo-abano-terme.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-terme-belvedere-abano-terme",
+      "name": "Hotel Terme Belvedere",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/belvedere-abano-terme.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-terme-firenze-abano-terme",
+      "name": "Hotel Terme Firenze",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/firenze-abano-terme.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-terme-formentin-abano-terme",
+      "name": "Hotel Terme Formentin",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/terme-formentin.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-terme-internazionale-abano-terme",
+      "name": "Hotel Terme Internazionale",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/internazionale-terme.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-terme-metropole-abano-terme",
+      "name": "Hotel Terme Metropole",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/terme-metropole-abano.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-terme-milano-abano-terme",
+      "name": "Hotel Terme Milano",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/hoteltermemilanoabanoterme.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-terme-patria-abano-terme",
+      "name": "Hotel Terme Patria",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/terme-patria.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-terme-salus-abano-terme",
+      "name": "Hotel Terme Salus",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/terme-salus.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-terme-venezia-abano-terme",
+      "name": "Hotel Terme Venezia",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/venezia-abano-terme.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-the-square-milano-duomo-milano",
+      "name": "Hotel The Square Milano Duomo",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/the-square-milano-duomo.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-tre-monti-acciano",
+      "name": "Hotel Tre Monti",
+      "city": "Acciano",
+      "booking_com_url": "https://www.booking.com/hotel/it/tre-monti-popoli.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-victoria-torino",
+      "name": "Hotel Victoria Torino",
+      "city": "Torino",
+      "booking_com_url": "https://www.booking.com/hotel/it/victoria-torino.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hotel-windsor-milano",
+      "name": "Hotel Windsor Milano",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/windsor-milano.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "house-sabbioneta-acquanegra-sul-chiese",
+      "name": "House Sabbioneta",
+      "city": "Acquanegra sul Chiese",
+      "booking_com_url": "https://www.booking.com/hotel/it/house-sabbioneta-sabbioneta.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "hydria-guest-house-art-gallery-acquaviva-delle-fonti",
+      "name": "HYDRIA GUEST HOUSE ART GALLERY",
+      "city": "Acquaviva delle Fonti",
+      "booking_com_url": "https://www.booking.com/hotel/it/hydria-guest-house-art-gallery.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "ibis-milano-fiera-milano",
+      "name": "ibis Milano Fiera",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/ibis-milano-fiera.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "ih-hotels-milano-ambasciatori-milano",
+      "name": "iH Hotels Milano Ambasciatori",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelambasciatori.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "ih-hotels-milano-centrale-milano",
+      "name": "iH Hotels Milano Centrale",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/ih-hotels-milano-centrale.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "il-filo-rosso-b-b-padova",
+      "name": "Il Filo Rosso B&B",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/il-filo-rosso-b-amp-b.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "il-teatro-alloggio-turistico-acquapendente",
+      "name": "Il Teatro alloggio turistico",
+      "city": "Acquapendente",
+      "booking_com_url": "https://www.booking.com/hotel/it/il-teatro-bb.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "il-vecchio-sentiero-acireale",
+      "name": "Il vecchio sentiero",
+      "city": "Acireale",
+      "booking_com_url": "https://www.booking.com/hotel/it/il-vecchio-sentiero.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "infinity-suite-acerra",
+      "name": "Infinity Suite",
+      "city": "Acerra",
+      "booking_com_url": "https://www.booking.com/hotel/it/infinity-suite-acerra2.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "inloco-natural-experience-acqualagna",
+      "name": "InLoco - Natural Experience",
+      "city": "Acqualagna",
+      "booking_com_url": "https://www.booking.com/hotel/it/inloco-natural-experience.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "inn-puglia-guest-house-al",
+      "name": "Inn Puglia Guest House",
+      "city": "Acquaviva delle Fonti",
+      "booking_com_url": "https://www.booking.com/hotel/it/inn-puglia-guest-house.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "interno-4-maselli-acquaviva-delle-fonti",
+      "name": "Interno 4 - Maselli",
+      "city": "Acquaviva delle Fonti",
+      "booking_com_url": "https://www.booking.com/hotel/it/interno-4-via-maselli.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "iq-hotel-roma",
+      "name": "iQ Hotel Roma",
+      "city": "Roma",
+      "booking_com_url": "https://www.booking.com/hotel/it/iq-roma.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "italiana-hotels-milano-rho-fiera-milano",
+      "name": "Italiana Hotels Milano Rho Fiera",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/holiday-inn-milan-rho-fair.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "italians-b-b-luxury-suite-acquaviva-delle-fonti",
+      "name": "Italians B&B Luxury Suite",
+      "city": "Acquaviva delle Fonti",
+      "booking_com_url": "https://www.booking.com/hotel/it/italians-b-amp-b-luxury-suite.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "just-hotel-milano",
+      "name": "Just Hotel",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/augustus-milano.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "king-mokinba-hotels-milano",
+      "name": "King Mokinba Hotels",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelkingmilano.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "l-antico-camino-alloggio-turistico-acquapendente",
+      "name": "L'Antico Camino Alloggio Turistico",
+      "city": "Acquapendente",
+      "booking_com_url": "https://www.booking.com/hotel/it/antico-camino-alloggio-turistico.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "la-bocca-di-bacco-abbadia-san-salvatore",
+      "name": "La Bocca di Bacco",
+      "city": "Abbadia San Salvatore",
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-ristorante-pizzeria-la-bocca-di-bacco.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "la-casa-di-nonna-anita-abbadia-lariana",
+      "name": "La casa di Nonna Anita",
+      "city": "Abbadia Lariana",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-casa-di-nonna-anita.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "la-cascina-della-vigna-del-viandante-abbadia-lariana",
+      "name": "La cascina della vigna del viandante",
+      "city": "Abbadia Lariana",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-cascina-della-vigna-del-viandante.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "la-corteccia-del-faggio-arcidosso",
+      "name": "La corteccia del faggio",
+      "city": "Abbadia San Salvatore",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-corteccia-del-faggio.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "la-dolce-sosta-acerra",
+      "name": "La dolce sosta",
+      "city": "Acerra",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-dolce-sosta-acerra.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "la-dolce-vita-abriola",
+      "name": "La Dolce Vita",
+      "city": "Abriola",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-dolce-vita-salerno3.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "la-piazzetta-goito-acquanegra-sul-chiese",
+      "name": "La Piazzetta Goito",
+      "city": "Acquanegra sul Chiese",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-cantinetta-goito.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "la-terrazza-sul-mare-aci-castello",
+      "name": "La Terrazza sul Mare",
+      "city": "Aci Castello",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-terrazza-sul-mare-modern-apartment.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "locanda-mistral-acceglio",
+      "name": "Locanda Mistral",
+      "city": "Acceglio",
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-locanda-mistral.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "luxury-b-b-euphorbia-acireale",
+      "name": "Luxury B&b Euphorbia",
+      "city": "Acireale",
+      "booking_com_url": "https://www.booking.com/hotel/it/luxury-b-amp-b-euphorbia.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "mantra-suite-room-acerenza",
+      "name": "MANTRA - Suite & Room",
+      "city": "Acerenza",
+      "booking_com_url": "https://www.booking.com/hotel/it/mantra-suite-amp-rooms.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "monica-hotel-fiera-milano",
+      "name": "Monica Hotel Fiera",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/monica-fiera.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "nido-nel-borgo-acerenza",
+      "name": "Nido nel Borgo",
+      "city": "Acerenza",
+      "booking_com_url": "https://www.booking.com/hotel/it/nido-nel-borgo-acerenza4.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "nuovo-hotel-italia-abbiategrasso",
+      "name": "Nuovo Hotel Italia",
+      "city": "Abbiategrasso",
+      "booking_com_url": "https://www.booking.com/hotel/it/nuovo-italia-abbiategrasso.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "oriana-homel-verona",
+      "name": "Oriana Homèl Verona",
+      "city": "Verona",
+      "booking_com_url": "https://www.booking.com/hotel/it/oriana-suites-verona.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "palazzo-brunaccini-boutique-hotel-palermo",
+      "name": "Palazzo Brunaccini Boutique Hotel",
+      "city": "Palermo",
+      "booking_com_url": "https://www.booking.com/hotel/it/palazzo-brunaccini.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "palazzo-giovanni-bed-and-breakfast-acireale",
+      "name": "Palazzo Giovanni Bed and Breakfast",
+      "city": "Acireale",
+      "booking_com_url": "https://www.booking.com/hotel/it/palazzo-giovanni-bed-and-breakfast.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "phi-hotel-bologna",
+      "name": "Phi Hotel Bologna",
+      "city": "Bologna",
+      "booking_com_url": "https://www.booking.com/hotel/it/alcappellorossohotelbologna.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "piccolo-hotel-aurora-abbadia-san-salvatore",
+      "name": "Piccolo Hotel Aurora",
+      "city": "Abbadia San Salvatore",
+      "booking_com_url": "https://www.booking.com/hotel/it/piccolo-aurora.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "regia-hotel-abbasanta",
+      "name": "Regia Hotel",
+      "city": "Abbasanta",
+      "booking_com_url": "https://www.booking.com/hotel/it/regia-abbasanta1234.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "residenza-cavour-acireale",
+      "name": "Residenza Cavour",
+      "city": "Acireale",
+      "booking_com_url": "https://www.booking.com/hotel/it/residenza-cavour-acireale.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "residenza-riva-abetone-cutigliano",
+      "name": "Residenza Riva",
+      "city": "Abetone Cutigliano",
+      "booking_com_url": "https://www.booking.com/hotel/it/residenza-riva-abetone.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "riflessi-acireale-palace-suites-acireale",
+      "name": "Riflessi Acireale Palace Suites",
+      "city": "Acireale",
+      "booking_com_url": "https://www.booking.com/hotel/it/riflessi-acireale-palace-suites.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "river-palace-hotel-roma",
+      "name": "River Palace Hotel",
+      "city": "Roma",
+      "booking_com_url": "https://www.booking.com/hotel/it/riverpalacehotel.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "rocca-acate",
+      "name": "Rocca",
+      "city": "Acate",
+      "booking_com_url": "https://www.booking.com/hotel/it/casaleroccafiorita.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "rome-cavalieri-a-waldorf-astoria-hotel-roma",
+      "name": "Rome Cavalieri, A Waldorf Astoria Hotel",
+      "city": "Roma",
+      "booking_com_url": "https://www.booking.com/hotel/it/waldorf-astoria-rome-cavalieri.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "rosa-dei-venti-rooms-abbasanta",
+      "name": "ROSA DEI VENTI ROOMS",
+      "city": "Abbasanta",
+      "booking_com_url": "https://www.booking.com/hotel/it/rosa-dei-venti-rooms.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "sanmartino67-abbiategrasso",
+      "name": "SanMartino67",
+      "city": "Abbiategrasso",
+      "booking_com_url": "https://www.booking.com/hotel/it/sanmartino67.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "sbirziola-hotels-terme-roma-abano-terme",
+      "name": "Sbirziola Hotels Terme Roma",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/terme-roma.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "scarlatti-hotel-milano",
+      "name": "Scarlatti Hotel Milano",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/cristallo-milano.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "smart-hotel-milano",
+      "name": "Smart Hotel Milano",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/idea-milano-centrale.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "sport-village-hotel-spa-acquaviva-d-isernia",
+      "name": "Sport Village Hotel & Spa",
+      "city": "Acquaviva d'Isernia",
+      "booking_com_url": "https://www.booking.com/hotel/it/sport-village.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "terme-di-acquasanta-hotel-italia-spa-accumoli",
+      "name": "Terme di Acquasanta Hotel Italia & Spa",
+      "city": "Acquasanta Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/italia-acquasanta-terme.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "termeterna-longevity-spring-resort-abano-terme",
+      "name": "Termeterna Longevity Spring Resort",
+      "city": "Abano Terme",
+      "booking_com_url": "https://www.booking.com/hotel/it/terme-orvieto.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "the-best-hotel-milano",
+      "name": "The Best Hotel",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/thebesthotelmilano.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "the-corner-duomo-hotel-milano",
+      "name": "The Corner Duomo Hotel",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/the-corner-duomo-milano.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "the-st-regis-rome",
+      "name": "The St. Regis Rome",
+      "city": "Roma",
+      "booking_com_url": "https://www.booking.com/hotel/it/st-regis-rome.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "val-di-luce-spa-resort-abetone-cutigliano",
+      "name": "Val di Luce SPA Resort",
+      "city": "Abetone Cutigliano",
+      "booking_com_url": "https://www.booking.com/hotel/it/val-di-luce-spa-resort.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "villa-arianna-acireale-acireale",
+      "name": "Villa Arianna Acireale",
+      "city": "Acireale",
+      "booking_com_url": "https://www.booking.com/hotel/it/villa-arianna-acireale.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "villa-delle-palme-aci-castello",
+      "name": "Villa Delle Palme",
+      "city": "Aci Castello",
+      "booking_com_url": "https://www.booking.com/hotel/it/villa-delle-palme-aci-castello.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "villa-patrizia-abetone-cutigliano",
+      "name": "Villa Patrizia",
+      "city": "Abetone Cutigliano",
+      "booking_com_url": "https://www.booking.com/hotel/it/villa-patrizia-cortona1.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "visaisa-taverna-foresteria-acceglio",
+      "name": "Visaisa Taverna & Foresteria",
+      "city": "Acceglio",
+      "booking_com_url": "https://www.booking.com/hotel/it/visaisa-foresteria.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    },
+    {
+      "slug": "zaffiro-lavico-rooms-etna-nature-sea-aci-sant-antonio",
+      "name": "Zaffiro Lavico rooms Etna nature sea",
+      "city": "Aci Sant'Antonio",
+      "booking_com_url": "https://www.booking.com/hotel/it/zaffiro-lavico-rooms-etna-nature-sea.it.html",
+      "imported": true,
+      "source": "unminted_catalog_hop_batch"
+    }
+  ]
+}

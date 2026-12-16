@@ -1,0 +1,12 @@
+{
+  "label": "garibaldi-reggio-mint",
+  "hotels": [
+    {
+      "slug": "garibaldi-rooms-reggio-calabria-2",
+      "name": "Garibaldi rooms",
+      "city": "Reggio Calabria",
+      "booking_com_url": "https://www.booking.com/hotel/it/garibaldi-rooms-reggio-calabria.it.html",
+      "imported": true
+    }
+  ]
+}

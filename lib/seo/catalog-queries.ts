@@ -1,5 +1,6 @@
 import { createServiceRoleClient, withSupabaseFallback } from "@/lib/supabase/admin";
 import type { DestinationStructureItem } from "@/lib/seo/destination-queries";
+import { filterCatalogStructureItems, type CatalogListFilter } from "@/lib/seo/catalog-filter";
 
 export const CATALOG_PAGE_SIZE = 48;
 
@@ -99,7 +100,10 @@ async function loadCatalogIndex(): Promise<CatalogStructureListItem[]> {
   return items;
 }
 
-export async function fetchCatalogStructureListPage(page: number): Promise<{
+export async function fetchCatalogStructureListPage(
+  page: number,
+  filter?: CatalogListFilter,
+): Promise<{
   items: CatalogStructureListItem[];
   total: number;
   totalPages: number;
@@ -113,11 +117,16 @@ export async function fetchCatalogStructureListPage(page: number): Promise<{
 
   if (!all.length) return null;
 
-  const total = all.length;
+  const filtered = filterCatalogStructureItems(all, filter);
+  if (!filtered.length) {
+    return { items: [], total: 0, totalPages: 1, page: 1 };
+  }
+
+  const total = filtered.length;
   const totalPages = Math.max(1, Math.ceil(total / CATALOG_PAGE_SIZE));
   const clampedPage = Math.min(safePage, totalPages);
   const start = (clampedPage - 1) * CATALOG_PAGE_SIZE;
-  const items = all.slice(start, start + CATALOG_PAGE_SIZE);
+  const items = filtered.slice(start, start + CATALOG_PAGE_SIZE);
 
   return { items, total, totalPages, page: clampedPage };
 }
