@@ -429,6 +429,73 @@ export const BOOKING_URL_HINTS = {
   "/hotel/it/orlando-anacapri.it.html": { name: "Hotel Orlando", city: "Anacapri" },
   "/hotel/it/villa-eva-anacapri.it.html": { name: "Villa Eva", city: "Anacapri" },
   "/hotel/it/casa-mariantonia.it.html": { name: "Casa Mariantonia", city: "Anacapri" },
+  "/hotel/th/amari-coral-beach-resort-spa.it.html": {
+    name: "Amari Coral Beach Resort & Spa",
+    city: "Phuket",
+  },
+  "/hotel/th/holiday-inn-resort-phuket.it.html": { name: "Holiday Inn Resort Phuket", city: "Phuket" },
+  "/hotel/th/grand-mercure-phuket-patong.it.html": {
+    name: "Grand Mercure Phuket Patong",
+    city: "Phuket",
+  },
+  "/hotel/th/impiana-phuket-cabana-resort-spa.it.html": {
+    name: "Impiana Phuket Cabana Resort & Spa",
+    city: "Phuket",
+  },
+  "/hotel/th/phuket-graceland-resort-and-spa.it.html": {
+    name: "Phuket Graceland Resort and Spa",
+    city: "Phuket",
+  },
+  "/hotel/th/la-flora-resort-patong.it.html": { name: "La Flora Resort Patong", city: "Phuket" },
+  "/hotel/th/burasari.it.html": { name: "Burasari Phuket", city: "Phuket" },
+  "/hotel/th/diamond-cliff-resort-spa.it.html": {
+    name: "Diamond Cliff Resort & Spa",
+    city: "Phuket",
+  },
+  "/hotel/th/avista-hideaway-resort-amp-spa-phuket.it.html": {
+    name: "Avista Hideaway Resort & Spa Phuket",
+    city: "Phuket",
+  },
+  "/hotel/th/rosewood-phuket.it.html": { name: "Rosewood Phuket", city: "Phuket" },
+  "/hotel/th/four-points-by-sheraton-phuket-patong-beach-resort.it.html": {
+    name: "Four Points by Sheraton Phuket Patong Beach Resort",
+    city: "Phuket",
+  },
+  "/hotel/th/indigo-phuket-patong.it.html": { name: "Hotel Indigo Phuket Patong", city: "Phuket" },
+  "/hotel/th/courtyard-by-marriott-phuket-patong-beach-resort.it.html": {
+    name: "Courtyard by Marriott Phuket Patong Beach Resort",
+    city: "Phuket",
+  },
+  "/hotel/th/novotelphuketresort.it.html": { name: "Novotel Phuket Resort", city: "Phuket" },
+  "/hotel/th/novotel-phuket-vintage-park.it.html": {
+    name: "Novotel Phuket Vintage Park",
+    city: "Phuket",
+  },
+  "/hotel/th/movenpick-myth-phuket-patong-resort.it.html": {
+    name: "Mövenpick Myth Hotel Phuket Patong",
+    city: "Phuket",
+  },
+  "/hotel/th/phuket-marriott-resort-and-spa-merlin-beach.it.html": {
+    name: "Phuket Marriott Resort and Spa Merlin Beach",
+    city: "Phuket",
+  },
+  "/hotel/th/baumanburi.it.html": { name: "Baumanburi Hotel", city: "Phuket" },
+  "/hotel/th/sleep-with-me-patong-beach.it.html": {
+    name: "Sleep with Me Hotel Patong",
+    city: "Phuket",
+  },
+  "/hotel/th/the-nap-patong.it.html": { name: "The Nap Patong", city: "Phuket" },
+  "/hotel/th/the-charm-resort-phuket.it.html": { name: "The Charm Resort Phuket", city: "Phuket" },
+  "/hotel/th/deevana-patong-resort-spa.it.html": {
+    name: "Deevana Patong Resort & Spa",
+    city: "Phuket",
+  },
+  "/hotel/th/deevana-plaza-phuket.it.html": { name: "Deevana Plaza Phuket", city: "Phuket" },
+  "/hotel/th/lub-d-phuket-patong.it.html": { name: "Lub d Phuket Patong", city: "Phuket" },
+  "/hotel/th/crest-resort-and-pool-villas.it.html": {
+    name: "Crest Resort & Pool Villas",
+    city: "Phuket",
+  },
   "/hotel/it/piccolo-portofino.it.html": { name: "Piccolo Hotel Portofino", city: "Portofino" },
   "/hotel/it/nazionale-portofino.it.html": { name: "Hotel Nazionale", city: "Portofino" },
   "/hotel/it/splendido-mare-portofino.it.html": { name: "Splendido Mare", city: "Portofino" },

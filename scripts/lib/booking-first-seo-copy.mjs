@@ -20,6 +20,8 @@ const DEST_CONTEXT_IT = {
     "a Scilla sul Tirreno, tra Chianalea, il Castello Ruffo e le spiagge verso il Faro: ideale per mare, pesce spada e gite verso Reggio Calabria e la Costa Viola",
   "Villa San Giovanni":
     "sulla costa dello Stretto presso Villa San Giovanni, tra porto, traghettamento e le rive dell'Aspromonte: comodo per Messina e le Calabrie costiere",
+  Phuket:
+    "a Patong e sulla costa di Phuket, tra spiagge dell'Andamman, vie del resort e collegamenti verso il centro dell'isola: base per mare, immersioni e vita serale a Patong",
 };
 
 const DEST_CONTEXT_EN = {
@@ -39,6 +41,8 @@ const DEST_CONTEXT_EN = {
     "in Scilla on the Tyrrhenian coast between Chianalea, Ruffo Castle and beaches toward the lighthouse, ideal for seafood and trips along the Violet Coast",
   "Villa San Giovanni":
     "on the Strait coast at Villa San Giovanni near the ferry port and Aspromonte slopes, practical for Sicily crossings and coastal Calabria",
+  Phuket:
+    "on Phuket's Patong coast along Andaman beaches, resort streets and links toward the island centre, suited to beach stays, diving and Patong nightlife",
 };
 
 function words(t) {

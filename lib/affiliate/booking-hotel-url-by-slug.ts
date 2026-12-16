@@ -1736,6 +1736,56 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/villa-eva-anacapri.it.html",
   "casa-mariantonia-anacapri-2":
     "https://www.booking.com/hotel/it/casa-mariantonia.it.html",
+  "amari-coral-beach-resort-spa-phuket":
+    "https://www.booking.com/hotel/th/amari-coral-beach-resort-spa.it.html",
+  "holiday-inn-resort-phuket":
+    "https://www.booking.com/hotel/th/holiday-inn-resort-phuket.it.html",
+  "grand-mercure-phuket-patong-phuket":
+    "https://www.booking.com/hotel/th/grand-mercure-phuket-patong.it.html",
+  "impiana-phuket-cabana-resort-spa-phuket":
+    "https://www.booking.com/hotel/th/impiana-phuket-cabana-resort-spa.it.html",
+  "phuket-graceland-resort-and-spa-phuket":
+    "https://www.booking.com/hotel/th/phuket-graceland-resort-and-spa.it.html",
+  "la-flora-resort-patong-phuket":
+    "https://www.booking.com/hotel/th/la-flora-resort-patong.it.html",
+  "burasari-phuket":
+    "https://www.booking.com/hotel/th/burasari.it.html",
+  "diamond-cliff-resort-spa-phuket":
+    "https://www.booking.com/hotel/th/diamond-cliff-resort-spa.it.html",
+  "avista-hideaway-resort-spa-phuket":
+    "https://www.booking.com/hotel/th/avista-hideaway-resort-amp-spa-phuket.it.html",
+  "rosewood-phuket":
+    "https://www.booking.com/hotel/th/rosewood-phuket.it.html",
+  "four-points-by-sheraton-phuket-patong-beach-resort-phuket":
+    "https://www.booking.com/hotel/th/four-points-by-sheraton-phuket-patong-beach-resort.it.html",
+  "hotel-indigo-phuket-patong-phuket":
+    "https://www.booking.com/hotel/th/indigo-phuket-patong.it.html",
+  "courtyard-by-marriott-phuket-patong-beach-resort-phuket":
+    "https://www.booking.com/hotel/th/courtyard-by-marriott-phuket-patong-beach-resort.it.html",
+  "novotel-phuket-resort-phuket":
+    "https://www.booking.com/hotel/th/novotelphuketresort.it.html",
+  "novotel-phuket-vintage-park-phuket":
+    "https://www.booking.com/hotel/th/novotel-phuket-vintage-park.it.html",
+  "movenpick-myth-hotel-phuket-patong-phuket":
+    "https://www.booking.com/hotel/th/movenpick-myth-phuket-patong-resort.it.html",
+  "phuket-marriott-resort-and-spa-merlin-beach-phuket":
+    "https://www.booking.com/hotel/th/phuket-marriott-resort-and-spa-merlin-beach.it.html",
+  "baumanburi-hotel-phuket":
+    "https://www.booking.com/hotel/th/baumanburi.it.html",
+  "sleep-with-me-hotel-patong-phuket":
+    "https://www.booking.com/hotel/th/sleep-with-me-patong-beach.it.html",
+  "the-nap-patong-phuket":
+    "https://www.booking.com/hotel/th/the-nap-patong.it.html",
+  "the-charm-resort-phuket":
+    "https://www.booking.com/hotel/th/the-charm-resort-phuket.it.html",
+  "deevana-patong-resort-spa-phuket":
+    "https://www.booking.com/hotel/th/deevana-patong-resort-spa.it.html",
+  "deevana-plaza-phuket":
+    "https://www.booking.com/hotel/th/deevana-plaza-phuket.it.html",
+  "lub-d-phuket-patong-phuket":
+    "https://www.booking.com/hotel/th/lub-d-phuket-patong.it.html",
+  "crest-resort-pool-villas-phuket":
+    "https://www.booking.com/hotel/th/crest-resort-and-pool-villas.it.html",
   "piccolo-hotel-portofino":
     "https://www.booking.com/hotel/it/piccolo-portofino.it.html",
   "hotel-nazionale-portofino-2":
@@ -2147,6 +2197,31 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "hotel-orlando-anacapri",
   "villa-eva-anacapri",
   "casa-mariantonia-anacapri-2",
+  "amari-coral-beach-resort-spa-phuket",
+  "holiday-inn-resort-phuket",
+  "grand-mercure-phuket-patong-phuket",
+  "impiana-phuket-cabana-resort-spa-phuket",
+  "phuket-graceland-resort-and-spa-phuket",
+  "la-flora-resort-patong-phuket",
+  "burasari-phuket",
+  "diamond-cliff-resort-spa-phuket",
+  "avista-hideaway-resort-spa-phuket",
+  "rosewood-phuket",
+  "four-points-by-sheraton-phuket-patong-beach-resort-phuket",
+  "hotel-indigo-phuket-patong-phuket",
+  "courtyard-by-marriott-phuket-patong-beach-resort-phuket",
+  "novotel-phuket-resort-phuket",
+  "novotel-phuket-vintage-park-phuket",
+  "movenpick-myth-hotel-phuket-patong-phuket",
+  "phuket-marriott-resort-and-spa-merlin-beach-phuket",
+  "baumanburi-hotel-phuket",
+  "sleep-with-me-hotel-patong-phuket",
+  "the-nap-patong-phuket",
+  "the-charm-resort-phuket",
+  "deevana-patong-resort-spa-phuket",
+  "deevana-plaza-phuket",
+  "lub-d-phuket-patong-phuket",
+  "crest-resort-pool-villas-phuket",
   "piccolo-hotel-portofino",
   "hotel-nazionale-portofino-2",
   "splendido-mare-portofino",

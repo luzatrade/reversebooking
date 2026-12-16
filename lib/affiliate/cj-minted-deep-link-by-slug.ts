@@ -1764,6 +1764,56 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-eva-anacapri.it.html&sid=bookinghotelsdrop",
   "casa-mariantonia-anacapri-2":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasa-mariantonia.it.html&sid=bookinghotelsdrop",
+  "amari-coral-beach-resort-spa-phuket":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Famari-coral-beach-resort-spa.it.html&sid=bookinghotelsdrop",
+  "holiday-inn-resort-phuket":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fholiday-inn-resort-phuket.it.html&sid=bookinghotelsdrop",
+  "grand-mercure-phuket-patong-phuket":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fgrand-mercure-phuket-patong.it.html&sid=bookinghotelsdrop",
+  "impiana-phuket-cabana-resort-spa-phuket":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fimpiana-phuket-cabana-resort-spa.it.html&sid=bookinghotelsdrop",
+  "phuket-graceland-resort-and-spa-phuket":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fphuket-graceland-resort-and-spa.it.html&sid=bookinghotelsdrop",
+  "la-flora-resort-patong-phuket":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fla-flora-resort-patong.it.html&sid=bookinghotelsdrop",
+  "burasari-phuket":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fburasari.it.html&sid=bookinghotelsdrop",
+  "diamond-cliff-resort-spa-phuket":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fdiamond-cliff-resort-spa.it.html&sid=bookinghotelsdrop",
+  "avista-hideaway-resort-spa-phuket":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Favista-hideaway-resort-amp-spa-phuket.it.html&sid=bookinghotelsdrop",
+  "rosewood-phuket":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Frosewood-phuket.it.html&sid=bookinghotelsdrop",
+  "four-points-by-sheraton-phuket-patong-beach-resort-phuket":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Ffour-points-by-sheraton-phuket-patong-beach-resort.it.html&sid=bookinghotelsdrop",
+  "hotel-indigo-phuket-patong-phuket":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Findigo-phuket-patong.it.html&sid=bookinghotelsdrop",
+  "courtyard-by-marriott-phuket-patong-beach-resort-phuket":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fcourtyard-by-marriott-phuket-patong-beach-resort.it.html&sid=bookinghotelsdrop",
+  "novotel-phuket-resort-phuket":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fnovotelphuketresort.it.html&sid=bookinghotelsdrop",
+  "novotel-phuket-vintage-park-phuket":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fnovotel-phuket-vintage-park.it.html&sid=bookinghotelsdrop",
+  "movenpick-myth-hotel-phuket-patong-phuket":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fmovenpick-myth-phuket-patong-resort.it.html&sid=bookinghotelsdrop",
+  "phuket-marriott-resort-and-spa-merlin-beach-phuket":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fphuket-marriott-resort-and-spa-merlin-beach.it.html&sid=bookinghotelsdrop",
+  "baumanburi-hotel-phuket":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fbaumanburi.it.html&sid=bookinghotelsdrop",
+  "sleep-with-me-hotel-patong-phuket":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fsleep-with-me-patong-beach.it.html&sid=bookinghotelsdrop",
+  "the-nap-patong-phuket":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fthe-nap-patong.it.html&sid=bookinghotelsdrop",
+  "the-charm-resort-phuket":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fthe-charm-resort-phuket.it.html&sid=bookinghotelsdrop",
+  "deevana-patong-resort-spa-phuket":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fdeevana-patong-resort-spa.it.html&sid=bookinghotelsdrop",
+  "deevana-plaza-phuket":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fdeevana-plaza-phuket.it.html&sid=bookinghotelsdrop",
+  "lub-d-phuket-patong-phuket":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Flub-d-phuket-patong.it.html&sid=bookinghotelsdrop",
+  "crest-resort-pool-villas-phuket":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fcrest-resort-and-pool-villas.it.html&sid=bookinghotelsdrop",
   "piccolo-hotel-portofino":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiccolo-portofino.it.html&sid=bookinghotelsdrop",
   "hotel-nazionale-portofino-2":
