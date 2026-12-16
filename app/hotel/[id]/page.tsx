@@ -4,6 +4,7 @@ import { StructureJsonLd } from "@/components/seo/StructureJsonLd";
 import { StructureSeoPage } from "@/components/seo/StructureSeoPage";
 import { getServerLocale } from "@/lib/i18n/get-translations";
 import { destinationPublicPath, structurePublicPath } from "@/lib/i18n/routing";
+import { resolveStructureSlugAlias } from "@/lib/seo/structure-slug-aliases";
 import {
   fetchStructureBySlug,
   fetchStructureBySlugAny,
@@ -45,6 +46,9 @@ export default async function Page({ params }: PageProps) {
 
   let record = await fetchStructureBySlug(id);
   if (!record) {
+    const aliasSlug = resolveStructureSlugAlias(id);
+    if (aliasSlug) permanentRedirect(structurePublicPath(aliasSlug, locale));
+
     const currentSlug = await resolveSlugFromPrevious(id);
     if (currentSlug) permanentRedirect(structurePublicPath(currentSlug, locale));
 

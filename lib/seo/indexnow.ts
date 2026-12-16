@@ -38,12 +38,9 @@ export function localizedCanonicalUrls(internalPath: string): string[] {
   return LOCALES.map((locale) => canonicalUrl(localizedPath(locale, internalPath)));
 }
 
-export function structureIndexNowUrls(slug: string, previousSlug?: string | null): string[] {
-  const urls = localizedCanonicalUrls(`/hotel/${slug}`);
-  if (previousSlug && previousSlug !== slug) {
-    urls.push(...localizedCanonicalUrls(`/hotel/${previousSlug}`));
-  }
-  return [...new Set(urls)];
+/** Solo slug canonico: gli slug precedenti restano scopribili via 308 in pagina hotel, non via IndexNow. */
+export function structureIndexNowUrls(slug: string): string[] {
+  return localizedCanonicalUrls(`/hotel/${slug}`);
 }
 
 export function destinationIndexNowUrls(cityNameOrSlug: string): string[] {

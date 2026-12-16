@@ -11,7 +11,7 @@ function collectStructureUrls(row: {
   city_name?: string | null;
 }): string[] {
   if (!row.slug?.trim()) return [];
-  const urls = structureIndexNowUrls(row.slug, row.slug_previous);
+  const urls = structureIndexNowUrls(row.slug);
   if (row.city_name?.trim()) {
     urls.push(...destinationIndexNowUrls(row.city_name));
   }
