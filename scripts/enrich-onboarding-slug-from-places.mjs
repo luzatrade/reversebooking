@@ -32,6 +32,7 @@ const sb = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABA
   auth: { persistSession: false },
 });
 const BUCKET = "hotel-photos";
+const UA = "HotelsDrop-BookingFirst/1.0 (+https://www.hotelsdrop.com)";
 
 function slugify(v) {
   return (v ?? "")
@@ -49,6 +50,57 @@ async function downloadPhoto(photoName) {
   if (!res.ok) return null;
   const buf = Buffer.from(await res.arrayBuffer());
   return sharp(buf).rotate().jpeg({ quality: 82, mozjpeg: true }).toBuffer();
+}
+
+function extractImagesFromHtml(html, baseUrl) {
+  const images = [];
+  for (const m of html.matchAll(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/gi)) {
+    images.push(m[1]);
+  }
+  try {
+    const u = new URL(baseUrl);
+    for (const m of html.matchAll(/src=["']([^"']+\.(?:jpg|jpeg|webp|png))["']/gi)) {
+      const href = new URL(m[1], u).href;
+      if (!/logo|icon|favicon|sprite|badge|pixel/i.test(href)) images.push(href);
+    }
+  } catch {
+    /* ignore */
+  }
+  return [...new Set(images)];
+}
+
+async function downloadImageUrl(imageUrl) {
+  const res = await fetch(imageUrl, {
+    headers: { "User-Agent": UA, Accept: "image/*" },
+    redirect: "follow",
+    signal: AbortSignal.timeout(22000),
+  });
+  if (!res.ok) return null;
+  const buf = Buffer.from(await res.arrayBuffer());
+  return sharp(buf).rotate().jpeg({ quality: 82, mozjpeg: true }).toBuffer();
+}
+
+/** Fallback quando Places/Booking non hanno foto (es. Places senza photo[], Booking 202 da cloud). */
+async function photoFromHotelWebsite(websiteUrl) {
+  if (!websiteUrl?.trim()) return null;
+  const pageRes = await fetch(websiteUrl.trim(), {
+    headers: { "User-Agent": UA, Accept: "text/html" },
+    redirect: "follow",
+    signal: AbortSignal.timeout(22000),
+  });
+  if (!pageRes.ok || pageRes.status === 202) return null;
+  const html = await pageRes.text();
+  if (html.length < 200) return null;
+  const candidates = extractImagesFromHtml(html, pageRes.url);
+  for (const imgUrl of candidates) {
+    try {
+      const buf = await downloadImageUrl(imgUrl);
+      if (buf && buf.length > 8_000) return { buf, source: imgUrl };
+    } catch {
+      /* next */
+    }
+  }
+  return null;
 }
 
 async function uploadPhoto(cityName, placeName, buffer) {
@@ -113,27 +165,41 @@ const { data: row, error } = await sb
 if (error || !row) throw error ?? new Error("Slug non trovato");
 
 const place = await findPlace(row.nome, row.city_name);
-if (!place) throw new Error("Nessun risultato Places");
 
 let main_photo_url = row.main_photo_url;
 const shouldReplacePhoto =
   replacePlaceholder || !main_photo_url || String(main_photo_url).includes("-placeholder-");
-const photoName = place.photos?.[0]?.name;
+const photoName = place?.photos?.[0]?.name;
 if (shouldReplacePhoto && photoName) {
   const buf = await downloadPhoto(photoName);
   if (buf) {
     main_photo_url = await uploadPhoto(row.city_name, place.displayName?.text ?? row.nome, buf);
-    console.log("Foto caricata");
+    console.log("Foto Places caricata");
+  }
+}
+if (
+  shouldReplacePhoto &&
+  (!main_photo_url || String(main_photo_url).includes("-placeholder-"))
+) {
+  const site = row.website?.trim() || place?.websiteUri?.trim();
+  const scraped = await photoFromHotelWebsite(site);
+  if (scraped?.buf) {
+    main_photo_url = await uploadPhoto(row.city_name, row.nome, scraped.buf);
+    console.log("Foto da sito ufficiale:", scraped.source.slice(0, 80));
   }
 }
 
+if (!place && !main_photo_url) {
+  throw new Error("Nessun risultato Places e nessuna foto da sito");
+}
+
 const patch = {
-  indirizzo: place.formattedAddress ?? row.indirizzo,
-  lat: place.location?.latitude ?? row.lat,
-  lng: place.location?.longitude ?? row.lng,
-  google_maps_url: place.googleMapsUri ?? row.google_maps_url,
-  website: place.websiteUri ?? row.website,
-  phone: place.nationalPhoneNumber ?? row.phone,
+  indirizzo: place?.formattedAddress ?? row.indirizzo,
+  lat: place?.location?.latitude ?? row.lat,
+  lng: place?.location?.longitude ?? row.lng,
+  google_maps_url: place?.googleMapsUri ?? row.google_maps_url,
+  website: place?.websiteUri ?? row.website,
+  phone: place?.nationalPhoneNumber ?? row.phone,
   main_photo_url,
   gallery_photo_urls: row.gallery_photo_urls?.length ? row.gallery_photo_urls : [],
 };
@@ -141,13 +207,15 @@ const patch = {
 const seo_indexable = isOnboardingSeoIndexable({ ...row, ...patch });
 patch.seo_indexable = seo_indexable;
 
-const existingPlace = await sb
-  .from("onboarding_hotels")
-  .select("id")
-  .eq("place_id", place.id)
-  .neq("id", row.id)
-  .maybeSingle();
-if (!existingPlace.data?.id) patch.place_id = place.id;
+if (place?.id) {
+  const existingPlace = await sb
+    .from("onboarding_hotels")
+    .select("id")
+    .eq("place_id", place.id)
+    .neq("id", row.id)
+    .maybeSingle();
+  if (!existingPlace.data?.id) patch.place_id = place.id;
+}
 
 const { data: updated, error: upErr } = await sb
   .from("onboarding_hotels")
