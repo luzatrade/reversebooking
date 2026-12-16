@@ -1618,6 +1618,64 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/a-casa-di-alice-pulsano.it.html",
   "a-casa-di-angela-praia-a-mare":
     "https://www.booking.com/hotel/it/a-casa-di-angela-b-amp-b-praia-a-mare.it.html",
+  "boutique-hotel-pileo-courmayeur":
+    "https://www.booking.com/hotel/it/boutique-hotel-pileo.it.html",
+  "hotel-croux-courmayeur":
+    "https://www.booking.com/hotel/it/croux.it.html",
+  "hotel-delle-alpi-courmayeur":
+    "https://www.booking.com/hotel/it/delle-alpi-courmayeur.it.html",
+  "hotel-cristiania-courmayeur":
+    "https://www.booking.com/hotel/it/cristiania-courmayeur.it.html",
+  "hotel-tavernier-courmayeur":
+    "https://www.booking.com/hotel/it/tavernier.it.html",
+  "hotel-lo-scoiattolo-courmayeur":
+    "https://www.booking.com/hotel/it/lo-scoiattolo-courmayeur.it.html",
+  "hotel-vallee-blanche-courmayeur":
+    "https://www.booking.com/hotel/it/vallee-blanche-courmayeur.it.html",
+  "hotel-pilier-d-angle-courmayeur":
+    "https://www.booking.com/hotel/it/pilier-d-angle.it.html",
+  "hotel-funivia-courmayeur":
+    "https://www.booking.com/hotel/it/funivia-courmayeur.it.html",
+  "hotel-triana-courmayeur":
+    "https://www.booking.com/hotel/it/triana-courmayeur.it.html",
+  "hotel-vittoria-courmayeur":
+    "https://www.booking.com/hotel/it/vittoria-courmayeur.it.html",
+  "hotel-la-chancellerie-courmayeur":
+    "https://www.booking.com/hotel/it/hotel-la-chancellerie.it.html",
+  "hotel-svizzero-courmayeur":
+    "https://www.booking.com/hotel/it/svizzero-courmayeur.it.html",
+  "gran-baita-courmayeur":
+    "https://www.booking.com/hotel/it/gran-baita-courmayeur.it.html",
+  "hotel-edelweiss-courmayeur":
+    "https://www.booking.com/hotel/it/edelvweiss-courmayeur.it.html",
+  "hotel-miramonti-courmayeur":
+    "https://www.booking.com/hotel/it/miramonti-courmayeur.it.html",
+  "hotel-mont-blanc-courmayeur":
+    "https://www.booking.com/hotel/it/mont-blanc-courmayeur.it.html",
+  "hotel-berthod-courmayeur":
+    "https://www.booking.com/hotel/it/berthod.it.html",
+  "albergo-roma-courmayeur":
+    "https://www.booking.com/hotel/it/albergo-roma-courmayeur.it.html",
+  "albergo-du-tunnel-courmayeur":
+    "https://www.booking.com/hotel/it/albergo-du-tunnel.it.html",
+  "albergo-tournon-courmayeur":
+    "https://www.booking.com/hotel/it/albergo-tournon.it.html",
+  "hotel-dolonne-courmayeur":
+    "https://www.booking.com/hotel/it/hotel-dolonne.it.html",
+  "la-buvette-courmayeur":
+    "https://www.booking.com/hotel/it/la-buvette.it.html",
+  "albergo-la-brenva-courmayeur":
+    "https://www.booking.com/hotel/it/albergo-la-brenva.it.html",
+  "chalet-svizzero-courmayeur":
+    "https://www.booking.com/hotel/it/chalet-svizzero.it.html",
+  "maison-saint-jean-courmayeur":
+    "https://www.booking.com/hotel/it/maison-saint-jean.it.html",
+  "locanda-bellevue-pre-saint-didier":
+    "https://www.booking.com/hotel/it/locanda-bellevue-pre-saint-didier.it.html",
+  "albergo-bucaneve-pre-saint-didier":
+    "https://www.booking.com/hotel/it/albergo-bucaneve-pre-saint-didier.it.html",
+  "hotel-universo-pre-saint-didier":
+    "https://www.booking.com/hotel/it/universo-pre-saint-didier.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -1946,4 +2004,33 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "tenerife-holidays-playa-de-las-americas",
   "hotel-colosseum-roma-2",
   "hotel-cecil-rome-roma",
+  "boutique-hotel-pileo-courmayeur",
+  "hotel-croux-courmayeur",
+  "hotel-delle-alpi-courmayeur",
+  "hotel-cristiania-courmayeur",
+  "hotel-tavernier-courmayeur",
+  "hotel-lo-scoiattolo-courmayeur",
+  "hotel-vallee-blanche-courmayeur",
+  "hotel-pilier-d-angle-courmayeur",
+  "hotel-funivia-courmayeur",
+  "hotel-triana-courmayeur",
+  "hotel-vittoria-courmayeur",
+  "hotel-la-chancellerie-courmayeur",
+  "hotel-svizzero-courmayeur",
+  "gran-baita-courmayeur",
+  "hotel-edelweiss-courmayeur",
+  "hotel-miramonti-courmayeur",
+  "hotel-mont-blanc-courmayeur",
+  "hotel-berthod-courmayeur",
+  "albergo-roma-courmayeur",
+  "albergo-du-tunnel-courmayeur",
+  "albergo-tournon-courmayeur",
+  "hotel-dolonne-courmayeur",
+  "la-buvette-courmayeur",
+  "albergo-la-brenva-courmayeur",
+  "chalet-svizzero-courmayeur",
+  "maison-saint-jean-courmayeur",
+  "locanda-bellevue-pre-saint-didier",
+  "albergo-bucaneve-pre-saint-didier",
+  "hotel-universo-pre-saint-didier",
 ]);
