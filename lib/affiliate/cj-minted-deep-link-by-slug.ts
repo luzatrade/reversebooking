@@ -533,11 +533,11 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-in-esquilino-a-roma":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fprinceps.it.html&sid=bookinghotelsdrop",
   "hotel-roma-testaccio-in-the-heart-of-authentic-rome-roma":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftestaccios-heart.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fht6-roma.html&sid=bookinghotelsdrop",
   "recensione-dell-hotel-campo-de-fiori-roma":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcampo-de-fiori.it.html&sid=bookinghotelsdrop",
   "hotel-repubblica-hotel-roma-italia-prenota-ora-2026-prez-roma":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fanantara-palazzo-naiadi-rome-hotel.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffloris.html&sid=bookinghotelsdrop",
   "hotel-sole-roma":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-sole-roma.it.html&sid=bookinghotelsdrop",
   "hotel-3-stelle-roma":

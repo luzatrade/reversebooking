@@ -16,11 +16,15 @@ dotenv.config({ path: resolve(__dirname, "../.env.local"), override: true });
 const googleKey =
   process.env.GOOGLE_PLACES_API_KEY?.trim() ||
   process.env.GOOGLE_PLACES_API_KEY_TEMP?.trim() ||
-  process.env.googlenew?.trim();
+  process.env.googlenew?.trim() ||
+  process.env.google?.trim();
 
 const slugArg = process.argv.find((a, i) => process.argv[i - 1] === "--slug");
+const replacePlaceholder = process.argv.includes("--replace-placeholder");
 if (!slugArg || !googleKey) {
-  console.error("Uso: GOOGLE_PLACES_API_KEY=... node scripts/enrich-onboarding-slug-from-places.mjs --slug <slug>");
+  console.error(
+    "Uso: GOOGLE_PLACES_API_KEY=... node scripts/enrich-onboarding-slug-from-places.mjs --slug <slug> [--replace-placeholder]",
+  );
   process.exit(1);
 }
 
@@ -57,7 +61,15 @@ async function uploadPhoto(cityName, placeName, buffer) {
   return sb.storage.from(BUCKET).getPublicUrl(path).data.publicUrl;
 }
 
+function regionForCity(cityName) {
+  const c = (cityName ?? "").toLowerCase();
+  if (/phuket|patong|thailand/.test(c)) return { regionCode: "TH", suffix: "" };
+  if (/dubai|abu dhabi/.test(c)) return { regionCode: "AE", suffix: "" };
+  return { regionCode: "IT", suffix: " Italy" };
+}
+
 async function findPlace(nome, city) {
+  const { regionCode, suffix } = regionForCity(city);
   const res = await fetch("https://places.googleapis.com/v1/places:searchText", {
     method: "POST",
     headers: {
@@ -67,9 +79,9 @@ async function findPlace(nome, city) {
         "places.id,places.displayName,places.formattedAddress,places.location,places.nationalPhoneNumber,places.websiteUri,places.googleMapsUri,places.photos",
     },
     body: JSON.stringify({
-      textQuery: `${nome} ${city} Italy`,
-      languageCode: "it",
-      regionCode: "IT",
+      textQuery: `${nome} ${city}${suffix}`.trim(),
+      languageCode: regionCode === "IT" ? "it" : "en",
+      regionCode,
       maxResultCount: 5,
     }),
   });
@@ -104,8 +116,10 @@ const place = await findPlace(row.nome, row.city_name);
 if (!place) throw new Error("Nessun risultato Places");
 
 let main_photo_url = row.main_photo_url;
+const shouldReplacePhoto =
+  replacePlaceholder || !main_photo_url || String(main_photo_url).includes("-placeholder-");
 const photoName = place.photos?.[0]?.name;
-if (!main_photo_url && photoName) {
+if (shouldReplacePhoto && photoName) {
   const buf = await downloadPhoto(photoName);
   if (buf) {
     main_photo_url = await uploadPhoto(row.city_name, place.displayName?.text ?? row.nome, buf);

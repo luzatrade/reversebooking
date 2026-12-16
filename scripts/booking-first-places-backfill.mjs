@@ -41,9 +41,10 @@ for (const slug of slugs) {
     .select("seo_indexable,main_photo_url")
     .eq("slug", slug)
     .maybeSingle();
-  if (data?.seo_indexable && data?.main_photo_url) continue;
+  const isPlaceholder = !data?.main_photo_url || data.main_photo_url.includes("-placeholder-");
+  if (!isPlaceholder) continue;
   console.log(`Places: ${slug}`);
-  const r = spawnSync(process.execPath, [enrichScript, "--slug", slug], {
+  const r = spawnSync(process.execPath, [enrichScript, "--slug", slug, "--replace-placeholder"], {
     cwd: resolve(__dirname, ".."),
     stdio: "inherit",
     env: process.env,

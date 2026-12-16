@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-16T15:30:00.000Z",
+  "note": "Correzioni verificate manualmente (Serper esaurito). Slug Booking.com con path opaco ma property corretta NON inclusi.",
+  "corrections": [
+    {
+      "slug": "hotel-repubblica-hotel-roma-italia-prenota-ora-2026-prez-roma",
+      "booking_com_url_old": "https://www.booking.com/hotel/it/anantara-palazzo-naiadi-rome-hotel.it.html",
+      "booking_com_url": "https://www.booking.com/hotel/it/floris.html",
+      "reason": "Import spam romehotelstart; CTA non deve puntare ad Anantara (Piazza Repubblica 47). Via Nazionale 251 = Floris Hotel su Booking."
+    },
+    {
+      "slug": "hotel-roma-testaccio-in-the-heart-of-authentic-rome-roma",
+      "booking_com_url_old": "https://www.booking.com/hotel/it/testaccios-heart.it.html",
+      "booking_com_url": "https://www.booking.com/hotel/it/ht6-roma.html",
+      "reason": "Nome DB/HT6 Roma vs property Testaccio's Heart; sito ht6roma.com."
+    }
+  ]
+}
