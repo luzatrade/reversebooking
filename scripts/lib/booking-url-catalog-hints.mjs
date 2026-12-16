@@ -429,4 +429,25 @@ export const BOOKING_URL_HINTS = {
   "/hotel/it/orlando-anacapri.it.html": { name: "Hotel Orlando", city: "Anacapri" },
   "/hotel/it/villa-eva-anacapri.it.html": { name: "Villa Eva", city: "Anacapri" },
   "/hotel/it/casa-mariantonia.it.html": { name: "Casa Mariantonia", city: "Anacapri" },
+  "/hotel/it/piccolo-portofino.it.html": { name: "Piccolo Hotel Portofino", city: "Portofino" },
+  "/hotel/it/nazionale-portofino.it.html": { name: "Hotel Nazionale", city: "Portofino" },
+  "/hotel/it/splendido-mare-portofino.it.html": { name: "Splendido Mare", city: "Portofino" },
+  "/hotel/it/imperiale-palace.it.html": {
+    name: "Imperiale Palace",
+    city: "Santa Margherita Ligure",
+  },
+  "/hotel/it/grand-miramare-santa-margherita-ligure.it.html": {
+    name: "Grand Hotel Miramare",
+    city: "Santa Margherita Ligure",
+  },
+  "/hotel/it/regina-elena.it.html": { name: "Hotel Regina Elena", city: "Santa Margherita Ligure" },
+  "/hotel/it/laurin.it.html": { name: "Hotel Laurin", city: "Santa Margherita Ligure" },
+  "/hotel/it/bludite.it.html": { name: "Blu d'Or", city: "Rapallo" },
+  "/hotel/it/hotelitaliaelidorapallo.it.html": {
+    name: "Hotel Italia e Lido",
+    city: "Rapallo",
+  },
+  "/hotel/it/miramare-rapallo.it.html": { name: "Hotel Miramare", city: "Rapallo" },
+  "/hotel/it/canali.it.html": { name: "Hotel Canali", city: "Rapallo" },
+  "/hotel/it/aedeshotelastoria.it.html": { name: "Aedes Hotel Astoria", city: "Rapallo" },
 };
