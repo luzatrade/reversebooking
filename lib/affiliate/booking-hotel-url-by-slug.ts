@@ -1676,6 +1676,66 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/albergo-bucaneve-pre-saint-didier.it.html",
   "hotel-universo-pre-saint-didier":
     "https://www.booking.com/hotel/it/universo-pre-saint-didier.it.html",
+  "hotel-il-capri":
+    "https://www.booking.com/hotel/it/il-capri.it.html",
+  "grand-hotel-quisisana-capri":
+    "https://www.booking.com/hotel/it/quisisana-capri.it.html",
+  "hotel-san-michele-anacapri":
+    "https://www.booking.com/hotel/it/san-michele-anacapri.it.html",
+  "hotel-belvedere-e-tre-re-capri-2":
+    "https://www.booking.com/hotel/it/belvedere-e-tre-re.it.html",
+  "al-capri-suite-capri":
+    "https://www.booking.com/hotel/it/al-capri-suite-isola-di-capri.it.html",
+  "piazzetta-suite-capri":
+    "https://www.booking.com/hotel/it/piazzetta-suite-capri.it.html",
+  "piazzetta-diefenbach-capri":
+    "https://www.booking.com/hotel/it/piazzetta-diefenbach.it.html",
+  "piazzetta-house-capri":
+    "https://www.booking.com/hotel/it/piazzetta-house.it.html",
+  "capri-inn-capri-2":
+    "https://www.booking.com/hotel/it/capri-inn.it.html",
+  "casa-di-capri":
+    "https://www.booking.com/hotel/it/casa-di-capri.it.html",
+  "capridreaming-capri":
+    "https://www.booking.com/hotel/it/capridreaming.it.html",
+  "hotel-punta-tragara-capri":
+    "https://www.booking.com/hotel/it/punta-tragara.it.html",
+  "la-residenza-capri":
+    "https://www.booking.com/hotel/it/la-residenza-capri.it.html",
+  "hotel-flora-capri":
+    "https://www.booking.com/hotel/it/flora-capri.it.html",
+  "hotel-syrene-capri":
+    "https://www.booking.com/hotel/it/syrene.it.html",
+  "hotel-gatto-bianco-capri":
+    "https://www.booking.com/hotel/it/gatto-bianco.it.html",
+  "hotel-la-minerva-capri":
+    "https://www.booking.com/hotel/it/la-minerva-capri.it.html",
+  "hotel-regina-cristina-capri":
+    "https://www.booking.com/hotel/it/regina-cristina.it.html",
+  "hotel-excelsior-parco-capri":
+    "https://www.booking.com/hotel/it/excelsior-parco.it.html",
+  "villa-brunella-capri":
+    "https://www.booking.com/hotel/it/villa-brunella.it.html",
+  "hotel-la-palma-capri":
+    "https://www.booking.com/hotel/it/la-palma-capri.it.html",
+  "hotel-mamela-capri":
+    "https://www.booking.com/hotel/it/mamela.it.html",
+  "villa-sarah-capri":
+    "https://www.booking.com/hotel/it/villa-sarah.it.html",
+  "hotel-canasta-capri":
+    "https://www.booking.com/hotel/it/canasta-capri.it.html",
+  "hotel-la-floridiana-capri":
+    "https://www.booking.com/hotel/it/la-floridiana.it.html",
+  "hotel-weber-ambassador-capri":
+    "https://www.booking.com/hotel/it/weber-ambassador.it.html",
+  "caesar-augustus-anacapri":
+    "https://www.booking.com/hotel/it/caesar-augustus.it.html",
+  "hotel-orlando-anacapri":
+    "https://www.booking.com/hotel/it/orlando-anacapri.it.html",
+  "villa-eva-anacapri":
+    "https://www.booking.com/hotel/it/villa-eva-anacapri.it.html",
+  "casa-mariantonia-anacapri-2":
+    "https://www.booking.com/hotel/it/casa-mariantonia.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -2033,4 +2093,34 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "locanda-bellevue-pre-saint-didier",
   "albergo-bucaneve-pre-saint-didier",
   "hotel-universo-pre-saint-didier",
+  "hotel-il-capri",
+  "grand-hotel-quisisana-capri",
+  "hotel-san-michele-anacapri",
+  "hotel-belvedere-e-tre-re-capri-2",
+  "al-capri-suite-capri",
+  "piazzetta-suite-capri",
+  "piazzetta-diefenbach-capri",
+  "piazzetta-house-capri",
+  "capri-inn-capri-2",
+  "casa-di-capri",
+  "capridreaming-capri",
+  "hotel-punta-tragara-capri",
+  "la-residenza-capri",
+  "hotel-flora-capri",
+  "hotel-syrene-capri",
+  "hotel-gatto-bianco-capri",
+  "hotel-la-minerva-capri",
+  "hotel-regina-cristina-capri",
+  "hotel-excelsior-parco-capri",
+  "villa-brunella-capri",
+  "hotel-la-palma-capri",
+  "hotel-mamela-capri",
+  "villa-sarah-capri",
+  "hotel-canasta-capri",
+  "hotel-la-floridiana-capri",
+  "hotel-weber-ambassador-capri",
+  "caesar-augustus-anacapri",
+  "hotel-orlando-anacapri",
+  "villa-eva-anacapri",
+  "casa-mariantonia-anacapri-2",
 ]);
