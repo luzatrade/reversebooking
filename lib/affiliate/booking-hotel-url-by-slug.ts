@@ -1568,6 +1568,56 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/eno-vacanza-a-tufo-av.it.html",
   "mo-sci-bottega-cucina-castelvecchio-calvisio":
     "https://www.booking.com/hotel/it/mo-sci-rooms.it.html",
+  "1870-bed-breakfast-arpino":
+    "https://www.booking.com/hotel/it/1870-bed-amp-breakfast.it.html",
+  "1928-guest-house-pogno":
+    "https://www.booking.com/hotel/it/1928-guest-house.it.html",
+  "38-aira-hotels-palermo":
+    "https://www.booking.com/hotel/it/moderno-gestione-gesa.it.html",
+  "384-guesthouse-enna":
+    "https://www.booking.com/hotel/it/384-rooms-amp-apartment.it.html",
+  "3b-bed-and-breakfast-firenze-centro-firenze":
+    "https://www.booking.com/hotel/it/3b-bed-amp-breakfast-firenze-centro.it.html",
+  "3per3-busto-arsizio":
+    "https://www.booking.com/hotel/it/3per3.it.html",
+  "3rome-salaria-monterotondo":
+    "https://www.booking.com/hotel/it/b-amp-b-3rome-salaria.it.html",
+  "4-mori-family-village-muravera":
+    "https://www.booking.com/hotel/it/residence-club-4-mori.it.html",
+  "4-racconti-brumano":
+    "https://www.booking.com/hotel/it/4-racconti.html",
+  "4f-boutique-hotel-florence-firenze":
+    "https://www.booking.com/hotel/it/4f-boutique-florence.it.html",
+  "4flats-in-orto-di-venanzio-barrea":
+    "https://www.booking.com/hotel/it/residence-orto-di-venanzio.it.html",
+  "4rooms-guest-house-salerno-salerno":
+    "https://www.booking.com/hotel/it/4rooms-guest-house-salerno.it.html",
+  "501-hotel-vibo-valentia":
+    "https://www.booking.com/hotel/it/hotel501.it.html",
+  "50m2-suite-apartment-capurso":
+    "https://www.booking.com/hotel/it/50m2-suite.it.html",
+  "7ba-hotel-milano-milano":
+    "https://www.booking.com/hotel/it/7ba-milano.it.html",
+  "939-hotel-roma":
+    "https://www.booking.com/hotel/it/marcusroma.it.html",
+  "a-badia-castelbuono":
+    "https://www.booking.com/hotel/it/badia-castelbuono.it.html",
+  "a-carubba-du-bungiurnu-borgio-verezzi":
+    "https://www.booking.com/hotel/it/a-carubba-du-bungiurnu.it.html",
+  "a-casa-da-elide-aymavilles":
+    "https://www.booking.com/hotel/it/le-camere-di-elide.it.html",
+  "a-casa-dei-gonzaga-mantova":
+    "https://www.booking.com/hotel/it/a-casa-dei-gonzaga-it.it.html",
+  "a-casa-del-nonno-isnello":
+    "https://www.booking.com/hotel/it/a-casa-del-nonno.html",
+  "a-casa-di-agata-capua":
+    "https://www.booking.com/hotel/it/a-casa-di-agata-capua.it.html",
+  "a-casa-di-alfonso-malpensa-airport-cardano-al-campo":
+    "https://www.booking.com/hotel/it/a-casa-di-alfonso-malpensa-airport.it.html",
+  "a-casa-di-alice-pulsano":
+    "https://www.booking.com/hotel/it/a-casa-di-alice-pulsano.it.html",
+  "a-casa-di-angela-praia-a-mare":
+    "https://www.booking.com/hotel/it/a-casa-di-angela-b-amp-b-praia-a-mare.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */

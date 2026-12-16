@@ -1,0 +1,205 @@
+{
+  "label": "gemini-block-02-responses",
+  "hotels": [
+    {
+      "slug": "1870-bed-breakfast-arpino",
+      "name": "1870 - Bed & Breakfast",
+      "city": "Arpino",
+      "booking_com_url": "https://www.booking.com/hotel/it/1870-bed-amp-breakfast.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "1928-guest-house-pogno",
+      "name": "1928 Guest House",
+      "city": "Pogno",
+      "booking_com_url": "https://www.booking.com/hotel/it/1928-guest-house.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "38-aira-hotels-palermo",
+      "name": "38 Aira Hotels",
+      "city": "Palermo",
+      "booking_com_url": "https://www.booking.com/hotel/it/moderno-gestione-gesa.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "384-guesthouse-enna",
+      "name": "384 Guesthouse",
+      "city": "Enna",
+      "booking_com_url": "https://www.booking.com/hotel/it/384-rooms-amp-apartment.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "3b-bed-and-breakfast-firenze-centro-firenze",
+      "name": "3B Bed and Breakfast Firenze Centro",
+      "city": "Firenze",
+      "booking_com_url": "https://www.booking.com/hotel/it/3b-bed-amp-breakfast-firenze-centro.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "3per3-busto-arsizio",
+      "name": "3per3",
+      "city": "Busto Arsizio",
+      "booking_com_url": "https://www.booking.com/hotel/it/3per3.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "3rome-salaria-monterotondo",
+      "name": "3Rome Salaria",
+      "city": "Monterotondo",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-3rome-salaria.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "4-mori-family-village-muravera",
+      "name": "4 Mori Family Village",
+      "city": "Muravera",
+      "booking_com_url": "https://www.booking.com/hotel/it/residence-club-4-mori.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "4-racconti-brumano",
+      "name": "4 Racconti",
+      "city": "Brumano",
+      "booking_com_url": "https://www.booking.com/hotel/it/4-racconti.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "4f-boutique-hotel-florence-firenze",
+      "name": "4F Boutique Hotel Florence",
+      "city": "Firenze",
+      "booking_com_url": "https://www.booking.com/hotel/it/4f-boutique-florence.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "4flats-in-orto-di-venanzio-barrea",
+      "name": "4Flats in Orto Di Venanzio",
+      "city": "Barrea",
+      "booking_com_url": "https://www.booking.com/hotel/it/residence-orto-di-venanzio.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "4rooms-guest-house-salerno-salerno",
+      "name": "4Rooms Guest House Salerno",
+      "city": "Salerno",
+      "booking_com_url": "https://www.booking.com/hotel/it/4rooms-guest-house-salerno.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "501-hotel-vibo-valentia",
+      "name": "501 Hotel",
+      "city": "Vibo Valentia",
+      "booking_com_url": "https://www.booking.com/hotel/it/hotel501.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "50m2-suite-apartment-capurso",
+      "name": "50m2 Suite & Apartment",
+      "city": "Capurso",
+      "booking_com_url": "https://www.booking.com/hotel/it/50m2-suite.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "7ba-hotel-milano-milano",
+      "name": "7BA Hotel Milano",
+      "city": "Milano",
+      "booking_com_url": "https://www.booking.com/hotel/it/7ba-milano.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "939-hotel-roma",
+      "name": "939 Hotel",
+      "city": "Roma",
+      "booking_com_url": "https://www.booking.com/hotel/it/marcusroma.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "a-badia-castelbuono",
+      "name": "a Badia",
+      "city": "Castelbuono",
+      "booking_com_url": "https://www.booking.com/hotel/it/badia-castelbuono.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "a-carubba-du-bungiurnu-borgio-verezzi",
+      "name": "A Carubba du bungiurnu",
+      "city": "Borgio Verezzi",
+      "booking_com_url": "https://www.booking.com/hotel/it/a-carubba-du-bungiurnu.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "a-casa-da-elide-aymavilles",
+      "name": "A casa da Elide",
+      "city": "Aymavilles",
+      "booking_com_url": "https://www.booking.com/hotel/it/le-camere-di-elide.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "a-casa-dei-gonzaga-mantova",
+      "name": "A Casa dei Gonzaga",
+      "city": "Mantova",
+      "booking_com_url": "https://www.booking.com/hotel/it/a-casa-dei-gonzaga-it.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "a-casa-del-nonno-isnello",
+      "name": "A casa del Nonno",
+      "city": "Isnello",
+      "booking_com_url": "https://www.booking.com/hotel/it/a-casa-del-nonno.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "a-casa-di-agata-capua",
+      "name": "A casa di Agata",
+      "city": "Capua",
+      "booking_com_url": "https://www.booking.com/hotel/it/a-casa-di-agata-capua.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "a-casa-di-alfonso-malpensa-airport-cardano-al-campo",
+      "name": "A casa di Alfonso Malpensa Airport",
+      "city": "Cardano al Campo",
+      "booking_com_url": "https://www.booking.com/hotel/it/a-casa-di-alfonso-malpensa-airport.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "a-casa-di-alice-pulsano",
+      "name": "A CASA DI ALICE",
+      "city": "Pulsano",
+      "booking_com_url": "https://www.booking.com/hotel/it/a-casa-di-alice-pulsano.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "a-casa-di-angela-praia-a-mare",
+      "name": "A Casa di Angela",
+      "city": "Praia a Mare",
+      "booking_com_url": "https://www.booking.com/hotel/it/a-casa-di-angela-b-amp-b-praia-a-mare.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    }
+  ]
+}

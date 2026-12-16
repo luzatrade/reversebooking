@@ -1596,4 +1596,54 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F14-bnb-sassari.it.html&sid=bookinghotelsdrop",
   "1711-luxury-guest-house-brivio":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-borgo-luxury-guest-house-arlate.it.html&sid=bookinghotelsdrop",
+  "1870-bed-breakfast-arpino":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F1870-bed-amp-breakfast.it.html&sid=bookinghotelsdrop",
+  "1928-guest-house-pogno":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F1928-guest-house.it.html&sid=bookinghotelsdrop",
+  "38-aira-hotels-palermo":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmoderno-gestione-gesa.it.html&sid=bookinghotelsdrop",
+  "384-guesthouse-enna":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F384-rooms-amp-apartment.it.html&sid=bookinghotelsdrop",
+  "3b-bed-and-breakfast-firenze-centro-firenze":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F3b-bed-amp-breakfast-firenze-centro.it.html&sid=bookinghotelsdrop",
+  "3per3-busto-arsizio":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F3per3.it.html&sid=bookinghotelsdrop",
+  "3rome-salaria-monterotondo":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-3rome-salaria.it.html&sid=bookinghotelsdrop",
+  "4-mori-family-village-muravera":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-club-4-mori.it.html&sid=bookinghotelsdrop",
+  "4-racconti-brumano":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F4-racconti.html&sid=bookinghotelsdrop",
+  "4f-boutique-hotel-florence-firenze":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F4f-boutique-florence.it.html&sid=bookinghotelsdrop",
+  "4flats-in-orto-di-venanzio-barrea":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-orto-di-venanzio.it.html&sid=bookinghotelsdrop",
+  "4rooms-guest-house-salerno-salerno":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F4rooms-guest-house-salerno.it.html&sid=bookinghotelsdrop",
+  "501-hotel-vibo-valentia":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel501.it.html&sid=bookinghotelsdrop",
+  "50m2-suite-apartment-capurso":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F50m2-suite.it.html&sid=bookinghotelsdrop",
+  "7ba-hotel-milano-milano":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F7ba-milano.it.html&sid=bookinghotelsdrop",
+  "939-hotel-roma":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmarcusroma.it.html&sid=bookinghotelsdrop",
+  "a-badia-castelbuono":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbadia-castelbuono.it.html&sid=bookinghotelsdrop",
+  "a-carubba-du-bungiurnu-borgio-verezzi":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-carubba-du-bungiurnu.it.html&sid=bookinghotelsdrop",
+  "a-casa-da-elide-aymavilles":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-camere-di-elide.it.html&sid=bookinghotelsdrop",
+  "a-casa-dei-gonzaga-mantova":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-dei-gonzaga-it.it.html&sid=bookinghotelsdrop",
+  "a-casa-del-nonno-isnello":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-del-nonno.html&sid=bookinghotelsdrop",
+  "a-casa-di-agata-capua":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-di-agata-capua.it.html&sid=bookinghotelsdrop",
+  "a-casa-di-alfonso-malpensa-airport-cardano-al-campo":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-di-alfonso-malpensa-airport.it.html&sid=bookinghotelsdrop",
+  "a-casa-di-alice-pulsano":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-di-alice-pulsano.it.html&sid=bookinghotelsdrop",
+  "a-casa-di-angela-praia-a-mare":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-di-angela-b-amp-b-praia-a-mare.it.html&sid=bookinghotelsdrop",
 };
