@@ -1764,4 +1764,28 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-eva-anacapri.it.html&sid=bookinghotelsdrop",
   "casa-mariantonia-anacapri-2":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasa-mariantonia.it.html&sid=bookinghotelsdrop",
+  "piccolo-hotel-portofino":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiccolo-portofino.it.html&sid=bookinghotelsdrop",
+  "hotel-nazionale-portofino-2":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnazionale-portofino.it.html&sid=bookinghotelsdrop",
+  "splendido-mare-portofino":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsplendido-mare-portofino.it.html&sid=bookinghotelsdrop",
+  "imperiale-palace-santa-margherita-ligure":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fimperiale-palace.it.html&sid=bookinghotelsdrop",
+  "grand-hotel-miramare-santa-margherita-ligure":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-miramare-santa-margherita-ligure.it.html&sid=bookinghotelsdrop",
+  "hotel-regina-elena-santa-margherita-ligure":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fregina-elena.it.html&sid=bookinghotelsdrop",
+  "hotel-laurin-santa-margherita-ligure":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flaurin.it.html&sid=bookinghotelsdrop",
+  "blu-d-or-rapallo":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbludite.it.html&sid=bookinghotelsdrop",
+  "hotel-italia-e-lido-rapallo-2":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelitaliaelidorapallo.it.html&sid=bookinghotelsdrop",
+  "hotel-miramare-rapallo":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmiramare-rapallo.it.html&sid=bookinghotelsdrop",
+  "hotel-canali-rapallo":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcanali.it.html&sid=bookinghotelsdrop",
+  "aedes-hotel-astoria-rapallo":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faedeshotelastoria.it.html&sid=bookinghotelsdrop",
 };

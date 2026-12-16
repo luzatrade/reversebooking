@@ -1736,6 +1736,30 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/villa-eva-anacapri.it.html",
   "casa-mariantonia-anacapri-2":
     "https://www.booking.com/hotel/it/casa-mariantonia.it.html",
+  "piccolo-hotel-portofino":
+    "https://www.booking.com/hotel/it/piccolo-portofino.it.html",
+  "hotel-nazionale-portofino-2":
+    "https://www.booking.com/hotel/it/nazionale-portofino.it.html",
+  "splendido-mare-portofino":
+    "https://www.booking.com/hotel/it/splendido-mare-portofino.it.html",
+  "imperiale-palace-santa-margherita-ligure":
+    "https://www.booking.com/hotel/it/imperiale-palace.it.html",
+  "grand-hotel-miramare-santa-margherita-ligure":
+    "https://www.booking.com/hotel/it/grand-miramare-santa-margherita-ligure.it.html",
+  "hotel-regina-elena-santa-margherita-ligure":
+    "https://www.booking.com/hotel/it/regina-elena.it.html",
+  "hotel-laurin-santa-margherita-ligure":
+    "https://www.booking.com/hotel/it/laurin.it.html",
+  "blu-d-or-rapallo":
+    "https://www.booking.com/hotel/it/bludite.it.html",
+  "hotel-italia-e-lido-rapallo-2":
+    "https://www.booking.com/hotel/it/hotelitaliaelidorapallo.it.html",
+  "hotel-miramare-rapallo":
+    "https://www.booking.com/hotel/it/miramare-rapallo.it.html",
+  "hotel-canali-rapallo":
+    "https://www.booking.com/hotel/it/canali.it.html",
+  "aedes-hotel-astoria-rapallo":
+    "https://www.booking.com/hotel/it/aedeshotelastoria.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -2123,4 +2147,16 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "hotel-orlando-anacapri",
   "villa-eva-anacapri",
   "casa-mariantonia-anacapri-2",
+  "piccolo-hotel-portofino",
+  "hotel-nazionale-portofino-2",
+  "splendido-mare-portofino",
+  "imperiale-palace-santa-margherita-ligure",
+  "grand-hotel-miramare-santa-margherita-ligure",
+  "hotel-regina-elena-santa-margherita-ligure",
+  "hotel-laurin-santa-margherita-ligure",
+  "blu-d-or-rapallo",
+  "hotel-italia-e-lido-rapallo-2",
+  "hotel-miramare-rapallo",
+  "hotel-canali-rapallo",
+  "aedes-hotel-astoria-rapallo",
 ]);
