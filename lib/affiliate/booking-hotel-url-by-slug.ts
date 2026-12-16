@@ -1520,6 +1520,54 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/villarte-agliana.it.html",
   "zia-adele-agerola":
     "https://www.booking.com/hotel/it/zia-adele-agerola.it.html",
+  "039-maggioni-b-b-aicurzio":
+    "https://www.booking.com/hotel/it/039-maggioni-b-amp-b.it.html",
+  "051-room-breakfast-bologna":
+    "https://www.booking.com/hotel/it/b-amp-b-zero-cinque-uno.it.html",
+  "1-7-4-via-roma-b-b-palermo":
+    "https://www.booking.com/hotel/it/1-7-4-via-roma.it.html",
+  "1-e-resort-agriturismo-maliandi-atena-lucana":
+    "https://www.booking.com/hotel/it/agriturismo-maliandi.it.html",
+  "1-hotel-brooklyn-bridge-brooklyn":
+    "https://www.booking.com/hotel/us/1-brooklyn-bridge.it.html",
+  "1-hotel-central-park-new-york":
+    "https://www.booking.com/hotel/us/1-hotel-central-park.it.html",
+  "10-minutes-b-b-bed-breakfast-verona":
+    "https://www.booking.com/hotel/it/10-minutes.it.html",
+  "103-boutique-hotel-stintino-stintino":
+    "https://www.booking.com/hotel/it/103-stintino-boutique.it.html",
+  "108-b-b-acquapendente":
+    "https://www.booking.com/hotel/it/108-b-amp-b.it.html",
+  "138-liberdade-hotel-lisbon":
+    "https://www.booking.com/hotel/pt/138-liberdade.it.html",
+  "14bnb-sassari":
+    "https://www.booking.com/hotel/it/14-bnb-sassari.it.html",
+  "1711-luxury-guest-house-brivio":
+    "https://www.booking.com/hotel/it/il-borgo-luxury-guest-house-arlate.it.html",
+  "agriturismo-ciociaro-il-colle-hotel-ristorante-ceprano":
+    "https://www.booking.com/hotel/it/agriturismo-ciociaro-quot-il-colle-quot.it.html",
+  "and-hostel-hommachi-east-osaka":
+    "https://www.booking.com/hotel/jp/amp-and-hostel-honmachi-east.it.html",
+  "da-nati-locanda-e-b-b-arba":
+    "https://www.booking.com/hotel/it/locanda-b-amp-b-da-nati-arba.it.html",
+  "dopo-il-settimo-cielo-lubriano":
+    "https://www.booking.com/hotel/it/bed-and-breakfast-dopo-il-settimo-cielo.it.html",
+  "la-corte-di-aldo-rozzano":
+    "https://www.booking.com/hotel/it/quot-la-corte-di-aldo-quot.it.html",
+  "la-locanda-di-perico-paola-gattico-veruno":
+    "https://www.booking.com/hotel/it/la-locanda-di-perico-paola.it.html",
+  "la-pintadera-sarda-carbonia":
+    "https://www.booking.com/hotel/it/la-pintadera-sarda-iun-r6887.it.html",
+  "la-stufa-rossa-sondrio":
+    "https://www.booking.com/hotel/it/la-stufa-rossa.it.html",
+  "la-taverna-b-b-airuno":
+    "https://www.booking.com/hotel/it/quot-la-taverna-quot-b-amp-b.it.html",
+  "la-terrazza-sul-naviglio-b-b-bernate-ticino":
+    "https://www.booking.com/hotel/it/la-terrazza-sul-naviglio-b-amp-b.it.html",
+  "le-rive-tufo":
+    "https://www.booking.com/hotel/it/eno-vacanza-a-tufo-av.it.html",
+  "mo-sci-bottega-cucina-castelvecchio-calvisio":
+    "https://www.booking.com/hotel/it/mo-sci-rooms.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */

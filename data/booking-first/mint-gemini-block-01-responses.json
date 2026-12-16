@@ -1,0 +1,197 @@
+{
+  "label": "gemini-block-01-responses",
+  "hotels": [
+    {
+      "slug": "dopo-il-settimo-cielo-lubriano",
+      "name": "....\"dopo il settimo cielo\"",
+      "city": "Lubriano",
+      "booking_com_url": "https://www.booking.com/hotel/it/bed-and-breakfast-dopo-il-settimo-cielo.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "agriturismo-ciociaro-il-colle-hotel-ristorante-ceprano",
+      "name": "\"Agriturismo Ciociaro il Colle\" Hotel Ristorante",
+      "city": "Ceprano",
+      "booking_com_url": "https://www.booking.com/hotel/it/agriturismo-ciociaro-quot-il-colle-quot.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "da-nati-locanda-e-b-b-arba",
+      "name": "“Da Nati” Locanda e B&B",
+      "city": "Arba",
+      "booking_com_url": "https://www.booking.com/hotel/it/locanda-b-amp-b-da-nati-arba.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "la-corte-di-aldo-rozzano",
+      "name": "\"La Corte di Aldo\"",
+      "city": "Rozzano",
+      "booking_com_url": "https://www.booking.com/hotel/it/quot-la-corte-di-aldo-quot.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "la-locanda-di-perico-paola-gattico-veruno",
+      "name": "\"la locanda\" di Perico Paola",
+      "city": "Gattico-Veruno",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-locanda-di-perico-paola.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "la-pintadera-sarda-carbonia",
+      "name": "\"La Pintadera Sarda\"",
+      "city": "Carbonia",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-pintadera-sarda-iun-r6887.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "la-stufa-rossa-sondrio",
+      "name": "\"La Stufa Rossa\"",
+      "city": "Sondrio",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-stufa-rossa.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "la-taverna-b-b-airuno",
+      "name": "\"LA TAVERNA\" B&B",
+      "city": "Airuno",
+      "booking_com_url": "https://www.booking.com/hotel/it/quot-la-taverna-quot-b-amp-b.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "la-terrazza-sul-naviglio-b-b-bernate-ticino",
+      "name": "\"La Terrazza sul Naviglio\" B&B",
+      "city": "Bernate Ticino",
+      "booking_com_url": "https://www.booking.com/hotel/it/la-terrazza-sul-naviglio-b-amp-b.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "le-rive-tufo",
+      "name": "\"LE RIVE\"",
+      "city": "Tufo",
+      "booking_com_url": "https://www.booking.com/hotel/it/eno-vacanza-a-tufo-av.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "mo-sci-bottega-cucina-castelvecchio-calvisio",
+      "name": "“Mo'Sci” bottega & Cucina",
+      "city": "Castelvecchio Calvisio",
+      "booking_com_url": "https://www.booking.com/hotel/it/mo-sci-rooms.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "and-hostel-hommachi-east-osaka",
+      "name": "&And Hostel Hommachi East",
+      "city": "Osaka",
+      "booking_com_url": "https://www.booking.com/hotel/jp/amp-and-hostel-honmachi-east.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "039-maggioni-b-b-aicurzio",
+      "name": "039 Maggioni B&B",
+      "city": "Montevecchia",
+      "booking_com_url": "https://www.booking.com/hotel/it/039-maggioni-b-amp-b.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "051-room-breakfast-bologna",
+      "name": "051 Room & Breakfast",
+      "city": "Bologna",
+      "booking_com_url": "https://www.booking.com/hotel/it/b-amp-b-zero-cinque-uno.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "1-7-4-via-roma-b-b-palermo",
+      "name": "1 7 4 Via Roma B&B",
+      "city": "Palermo",
+      "booking_com_url": "https://www.booking.com/hotel/it/1-7-4-via-roma.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "1-e-resort-agriturismo-maliandi-atena-lucana",
+      "name": "1 e Resort Agriturismo Maliandi",
+      "city": "Atena Lucana",
+      "booking_com_url": "https://www.booking.com/hotel/it/agriturismo-maliandi.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "1-hotel-brooklyn-bridge-brooklyn",
+      "name": "1 Hotel Brooklyn Bridge",
+      "city": "Brooklyn",
+      "booking_com_url": "https://www.booking.com/hotel/us/1-brooklyn-bridge.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "1-hotel-central-park-new-york",
+      "name": "1 Hotel Central Park",
+      "city": "New York",
+      "booking_com_url": "https://www.booking.com/hotel/us/1-hotel-central-park.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "10-minutes-b-b-bed-breakfast-verona",
+      "name": "10 Minutes B&B Bed & Breakfast",
+      "city": "Verona",
+      "booking_com_url": "https://www.booking.com/hotel/it/10-minutes.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "103-boutique-hotel-stintino-stintino",
+      "name": "103 Boutique Hotel Stintino",
+      "city": "Stintino",
+      "booking_com_url": "https://www.booking.com/hotel/it/103-stintino-boutique.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "108-b-b-acquapendente",
+      "name": "108 b&b",
+      "city": "Grotte",
+      "booking_com_url": "https://www.booking.com/hotel/it/108-b-amp-b.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "138-liberdade-hotel-lisbon",
+      "name": "138 Liberdade Hotel",
+      "city": "Lisbon",
+      "booking_com_url": "https://www.booking.com/hotel/pt/138-liberdade.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "14bnb-sassari",
+      "name": "14bnb",
+      "city": "Sassari",
+      "booking_com_url": "https://www.booking.com/hotel/it/14-bnb-sassari.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    },
+    {
+      "slug": "1711-luxury-guest-house-brivio",
+      "name": "1711 - Luxury Guest House",
+      "city": "Brivio",
+      "booking_com_url": "https://www.booking.com/hotel/it/il-borgo-luxury-guest-house-arlate.it.html",
+      "imported": true,
+      "source": "gemini_manual_batch"
+    }
+  ]
+}
