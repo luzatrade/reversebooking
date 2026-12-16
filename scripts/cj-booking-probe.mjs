@@ -103,7 +103,7 @@ async function listProductFeeds(partnerIds) {
   const partnerList = partnerIds.map((id) => `"${id}"`).join(", ");
   const query = `
     query ProductFeeds($companyId: ID!) {
-      productFeeds(companyId: $companyId, partnerIds: [${partnerList}], partnerStatus: joined) {
+      productFeeds(companyId: $companyId, partnerIds: [${partnerList}]) {
         totalCount
         count
         resultList {
@@ -131,7 +131,7 @@ async function fetchTravelHotels(partnerIds) {
       travelExperienceProducts(
         companyId: $companyId
         partnerIds: [${partnerList}]
-        partnerStatus: joined
+        partnerStatus: JOINED
         serviceableAreas: ["${serviceable}"]
         keywords: ["hotel"]
         limit: ${LIMIT}
