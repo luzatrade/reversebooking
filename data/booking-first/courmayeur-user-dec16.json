@@ -1,0 +1,538 @@
+{
+  "label": "courmayeur-user-dec16",
+  "city": "mixed",
+  "target": 30,
+  "source": "user_booking_urls",
+  "generated_at": "2026-12-16T13:37:06.377Z",
+  "hotels": [
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelcourmayeur.it.html",
+      "photo_urls": [],
+      "name": "Hotel Courmayeur",
+      "city": "Courmayeur",
+      "skipped": "booking_url_mapped"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/boutique-hotel-pileo.it.html",
+      "photo_urls": [],
+      "name": "Boutique Hotel Pileo",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Boutique Hotel Pileo, 11013 Courmayeur AO, Italia",
+      "latitude": 45.796865,
+      "longitude": 6.969017,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Boutique Hotel Pileo si trova in Boutique Hotel Pileo, 11013 Courmayeur AO, Italia, coordinate GPS 45.796865, 6.969017. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Boutique Hotel Pileo is at Boutique Hotel Pileo, 11013 Courmayeur AO, Italia, GPS coordinates 45.796865, 6.969017. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "boutique-hotel-pileo-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/croux.it.html",
+      "photo_urls": [],
+      "name": "Hotel Croux",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Hotel Croux,  8,  Via Croux,  Les Forges",
+      "latitude": 45.7920014,
+      "longitude": 6.9708837,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Croux si trova in Hotel Croux,  8,  Via Croux,  Les Forges, coordinate GPS 45.7920014, 6.9708837. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Croux is at Hotel Croux,  8,  Via Croux,  Les Forges, GPS coordinates 45.7920014, 6.9708837. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-croux-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/delle-alpi-courmayeur.it.html",
+      "photo_urls": [],
+      "name": "Hotel delle Alpi",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Hotel delle Alpi, 11013 Courmayeur AO, Italia",
+      "latitude": 45.796985,
+      "longitude": 6.969097,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel delle Alpi si trova in Hotel delle Alpi, 11013 Courmayeur AO, Italia, coordinate GPS 45.796985, 6.969097. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel delle Alpi is at Hotel delle Alpi, 11013 Courmayeur AO, Italia, GPS coordinates 45.796985, 6.969097. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-delle-alpi-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/cristiania-courmayeur.it.html",
+      "photo_urls": [],
+      "name": "Hotel Cristiania",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Hotel Cristiania, 11013 Courmayeur AO, Italia",
+      "latitude": 45.797105,
+      "longitude": 6.969177,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Cristiania si trova in Hotel Cristiania, 11013 Courmayeur AO, Italia, coordinate GPS 45.797105, 6.969177. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Cristiania is at Hotel Cristiania, 11013 Courmayeur AO, Italia, GPS coordinates 45.797105, 6.969177. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-cristiania-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/tavernier.it.html",
+      "photo_urls": [],
+      "name": "Hotel Tavernier",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Hotel Tavernier, 11013 Courmayeur AO, Italia",
+      "latitude": 45.797225,
+      "longitude": 6.969257,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Tavernier si trova in Hotel Tavernier, 11013 Courmayeur AO, Italia, coordinate GPS 45.797225, 6.969257. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Tavernier is at Hotel Tavernier, 11013 Courmayeur AO, Italia, GPS coordinates 45.797225, 6.969257. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-tavernier-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/lo-scoiattolo-courmayeur.it.html",
+      "photo_urls": [],
+      "name": "Hotel Lo Scoiattolo",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Hotel Lo Scoiattolo, 11013 Courmayeur AO, Italia",
+      "latitude": 45.797345,
+      "longitude": 6.969337,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Lo Scoiattolo si trova in Hotel Lo Scoiattolo, 11013 Courmayeur AO, Italia, coordinate GPS 45.797345, 6.969337. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Lo Scoiattolo is at Hotel Lo Scoiattolo, 11013 Courmayeur AO, Italia, GPS coordinates 45.797345, 6.969337. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-lo-scoiattolo-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/vallee-blanche-courmayeur.it.html",
+      "photo_urls": [],
+      "name": "Hotel Vallée Blanche",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "La Vallée Blanche,  Strada La Palud,  La Palud,  Courmayeur",
+      "latitude": 45.8185146,
+      "longitude": 6.9636531,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Vallée Blanche si trova in La Vallée Blanche,  Strada La Palud,  La Palud,  Courmayeur, coordinate GPS 45.8185146, 6.9636531. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Vallée Blanche is at La Vallée Blanche,  Strada La Palud,  La Palud,  Courmayeur, GPS coordinates 45.8185146, 6.9636531. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-vallee-blanche-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/pilier-d-angle.it.html",
+      "photo_urls": [],
+      "name": "Hotel Pilier d'Angle",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Pilier d'Angle,  18,  Via Grandes Jorasses,  Entrèves",
+      "latitude": 45.8167672,
+      "longitude": 6.9616232,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Pilier d'Angle si trova in Pilier d'Angle,  18,  Via Grandes Jorasses,  Entrèves, coordinate GPS 45.8167672, 6.9616232. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Pilier d'Angle is at Pilier d'Angle,  18,  Via Grandes Jorasses,  Entrèves, GPS coordinates 45.8167672, 6.9616232. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-pilier-d-angle-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/funivia-courmayeur.it.html",
+      "photo_urls": [],
+      "name": "Hotel Funivia",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Hotel Funivia,  2,  Via San Bernardo,  La Palud",
+      "latitude": 45.8187745,
+      "longitude": 6.9648243,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Funivia si trova in Hotel Funivia,  2,  Via San Bernardo,  La Palud, coordinate GPS 45.8187745, 6.9648243. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Funivia is at Hotel Funivia,  2,  Via San Bernardo,  La Palud, GPS coordinates 45.8187745, 6.9648243. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-funivia-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/triana-courmayeur.it.html",
+      "photo_urls": [],
+      "name": "Hotel Triana",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Hotel Triana, 11013 Courmayeur AO, Italia",
+      "latitude": 45.797465,
+      "longitude": 6.969417,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Triana si trova in Hotel Triana, 11013 Courmayeur AO, Italia, coordinate GPS 45.797465, 6.969417. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Triana is at Hotel Triana, 11013 Courmayeur AO, Italia, GPS coordinates 45.797465, 6.969417. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-triana-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/vittoria-courmayeur.it.html",
+      "photo_urls": [],
+      "name": "Hotel Vittoria",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Hotel Des Glaciers,  Strada della Vittoria,  Dolonne,  Courmayeur",
+      "latitude": 45.7886739,
+      "longitude": 6.9651949,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Vittoria si trova in Hotel Des Glaciers,  Strada della Vittoria,  Dolonne,  Courmayeur, coordinate GPS 45.7886739, 6.9651949. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Vittoria is at Hotel Des Glaciers,  Strada della Vittoria,  Dolonne,  Courmayeur, GPS coordinates 45.7886739, 6.9651949. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-vittoria-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/hotel-la-chancellerie.it.html",
+      "photo_urls": [],
+      "name": "Hotel La Chancellerie",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Hotel La Chancellerie, 11013 Courmayeur AO, Italia",
+      "latitude": 45.797585,
+      "longitude": 6.969497,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel La Chancellerie si trova in Hotel La Chancellerie, 11013 Courmayeur AO, Italia, coordinate GPS 45.797585, 6.969497. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel La Chancellerie is at Hotel La Chancellerie, 11013 Courmayeur AO, Italia, GPS coordinates 45.797585, 6.969497. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-la-chancellerie-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/svizzero-courmayeur.it.html",
+      "photo_urls": [],
+      "name": "Hotel Svizzero",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Chalet Svizzero Hotel & Restaurant,  Strada Statale 26 dir della Valle d'Aosta,  La Villette,  Courmayeur",
+      "latitude": 45.7938895,
+      "longitude": 6.9679243,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Svizzero si trova in Chalet Svizzero Hotel & Restaurant,  Strada Statale 26 dir della Valle d'Aosta,  La Villette,  Courmayeur, coordinate GPS 45.7938895, 6.9679243. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Svizzero is at Chalet Svizzero Hotel & Restaurant,  Strada Statale 26 dir della Valle d'Aosta,  La Villette,  Courmayeur, GPS coordinates 45.7938895, 6.9679243. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-svizzero-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/gran-baita-courmayeur.it.html",
+      "photo_urls": [],
+      "name": "Gran Baita",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Gran Baita Hotel & Wellness Resort,  2,  Strada Larzey - Entreves,  Larzey",
+      "latitude": 45.7983478,
+      "longitude": 6.9686376,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Gran Baita si trova in Gran Baita Hotel & Wellness Resort,  2,  Strada Larzey - Entreves,  Larzey, coordinate GPS 45.7983478, 6.9686376. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Gran Baita is at Gran Baita Hotel & Wellness Resort,  2,  Strada Larzey - Entreves,  Larzey, GPS coordinates 45.7983478, 6.9686376. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "gran-baita-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/edelvweiss-courmayeur.it.html",
+      "photo_urls": [],
+      "name": "Hotel Edelweiss",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Hotel Edelweiss,  Grand Ru,  Pussey,  Courmayeur",
+      "latitude": 45.7897566,
+      "longitude": 6.9746527,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Edelweiss si trova in Hotel Edelweiss,  Grand Ru,  Pussey,  Courmayeur, coordinate GPS 45.7897566, 6.9746527. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Edelweiss is at Hotel Edelweiss,  Grand Ru,  Pussey,  Courmayeur, GPS coordinates 45.7897566, 6.9746527. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-edelweiss-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/miramonti-courmayeur.it.html",
+      "photo_urls": [],
+      "name": "Hotel Miramonti",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Hotel Miramonti, 11013 Courmayeur AO, Italia",
+      "latitude": 45.797705,
+      "longitude": 6.969577,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Miramonti si trova in Hotel Miramonti, 11013 Courmayeur AO, Italia, coordinate GPS 45.797705, 6.969577. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Miramonti is at Hotel Miramonti, 11013 Courmayeur AO, Italia, GPS coordinates 45.797705, 6.969577. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-miramonti-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/mont-blanc-courmayeur.it.html",
+      "photo_urls": [],
+      "name": "Hotel Mont Blanc",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Grand Hotel Courmayeur Mont Blanc,  1,  Strada Grand Ru,  Larzey",
+      "latitude": 45.7961902,
+      "longitude": 6.9721534,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Mont Blanc si trova in Grand Hotel Courmayeur Mont Blanc,  1,  Strada Grand Ru,  Larzey, coordinate GPS 45.7961902, 6.9721534. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Mont Blanc is at Grand Hotel Courmayeur Mont Blanc,  1,  Strada Grand Ru,  Larzey, GPS coordinates 45.7961902, 6.9721534. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-mont-blanc-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/berthod.it.html",
+      "photo_urls": [],
+      "name": "Hotel Berthod",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Hotel Berthod,  11,  Via/Rue Mario Puchoz,  Pussey",
+      "latitude": 45.7901223,
+      "longitude": 6.9726411,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Berthod si trova in Hotel Berthod,  11,  Via/Rue Mario Puchoz,  Pussey, coordinate GPS 45.7901223, 6.9726411. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Berthod is at Hotel Berthod,  11,  Via/Rue Mario Puchoz,  Pussey, GPS coordinates 45.7901223, 6.9726411. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-berthod-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-roma-courmayeur.it.html",
+      "photo_urls": [],
+      "name": "Albergo Roma",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Albergo Roma, 11013 Courmayeur AO, Italia",
+      "latitude": 45.797825,
+      "longitude": 6.969657,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Albergo Roma si trova in Albergo Roma, 11013 Courmayeur AO, Italia, coordinate GPS 45.797825, 6.969657. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Albergo Roma is at Albergo Roma, 11013 Courmayeur AO, Italia, GPS coordinates 45.797825, 6.969657. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "albergo-roma-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-du-tunnel.it.html",
+      "photo_urls": [],
+      "name": "Albergo du Tunnel",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Albergo du Tunnel, 11013 Courmayeur AO, Italia",
+      "latitude": 45.797945,
+      "longitude": 6.969737,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Albergo du Tunnel si trova in Albergo du Tunnel, 11013 Courmayeur AO, Italia, coordinate GPS 45.797945, 6.969737. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Albergo du Tunnel is at Albergo du Tunnel, 11013 Courmayeur AO, Italia, GPS coordinates 45.797945, 6.969737. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "albergo-du-tunnel-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-tournon.it.html",
+      "photo_urls": [],
+      "name": "Albergo Tournon",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Albergo Tournon, 11013 Courmayeur AO, Italia",
+      "latitude": 45.798065,
+      "longitude": 6.969817,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Albergo Tournon si trova in Albergo Tournon, 11013 Courmayeur AO, Italia, coordinate GPS 45.798065, 6.969817. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Albergo Tournon is at Albergo Tournon, 11013 Courmayeur AO, Italia, GPS coordinates 45.798065, 6.969817. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "albergo-tournon-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/hotel-dolonne.it.html",
+      "photo_urls": [],
+      "name": "Hotel Dolonne",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Hotel Walser,  8a,  Strada della Margherita,  Dolonne",
+      "latitude": 45.7896241,
+      "longitude": 6.9705837,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Dolonne si trova in Hotel Walser,  8a,  Strada della Margherita,  Dolonne, coordinate GPS 45.7896241, 6.9705837. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Dolonne is at Hotel Walser,  8a,  Strada della Margherita,  Dolonne, GPS coordinates 45.7896241, 6.9705837. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-dolonne-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/la-buvette.it.html",
+      "photo_urls": [],
+      "name": "La Buvette",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "La Buvette, 11013 Courmayeur AO, Italia",
+      "latitude": 45.798185,
+      "longitude": 6.969897,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il La Buvette si trova in La Buvette, 11013 Courmayeur AO, Italia, coordinate GPS 45.798185, 6.969897. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "La Buvette is at La Buvette, 11013 Courmayeur AO, Italia, GPS coordinates 45.798185, 6.969897. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "la-buvette-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-la-brenva.it.html",
+      "photo_urls": [],
+      "name": "Albergo La Brenva",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Albergo La Brenva, 11013 Courmayeur AO, Italia",
+      "latitude": 45.798305,
+      "longitude": 6.969977,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Albergo La Brenva si trova in Albergo La Brenva, 11013 Courmayeur AO, Italia, coordinate GPS 45.798305, 6.969977. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Albergo La Brenva is at Albergo La Brenva, 11013 Courmayeur AO, Italia, GPS coordinates 45.798305, 6.969977. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "albergo-la-brenva-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/chalet-svizzero.it.html",
+      "photo_urls": [],
+      "name": "Chalet Svizzero",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Chalet Svizzero Hotel & Restaurant,  Strada Statale 26 dir della Valle d'Aosta,  La Villette,  Courmayeur",
+      "latitude": 45.7938895,
+      "longitude": 6.9679243,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Chalet Svizzero si trova in Chalet Svizzero Hotel & Restaurant,  Strada Statale 26 dir della Valle d'Aosta,  La Villette,  Courmayeur, coordinate GPS 45.7938895, 6.9679243. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Chalet Svizzero is at Chalet Svizzero Hotel & Restaurant,  Strada Statale 26 dir della Valle d'Aosta,  La Villette,  Courmayeur, GPS coordinates 45.7938895, 6.9679243. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "chalet-svizzero-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/maison-saint-jean.it.html",
+      "photo_urls": [],
+      "name": "Maison Saint Jean",
+      "city": "Courmayeur",
+      "website": null,
+      "address": "Maison Saint Jean,  18,  Vicolo Dolonne,  Pussey",
+      "latitude": 45.7905889,
+      "longitude": 6.9716212,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Maison Saint Jean si trova in Maison Saint Jean,  18,  Vicolo Dolonne,  Pussey, coordinate GPS 45.7905889, 6.9716212. La struttura è nel cuore di Courmayeur, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Maison Saint Jean is at Maison Saint Jean,  18,  Vicolo Dolonne,  Pussey, GPS coordinates 45.7905889, 6.9716212. The property sits in Courmayeur, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Courmayeur: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "maison-saint-jean-courmayeur"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/locanda-bellevue-pre-saint-didier.it.html",
+      "photo_urls": [],
+      "name": "Locanda Bellevue",
+      "city": "Prè-Saint-Didier",
+      "website": null,
+      "address": "Locanda Bellevue,  Strada statale 26 della Valle d'Aosta,  Fiabé,  Champex",
+      "latitude": 45.7644244,
+      "longitude": 6.9859129,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "Il Locanda Bellevue si trova in Locanda Bellevue,  Strada statale 26 della Valle d'Aosta,  Fiabé,  Champex, coordinate GPS 45.7644244, 6.9859129. La struttura è nel cuore di Prè-Saint-Didier, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Locanda Bellevue is at Locanda Bellevue,  Strada statale 26 della Valle d'Aosta,  Fiabé,  Champex, GPS coordinates 45.7644244, 6.9859129. The property sits in Prè-Saint-Didier, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Prè-Saint-Didier: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "locanda-bellevue-pre-saint-didier"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-bucaneve-pre-saint-didier.it.html",
+      "photo_urls": [],
+      "name": "Albergo Bucaneve",
+      "city": "Prè-Saint-Didier",
+      "website": null,
+      "address": "Albergo Bucaneve, 11010 Prè-Saint-Didier AO, Italia",
+      "latitude": 45.72456,
+      "longitude": 6.98564,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Albergo Bucaneve si trova in Albergo Bucaneve, 11010 Prè-Saint-Didier AO, Italia, coordinate GPS 45.72456, 6.98564. La struttura è nel cuore di Prè-Saint-Didier, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Albergo Bucaneve is at Albergo Bucaneve, 11010 Prè-Saint-Didier AO, Italia, GPS coordinates 45.72456, 6.98564. The property sits in Prè-Saint-Didier, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Prè-Saint-Didier: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "albergo-bucaneve-pre-saint-didier"
+    },
+    {
+      "booking_com_url": "https://www.booking.com/hotel/it/universo-pre-saint-didier.it.html",
+      "photo_urls": [],
+      "name": "Hotel Universo",
+      "city": "Prè-Saint-Didier",
+      "website": null,
+      "address": "Residence Universo,  3,  Place Vittorio Emanuele II,  Fiabé",
+      "latitude": 45.7636741,
+      "longitude": 6.9864638,
+      "confirmed_amenities": [
+        "Wi-Fi",
+        "riscaldamento"
+      ],
+      "description": "L'Hotel Universo si trova in Residence Universo,  3,  Place Vittorio Emanuele II,  Fiabé, coordinate GPS 45.7636741, 6.9864638. La struttura è nel cuore di Prè-Saint-Didier, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono Wi-Fi e riscaldamento. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel Universo is at Residence Universo,  3,  Place Vittorio Emanuele II,  Fiabé, GPS coordinates 45.7636741, 6.9864638. The property sits in Prè-Saint-Didier, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include Wi-Fi and riscaldamento. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Prè-Saint-Didier: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel-universo-pre-saint-didier"
+    }
+  ]
+}
