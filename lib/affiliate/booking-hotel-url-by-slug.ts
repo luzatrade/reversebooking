@@ -733,11 +733,11 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-in-esquilino-a-roma":
     "https://www.booking.com/hotel/it/princeps.it.html",
   "hotel-roma-testaccio-in-the-heart-of-authentic-rome-roma":
-    "https://www.booking.com/hotel/it/testaccios-heart.it.html",
+    "https://www.booking.com/hotel/it/ht6-roma.html",
   "recensione-dell-hotel-campo-de-fiori-roma":
     "https://www.booking.com/hotel/it/campo-de-fiori.it.html",
   "hotel-repubblica-hotel-roma-italia-prenota-ora-2026-prez-roma":
-    "https://www.booking.com/hotel/it/anantara-palazzo-naiadi-rome-hotel.it.html",
+    "https://www.booking.com/hotel/it/floris.html",
   "hotel-sole-roma":
     "https://www.booking.com/hotel/it/il-sole-roma.it.html",
   "hotel-3-stelle-roma":
