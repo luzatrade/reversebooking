@@ -4,7 +4,8 @@
  *
  * Usage:
  *   node scripts/seed-demo-drops.mjs
- *   node scripts/seed-demo-drops.mjs --fill-all --min-per-city 7
+ *   node scripts/seed-demo-drops.mjs --fill-all --min-per-city 10
+ *   npx tsx scripts/seed-demo-drops.mjs --fill-all --min-per-city 10
  *   node scripts/seed-demo-drops.mjs --add-italy 3
  *   node scripts/seed-demo-drops.mjs --add-city "Reggio di Calabria" --count 10
  * Requires: NEXT_PUBLIC_SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY in .env.local
@@ -32,6 +33,7 @@ const sb = createClient(url, serviceKey, {
 
 const args = process.argv.slice(2);
 const fillAll = args.includes("--fill-all");
+const fillCatalog = args.includes("--fill-catalog") || fillAll;
 const addItalyArg = args.find((a, i) => args[i - 1] === "--add-italy");
 const ADD_ITALY_COUNT =
   addItalyArg && Number.isFinite(Number(addItalyArg)) && Number(addItalyArg) > 0 ? Number(addItalyArg) : null;
@@ -82,7 +84,37 @@ const COUNTRY_TIMEZONE = {
 
 function timezoneForLocation(countryCode, cityId) {
   if (cityId?.startsWith("US-LAX")) return "America/Los_Angeles";
+  if (cityId?.startsWith("US-CHI")) return "America/Chicago";
+  if (cityId?.startsWith("US-HOU") || cityId?.startsWith("US-PHX")) return "America/Chicago";
+  if (cityId?.startsWith("US-MIA")) return "America/New_York";
   return COUNTRY_TIMEZONE[countryCode?.toUpperCase()] ?? "UTC";
+}
+
+const GENERIC_AREAS = ["Centro", "Stazione", "Lungomare", "Zona nord"];
+
+let resolveCanonicalCityId;
+let majorWorldCities;
+
+async function loadCityResolver() {
+  if (resolveCanonicalCityId) return;
+  const helpers = await import("../lib/constants/world-city-helpers.ts");
+  const cities = await import("../lib/constants/world-cities.ts");
+  resolveCanonicalCityId = helpers.resolveCanonicalCityId;
+  majorWorldCities = cities.majorWorldCities;
+}
+
+function budgetScaleForCountry(countryCode) {
+  return countryCode?.toUpperCase() === "US" ? 1.15 : 1;
+}
+
+function localizeNotes(city, baseNotes) {
+  if (city.country_code?.toUpperCase() !== "US") return baseNotes(city.city_name);
+  const raw = baseNotes(city.city_name);
+  return raw
+    .replace(/€/g, "USD ")
+    .replace(/fattura elettronica/gi, "itemized invoice")
+    .replace(/mezza pensione/gi, "half board")
+    .replace(/colazione/gi, "breakfast");
 }
 
 function zonedLocalToUtcIso(localDateTime, timeZone) {
@@ -264,7 +296,12 @@ const FILL_TARGET_CITIES = [
   cityTarget("Istanbul", "TR-IST", "TR", "Turkey", ["Sultanahmet", "Beyoğlu", "Kadıköy", "Taksim"]),
   cityTarget("Santorini", "GR-JTR", "GR", "Greece", ["Fira", "Oia", "Imerovigli", "Kamari"]),
   cityTarget("Dubai", "AE-DXB", "AE", "United Arab Emirates", ["Downtown", "Marina", "Deira", "JBR"]),
-  cityTarget("New York", "US-NYC", "US", "United States", ["Midtown", "SoHo", "Upper West Side", "Financial District"]),
+  cityTarget("New York", "US-NYC", "US", "United States", ["Midtown", "SoHo", "Upper West Side", "Financial District", "Brooklyn"]),
+  cityTarget("Miami", "US-MIA", "US", "United States", ["South Beach", "Brickell", "Downtown", "Wynwood", "Miami Beach"]),
+  cityTarget("Los Angeles", "US-LAX", "US", "United States", ["Downtown", "Hollywood", "Santa Monica", "Beverly Hills"]),
+  cityTarget("Chicago", "US-CHI", "US", "United States", ["Loop", "River North", "Magnificent Mile", "Wicker Park"]),
+  cityTarget("Houston", "US-HOU", "US", "United States", ["Downtown", "Galleria", "Museum District", "Medical Center"]),
+  cityTarget("Phoenix", "US-PHX", "US", "United States", ["Downtown", "Scottsdale border", "Camelback", "Tempe area"]),
   cityTarget("Tokyo", "JP-TYO", "JP", "Japan", ["Shinjuku", "Shibuya", "Ginza", "Asakusa"]),
   cityTarget("Osaka", "JP-OSA", "JP", "Japan", ["Namba", "Umeda", "Shinsaibashi", "Tennoji"]),
   cityTarget("Bangkok", "TH-BKK", "TH", "Thailand", ["Sukhumvit", "Old City", "Silom", "Riverside"]),
@@ -647,7 +684,13 @@ async function createDrop(city, tpl, adv) {
   const checkIn = fmtDate(tpl.daysAhead(), 10);
   const checkOut = addDays(checkIn, nights);
   const trip = tpl.build(nights);
-  trip.rooms = trip.rooms.map((room, idx) => ({ ...room, room: idx + 1 }));
+  const scale = budgetScaleForCountry(city.country_code);
+  trip.rooms = trip.rooms.map((room, idx) => ({
+    ...room,
+    room: idx + 1,
+    budget: Math.round(room.budget * scale),
+  }));
+  trip.budget = trip.rooms.reduce((sum, room) => sum + room.budget, 0);
 
   const payload = {
     request_code: makeRequestCode(),
@@ -666,7 +709,7 @@ async function createDrop(city, tpl, adv) {
     preference_filters: tpl.filters(),
     budget: trip.budget,
     meal_plan: tpl.meal(),
-    notes: tpl.notes(city.city_name),
+    notes: localizeNotes(city, tpl.notes),
     visible_contact_email: null,
     visible_contact_phone: null,
     visible_contact_whatsapp: null,
@@ -708,13 +751,102 @@ function buildKindMix(needed) {
   return shuffle(mix);
 }
 
+async function resolveFillTargetCities() {
+  const byId = new Map(FILL_TARGET_CITIES.map((city) => [city.city_id, city]));
+  if (!fillCatalog) return [...byId.values()];
+
+  await loadCityResolver();
+  const { resolveOnboardingLocationMeta } = await import("../lib/onboarding/resolve-onboarding-location.ts");
+  const { data, error } = await sb
+    .from("onboarding_hotels")
+    .select("city_name, indirizzo")
+    .eq("seo_indexable", true);
+  if (error) throw error;
+
+  function fallbackCityId(countryCode, cityName) {
+    const slug =
+      String(cityName ?? "")
+        .toLowerCase()
+        .trim()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "") || "city";
+    return `${countryCode}-${slug}`;
+  }
+
+  for (const row of data ?? []) {
+    const rawName = String(row.city_name ?? "").trim();
+    if (!rawName) continue;
+    const meta = resolveOnboardingLocationMeta(rawName, row.indirizzo);
+    const cityId = meta.cityId ?? fallbackCityId(meta.countryCode, rawName);
+    if (!cityId || byId.has(cityId)) continue;
+
+    const catalog = majorWorldCities.find((entry) => entry.city_id === cityId);
+    const countryCode = catalog?.country_code ?? meta.countryCode;
+    const countryNames = {
+      IT: "Italy",
+      US: "United States",
+      GB: "United Kingdom",
+      FR: "France",
+      ES: "Spain",
+      DE: "Germany",
+    };
+    byId.set(
+      cityId,
+      cityTarget(
+        catalog?.city_name ?? rawName,
+        cityId,
+        countryCode,
+        catalog?.country_name ?? meta.countryName ?? countryNames[countryCode] ?? countryCode,
+        pick([
+          ["Centro", "Stazione", "Lungomare", "Zona nord"],
+          ["Centro storico", "Quartiere commerciale", "Vicino stazione", "Zona residenziale"],
+          ["Downtown", "Waterfront", "Business district", "Historic quarter"],
+        ]),
+      ),
+    );
+  }
+
+  const now = new Date().toISOString();
+  let offset = 0;
+  while (true) {
+    const { data: activeRows, error: activeError } = await sb
+      .from("travel_requests")
+      .select("city_id, city_name, country_code, country_name")
+      .eq("status", "active")
+      .gt("expires_at", now)
+      .range(offset, offset + 999);
+    if (activeError) throw activeError;
+    if (!activeRows?.length) break;
+    for (const row of activeRows) {
+      const cityId = String(row.city_id ?? "").trim();
+      const cityName = String(row.city_name ?? "").trim();
+      if (!cityId || !cityName || byId.has(cityId)) continue;
+      byId.set(
+        cityId,
+        cityTarget(
+          cityName,
+          cityId,
+          row.country_code ?? (cityId.includes("-") ? cityId.split("-")[0] : "IT"),
+          row.country_name ?? "Italy",
+          GENERIC_AREAS,
+        ),
+      );
+    }
+    if (activeRows.length < 1000) break;
+    offset += 1000;
+  }
+
+  return [...byId.values()].sort((a, b) => a.city_name.localeCompare(b.city_name, "it"));
+}
+
 async function fillAllCities(advertiserPool) {
-  console.log(`\n— Fill richieste demo (min ${MIN_PER_CITY} per città, ${FILL_TARGET_CITIES.length} destinazioni) —`);
+  const cities = await resolveFillTargetCities();
+  console.log(`\n— Fill richieste demo (min ${MIN_PER_CITY} per città, ${cities.length} destinazioni) —`);
   const templates = buildDropTemplates();
   let created = 0;
   let citiesOk = 0;
 
-  for (const city of FILL_TARGET_CITIES) {
+  for (const city of cities) {
     const existing = await countActiveRequestsForCity(city.city_id);
     const needed = Math.max(0, MIN_PER_CITY - existing);
     if (!needed) {
@@ -739,7 +871,7 @@ async function fillAllCities(advertiserPool) {
     }
   }
 
-  console.log(`\n  Città già a target: ${citiesOk}/${FILL_TARGET_CITIES.length}`);
+  console.log(`\n  Città già a target: ${citiesOk}/${cities.length}`);
   return created;
 }
 
