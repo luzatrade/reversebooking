@@ -1864,4 +1864,22 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frenaissance-naples-mediterraneo.it.html&sid=bookinghotelsdrop",
   "le-dune-sicily-marina-di-ragusa":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-dune-sicily.it.html&sid=bookinghotelsdrop",
+  "hotel-boston-lido-di-jesolo":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fboston-jesolo.it.html&sid=bookinghotelsdrop",
+  "hotel-marco-polo-lido-di-jesolo":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelmarcopololido.it.html&sid=bookinghotelsdrop",
+  "hotel-capri-lido-di-jesolo":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcapri-lido-di-jesolo.it.html&sid=bookinghotelsdrop",
+  "hotel-arborea-lido-di-jesolo":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Farborea-jesolo1.it.html&sid=bookinghotelsdrop",
+  "hotel-saturno-lido-di-jesolo":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsaturno-lido-di-jesolo.it.html&sid=bookinghotelsdrop",
+  "hotel-edera-lido-di-jesolo":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Federa-jesolo-lido.it.html&sid=bookinghotelsdrop",
+  "appartamento-fronte-mare-lido-di-jesolo":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fappartamento-fronte-mare-jesolo-lido.it.html&sid=bookinghotelsdrop",
+  "appartamento-piazza-drago-lido-di-jesolo":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fappartamento-jesolo-piazza-drago.it.html&sid=bookinghotelsdrop",
+  "residence-al-mare-lido-di-jesolo":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-al-mare-lido-di-jesolo.it.html&sid=bookinghotelsdrop",
 };

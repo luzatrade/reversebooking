@@ -1836,6 +1836,24 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/renaissance-naples-mediterraneo.it.html",
   "le-dune-sicily-marina-di-ragusa":
     "https://www.booking.com/hotel/it/le-dune-sicily.it.html",
+  "hotel-boston-lido-di-jesolo":
+    "https://www.booking.com/hotel/it/boston-jesolo.it.html",
+  "hotel-marco-polo-lido-di-jesolo":
+    "https://www.booking.com/hotel/it/hotelmarcopololido.it.html",
+  "hotel-capri-lido-di-jesolo":
+    "https://www.booking.com/hotel/it/capri-lido-di-jesolo.it.html",
+  "hotel-arborea-lido-di-jesolo":
+    "https://www.booking.com/hotel/it/arborea-jesolo1.it.html",
+  "hotel-saturno-lido-di-jesolo":
+    "https://www.booking.com/hotel/it/saturno-lido-di-jesolo.it.html",
+  "hotel-edera-lido-di-jesolo":
+    "https://www.booking.com/hotel/it/edera-jesolo-lido.it.html",
+  "appartamento-fronte-mare-lido-di-jesolo":
+    "https://www.booking.com/hotel/it/appartamento-fronte-mare-jesolo-lido.it.html",
+  "appartamento-piazza-drago-lido-di-jesolo":
+    "https://www.booking.com/hotel/it/appartamento-jesolo-piazza-drago.it.html",
+  "residence-al-mare-lido-di-jesolo":
+    "https://www.booking.com/hotel/it/residence-al-mare-lido-di-jesolo.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -2273,4 +2291,13 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "hotel-amalfi-coast-amalfi",
   "renaissance-naples-hotel-mediterraneo-napoli",
   "le-dune-sicily-marina-di-ragusa",
+  "hotel-boston-lido-di-jesolo",
+  "hotel-marco-polo-lido-di-jesolo",
+  "hotel-capri-lido-di-jesolo",
+  "hotel-arborea-lido-di-jesolo",
+  "hotel-saturno-lido-di-jesolo",
+  "hotel-edera-lido-di-jesolo",
+  "appartamento-fronte-mare-lido-di-jesolo",
+  "appartamento-piazza-drago-lido-di-jesolo",
+  "residence-al-mare-lido-di-jesolo",
 ]);

@@ -536,4 +536,22 @@ export const BOOKING_URL_HINTS = {
     city: "Napoli",
   },
   "/hotel/it/le-dune-sicily.it.html": { name: "Le Dune Sicily", city: "Marina di Ragusa" },
+  "/hotel/it/boston-jesolo.it.html": { name: "Hotel Boston", city: "Lido di Jesolo" },
+  "/hotel/it/hotelmarcopololido.it.html": { name: "Hotel Marco Polo", city: "Lido di Jesolo" },
+  "/hotel/it/capri-lido-di-jesolo.it.html": { name: "Hotel Capri", city: "Lido di Jesolo" },
+  "/hotel/it/arborea-jesolo1.it.html": { name: "Hotel Arborea", city: "Lido di Jesolo" },
+  "/hotel/it/saturno-lido-di-jesolo.it.html": { name: "Hotel Saturno", city: "Lido di Jesolo" },
+  "/hotel/it/edera-jesolo-lido.it.html": { name: "Hotel Edera", city: "Lido di Jesolo" },
+  "/hotel/it/appartamento-fronte-mare-jesolo-lido.it.html": {
+    name: "Appartamento Fronte Mare",
+    city: "Lido di Jesolo",
+  },
+  "/hotel/it/appartamento-jesolo-piazza-drago.it.html": {
+    name: "Appartamento Piazza Drago",
+    city: "Lido di Jesolo",
+  },
+  "/hotel/it/residence-al-mare-lido-di-jesolo.it.html": {
+    name: "Residence al Mare",
+    city: "Lido di Jesolo",
+  },
 };
