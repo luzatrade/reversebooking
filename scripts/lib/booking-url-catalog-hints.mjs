@@ -517,4 +517,23 @@ export const BOOKING_URL_HINTS = {
   "/hotel/it/miramare-rapallo.it.html": { name: "Hotel Miramare", city: "Rapallo" },
   "/hotel/it/canali.it.html": { name: "Hotel Canali", city: "Rapallo" },
   "/hotel/it/aedeshotelastoria.it.html": { name: "Aedes Hotel Astoria", city: "Rapallo" },
+  "/hotel/it/rhoma-luxury-suite.it.html": { name: "Rhoma Luxury Suite", city: "Roma" },
+  "/hotel/it/luxury-boutique.it.html": { name: "Luxury Boutique Hotel", city: "Roma" },
+  "/hotel/it/milan-marriott.fr.html": { name: "Milan Marriott Hotel", city: "Milano" },
+  "/hotel/it/radisson-blu-milan.it.html": { name: "Radisson Blu Hotel Milano", city: "Milano" },
+  "/hotel/it/grand-et-de-milan.it.html": { name: "Grand Hotel et de Milan", city: "Milano" },
+  "/hotel/it/fh-florence-amp-spa.it.html": { name: "FH Florence Hotel & Spa", city: "Firenze" },
+  "/hotel/it/italiana-hotels-florence.it.html": {
+    name: "Italiana Hotels Florence",
+    city: "Firenze",
+  },
+  "/hotel/it/san-francesco-resort.it.html": { name: "San Francesco Resort", city: "Assisi" },
+  "/hotel/it/amalfi-coast.it.html": { name: "Hotel Amalfi Coast", city: "Amalfi" },
+  "/hotel/it/caruso.it.html": { name: "Hotel Caruso", city: "Ravello" },
+  "/hotel/it/naples.it.html": { name: "Hotel Naples", city: "Napoli" },
+  "/hotel/it/renaissance-naples-mediterraneo.it.html": {
+    name: "Renaissance Naples Hotel Mediterraneo",
+    city: "Napoli",
+  },
+  "/hotel/it/le-dune-sicily.it.html": { name: "Le Dune Sicily", city: "Marina di Ragusa" },
 };

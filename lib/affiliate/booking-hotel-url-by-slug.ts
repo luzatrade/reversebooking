@@ -1810,6 +1810,32 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/canali.it.html",
   "aedes-hotel-astoria-rapallo":
     "https://www.booking.com/hotel/it/aedeshotelastoria.it.html",
+  "milan-marriott-hotel-milano":
+    "https://www.booking.com/hotel/it/milan-marriott.fr.html",
+  "radisson-blu-hotel-milano":
+    "https://www.booking.com/hotel/it/radisson-blu-milan.it.html",
+  "grand-hotel-et-de-milan-milano":
+    "https://www.booking.com/hotel/it/grand-et-de-milan.it.html",
+  "italiana-hotels-florence-firenze":
+    "https://www.booking.com/hotel/it/italiana-hotels-florence.it.html",
+  "hotel-caruso-ravello":
+    "https://www.booking.com/hotel/it/caruso.it.html",
+  "hotel-naples-napoli":
+    "https://www.booking.com/hotel/it/naples.it.html",
+  "rhoma-luxury-suite-roma":
+    "https://www.booking.com/hotel/it/rhoma-luxury-suite.it.html",
+  "luxury-boutique-hotel-roma":
+    "https://www.booking.com/hotel/it/luxury-boutique.it.html",
+  "fh-florence-hotel-spa-firenze":
+    "https://www.booking.com/hotel/it/fh-florence-amp-spa.it.html",
+  "san-francesco-resort-assisi":
+    "https://www.booking.com/hotel/it/san-francesco-resort.it.html",
+  "hotel-amalfi-coast-amalfi":
+    "https://www.booking.com/hotel/it/amalfi-coast.it.html",
+  "renaissance-naples-hotel-mediterraneo-napoli":
+    "https://www.booking.com/hotel/it/renaissance-naples-mediterraneo.it.html",
+  "le-dune-sicily-marina-di-ragusa":
+    "https://www.booking.com/hotel/it/le-dune-sicily.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -2234,4 +2260,17 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "hotel-miramare-rapallo",
   "hotel-canali-rapallo",
   "aedes-hotel-astoria-rapallo",
+  "milan-marriott-hotel-milano",
+  "radisson-blu-hotel-milano",
+  "grand-hotel-et-de-milan-milano",
+  "italiana-hotels-florence-firenze",
+  "hotel-caruso-ravello",
+  "hotel-naples-napoli",
+  "rhoma-luxury-suite-roma",
+  "luxury-boutique-hotel-roma",
+  "fh-florence-hotel-spa-firenze",
+  "san-francesco-resort-assisi",
+  "hotel-amalfi-coast-amalfi",
+  "renaissance-naples-hotel-mediterraneo-napoli",
+  "le-dune-sicily-marina-di-ragusa",
 ]);
