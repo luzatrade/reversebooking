@@ -1838,4 +1838,48 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcanali.it.html&sid=bookinghotelsdrop",
   "aedes-hotel-astoria-rapallo":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faedeshotelastoria.it.html&sid=bookinghotelsdrop",
+  "rhoma-luxury-suite-roma":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frhoma-luxury-suite.it.html&sid=bookinghotelsdrop",
+  "luxury-boutique-hotel-roma":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fluxury-boutique.it.html&sid=bookinghotelsdrop",
+  "milan-marriott-hotel-milano":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmilan-marriott.fr.html&sid=bookinghotelsdrop",
+  "radisson-blu-hotel-milano":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fradisson-blu-milan.it.html&sid=bookinghotelsdrop",
+  "grand-hotel-et-de-milan-milano":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-et-de-milan.it.html&sid=bookinghotelsdrop",
+  "fh-florence-hotel-spa-firenze":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffh-florence-amp-spa.it.html&sid=bookinghotelsdrop",
+  "italiana-hotels-florence-firenze":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fitaliana-hotels-florence.it.html&sid=bookinghotelsdrop",
+  "san-francesco-resort-assisi":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-francesco-resort.it.html&sid=bookinghotelsdrop",
+  "hotel-amalfi-coast-amalfi":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Famalfi-coast.it.html&sid=bookinghotelsdrop",
+  "hotel-caruso-ravello":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcaruso.it.html&sid=bookinghotelsdrop",
+  "hotel-naples-napoli":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnaples.it.html&sid=bookinghotelsdrop",
+  "renaissance-naples-hotel-mediterraneo-napoli":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frenaissance-naples-mediterraneo.it.html&sid=bookinghotelsdrop",
+  "le-dune-sicily-marina-di-ragusa":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-dune-sicily.it.html&sid=bookinghotelsdrop",
+  "hotel-boston-lido-di-jesolo":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fboston-jesolo.it.html&sid=bookinghotelsdrop",
+  "hotel-marco-polo-lido-di-jesolo":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelmarcopololido.it.html&sid=bookinghotelsdrop",
+  "hotel-capri-lido-di-jesolo":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcapri-lido-di-jesolo.it.html&sid=bookinghotelsdrop",
+  "hotel-arborea-lido-di-jesolo":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Farborea-jesolo1.it.html&sid=bookinghotelsdrop",
+  "hotel-saturno-lido-di-jesolo":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsaturno-lido-di-jesolo.it.html&sid=bookinghotelsdrop",
+  "hotel-edera-lido-di-jesolo":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Federa-jesolo-lido.it.html&sid=bookinghotelsdrop",
+  "appartamento-fronte-mare-lido-di-jesolo":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fappartamento-fronte-mare-jesolo-lido.it.html&sid=bookinghotelsdrop",
+  "appartamento-piazza-drago-lido-di-jesolo":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fappartamento-jesolo-piazza-drago.it.html&sid=bookinghotelsdrop",
+  "residence-al-mare-lido-di-jesolo":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-al-mare-lido-di-jesolo.it.html&sid=bookinghotelsdrop",
 };
