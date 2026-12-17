@@ -1,11 +1,17 @@
 import { createServiceRoleClient, withSupabaseFallback } from "@/lib/supabase/admin";
 import type { DestinationStructureItem } from "@/lib/seo/destination-queries";
 import { filterCatalogStructureItems, type CatalogListFilter } from "@/lib/seo/catalog-filter";
+import {
+  compareStructuresNewestFirst,
+  hasCompleteMainPhoto,
+  structureCreatedAtMs,
+} from "@/lib/showcase/structure-display-order";
 
 export const CATALOG_PAGE_SIZE = 48;
 
 export type CatalogStructureListItem = DestinationStructureItem & {
   cityName: string;
+  createdAtMs: number;
 };
 
 type CatalogIndex = {
@@ -16,8 +22,14 @@ type CatalogIndex = {
 let cachedIndex: CatalogIndex | null = null;
 const INDEX_TTL_MS = 60 * 60 * 1000;
 
-function compareByName(a: CatalogStructureListItem, b: CatalogStructureListItem) {
-  return a.name.localeCompare(b.name, "it", { sensitivity: "base" });
+function upsertCatalogItem(
+  bySlug: Map<string, CatalogStructureListItem>,
+  candidate: CatalogStructureListItem,
+) {
+  const existing = bySlug.get(candidate.slug);
+  if (!existing || candidate.createdAtMs > existing.createdAtMs) {
+    bySlug.set(candidate.slug, candidate);
+  }
 }
 
 async function loadCatalogIndex(): Promise<CatalogStructureListItem[]> {
@@ -34,10 +46,10 @@ async function loadCatalogIndex(): Promise<CatalogStructureListItem[]> {
     while (true) {
       const { data, error } = await admin!
         .from("onboarding_hotels")
-        .select("slug, seo_indexable, city_name, nome, indirizzo, main_photo_url")
+        .select("slug, seo_indexable, city_name, nome, indirizzo, main_photo_url, created_at")
         .eq("seo_indexable", true)
         .not("slug", "is", null)
-        .order("nome", { ascending: true })
+        .order("created_at", { ascending: false })
         .range(from, from + 999);
       if (error) throw error;
 
@@ -46,12 +58,14 @@ async function loadCatalogIndex(): Promise<CatalogStructureListItem[]> {
         if (!slug) continue;
         const name = String(row.nome ?? "").trim();
         if (!name) continue;
-        bySlug.set(slug, {
+        if (!hasCompleteMainPhoto(row.main_photo_url)) continue;
+        upsertCatalogItem(bySlug, {
           slug,
           name,
           address: row.indirizzo ?? null,
           mainPhotoUrl: row.main_photo_url ?? null,
           cityName: String(row.city_name ?? "").trim() || "—",
+          createdAtMs: structureCreatedAtMs(row.created_at as string),
         });
       }
 
@@ -65,11 +79,13 @@ async function loadCatalogIndex(): Promise<CatalogStructureListItem[]> {
     while (true) {
       const { data, error } = await admin!
         .from("hotel_accounts")
-        .select("slug, seo_indexable, city_name, property_name, full_address, main_photo_url, provider_kind")
+        .select(
+          "slug, seo_indexable, city_name, property_name, full_address, main_photo_url, provider_kind, created_at",
+        )
         .eq("seo_indexable", true)
         .not("slug", "is", null)
         .neq("provider_kind", "agency")
-        .order("property_name", { ascending: true })
+        .order("created_at", { ascending: false })
         .range(from, from + 999);
       if (error) throw error;
 
@@ -78,12 +94,14 @@ async function loadCatalogIndex(): Promise<CatalogStructureListItem[]> {
         if (!slug) continue;
         const name = String(row.property_name ?? "").trim();
         if (!name) continue;
-        bySlug.set(slug, {
+        if (!hasCompleteMainPhoto(row.main_photo_url)) continue;
+        upsertCatalogItem(bySlug, {
           slug,
           name,
           address: row.full_address ?? null,
           mainPhotoUrl: row.main_photo_url ?? null,
           cityName: String(row.city_name ?? "").trim() || "—",
+          createdAtMs: structureCreatedAtMs(row.created_at as string),
         });
       }
 
@@ -95,7 +113,7 @@ async function loadCatalogIndex(): Promise<CatalogStructureListItem[]> {
   await ingestOnboarding();
   await ingestRegistered();
 
-  const items = [...bySlug.values()].sort(compareByName);
+  const items = [...bySlug.values()].sort(compareStructuresNewestFirst);
   cachedIndex = { items, expiresAt: now + INDEX_TTL_MS };
   return items;
 }

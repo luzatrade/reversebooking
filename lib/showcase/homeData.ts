@@ -15,6 +15,11 @@ import { fetchRandomCatalogOffers } from "@/lib/catalog-offers/queries";
 import { fetchActiveTravelRequestCount, fetchCatalogStructureCount } from "@/lib/showcase/catalogCounts";
 import { parseStoredCoords } from "@/lib/showcase/hotelMapCoords";
 import { SHOWCASE_HOME_STRUCTURE_LIMIT } from "@/lib/showcase/home-structure-preview";
+import {
+  compareStructuresNewestFirst,
+  hasCompleteMainPhoto,
+  structureCreatedAtMs,
+} from "@/lib/showcase/structure-display-order";
 
 export const RANDOM_ONBOARDING_POOL = 320;
 export const RANDOM_ONBOARDING_SHOW = 40;
@@ -28,16 +33,16 @@ const PUBLIC_ONBOARDING_STATUS_SET = new Set<string>([
 ]);
 
 const REGISTERED_SELECT =
-  "id, slug, seo_indexable, property_name, structure_type, provider_kind, country_code, city_name, city_id, specific_area, description, description_en, public_email, public_phone, main_photo_url, latitude, longitude, onboarding_hotel_id";
+  "id, slug, seo_indexable, property_name, structure_type, provider_kind, country_code, city_name, city_id, specific_area, description, description_en, public_email, public_phone, main_photo_url, latitude, longitude, onboarding_hotel_id, created_at";
 
 const ONBOARDING_SELECT =
-  "id, slug, seo_indexable, nome, city_name, indirizzo, description, description_en, email, phone, main_photo_url, lat, lng, status";
+  "id, slug, seo_indexable, nome, city_name, indirizzo, description, description_en, email, phone, main_photo_url, lat, lng, status, created_at";
 
 const ONBOARDING_SELECT_LEGACY =
-  "id, slug, seo_indexable, nome, city_name, indirizzo, description, email, phone, main_photo_url, lat, lng, status";
+  "id, slug, seo_indexable, nome, city_name, indirizzo, description, email, phone, main_photo_url, lat, lng, status, created_at";
 
 const REGISTERED_SELECT_LEGACY =
-  "id, slug, seo_indexable, property_name, structure_type, provider_kind, country_code, city_name, city_id, specific_area, description, public_email, public_phone, main_photo_url, latitude, longitude, onboarding_hotel_id";
+  "id, slug, seo_indexable, property_name, structure_type, provider_kind, country_code, city_name, city_id, specific_area, description, public_email, public_phone, main_photo_url, latitude, longitude, onboarding_hotel_id, created_at";
 
 export type ShowcaseHomeHotel = {
   id: string;
@@ -171,7 +176,19 @@ function mapRegisteredRow(row: {
   };
 }
 
-/** Partner attivi + strutture onboarding pubbliche, mescolate per la vetrina homepage. */
+function isPublicOnboardingRow(row: { status?: string | null; seo_indexable?: boolean; main_photo_url?: string | null }) {
+  const status = String(row.status ?? "unclaimed").toLowerCase();
+  if (!PUBLIC_ONBOARDING_STATUS_SET.has(status)) return false;
+  if (!row.seo_indexable) return false;
+  return hasCompleteMainPhoto(row.main_photo_url ?? null);
+}
+
+function isPublicRegisteredRow(row: { seo_indexable?: boolean; main_photo_url?: string | null }) {
+  if (!row.seo_indexable) return false;
+  return hasCompleteMainPhoto(row.main_photo_url ?? null);
+}
+
+/** Partner attivi + onboarding indicizzabili per la vetrina homepage (ordine: più recenti prima). */
 export async function fetchShowcaseStructures(
   options: FetchShowcaseStructuresOptions = {},
 ): Promise<ShowcaseHomeHotel[]> {
@@ -195,13 +212,15 @@ export async function fetchShowcaseStructures(
             .select(REGISTERED_SELECT)
             .eq("account_status", "active")
             .eq("subscription_active", true)
-            .order("property_name", { ascending: true })
+            .eq("seo_indexable", true)
+            .order("created_at", { ascending: false })
         : admin
             .from("hotel_accounts")
             .select(REGISTERED_SELECT_LEGACY)
             .eq("account_status", "active")
             .eq("subscription_active", true)
-            .order("property_name", { ascending: true });
+            .eq("seo_indexable", true)
+            .order("created_at", { ascending: false });
 
       if (hasCity && options.cityId) {
         registeredQuery = registeredQuery.eq("city_id", options.cityId);
@@ -237,7 +256,10 @@ export async function fetchShowcaseStructures(
     let query = descriptionEnAvailable
       ? admin.from("onboarding_hotels").select(ONBOARDING_SELECT)
       : admin.from("onboarding_hotels").select(ONBOARDING_SELECT_LEGACY);
-    query = query.order("updated_at", { ascending: false }).range(from, from + 999);
+    query = query
+      .eq("seo_indexable", true)
+      .order("created_at", { ascending: false })
+      .range(from, from + 999);
 
     if (hasCity) {
       const names = onboardingCitySearchNames({
@@ -266,8 +288,7 @@ export async function fetchShowcaseStructures(
     }>;
 
     for (const row of rows) {
-      const status = String(row.status ?? "unclaimed").toLowerCase();
-      if (!PUBLIC_ONBOARDING_STATUS_SET.has(status)) continue;
+      if (!isPublicOnboardingRow(row)) continue;
       if (linkedOnboardingIds.has(String(row.id))) continue;
       if (!row.nome?.trim() || !row.city_name?.trim()) continue;
       onboardingPool.push({
@@ -285,7 +306,10 @@ export async function fetchShowcaseStructures(
     const fallbackQuery = descriptionEnAvailable
       ? admin.from("onboarding_hotels").select(ONBOARDING_SELECT)
       : admin.from("onboarding_hotels").select(ONBOARDING_SELECT_LEGACY);
-    const { data, error } = await fallbackQuery.order("nome", { ascending: true }).limit(maxPool);
+    const { data, error } = await fallbackQuery
+      .eq("seo_indexable", true)
+      .order("created_at", { ascending: false })
+      .limit(maxPool);
     if (error) {
       console.error("[showcase] onboarding_hotels fallback query failed:", error.message);
     } else {
@@ -298,6 +322,7 @@ export async function fetchShowcaseStructures(
         [key: string]: unknown;
       }>;
       for (const row of rows) {
+        if (!isPublicOnboardingRow(row)) continue;
         if (linkedOnboardingIds.has(String(row.id))) continue;
         if (!row.nome?.trim() || !row.city_name?.trim()) continue;
         onboardingPool.push({
@@ -308,28 +333,35 @@ export async function fetchShowcaseStructures(
     }
   }
 
-  const onboardingMapped = (
-    hasCity
-      ? shuffleItems(
-          onboardingPool.sort((a, b) => Number(Boolean(b.main_photo_url)) - Number(Boolean(a.main_photo_url))),
-        ).slice(0, 200)
-      : onboardingPool.sort((a, b) =>
-          String(a.nome ?? "").localeCompare(String(b.nome ?? ""), "it", { sensitivity: "base" }),
-        )
-  )
-    .slice(0, hasCity ? 200 : SHOWCASE_HOME_STRUCTURE_LIMIT + 12)
-    .map((row) => mapOnboardingRow(row as Parameters<typeof mapOnboardingRow>[0]));
+  type Ranked = { createdAtMs: number; name: string; hotel: ShowcaseHomeHotel };
 
-  const registeredPool = (registeredHotels ?? []) as unknown as Parameters<typeof mapRegisteredRow>[0][];
-  const registeredMapped = hasCity ? shuffleItems(registeredPool).map(mapRegisteredRow) : registeredPool.map(mapRegisteredRow);
+  const onboardingMapped: Ranked[] = onboardingPool
+    .slice(0, hasCity ? 200 : RANDOM_ONBOARDING_POOL)
+    .map((row) => {
+      const r = row as { created_at?: string; nome?: string };
+      return {
+        createdAtMs: structureCreatedAtMs(r.created_at),
+        name: String(r.nome ?? ""),
+        hotel: mapOnboardingRow(row as Parameters<typeof mapOnboardingRow>[0]),
+      };
+    });
 
-  const merged = [...onboardingMapped, ...registeredMapped];
-  merged.sort((a, b) =>
-    a.property_name.localeCompare(b.property_name, "it", { sensitivity: "base" }),
-  );
+  const registeredPool = (registeredHotels ?? []) as unknown as Array<
+    Parameters<typeof mapRegisteredRow>[0] & { created_at?: string }
+  >;
+  const registeredMapped: Ranked[] = registeredPool
+    .filter(isPublicRegisteredRow)
+    .map((row) => ({
+      createdAtMs: structureCreatedAtMs(row.created_at),
+      name: String(row.property_name ?? ""),
+      hotel: mapRegisteredRow(row),
+    }));
 
   const limit = hasCity ? 200 : SHOWCASE_HOME_STRUCTURE_LIMIT;
-  return merged.slice(0, limit);
+  return [...onboardingMapped, ...registeredMapped]
+    .sort(compareStructuresNewestFirst)
+    .slice(0, limit)
+    .map((entry) => entry.hotel);
 }
 
 function isShowcaseVisibleAfterAcceptance(acceptedAtIso: string, now = new Date()) {

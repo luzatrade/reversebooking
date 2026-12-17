@@ -600,12 +600,10 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
     if (!match) return visibleHotels;
     return [match, ...visibleHotels.filter((hotel) => hotel.id !== focusedHotelId)];
   }, [visibleHotels, focusedHotelId]);
-  const previewHotels = useMemo(() => {
-    const sorted = [...displayHotels].sort((a, b) =>
-      a.property_name.localeCompare(b.property_name, "it", { sensitivity: "base" }),
-    );
-    return sorted.slice(0, SHOWCASE_HOME_STRUCTURE_LIMIT);
-  }, [displayHotels]);
+  const previewHotels = useMemo(
+    () => displayHotels.slice(0, SHOWCASE_HOME_STRUCTURE_LIMIT),
+    [displayHotels],
+  );
   const visibleAgencies = useMemo(() => hotels.filter((h) => h.provider_kind === "agency").filter(matchesSelectedCity), [hotels, selectedCity.city_id, selectedCity.city_name, selectedCity.country_code]);
   const isHotel = viewer.role === "hotel" && Boolean(viewer.hotelAccountId);
   const displayRequests = useMemo(() => {
