@@ -28,9 +28,28 @@ const cases: Array<{
     it: "Correttori House a Reggio di Calabria — Prenotazione diretta",
     en: "Correttori House in Reggio di Calabria — Book direct, no commission",
   },
+  {
+    name: "Low Cost Room & Appartamenti Bolzano",
+    cityName: "Bolzano",
+    it: "Low Cost Room & Appartamenti Bolzano — Prenotazione diretta",
+    en: "Low Cost Room & Appartamenti Bolzano — Book direct, no commission",
+  },
 ];
 
 let failed = 0;
+
+const bolzanoOverride = buildStructureSeoTitle(
+  {
+    slug: "low-cost-room-appartamenti-bolzano-bolzano",
+    name: "Low Cost Room & Appartamenti Bolzano",
+    cityName: "Bolzano",
+  },
+  "it",
+);
+if (bolzanoOverride !== "Low cost room e appartamenti Bolzano — prenotazione diretta") {
+  failed += 1;
+  console.error(`FAIL bolzano override got: ${bolzanoOverride}`);
+}
 
 for (const row of cases) {
   for (const locale of ["it", "en"] as const) {
