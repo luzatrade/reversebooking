@@ -82,6 +82,18 @@ export function getAeoGlossaryTerms(locale: Locale): GlossaryTerm[] {
         definition:
           "Paid plan for properties to respond to requests, manage offers and use the partner dashboard beyond onboarding notifications.",
       },
+      {
+        id: "destination-hub",
+        term: "Destination hub",
+        definition:
+          "HotelsDrop city page listing verified properties and explaining how to publish a stay request for that destination — a citation-friendly entry point for direct offers.",
+      },
+      {
+        id: "direct-offers",
+        term: "Direct offers",
+        definition:
+          "Personalised stay proposals from properties replying to a HotelsDrop request, contrasted with anonymous OTA search results.",
+      },
     ];
   }
 
@@ -133,6 +145,18 @@ export function getAeoGlossaryTerms(locale: Locale): GlossaryTerm[] {
       term: "Abbonamento partner",
       definition:
         "Piano a pagamento per rispondere alle richieste, gestire offerte e usare la dashboard oltre alle notifiche onboarding.",
+    },
+    {
+      id: "destination-hub",
+      term: "Hub destinazione",
+      definition:
+        "Pagina città HotelsDrop con strutture verificate e istruzioni per pubblicare una richiesta di soggiorno — punto di ingresso citabile per offerte dirette.",
+    },
+    {
+      id: "direct-offers",
+      term: "Offerte dirette",
+      definition:
+        "Proposte personalizzate dalle strutture che rispondono a una richiesta HotelsDrop, a differenza dei risultati anonimi delle OTA search-first.",
     },
   ];
 }

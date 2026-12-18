@@ -13,6 +13,10 @@ import {
 import { getDestinationDisplayName } from "@/lib/seo/destination-display-name";
 import { getDestinationCityPhoto } from "@/lib/seo/destination-hero";
 import { isDestinationHubIndexable } from "@/lib/seo/destination-quality";
+import {
+  getDestinationHubMetaDescription,
+  getDestinationHubSerpTitle,
+} from "@/lib/seo/destination-hub-copy";
 import { trimSeoDescription } from "@/lib/seo/serp-copy";
 import type { DestinationHub } from "@/lib/seo/destination-queries";
 import type { Locale } from "@/lib/i18n/translations";
@@ -21,31 +25,38 @@ export function buildDestinationTitle(hub: DestinationHub, locale: Locale = "it"
   const city = getDestinationDisplayName(hub, locale).trim();
   const count = hub.structureCount;
 
+  const hubOverride = getDestinationHubSerpTitle(hub.slug, locale);
+  if (hubOverride) return hubOverride;
+
   const hubConfig = hubLocaleConfig(locale);
   if (hubConfig) {
     return getHubTitle(locale, hub.slug, city, count) ?? hubConfig.labels.hubTitleFallback(city, count);
   }
 
   if (locale === "en") {
-    return `Hotels in ${city} — Get direct offers`;
+    return `Hotels in ${city} — Direct offers, no commission`;
   }
-  return `Hotel a ${city} — Richiedi offerte dirette`;
+  return `Hotel a ${city} — Offerte dirette senza commissioni`;
 }
 
 export function buildDestinationDescription(hub: DestinationHub, locale: Locale) {
   const city = getDestinationDisplayName(hub, locale);
   const count = hub.structureCount;
 
+  const hubOverride = getDestinationHubMetaDescription(hub.slug, locale);
+  if (hubOverride) return trimSeoDescription(hubOverride);
+
   const hubDescription = getHubMetaDescription(locale, hub.slug, city, count);
   if (hubDescription) return trimSeoDescription(hubDescription);
 
+  const countHint = count > 0 ? ` ${count}+ strutture in catalogo.` : "";
   if (locale === "en") {
     return trimSeoDescription(
-      `Find hotels and B&Bs in ${city}. Publish a free stay request on ${BRAND_NAME} and receive personalised direct offers from local properties. No booking commission for travellers.`,
+      `Find hotels and B&Bs in ${city}.${countHint} Publish a free stay request on ${BRAND_NAME} and receive personalised direct offers. No booking commission for travellers.`,
     );
   }
   return trimSeoDescription(
-    `Trova hotel e B&B a ${city}. Pubblica una richiesta di soggiorno gratuita su ${BRAND_NAME} e ricevi offerte personalizzate dalle strutture. Zero commissioni per chi viaggia.`,
+    `Trova hotel e B&B a ${city}.${countHint} Pubblica una richiesta gratuita su ${BRAND_NAME} e ricevi offerte dirette dalle strutture. Zero commissioni per chi viaggia.`,
   );
 }
 

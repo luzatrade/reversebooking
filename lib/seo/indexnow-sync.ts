@@ -1,5 +1,6 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { enqueueStructureGoogleIndexing } from "@/lib/seo/google-indexing-sync";
+import { isIndexNowNotifyIncludeStructures } from "@/lib/seo/indexnow-notify-policy";
 import {
   destinationIndexNowUrls,
   notifyIndexNowAsync,
@@ -15,7 +16,10 @@ type StructureNotifyRow = {
 function collectStructureUrls(row: StructureNotifyRow): string[] {
   if (!row.slug?.trim()) return [];
 
-  const urls = structureIndexNowUrls(row.slug);
+  const urls: string[] = [];
+  if (isIndexNowNotifyIncludeStructures()) {
+    urls.push(...structureIndexNowUrls(row.slug));
+  }
   if (row.city_name?.trim()) {
     urls.push(...destinationIndexNowUrls(row.city_name));
   }
