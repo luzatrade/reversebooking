@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { isCronAuthorized } from "@/lib/cron/auth";
 import { collectIndexNowBatchUrls } from "@/lib/seo/indexnow-batch";
+import { isIndexNowCronDestinationsOnly } from "@/lib/seo/indexnow-notify-policy";
 import { getIndexNowKeyLocation, notifyIndexNow } from "@/lib/seo/indexnow";
 
 export const runtime = "nodejs";
@@ -8,7 +9,9 @@ export const dynamic = "force-dynamic";
 export const maxDuration = 300;
 
 async function handleIndexNowBatch() {
-  const urls = await collectIndexNowBatchUrls();
+  const urls = await collectIndexNowBatchUrls({
+    destinationsOnly: isIndexNowCronDestinationsOnly(),
+  });
   if (!urls.length) {
     return NextResponse.json({ ok: true, submitted: 0, message: "Nessun URL da inviare" });
   }

@@ -2,6 +2,7 @@ import {
   destinationIndexNowUrls,
   structureIndexNowUrls,
 } from "@/lib/seo/indexnow";
+import { isIndexNowNotifyIncludeStructures } from "@/lib/seo/indexnow-notify-policy";
 import { isGoogleIndexingPublishEnabled } from "@/lib/seo/google-indexing-policy";
 import { enqueueGoogleIndexingUrls } from "@/lib/seo/google-indexing-queue";
 
@@ -11,7 +12,10 @@ function collectStructureUrls(row: {
   city_name?: string | null;
 }): string[] {
   if (!row.slug?.trim()) return [];
-  const urls = structureIndexNowUrls(row.slug);
+  const urls: string[] = [];
+  if (isIndexNowNotifyIncludeStructures()) {
+    urls.push(...structureIndexNowUrls(row.slug));
+  }
   if (row.city_name?.trim()) {
     urls.push(...destinationIndexNowUrls(row.city_name));
   }

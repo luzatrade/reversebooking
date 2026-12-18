@@ -3,6 +3,10 @@ import { getManualHighlightsForCity } from "@/data/cityHighlights";
 import { resolveCanonicalCityId } from "@/lib/constants/world-city-helpers";
 import type { Locale } from "@/lib/i18n/translations";
 import {
+  getDestinationHubEditorialOverride,
+  getDestinationHubFaqOverride,
+} from "@/lib/seo/destination-hub-copy";
+import {
   getHubCityContent,
   getHubFaq,
   getHubHomepageContent,
@@ -573,6 +577,9 @@ export function getDestinationEditorial(
   displayName: string,
   locale: Locale,
 ): string {
+  const copyOverride = getDestinationHubEditorialOverride(slug, locale);
+  if (copyOverride) return copyOverride;
+
   const hubEditorial = getHubCityContent(locale, slug)?.editorial;
   if (hubEditorial) return hubEditorial;
 
@@ -601,6 +608,9 @@ export function getDestinationEditorial(
 
 export function getDestinationFaq(locale: Locale, cityName: string, slug?: string): FaqItem[] {
   if (slug) {
+    const p0Faq = getDestinationHubFaqOverride(slug, locale);
+    if (p0Faq.length) return p0Faq;
+
     const hubFaq = getHubFaq(locale, slug);
     if (hubFaq.length) return hubFaq;
   }

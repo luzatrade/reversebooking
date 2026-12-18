@@ -66,6 +66,8 @@ const cityAliases: Record<string, string[]> = {
   cagliari: ["sardegna", "sardinia"],
   sardegna: ["cagliari", "sardinia"],
   sardinia: ["cagliari", "sardegna"],
+  jesolo: ["lido di jesolo"],
+  "lido di jesolo": ["jesolo"],
 };
 
 /** Slug canonico preferito per hub destinazione (allinea IT/EN e alias). */
@@ -130,6 +132,8 @@ const preferredDestinationSlugKey: Record<string, string> = {
   "new york": "new-york",
   brooklyn: "new-york",
   williamsburg: "new-york",
+  jesolo: "lido-di-jesolo",
+  "lido di jesolo": "lido-di-jesolo",
 };
 
 function normalize(value: string) {
