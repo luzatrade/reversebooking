@@ -9,6 +9,7 @@ import { resolveGeoContext } from "@/lib/seo/geo-context";
 import { pickFirstSeoDescription, trimSeoDescription } from "@/lib/seo/serp-copy";
 import type { Locale } from "@/lib/i18n/translations";
 import type { StructureSeoRecord } from "@/lib/seo/structure-queries";
+import { getStructureSerpDescriptionOverride } from "@/lib/seo/structure-serp-overrides";
 import { buildStructureSeoTitle } from "@/lib/seo/structure-title";
 
 export { buildStructureSeoTitle } from "@/lib/seo/structure-title";
@@ -22,6 +23,9 @@ function manualDescription(record: StructureSeoRecord, locale: Locale): string |
 }
 
 export function buildStructureSeoDescription(record: StructureSeoRecord, locale: Locale = "it"): string {
+  const override = getStructureSerpDescriptionOverride(record, locale);
+  if (override) return trimSeoDescription(override);
+
   const manual = manualDescription(record, locale);
   if (manual) return trimSeoDescription(manual);
 
@@ -54,7 +58,10 @@ function absoluteTitle(title: string): string {
 }
 
 export function buildStructureMetadata(record: StructureSeoRecord, locale: Locale = "it"): Metadata {
-  const title = buildStructureSeoTitle(record, locale);
+  const title = buildStructureSeoTitle(
+    { name: record.name, cityName: record.cityName, slug: record.slug },
+    locale,
+  );
   const description = buildStructureSeoDescription(record, locale);
   const absolute = absoluteTitle(title);
   const images = [record.mainPhotoUrl, ...record.galleryPhotoUrls].filter(Boolean) as string[];
