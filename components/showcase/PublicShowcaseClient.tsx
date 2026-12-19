@@ -19,6 +19,7 @@ import { CatalogOfferCard } from "@/components/catalog-offers/CatalogOfferCard";
 import { company } from "@/lib/legal/company";
 import { LogoutButton } from "@/components/auth/LogoutButton";
 import { BrandLogo } from "@/components/navigation/BrandLogo";
+import { BookingOffersNavLink } from "@/components/navigation/BookingOffersNavLink";
 import { TopbarControlsMenu } from "@/components/navigation/TopbarControlsMenu";
 import { RoleAlertBells } from "@/components/notifications/RoleAlertBells";
 import { topbarAuthLinkClass, topbarAuthPrimaryClass } from "@/components/navigation/topbarStyles";
@@ -877,6 +878,8 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
           <BrandLogo size="homeTopbar" className="shrink-0" accent="white" />
           <TopbarControlsMenu collapseBelow="sm">
             <LanguageSwitcher compact />
+            <BookingOffersNavLink placement="desktop" collapseBelow="sm" />
+            <BookingOffersNavLink placement="mobile" collapseBelow="sm" />
             <CurrencySwitcher compact />
             {viewer.userId ? (
               <>
