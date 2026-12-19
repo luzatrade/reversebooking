@@ -77,6 +77,7 @@ const PUBLIC_SEO_PREFIXES = [
   "/struttura",
   "/guide",
   "/glossario",
+  "/offerte-booking",
 ] as const;
 
 const LOCALE_SKIP_PREFIXES = [
