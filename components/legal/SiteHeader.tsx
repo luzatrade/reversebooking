@@ -7,6 +7,7 @@ import { LogoutButton } from "@/components/auth/LogoutButton";
 import { CurrencySwitcher } from "@/components/currency/CurrencySwitcher";
 import { LanguageSwitcher } from "@/components/i18n/LanguageSwitcher";
 import { useLanguage } from "@/components/i18n/LanguageProvider";
+import { BookingOffersNavLink } from "@/components/navigation/BookingOffersNavLink";
 import { BrandLogo } from "@/components/navigation/BrandLogo";
 import {
   topbarAuthLinkClass,
@@ -139,6 +140,7 @@ export function SiteHeader() {
 
         <div className="hidden items-center justify-end gap-1.5 md:flex">
           <LanguageSwitcher compact />
+          <BookingOffersNavLink placement="desktop" collapseBelow="md" />
           <CurrencySwitcher compact />
           <NavLinks
             userId={userId}
@@ -167,6 +169,7 @@ export function SiteHeader() {
               <LanguageSwitcher compact />
               <CurrencySwitcher compact />
             </div>
+            <BookingOffersNavLink placement="mobile" collapseBelow="md" onNavigate={closeMenu} />
             <NavLinks userId={userId} role={role} onNavigate={closeMenu} />
           </div>
         </details>
