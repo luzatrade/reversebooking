@@ -15,6 +15,8 @@ const AI_ANSWER_CRAWLERS = [
 
 export default function robots(): MetadataRoute.Robots {
   const origin = publicSiteOrigin();
+  /** Yandex `Host:` must be a hostname only (no scheme); Bing robots tester flags `https://…`. */
+  const preferredHost = new URL(origin).host;
   const disallow = [...ROBOTS_DISALLOWED_PATHS];
 
   return {
@@ -31,7 +33,7 @@ export default function robots(): MetadataRoute.Robots {
       },
     ],
     sitemap: `${origin}/sitemap.xml`,
-    host: origin,
+    host: preferredHost,
   };
 }
 
