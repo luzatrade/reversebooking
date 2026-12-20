@@ -1,12 +1,14 @@
 "use client";
 
+import type { ReactNode } from "react";
 import { usePathname } from "next/navigation";
+import { GlobalBookingPromoBanner, shouldShowGlobalBookingPromo } from "@/components/partners/GlobalBookingPromoBanner";
 import { LegalFooterCompact } from "@/components/legal/LegalFooterCompact";
 import { SiteFooter } from "@/components/legal/SiteFooter";
 import { stripLocalePrefix } from "@/lib/i18n/routing";
 
-/** Pagine che usano già SiteFooter nel layout (public). */
-const PUBLIC_LAYOUT_FOOTER_PATHS = new Set([
+/** Pagine legali/login che prima montavano SiteFooter nel layout `(public)`. */
+const PUBLIC_SITE_FOOTER_PATHS = new Set([
   "/login",
   "/registrazione",
   "/note-legali",
@@ -23,7 +25,11 @@ const PUBLIC_LAYOUT_FOOTER_PATHS = new Set([
 const COMPACT_PREFIXES = ["/struttura/", "/inserzionista/", "/console/", "/chat/", "/admin/", "/auth/"];
 
 function needsFullFooter(pathname: string) {
-  return pathname === "/" || pathname === "/vetrina" || pathname.startsWith("/hotel/");
+  if (pathname === "/" || pathname === "/vetrina" || pathname.startsWith("/hotel/")) return true;
+  if (PUBLIC_SITE_FOOTER_PATHS.has(pathname)) return true;
+  if (pathname === "/catalogo" || pathname.startsWith("/destinazioni")) return true;
+  if (pathname.startsWith("/guide") || pathname.startsWith("/glossario")) return true;
+  return false;
 }
 
 function needsCompactFooter(pathname: string) {
@@ -32,11 +38,20 @@ function needsCompactFooter(pathname: string) {
 }
 
 export function AppFooter() {
-  const pathname = usePathname();
+  const pathname = usePathname() ?? "/";
   const internalPath = stripLocalePrefix(pathname).pathname;
 
-  if (PUBLIC_LAYOUT_FOOTER_PATHS.has(internalPath)) return null;
-  if (needsFullFooter(internalPath)) return <SiteFooter />;
-  if (needsCompactFooter(internalPath)) return <LegalFooterCompact />;
-  return null;
+  const showPromo = shouldShowGlobalBookingPromo(pathname);
+  let footer: ReactNode = null;
+  if (needsFullFooter(internalPath)) footer = <SiteFooter />;
+  else if (needsCompactFooter(internalPath)) footer = <LegalFooterCompact />;
+
+  if (!showPromo && !footer) return null;
+
+  return (
+    <>
+      {showPromo ? <GlobalBookingPromoBanner /> : null}
+      {footer}
+    </>
+  );
 }
