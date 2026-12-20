@@ -10,7 +10,7 @@ import {
 
 const BOOKING_LOGO_SRC = "/images/partners/booking-com-logo.png";
 
-/** Home: promozione Booking.com (sopra cross-sell Daytrip). */
+/** Promozione Booking.com CJ −15% (home in-page; altrove via GlobalBookingPromoBanner). */
 export function BookingPromoHomeBanner() {
   const { t } = useLanguage();
   const copy = t.showcase.bookingPromoBanner;
