@@ -12,7 +12,7 @@ import {
 import { POPULAR_DESTINATION_CITIES } from "@/lib/seo/popular-destinations";
 
 /** Min structures with photo to materialize a destination hub page (serving).
- * Sitemap/index still gated by isDestinationHubIndexable (hero or ≥10). */
+ * Sitemap lists all materialized hubs; quality gate (hero / ≥20) applies only to hub index listing. */
 export const DESTINATION_MIN_STRUCTURES = 1;
 export const DESTINATION_PAGE_SIZE = 48;
 export const POPULAR_DESTINATIONS_LIMIT = 20;
@@ -196,7 +196,6 @@ async function loadDestinationIndex(): Promise<DestinationIndex> {
 export async function listDestinationHubSlugs(): Promise<string[]> {
   const index = await loadDestinationIndex();
   return [...index.hubs.values()]
-    .filter(isDestinationHubIndexable)
     .map((hub) => hub.slug)
     .sort();
 }
