@@ -24,6 +24,7 @@ import {
   type DestinationStructureItem,
 } from "@/lib/seo/destination-queries";
 import { DestinationStructureCard } from "@/components/seo/DestinationStructureCard";
+import { BookingPromoHomeBanner } from "@/components/partners/BookingPromoHomeBanner";
 import { destinationPublicPath, homePath, localizedPath } from "@/lib/i18n/routing";
 import { uiLocale } from "@/lib/i18n/ui-locale";
 
@@ -102,6 +103,8 @@ export async function DestinationHubPage({ hub, items, page, totalPages, related
               />
             </div>
           </header>
+
+          <BookingPromoHomeBanner />
 
           <section aria-label={pageTitle}>
             <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3">

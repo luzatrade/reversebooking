@@ -5,6 +5,7 @@ import { HotelReverseBookingCta } from "@/components/seo/HotelReverseBookingCta"
 import { JsonLdScript } from "@/components/seo/JsonLdScript";
 import { SeoImage } from "@/components/seo/SeoImage";
 import { OtherHotelsStrip } from "@/components/seo/OtherHotelsStrip";
+import { BookingPromoHomeBanner } from "@/components/partners/BookingPromoHomeBanner";
 import { SeoBreadcrumb } from "@/components/seo/SeoBreadcrumb";
 import { getServerLocale, getServerTranslations } from "@/lib/i18n/get-translations";
 import { formatMessage } from "@/lib/i18n/format";
@@ -245,6 +246,10 @@ export async function StructureSeoPage({ record }: Props) {
               </div>
             </div>
           </article>
+
+          {destinationHub && destinationStructures.length > 0 ? (
+            <BookingPromoHomeBanner />
+          ) : null}
 
           {destinationHub ? (
             <OtherHotelsStrip

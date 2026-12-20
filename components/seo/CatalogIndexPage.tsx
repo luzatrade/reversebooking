@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { DestinationStructureCard } from "@/components/seo/DestinationStructureCard";
+import { BookingPromoHomeBanner } from "@/components/partners/BookingPromoHomeBanner";
 import { SeoBreadcrumb } from "@/components/seo/SeoBreadcrumb";
 import { getServerLocale } from "@/lib/i18n/get-translations";
 import { catalogPublicPath, homePath } from "@/lib/i18n/routing";
@@ -81,6 +82,8 @@ export async function CatalogIndexPage({
         <h1 className="text-2xl font-bold tracking-tight text-zinc-950 sm:text-3xl">{title}</h1>
         <p className="mt-3 text-sm leading-relaxed text-zinc-600 sm:text-base">{subtitle}</p>
       </header>
+
+      <BookingPromoHomeBanner />
 
       <section aria-label={title}>
         {total === 0 ? (

@@ -1,8 +1,6 @@
 "use client";
 
-import type { ReactNode } from "react";
 import { usePathname } from "next/navigation";
-import { GlobalBookingPromoBanner, shouldShowGlobalBookingPromo } from "@/components/partners/GlobalBookingPromoBanner";
 import { LegalFooterCompact } from "@/components/legal/LegalFooterCompact";
 import { SiteFooter } from "@/components/legal/SiteFooter";
 import { stripLocalePrefix } from "@/lib/i18n/routing";
@@ -41,17 +39,7 @@ export function AppFooter() {
   const pathname = usePathname() ?? "/";
   const internalPath = stripLocalePrefix(pathname).pathname;
 
-  const showPromo = shouldShowGlobalBookingPromo(pathname);
-  let footer: ReactNode = null;
-  if (needsFullFooter(internalPath)) footer = <SiteFooter />;
-  else if (needsCompactFooter(internalPath)) footer = <LegalFooterCompact />;
-
-  if (!showPromo && !footer) return null;
-
-  return (
-    <>
-      {showPromo ? <GlobalBookingPromoBanner /> : null}
-      {footer}
-    </>
-  );
+  if (needsFullFooter(internalPath)) return <SiteFooter />;
+  if (needsCompactFooter(internalPath)) return <LegalFooterCompact />;
+  return null;
 }
