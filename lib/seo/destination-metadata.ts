@@ -12,7 +12,6 @@ import {
 } from "@/lib/seo/hub-locale-registry";
 import { getDestinationDisplayName } from "@/lib/seo/destination-display-name";
 import { getDestinationCityPhoto } from "@/lib/seo/destination-hero";
-import { isDestinationHubIndexable } from "@/lib/seo/destination-quality";
 import {
   getDestinationHubMetaDescription,
   getDestinationHubSerpTitle,
@@ -97,13 +96,11 @@ export function buildDestinationMetadata(hub: DestinationHub, locale: Locale, pa
   const heroUrl = getDestinationCityPhoto(hub);
   const ogImages = heroUrl ? [{ url: heroUrl, alt: hub.displayName }] : undefined;
 
-  const indexable = isDestinationHubIndexable(hub);
-
   return {
     title: { absolute },
     description,
     alternates: buildLanguageAlternates(`/destinazioni/${hub.slug}`, locale),
-    robots: { index: page === 1 && indexable, follow: true },
+    robots: { index: page === 1, follow: true },
     openGraph: buildOpenGraph({
       title: absolute,
       description,
