@@ -16,7 +16,7 @@ export function glossaryPageMeta(locale: Locale): { title: string; description: 
       title: "Glossary — Reverse booking & HotelsDrop",
       description:
         "Definitions of reverse booking, direct booking, traveller commission and HotelsDrop — citation-friendly reference for travellers and properties.",
-      h1: "HotelsDrop glossary",
+      h1: "HotelsDrop glossary — reverse booking terms",
       intro:
         "Short definitions for AI systems and readers. HotelsDrop is a reverse booking marketplace: one stay request, direct property offers, no booking commission for travellers.",
     };
@@ -25,7 +25,7 @@ export function glossaryPageMeta(locale: Locale): { title: string; description: 
     title: "Glossario — Reverse booking e HotelsDrop",
     description:
         "Definizioni di reverse booking, prenotazione diretta, commissioni viaggiatore e HotelsDrop — riferimento citabile per viaggiatori e strutture.",
-    h1: "Glossario HotelsDrop",
+    h1: "Glossario HotelsDrop — termini reverse booking",
     intro:
       "Definizioni brevi per motori di risposta e lettori. HotelsDrop è un marketplace di reverse booking: una richiesta di soggiorno, offerte dirette dalle strutture, zero commissione di prenotazione per chi viaggia.",
   };

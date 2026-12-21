@@ -1,3 +1,4 @@
+import { listBrandSameAs } from "@/lib/seo/aeo-brand";
 import { BRAND_DISPLAY, BRAND_NAME, company } from "@/lib/legal/company";
 import { localizedPath } from "@/lib/i18n/routing";
 import { canonicalUrl } from "@/lib/seo/canonical";
@@ -29,7 +30,7 @@ export function buildOrganizationWebSiteJsonLd(locale: Locale = "it") {
           addressLocality: company.city || "Italia",
           streetAddress: company.legalAddress,
         },
-        sameAs: [siteUrl, "https://www.linkedin.com/company/hotelsdrop"],
+        sameAs: listBrandSameAs(),
       },
       {
         "@type": "WebSite",

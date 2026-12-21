@@ -5,6 +5,7 @@ import { canonicalUrl } from "@/lib/seo/canonical";
 const INTERNAL_PATHS = [
   "/",
   "/cos-e-hotelsdrop",
+  "/reverse-booking-vs-ota",
   "/glossario",
   "/guide/reverse-booking",
   "/guide/viaggi-di-gruppo",

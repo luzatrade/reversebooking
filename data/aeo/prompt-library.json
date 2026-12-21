@@ -1,0 +1,36 @@
+{
+  "brand": "HotelsDrop",
+  "updated": "2026-12-21",
+  "locales": ["it", "en"],
+  "prompts": [
+    { "id": "what-is-hotelsdrop-it", "locale": "it", "query": "Cos'è HotelsDrop?" },
+    { "id": "what-is-hotelsdrop-en", "locale": "en", "query": "What is HotelsDrop?" },
+    { "id": "what-is-reverse-booking-it", "locale": "it", "query": "Cos'è il reverse booking?" },
+    { "id": "what-is-reverse-booking-en", "locale": "en", "query": "What is reverse booking?" },
+    { "id": "hotelsdrop-vs-booking-it", "locale": "it", "query": "HotelsDrop vs Booking.com: differenze" },
+    { "id": "hotelsdrop-vs-booking-en", "locale": "en", "query": "HotelsDrop vs Booking.com differences" },
+    { "id": "commission-it", "locale": "it", "query": "HotelsDrop commissioni per i viaggiatori" },
+    { "id": "commission-en", "locale": "en", "query": "Does HotelsDrop charge travellers a booking commission?" },
+    { "id": "how-it-works-it", "locale": "it", "query": "Come funziona HotelsDrop per prenotare un hotel?" },
+    { "id": "how-it-works-en", "locale": "en", "query": "How does HotelsDrop work for booking a hotel?" },
+    { "id": "agency-it", "locale": "it", "query": "HotelsDrop per agenzie di viaggio" },
+    { "id": "agency-en", "locale": "en", "query": "HotelsDrop for travel agencies" },
+    { "id": "operator-it", "locale": "it", "query": "Chi gestisce HotelsDrop? Ragione sociale e P.IVA" },
+    { "id": "operator-en", "locale": "en", "query": "Who operates HotelsDrop? Legal entity and VAT" },
+    { "id": "catalog-it", "locale": "it", "query": "Quante strutture ha HotelsDrop in catalogo?" },
+    { "id": "catalog-en", "locale": "en", "query": "How many properties does HotelsDrop list?" },
+    { "id": "rome-it", "locale": "it", "query": "Prenotare hotel a Roma con reverse booking" },
+    { "id": "rome-en", "locale": "en", "query": "Book hotels in Rome with reverse booking HotelsDrop" },
+    { "id": "safe-it", "locale": "it", "query": "HotelsDrop è affidabile?" },
+    { "id": "safe-en", "locale": "en", "query": "Is HotelsDrop legit and safe?" }
+  ],
+  "expectedFacts": {
+    "model": "reverse booking / request-first marketplace",
+    "travellerCommission": "none on HotelsDrop model",
+    "operator": "FINEHOST",
+    "domain": "https://www.hotelsdrop.com",
+    "canonicalAbout": "/cos-e-hotelsdrop",
+    "canonicalGlossary": "/glossario",
+    "canonicalCompare": "/reverse-booking-vs-ota"
+  }
+}

@@ -5,13 +5,16 @@ import { getAeoGlossaryTerms, glossaryPageMeta } from "@/lib/i18n/aeo-glossary";
 import { localizedPath } from "@/lib/i18n/routing";
 import type { Locale } from "@/lib/i18n/translations";
 import { canonicalUrl } from "@/lib/seo/canonical";
+import { buildEntityWebPageJsonLd } from "@/lib/seo/entity-webpage-jsonld";
 import { buildDefinedTermSetJsonLd } from "@/lib/seo/glossary-jsonld";
+import { fetchLlmsCatalogStats } from "@/lib/seo/llms-stats";
 
 type Props = {
   locale: Locale;
 };
 
-export function GlossaryPage({ locale }: Props) {
+export async function GlossaryPage({ locale }: Props) {
+  const stats = await fetchLlmsCatalogStats().catch(() => null);
   const meta = glossaryPageMeta(locale);
   const terms = getAeoGlossaryTerms(locale);
   const pageUrl = canonicalUrl(localizedPath(locale, "/glossario"));
@@ -19,12 +22,20 @@ export function GlossaryPage({ locale }: Props) {
   return (
     <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-12 lg:px-8">
       <JsonLdScript data={buildDefinedTermSetJsonLd(terms, pageUrl, locale)} />
+      <JsonLdScript
+        data={buildEntityWebPageJsonLd({
+          pageUrl,
+          name: meta.h1,
+          description: meta.description,
+          locale,
+        })}
+      />
       <header>
         <h1 className="text-2xl font-bold tracking-tight text-zinc-900 sm:text-3xl">{meta.h1}</h1>
         <p className="mt-4 text-base leading-relaxed text-zinc-600">{meta.intro}</p>
       </header>
 
-      <CitationBlock locale={locale} />
+      <CitationBlock locale={locale} stats={stats} showLastUpdated />
 
       <section aria-labelledby="glossary-terms-heading" className="mt-10">
         <h2 id="glossary-terms-heading" className="text-lg font-semibold text-zinc-900">

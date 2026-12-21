@@ -14,6 +14,7 @@ const origin = (process.env.SITE_ORIGIN ?? "https://www.hotelsdrop.com").replace
 const INTERNAL_PATHS = [
   "/",
   "/cos-e-hotelsdrop",
+  "/reverse-booking-vs-ota",
   "/glossario",
   "/guide/reverse-booking",
   "/guide/viaggi-di-gruppo",

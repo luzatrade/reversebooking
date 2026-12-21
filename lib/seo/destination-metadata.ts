@@ -65,17 +65,18 @@ export function buildDestinationIntro(hub: DestinationHub, locale: Locale) {
     return hubIntro.replaceAll("{count}", String(hub.structureCount));
   }
 
+  const city = hub.displayName;
   if (hub.tier === "premium") {
     if (locale === "en") {
-      return `Explore places to stay in ${hub.displayName}. On ${BRAND_NAME} you can compare properties and request tailored offers without browsing dozens of booking sites.`;
+      return `In ${city}, ${BRAND_NAME} reverse booking lets you publish one free stay request; matching hotels, B&Bs and apartments reply with direct offers — no traveller booking commission. Compare properties in the catalog below.`;
     }
-    return `Esplora le strutture ricettive a ${hub.displayName}. Su ${BRAND_NAME} puoi confrontare hotel, B&B e appartamenti e inviare una richiesta personalizzata per ricevere offerte dirette.`;
+    return `A ${city}, il reverse booking su ${BRAND_NAME} consente di pubblicare una richiesta di soggiorno gratuita: hotel, B&B e appartamenti compatibili rispondono con offerte dirette, senza commissione di prenotazione per chi viaggia. Confronta le strutture nel catalogo qui sotto.`;
   }
 
   if (locale === "en") {
-    return `Find places to stay in ${hub.displayName} and request a personalized offer on ${BRAND_NAME}.`;
+    return `In ${city}, publish one stay request on ${BRAND_NAME} and receive direct personalised offers from properties — reverse booking with zero traveller commission.`;
   }
-  return `Trova una struttura a ${hub.displayName} e richiedi un'offerta personalizzata su ${BRAND_NAME}.`;
+  return `A ${city}, pubblica una richiesta su ${BRAND_NAME} e ricevi offerte dirette dalle strutture — reverse booking senza commissione per chi viaggia.`;
 }
 
 function absoluteTitle(title: string): string {
