@@ -39,6 +39,9 @@ export function LegalFooterLinks({ className = "" }: { className?: string }) {
       <Link className={linkClass} href={prefix("/glossario")}>
         {locale === "en" ? "Glossary" : "Glossario"}
       </Link>
+      <Link className={linkClass} href={prefix("/reverse-booking-vs-ota")}>
+        {locale === "en" ? "Reverse booking vs OTA" : "Reverse booking vs OTA"}
+      </Link>
       <Link className={linkClass} href={`${homePath(locale)}#home-faq`}>
         {labels.faqNav}
       </Link>
