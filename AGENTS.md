@@ -138,4 +138,13 @@ Test manuale (con secret configurato):
 ```bash
 curl -sS -H "Authorization: Bearer $CRON_SECRET" "https://www.hotelsdrop.com/api/cron/supabase-ping"
 ```
+
+AEO/GEO audit manuale (prompt library, nessuna API):
+
+```bash
+npm run aeo:prompts
+npm run seo:indexnow-entity   # dopo cambi copy entity (cos'è, glossario, vs-ota)
+```
+
+Vedi `docs/AEO-PLAYBOOK.md`.
 <!-- END:cursor-cloud-agent -->
