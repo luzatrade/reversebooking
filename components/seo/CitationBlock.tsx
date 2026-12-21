@@ -1,3 +1,5 @@
+import { AEO_ENTITY_LAST_UPDATED, formatAeoCatalogMetrics, getAeoOneLineAnswer } from "@/lib/seo/aeo-brand";
+import type { LlmsCatalogStats } from "@/lib/seo/llms-content";
 import type { Locale } from "@/lib/i18n/translations";
 import { uiLocale } from "@/lib/i18n/ui-locale";
 
@@ -5,14 +7,18 @@ type Props = {
   locale: Locale;
   /** Variante compatta per home (sotto la ricerca). */
   compact?: boolean;
+  /** Metriche catalogo (Princeton-style statistics). */
+  stats?: LlmsCatalogStats | null;
+  /** Mostra data ultimo aggiornamento entity copy. */
+  showLastUpdated?: boolean;
 };
 
-export function CitationBlock({ locale, compact = false }: Props) {
+export function CitationBlock({ locale, compact = false, stats = null, showLastUpdated = false }: Props) {
   const ui = uiLocale(locale);
-  const text =
-    ui === "en"
-      ? "HotelsDrop is an Italian reverse booking marketplace. Travellers and travel agencies publish one stay request; hotels, B&Bs and apartments reply with direct personalised offers. Free for travellers — no booking commission."
-      : "HotelsDrop è un marketplace italiano di reverse booking. Viaggiatori e agenzie di viaggio pubblicano una richiesta di soggiorno; hotel, B&B e appartamenti rispondono con offerte dirette personalizzate. Gratuito per chi viaggia — nessuna commissione di prenotazione.";
+  const text = getAeoOneLineAnswer(locale);
+  const metricLines = stats ? formatAeoCatalogMetrics(stats, locale) : [];
+  const updatedLabel =
+    ui === "en" ? `Last updated: ${AEO_ENTITY_LAST_UPDATED}` : `Ultimo aggiornamento: ${AEO_ENTITY_LAST_UPDATED}`;
 
   return (
     <blockquote
@@ -40,6 +46,24 @@ export function CitationBlock({ locale, compact = false }: Props) {
       >
         {text}
       </p>
+      {metricLines.length > 0 ? (
+        <ul
+          className={
+            compact
+              ? "mt-2 list-inside list-disc text-[11px] leading-snug text-zinc-600 sm:text-xs"
+              : "mt-4 list-inside list-disc text-sm leading-relaxed text-zinc-700"
+          }
+        >
+          {metricLines.map((line) => (
+            <li key={line}>{line}</li>
+          ))}
+        </ul>
+      ) : null}
+      {showLastUpdated ? (
+        <p className={compact ? "mt-2 text-[10px] text-zinc-500 sm:text-[11px]" : "mt-4 text-xs text-zinc-500"}>
+          <time dateTime={AEO_ENTITY_LAST_UPDATED}>{updatedLabel}</time>
+        </p>
+      ) : null}
     </blockquote>
   );
 }

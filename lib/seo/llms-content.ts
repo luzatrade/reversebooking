@@ -30,6 +30,7 @@ function buildLlmsTxtLocale(locale: Locale, stats: LlmsCatalogStats | null = nul
   const lastUpdated = new Date().toISOString().slice(0, 10);
   const home = canonicalUrl(localizedPath(locale, "/"));
   const about = canonicalUrl(localizedPath(locale, "/cos-e-hotelsdrop"));
+  const vsOta = canonicalUrl(localizedPath(locale, "/reverse-booking-vs-ota"));
   const destinations = canonicalUrl(localizedPath(locale, "/destinazioni"));
   const guides = canonicalUrl(localizedPath(locale, "/guide"));
   const contacts = canonicalUrl(localizedPath(locale, "/contatti"));
@@ -79,6 +80,7 @@ ${statsBlock(stats, locale)}
 ## Canonical URLs
 - Home: ${home}
 - About reverse booking: ${about}
+- Reverse booking vs OTA: ${vsOta}
 - All destinations: ${destinations}
 - Guides: ${guides}
 - Rome hotels hub: ${rome}
@@ -141,6 +143,7 @@ ${statsBlock(stats, locale)}
 ## URL canonici
 - Home: ${home}
 - Cos'è HotelsDrop: ${about}
+- Reverse booking vs OTA: ${vsOta}
 - Destinazioni: ${destinations}
 - Guide: ${guides}
 - Hotel a Roma: ${rome}

@@ -20,6 +20,9 @@ import { buildFaqPageJsonLd } from "@/lib/seo/faq-jsonld";
 import { buildHowToJsonLd } from "@/lib/seo/howto-jsonld";
 import { buildMarketplaceServiceJsonLd } from "@/lib/seo/service-jsonld";
 import { BRAND_NAME } from "@/lib/legal/company";
+import { getAboutPageQuestionH1 } from "@/lib/seo/aeo-brand";
+import { buildEntityWebPageJsonLd } from "@/lib/seo/entity-webpage-jsonld";
+import { fetchLlmsCatalogStats } from "@/lib/seo/llms-stats";
 import { buildLanguageAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo/metadata-helpers";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -41,6 +44,7 @@ export default async function CosEHotelsDropPage() {
   const t = await getServerTranslations();
   const locale = await getServerLocale();
   const labels = getMarketingLabels(locale);
+  const stats = await fetchLlmsCatalogStats().catch(() => null);
   const audience = getAboutAudienceBlocks(locale);
   const faqItems = getHomeFaq(locale);
   const steps = getHomeHowItWorks(locale);
@@ -51,17 +55,27 @@ export default async function CosEHotelsDropPage() {
       <JsonLdScript data={buildFaqPageJsonLd(faqItems, pageUrl)} />
       <JsonLdScript data={buildHowToJsonLd(steps, locale, "/cos-e-hotelsdrop")} />
       <JsonLdScript data={buildMarketplaceServiceJsonLd(locale, "/cos-e-hotelsdrop")} />
+      <JsonLdScript
+        data={buildEntityWebPageJsonLd({
+          pageUrl,
+          name: getAboutPageQuestionH1(locale),
+          description: t.metadata.aboutPageDescription,
+          locale,
+        })}
+      />
       <header className="max-w-2xl">
-        <h1 className="text-2xl font-bold tracking-tight text-zinc-900 sm:text-3xl">
-          {t.showcase.dropYourRequestModal.title}
-        </h1>
+        <h1 className="text-2xl font-bold tracking-tight text-zinc-900 sm:text-3xl">{getAboutPageQuestionH1(locale)}</h1>
       </header>
 
-      <CitationBlock locale={locale} />
+      <CitationBlock locale={locale} stats={stats} showLastUpdated />
 
       <p className="mt-4 text-sm">
         <Link href={localizedPath(locale, "/glossario")} className="font-semibold text-[#0f4c81] hover:underline">
           {locale === "en" ? "Glossary: reverse booking & HotelsDrop terms" : "Glossario: termini reverse booking e HotelsDrop"}
+        </Link>
+        {" · "}
+        <Link href={localizedPath(locale, "/reverse-booking-vs-ota")} className="font-semibold text-[#0f4c81] hover:underline">
+          {locale === "en" ? "Reverse booking vs OTA" : "Reverse booking vs OTA"}
         </Link>
       </p>
 

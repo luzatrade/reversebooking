@@ -17,6 +17,7 @@ import { listPopularDestinations } from "@/lib/seo/destination-queries";
 import { buildHomePageJsonLd } from "@/lib/seo/home-jsonld";
 import { buildLanguageAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo/metadata-helpers";
 import { buildHomepageSeoCopy } from "@/lib/seo/homepage-metadata";
+import { fetchLlmsCatalogStats } from "@/lib/seo/llms-stats";
 import { fetchShowcaseHomeInitialData } from "@/lib/showcase/homeData";
 
 export const dynamic = "force-dynamic";
@@ -46,12 +47,13 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function HomePage() {
   const locale = await getServerLocale();
-  const [initialData, destinations] = await Promise.all([
+  const [initialData, destinations, catalogStats] = await Promise.all([
     fetchShowcaseHomeInitialData(),
     listPopularDestinations().catch((error) => {
       console.error("[home] popular destinations failed:", error);
       return [];
     }),
+    fetchLlmsCatalogStats().catch(() => null),
   ]);
   const faqItems = getHomeFaq(locale);
   const howItWorksSteps = getHomeHowItWorks(locale);
@@ -75,7 +77,7 @@ export default async function HomePage() {
       <PublicShowcaseClient
         initialData={initialData}
         heroHeadings={<HomeHeroHeadings />}
-        afterSearch={<CitationBlock locale={locale} compact />}
+        afterSearch={<CitationBlock locale={locale} compact stats={catalogStats} />}
       />
       <HomeMarketingSections />
       <HomeComparisonSection />
