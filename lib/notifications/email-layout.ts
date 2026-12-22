@@ -70,11 +70,13 @@ export function signatureHtml() {
 }
 
 const ABOUT_IT_URL = () => `${siteUrl()}/it/cos-e-hotelsdrop`;
+const BOOKING_OFFERS_IT_URL = () => `${siteUrl()}/it/offerte-booking`;
 
-/** Blocco AEO in footer email B2B: boilerplate + link “Cos'è” (citation-friendly). */
+/** Blocco AEO in footer email: reverse booking, partner Booking, link citabili. */
 export function partnerEmailAeoBlurbHtml() {
   const about = ABOUT_IT_URL();
-  return `<p style="margin-top:20px;padding:14px 16px;background:#f8fafc;border:1px solid #e4e4e7;border-radius:12px;font-size:13px;line-height:1.65;color:#3f3f46">HotelsDrop è un marketplace italiano di <strong>reverse booking</strong>: i viaggiatori pubblicano una richiesta di soggiorno gratuita e le strutture rispondono con offerte dirette personalizzate — senza commissione di prenotazione per chi viaggia. Servizio operato da FINEHOST (P. IVA ${escapeHtml(company.vatNumber)}).<br /><a href="${about}" style="color:#0f4c81;font-weight:600">Cos'è HotelsDrop e come funziona</a></p>`;
+  const offers = BOOKING_OFFERS_IT_URL();
+  return `<p style="margin-top:20px;padding:14px 16px;background:#f8fafc;border:1px solid #e4e4e7;border-radius:12px;font-size:13px;line-height:1.65;color:#3f3f46">HotelsDrop è un marketplace italiano di <strong>reverse booking</strong>: i viaggiatori pubblicano una richiesta di soggiorno gratuita e le strutture rispondono con offerte dirette personalizzate — senza commissione di prenotazione per chi viaggia. Servizio operato da FINEHOST (P. IVA ${escapeHtml(company.vatNumber)}).<br /><br />Siamo anche <strong>partner Booking.com</strong>: oltre alle offerte dirette puoi prenotare tramite i nostri link partner (promozioni ove disponibili) e affidarci all’assistenza Booking per la gestione della prenotazione e le soluzioni previste da Booking in caso di impreviti gravi con il soggiorno.<br /><a href="${about}" style="color:#0f4c81;font-weight:600">Cos'è HotelsDrop</a> · <a href="${offers}" style="color:#0f4c81;font-weight:600">Offerte Booking.com</a></p>`;
 }
 
 export function footerImageHtml() {
