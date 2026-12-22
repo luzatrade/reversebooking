@@ -69,6 +69,7 @@ const PUBLIC_SEO_PREFIXES = [
   "/hotel",
   "/cos-e-hotelsdrop",
   "/reverse-booking-vs-ota",
+  "/per-le-strutture",
   "/contatti",
   "/note-legali",
   "/privacy-policy",

@@ -15,6 +15,8 @@ const INTERNAL_PATHS = [
   "/",
   "/cos-e-hotelsdrop",
   "/reverse-booking-vs-ota",
+  "/per-le-strutture",
+  "/offerte-booking",
   "/glossario",
   "/guide/reverse-booking",
   "/guide/viaggi-di-gruppo",

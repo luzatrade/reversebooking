@@ -38,6 +38,13 @@ const guidesIt: GuideArticle[] = [
           "Crea una richiesta gratuita con destinazione, date, numero camere e budget. In pochi minuti la richiesta raggiunge tutte le strutture attive della zona selezionata. Spesso entro 24 ore ricevi le prime proposte da confrontare.",
         ],
       },
+      {
+        heading: "Partner Booking.com e pagine di approfondimento",
+        paragraphs: [
+          "Oltre alle offerte dirette del reverse booking, HotelsDrop è partner Booking.com: nella sezione Offerte Booking puoi prenotare tramite link partner, con promozioni ove disponibili, e con l’assistenza Booking per la prenotazione.",
+          "Per definizioni e confronti utili: la pagina Cos'è HotelsDrop, il glossario, Reverse booking vs OTA e la guida per le strutture ricettive sul sito.",
+        ],
+      },
     ],
   },
   {
@@ -114,6 +121,13 @@ const guidesEn: GuideArticle[] = [
         heading: "How to start on HotelsDrop",
         paragraphs: [
           "Create a free request with destination, dates, room count and budget. Within minutes it reaches every active property in the selected area. You often receive the first offers within 24 hours.",
+        ],
+      },
+      {
+        heading: "Booking.com partner and deeper pages",
+        paragraphs: [
+          "Besides direct reverse-booking offers, HotelsDrop is a Booking.com partner: the Booking offers section lets you book via partner links, with promotions where available, and Booking customer support for your reservation.",
+          "For definitions and comparisons, use the What is HotelsDrop page, glossary, Reverse booking vs OTA and the for-properties page on the site.",
         ],
       },
     ],

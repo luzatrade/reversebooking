@@ -15,6 +15,8 @@ Operational checklist aligned with Google AI guidance, Ahrefs AEO, and Princeton
 | About | `/cos-e-hotelsdrop` |
 | Glossary | `/glossario` |
 | Reverse booking vs OTA | `/reverse-booking-vs-ota` |
+| For properties (B2B) | `/per-le-strutture` |
+| Booking.com offers | `/offerte-booking` |
 | llms.txt | `/llms.txt` |
 
 ## On-site (already in codebase)

@@ -1,5 +1,12 @@
-import { AEO_ENTITY_LAST_UPDATED, formatAeoCatalogMetrics, getAeoOneLineAnswer } from "@/lib/seo/aeo-brand";
+import Link from "next/link";
+import {
+  formatAeoCatalogMetrics,
+  getAeoBookingPartnerText,
+  getAeoEntityLastUpdated,
+  getAeoOneLineAnswer,
+} from "@/lib/seo/aeo-brand";
 import type { LlmsCatalogStats } from "@/lib/seo/llms-content";
+import { localizedPath } from "@/lib/i18n/routing";
 import type { Locale } from "@/lib/i18n/translations";
 import { uiLocale } from "@/lib/i18n/ui-locale";
 
@@ -16,9 +23,12 @@ type Props = {
 export function CitationBlock({ locale, compact = false, stats = null, showLastUpdated = false }: Props) {
   const ui = uiLocale(locale);
   const text = getAeoOneLineAnswer(locale);
+  const booking = getAeoBookingPartnerText(locale);
   const metricLines = stats ? formatAeoCatalogMetrics(stats, locale) : [];
+  const lastUpdated = getAeoEntityLastUpdated(Boolean(stats));
   const updatedLabel =
-    ui === "en" ? `Last updated: ${AEO_ENTITY_LAST_UPDATED}` : `Ultimo aggiornamento: ${AEO_ENTITY_LAST_UPDATED}`;
+    ui === "en" ? `Last updated: ${lastUpdated}` : `Ultimo aggiornamento: ${lastUpdated}`;
+  const linkClass = "font-semibold text-[#0f4c81] hover:underline";
 
   return (
     <blockquote
@@ -46,6 +56,15 @@ export function CitationBlock({ locale, compact = false, stats = null, showLastU
       >
         {text}
       </p>
+      <p
+        className={
+          compact
+            ? "mt-2 text-[11px] leading-snug text-zinc-600 sm:text-xs sm:leading-5"
+            : "mt-4 text-sm leading-relaxed text-zinc-700 sm:text-base sm:leading-7"
+        }
+      >
+        {booking}
+      </p>
       {metricLines.length > 0 ? (
         <ul
           className={
@@ -59,9 +78,30 @@ export function CitationBlock({ locale, compact = false, stats = null, showLastU
           ))}
         </ul>
       ) : null}
+      <p className={compact ? "mt-2 text-[11px] leading-snug sm:text-xs" : "mt-4 text-sm"}>
+        <Link href={localizedPath(locale, "/cos-e-hotelsdrop")} className={linkClass}>
+          {ui === "en" ? "What is HotelsDrop" : "Cos'è HotelsDrop"}
+        </Link>
+        {" · "}
+        <Link href={localizedPath(locale, "/offerte-booking")} className={linkClass}>
+          {ui === "en" ? "Booking.com offers" : "Offerte Booking.com"}
+        </Link>
+        {!compact ? (
+          <>
+            {" · "}
+            <Link href={localizedPath(locale, "/reverse-booking-vs-ota")} className={linkClass}>
+              {ui === "en" ? "vs OTA" : "vs OTA"}
+            </Link>
+            {" · "}
+            <Link href={localizedPath(locale, "/per-le-strutture")} className={linkClass}>
+              {ui === "en" ? "For properties" : "Per le strutture"}
+            </Link>
+          </>
+        ) : null}
+      </p>
       {showLastUpdated ? (
         <p className={compact ? "mt-2 text-[10px] text-zinc-500 sm:text-[11px]" : "mt-4 text-xs text-zinc-500"}>
-          <time dateTime={AEO_ENTITY_LAST_UPDATED}>{updatedLabel}</time>
+          <time dateTime={lastUpdated}>{updatedLabel}</time>
         </p>
       ) : null}
     </blockquote>
