@@ -26,8 +26,9 @@ Operational checklist aligned with Google AI guidance, Ahrefs AEO, and Princeton
 
 ## Off-site (required to fix LLM hallucinations)
 
-1. Repeat the boilerplate on LinkedIn company page, press releases, partner onboarding emails.
-2. Trade press / hospitality blogs: one factual article linking to `/cos-e-hotelsdrop`.
+1. Repeat the boilerplate on LinkedIn company page, press releases.
+2. **Email partner/onboarding:** footer AEO in `lib/notifications/email-layout.ts` (`partnerEmailAeoBlurbHtml`) — attivo su notifiche richieste e registrazione.
+3. Trade press: invia `docs/pr/articolo-ospite-reverse-booking.md` (testo + pitch); pubblicazione manuale sulla redazione.
 3. Do not claim Wikidata/Wikipedia until notability criteria are met — use consistent third-party listings instead.
 
 ## Measurement

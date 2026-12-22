@@ -4,6 +4,7 @@ import {
   buttonHtml,
   fineprintHtml,
   footerImageHtml,
+  partnerEmailAeoBlurbHtml,
   highlightHtml,
   noteHtml,
   partnerDashboardReplyNoticeHtml,
@@ -41,7 +42,7 @@ function partnerRequestUrl(requestId: string) {
 }
 
 function partnerFooterHtml() {
-  return `${footerImageHtml()}${fineprintHtml(
+  return `${partnerEmailAeoBlurbHtml()}${footerImageHtml()}${fineprintHtml(
     "Ricevi questa email perché la tua struttura ha un account partner su HotelsDrop. Puoi gestire le notifiche dal tuo pannello struttura.",
   )}`;
 }
