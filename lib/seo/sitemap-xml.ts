@@ -27,6 +27,7 @@ const staticInternalPaths = [
   "/contatti",
   "/cos-e-hotelsdrop",
   "/reverse-booking-vs-ota",
+  "/per-le-strutture",
   "/glossario",
   "/offerte-booking",
   "/struttura",

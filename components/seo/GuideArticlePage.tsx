@@ -46,6 +46,24 @@ export async function GuideArticlePage({ slug }: Props) {
         </section>
       ))}
 
+      <nav className="mt-8 text-sm text-zinc-600" aria-label={locale === "en" ? "Related pages" : "Pagine correlate"}>
+        <Link href={localizedPath(locale, "/cos-e-hotelsdrop")} className="font-semibold text-[#0f4c81] hover:underline">
+          {locale === "en" ? "What is HotelsDrop" : "Cos'è HotelsDrop"}
+        </Link>
+        {" · "}
+        <Link href={localizedPath(locale, "/reverse-booking-vs-ota")} className="font-semibold text-[#0f4c81] hover:underline">
+          {locale === "en" ? "vs OTA" : "vs OTA"}
+        </Link>
+        {" · "}
+        <Link href={localizedPath(locale, "/offerte-booking")} className="font-semibold text-[#0f4c81] hover:underline">
+          {locale === "en" ? "Booking offers" : "Offerte Booking"}
+        </Link>
+        {" · "}
+        <Link href={localizedPath(locale, "/per-le-strutture")} className="font-semibold text-[#0f4c81] hover:underline">
+          {locale === "en" ? "For properties" : "Per le strutture"}
+        </Link>
+      </nav>
+
       <div className="rounded-2xl border border-[#0f4c81]/20 bg-[#e8f0f8]/50 p-5">
         <p className="text-sm font-semibold text-zinc-900">
           {hubLabels?.guidesCtaTitle ??

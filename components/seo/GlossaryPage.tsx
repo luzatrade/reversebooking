@@ -4,6 +4,7 @@ import { JsonLdScript } from "@/components/seo/JsonLdScript";
 import { getAeoGlossaryTerms, glossaryPageMeta } from "@/lib/i18n/aeo-glossary";
 import { localizedPath } from "@/lib/i18n/routing";
 import type { Locale } from "@/lib/i18n/translations";
+import { getAeoEntityLastUpdated } from "@/lib/seo/aeo-brand";
 import { canonicalUrl } from "@/lib/seo/canonical";
 import { buildEntityWebPageJsonLd } from "@/lib/seo/entity-webpage-jsonld";
 import { buildDefinedTermSetJsonLd } from "@/lib/seo/glossary-jsonld";
@@ -28,6 +29,7 @@ export async function GlossaryPage({ locale }: Props) {
           name: meta.h1,
           description: meta.description,
           locale,
+          dateModified: getAeoEntityLastUpdated(Boolean(stats)),
         })}
       />
       <header>

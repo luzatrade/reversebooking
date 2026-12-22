@@ -7,7 +7,7 @@ import { getServerLocale, getServerTranslations } from "@/lib/i18n/get-translati
 import { getHomeFaq } from "@/lib/i18n/seo-marketing";
 import { localizedPath } from "@/lib/i18n/routing";
 import { BRAND_NAME } from "@/lib/legal/company";
-import { getOtaComparisonPageCopy } from "@/lib/seo/aeo-brand";
+import { getAeoEntityLastUpdated, getOtaComparisonPageCopy } from "@/lib/seo/aeo-brand";
 import { canonicalUrl } from "@/lib/seo/canonical";
 import { buildEntityWebPageJsonLd } from "@/lib/seo/entity-webpage-jsonld";
 import { buildFaqPageJsonLd } from "@/lib/seo/faq-jsonld";
@@ -52,6 +52,7 @@ export default async function ReverseBookingVsOtaPage() {
           name: copy.h1,
           description: copy.description,
           locale,
+          dateModified: getAeoEntityLastUpdated(Boolean(stats)),
         })}
       />
       <header className="max-w-2xl">

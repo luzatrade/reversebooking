@@ -42,6 +42,12 @@ export function LegalFooterLinks({ className = "" }: { className?: string }) {
       <Link className={linkClass} href={prefix("/reverse-booking-vs-ota")}>
         {locale === "en" ? "Reverse booking vs OTA" : "Reverse booking vs OTA"}
       </Link>
+      <Link className={linkClass} href={prefix("/offerte-booking")}>
+        {locale === "en" ? "Booking.com offers" : "Offerte Booking.com"}
+      </Link>
+      <Link className={linkClass} href={prefix("/per-le-strutture")}>
+        {locale === "en" ? "For properties" : "Per le strutture"}
+      </Link>
       <Link className={linkClass} href={`${homePath(locale)}#home-faq`}>
         {labels.faqNav}
       </Link>

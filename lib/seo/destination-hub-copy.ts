@@ -74,6 +74,76 @@ const HUB_SERP_COPY: Record<string, HubSerpCopy> = {
       en: "Cortina d'Ampezzo hotels for Dolomites skiing and events. Direct offers via free HotelsDrop request — no traveller commission.",
     },
   },
+  roma: {
+    title: {
+      it: "Hotel Roma — offerte dirette senza commissioni viaggiatore",
+      en: "Rome hotels — direct offers with no traveller commission",
+    },
+    metaDescription: {
+      it: "Confronta hotel e B&B a Roma: Centro Storico, Vaticano, Trastevere. Pubblica una richiesta gratuita su HotelsDrop e ricevi offerte dirette dalle strutture.",
+      en: "Compare Rome hotels and B&Bs near the Historic Centre and Vatican. Publish a free HotelsDrop request and receive direct offers from properties.",
+    },
+    editorial: {
+      it: "Roma concentra monumenti, musei e quartieri distinti: dal Centro Storico al Vaticano, da Trastevere a Termini. Con HotelsDrop invii una richiesta con date, budget e camere e ricevi risposte personalizzate — utile per weekend, famiglie e soggiorni lunghi.",
+      en: "Rome spans the Historic Centre, Vatican, Trastevere and Termini — each with different hotel styles. One HotelsDrop request with dates, budget and rooms reaches matching properties with tailored direct replies.",
+    },
+  },
+  milano: {
+    title: {
+      it: "Hotel Milano — offerte dirette in centro e fierali",
+      en: "Milan hotels — direct offers in centre and trade-fair districts",
+    },
+    metaDescription: {
+      it: "Hotel a Milano per lavoro, moda e eventi: Duomo, Porta Nuova, Fiera. Richiesta gratuita su HotelsDrop e offerte dirette senza commissione per chi viaggia.",
+      en: "Milan hotels for business, fashion and events near Duomo and the trade fair. Free HotelsDrop request and direct offers with no traveller booking commission.",
+    },
+    editorial: {
+      it: "Milano unisce centro storico, nuovi quartieri e poli fieristici. Su HotelsDrop una richiesta con date e ospiti raggiunge hotel e appartamenti in zona con proposte su misura per meeting, saldi e soggiorni brevi.",
+      en: "Milan mixes the Duomo area, Porta Nuova and fair districts. One HotelsDrop request reaches matching hotels and apartments with offers tailored to fairs, fashion weeks and short business stays.",
+    },
+  },
+  firenze: {
+    title: {
+      it: "Hotel Firenze — offerte dirette tra arte e centro",
+      en: "Florence hotels — direct offers in the historic centre",
+    },
+    metaDescription: {
+      it: "Hotel e B&B a Firenze vicino al Duomo, agli Uffizi e a Santa Maria Novella. Offerte dirette con richiesta gratuita su HotelsDrop.",
+      en: "Florence hotels and B&Bs near the Duomo and Uffizi. Direct offers via a free HotelsDrop stay request.",
+    },
+    editorial: {
+      it: "Firenze attira musei, cibo e passeggiate nel centro pedonale. HotelsDrop ti permette di confrontare strutture del catalogo con una sola richiesta gratuita invece di cercare su molti portali.",
+      en: "Florence draws museum visits and walks in the compact historic centre. HotelsDrop lets you compare catalog properties with one free request instead of browsing many booking sites.",
+    },
+  },
+  napoli: {
+    title: {
+      it: "Hotel Napoli — offerte dirette tra centro e lungomare",
+      en: "Naples hotels — direct offers in centre and waterfront",
+    },
+    metaDescription: {
+      it: "Dove dormire a Napoli: centro storico, Chiaia, porto. Richiesta gratuita su HotelsDrop e risposte dirette dalle strutture campane.",
+      en: "Where to stay in Naples — historic centre, Chiaia, port area. Free HotelsDrop request and direct replies from local properties.",
+    },
+    editorial: {
+      it: "Napoli combina Spaccanapoli, mare e accesso a Pompei e costiera. Con HotelsDrop descrivi date, camere e budget e ricevi offerte mirate da hotel e B&B della città.",
+      en: "Naples blends old-town alleys, seafront stays and trips toward Pompeii. Describe dates, rooms and budget on HotelsDrop to receive targeted direct offers.",
+    },
+  },
+  venezia: {
+    title: {
+      it: "Hotel Venezia — offerte dirette in laguna e centro",
+      en: "Venice hotels — direct offers in lagoon and centre",
+    },
+    metaDescription: {
+      it: "Hotel e B&B a Venezia: San Marco, Rialto, Mestre. Pubblica una richiesta su HotelsDrop e confronta offerte dirette senza commissioni per chi viaggia.",
+      en: "Venice hotels and B&Bs in San Marco, Rialto or Mestre. Publish a HotelsDrop request and compare direct offers with no traveller commission.",
+    },
+    editorial: {
+      it: "Venezia richiede scelta tra isola storica e Mestre per treni e parcheggi. HotelsDrop inoltra la tua richiesta alle strutture compatibili con proposte su accessi, barche e notti extra.",
+      en: "Venice means choosing historic island stays versus Mestre for trains and parking. HotelsDrop forwards your request to matching properties with replies on access, vaporetto and extra nights.",
+    },
+  },
 };
 
 const HUB_FAQ_COPY: Record<string, HubFaqCopy> = {

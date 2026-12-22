@@ -20,7 +20,7 @@ import { buildFaqPageJsonLd } from "@/lib/seo/faq-jsonld";
 import { buildHowToJsonLd } from "@/lib/seo/howto-jsonld";
 import { buildMarketplaceServiceJsonLd } from "@/lib/seo/service-jsonld";
 import { BRAND_NAME } from "@/lib/legal/company";
-import { getAboutPageQuestionH1 } from "@/lib/seo/aeo-brand";
+import { getAboutPageQuestionH1, getAeoEntityLastUpdated } from "@/lib/seo/aeo-brand";
 import { buildEntityWebPageJsonLd } from "@/lib/seo/entity-webpage-jsonld";
 import { fetchLlmsCatalogStats } from "@/lib/seo/llms-stats";
 import { buildLanguageAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo/metadata-helpers";
@@ -61,6 +61,7 @@ export default async function CosEHotelsDropPage() {
           name: getAboutPageQuestionH1(locale),
           description: t.metadata.aboutPageDescription,
           locale,
+          dateModified: getAeoEntityLastUpdated(Boolean(stats)),
         })}
       />
       <header className="max-w-2xl">
