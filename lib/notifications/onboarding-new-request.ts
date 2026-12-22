@@ -6,6 +6,7 @@ import {
   buttonHtml,
   fineprintHtml,
   footerImageHtml,
+  partnerEmailAeoBlurbHtml,
   highlightHtml,
   noteHtml,
   requestCodeLabel,
@@ -65,7 +66,7 @@ function ctaHtml(onboardingId: string, requestId: string, label: string) {
 }
 
 function footerHtml(onboardingId: string) {
-  return `${footerImageHtml()}${fineprintHtml(
+  return `${partnerEmailAeoBlurbHtml()}${footerImageHtml()}${fineprintHtml(
     `Ricevi questa email perché la tua struttura è presente nel catalogo HotelsDrop. Se non vuoi più ricevere segnalazioni di nuove richieste, <a href="${unsubscribeMailto(onboardingId)}" style="color:#71717a">cancellati qui</a>.`,
   )}`;
 }

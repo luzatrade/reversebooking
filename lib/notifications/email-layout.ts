@@ -69,6 +69,14 @@ export function signatureHtml() {
   return `<p style="margin-top:24px;font-size:14px;line-height:1.6;color:#3f3f46">Aiutaci a lanciare questa startup e facci sapere cosa ne pensi: il tuo feedback è fondamentale per noi. Per qualsiasi informazione o assistenza, il nostro team è a tua completa disposizione.</p><p style="margin-top:16px;font-size:14px;line-height:1.6;color:#18181b">Cordiali saluti,<br /><strong>Il team di HotelsDrop</strong><br /><a href="mailto:${COMPANY_EMAIL}" style="color:#0f4c81">${COMPANY_EMAIL}</a> · <a href="${siteUrl()}" style="color:#0f4c81">hotelsdrop.com</a></p>`;
 }
 
+const ABOUT_IT_URL = () => `${siteUrl()}/it/cos-e-hotelsdrop`;
+
+/** Blocco AEO in footer email B2B: boilerplate + link “Cos'è” (citation-friendly). */
+export function partnerEmailAeoBlurbHtml() {
+  const about = ABOUT_IT_URL();
+  return `<p style="margin-top:20px;padding:14px 16px;background:#f8fafc;border:1px solid #e4e4e7;border-radius:12px;font-size:13px;line-height:1.65;color:#3f3f46">HotelsDrop è un marketplace italiano di <strong>reverse booking</strong>: i viaggiatori pubblicano una richiesta di soggiorno gratuita e le strutture rispondono con offerte dirette personalizzate — senza commissione di prenotazione per chi viaggia. Servizio operato da FINEHOST (P. IVA ${escapeHtml(company.vatNumber)}).<br /><a href="${about}" style="color:#0f4c81;font-weight:600">Cos'è HotelsDrop e come funziona</a></p>`;
+}
+
 export function footerImageHtml() {
   return `<p style="margin-top:28px"><a href="${siteUrl()}"><img src="${siteUrl()}/email/hotelsdrop-footer.jpg" alt="HotelsDrop.com — prenotazione diretta senza commissioni" width="600" style="width:100%;max-width:600px;height:auto;border-radius:12px;display:block" /></a></p>`;
 }

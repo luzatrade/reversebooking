@@ -1,5 +1,6 @@
 import { BRAND_DISPLAY, company, getAppUrl } from "@/lib/legal/company";
 import { escapeHtml, sendEmailNotification } from "@/lib/notifications/email";
+import { partnerEmailAeoBlurbHtml } from "@/lib/notifications/email-layout";
 
 type SendSignupConfirmationEmailInput = {
   to: string;
@@ -31,6 +32,7 @@ export function buildSignupConfirmationEmailHtml(confirmationUrl: string): strin
       <p style="margin: 0 0 16px; font-size: 14px; color: #52525b;">
         Se non hai creato un account su ${brand}, puoi ignorare questa email.
       </p>
+      ${partnerEmailAeoBlurbHtml()}
       <p style="margin: 24px 0 0; font-size: 13px; color: #71717a;">
         ${brand} · <a href="${appUrl}" style="color: #047857;">${appUrl.replace(/^https:\/\//, "")}</a><br />
         Assistenza: <a href="mailto:${supportEmail}" style="color: #047857;">${supportEmail}</a>
