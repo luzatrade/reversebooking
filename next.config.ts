@@ -11,12 +11,12 @@ const isDev = process.env.NODE_ENV === "development";
 const contentSecurityPolicy = [
   "default-src 'self'",
   // wasm-unsafe-eval: Tesseract.js MRZ reader; worker-src blob: per Web Worker OCR
-  `script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'${isDev ? " 'unsafe-eval'" : ""} https://js.stripe.com https://www.anrdoezrs.net https://www.yceml.net`,
+  `script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'${isDev ? " 'unsafe-eval'" : ""} https://js.stripe.com https://www.anrdoezrs.net https://www.yceml.net https://www.clarity.ms`,
   "worker-src 'self' blob:",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' blob: data: https:",
   "font-src 'self' data:",
-  "connect-src 'self' blob: data: https://*.supabase.co wss://*.supabase.co https://api.resend.com https://places-api.foursquare.com https://nominatim.openstreetmap.org https://api.stripe.com",
+  "connect-src 'self' blob: data: https://*.supabase.co wss://*.supabase.co https://api.resend.com https://places-api.foursquare.com https://nominatim.openstreetmap.org https://api.stripe.com https://*.clarity.ms",
   "frame-src 'self' https://js.stripe.com https://hooks.stripe.com",
   "object-src 'none'",
   "base-uri 'self'",
