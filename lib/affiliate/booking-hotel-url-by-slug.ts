@@ -1854,6 +1854,18 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/appartamento-jesolo-piazza-drago.it.html",
   "residence-al-mare-lido-di-jesolo":
     "https://www.booking.com/hotel/it/residence-al-mare-lido-di-jesolo.it.html",
+  "hotel-de-paris-monte-carlo":
+    "https://www.booking.com/hotel/mc/ha-tel-de-paris.it.html",
+  "hotel-hermitage-monte-carlo":
+    "https://www.booking.com/hotel/mc/ha-tel-hermitage.it.html",
+  "hotel-metropole-monte-carlo-spa-guerlain-monte-carlo":
+    "https://www.booking.com/hotel/mc/metropole-monte-carlo.fr.html",
+  "fairmont-monte-carlo":
+    "https://www.booking.com/hotel/mc/fairmont-monte-carlo.it.html",
+  "monte-carlo-bay-hotel-resort-monte-carlo":
+    "https://www.booking.com/hotel/mc/monte-carlo-bay.it.html",
+  "le-meridien-beach-plaza-monte-carlo":
+    "https://www.booking.com/hotel/mc/lemeridienbeachplaza.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -2300,4 +2312,10 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "appartamento-fronte-mare-lido-di-jesolo",
   "appartamento-piazza-drago-lido-di-jesolo",
   "residence-al-mare-lido-di-jesolo",
+  "hotel-de-paris-monte-carlo",
+  "hotel-hermitage-monte-carlo",
+  "hotel-metropole-monte-carlo-spa-guerlain-monte-carlo",
+  "fairmont-monte-carlo",
+  "monte-carlo-bay-hotel-resort-monte-carlo",
+  "le-meridien-beach-plaza-monte-carlo",
 ]);

@@ -1,0 +1,146 @@
+{
+  "label": "monte-carlo-user-dec24",
+  "city": "Monte Carlo",
+  "target": 6,
+  "source": "user_booking_urls",
+  "hotels": [
+    {
+      "name": "Hôtel de Paris Monte-Carlo",
+      "city": "Monte Carlo",
+      "zone": "Monte Carlo City Centre",
+      "booking_com_url": "https://www.booking.com/hotel/mc/ha-tel-de-paris.it.html",
+      "address": "Place du Casino, Monte Carlo City Centre, Monaco",
+      "confirmed_amenities": [
+        "piscina",
+        "spa",
+        "parcheggio con valet",
+        "ricarica EV",
+        "ristorante gourmet"
+      ],
+      "photo_urls": [],
+      "latitude": 43.7390048,
+      "longitude": 7.427464499999998,
+      "website": "https://www.montecarlosbm.com/fr/hotel-monaco/hotel-paris-monte-carlo",
+      "place_id": "ChIJFY1s1ofCzRIRtwOFQihi098",
+      "description": "L'Hôtel de Paris Monte-Carlo si trova in Place du Casino, Monte Carlo City Centre, Monaco, coordinate GPS 43.7390048, 7.427464499999998. Dal 1864 domina Place du Casino nel cuore del Principato: icona del lusso monegasco tra Casinò, Opera Garnier e boutique di Avenue de Monte-Carlo. Si rivolge a viaggiatori che cercano un soggiorno di riferimento su HotelsDrop con confronto diretto e link partner Booking verificati, senza commissioni per il viaggiatore sulla quotazione marketplace del catalogo.\n\nLa struttura offre tre piscine (coperta, all'aperto e sul tetto in acqua salata), parcheggio con valet e ricarica EV, collegamento ai Thermes Marins Monte-Carlo (6.600 m²) e accesso alla piscina olimpionica del Monte-Carlo Beach. Ristorazione di alto livello con Louis XV-Alain Ducasse e La Salle Empire; check-in dalle 15:00 e check-out entro le 12:00. Prenotazione consigliata tramite canale ufficiale o CTA partner Booking su HotelsDrop per assistenza Booking sul soggiorno.",
+      "description_en": "Hôtel de Paris Monte-Carlo is at Place du Casino, Monte Carlo City Centre, Monaco, GPS coordinates 43.7390048, 7.427464499999998. Since 1864 it anchors Place du Casino in the Principality, steps from the Casino, Opera Garnier and the Avenue de Monte-Carlo luxury district. Guests use HotelsDrop to compare verified listings and complete stays via official or Booking partner channels without traveller commission on the marketplace quote.\n\nThe hotel features three pools (indoor, outdoor and rooftop saltwater), valet parking with EV charging, direct access to Thermes Marins Monte-Carlo (6,600 m²) and the Monte-Carlo Beach Olympic pool. Fine dining includes Louis XV-Alain Ducasse and La Salle Empire; check-in from 3:00 p.m. and check-out by noon. Book through HotelsDrop's Booking partner CTA for Booking customer support on your reservation.",
+      "imported": true,
+      "slug": "hotel-de-paris-monte-carlo"
+    },
+    {
+      "name": "Hôtel Hermitage Monte-Carlo",
+      "city": "Monte Carlo",
+      "zone": "Monte Carlo City Centre",
+      "booking_com_url": "https://www.booking.com/hotel/mc/ha-tel-hermitage.it.html",
+      "address": "Square Beaumarchais, Monte Carlo City Centre, Monaco",
+      "confirmed_amenities": [
+        "piscina",
+        "spa",
+        "parcheggio con valet",
+        "ricarica EV",
+        "accesso Thermes Marins"
+      ],
+      "photo_urls": [],
+      "latitude": 43.7384432,
+      "longitude": 7.4259517,
+      "website": "https://www.montecarlosbm.com/fr/hotel-monaco/hotel-hermitage-monte-carlo",
+      "place_id": "ChIJBWPKPYjCzRIRZJa_4-cXd4U",
+      "description": "L'Hôtel Hermitage Monte-Carlo si trova in Square Beaumarchais, Monte Carlo City Centre, Monaco, coordinate GPS 43.7384432, 7.4259517. Noto come l'Hôtel des Connaisseurs, sorge a pochi passi da Place du Casino con vista sul mare Mediterraneo e sulla Rocca. Base ideale su HotelsDrop per chi visita Monaco tra eventi del Casinò, Grand Prix e passeggiate sul porto Hercule.\n\nDue piscine di acqua salata riscaldata (coperta e scoperta), spa interna, parcheggio coperto con valet e ricarica EV. Gli ospiti usufruiscono dell'accesso gratuito ai Thermes Marins Monte-Carlo e al Monte-Carlo Beach Club. Camere e suite eleganti per soggiorni romantici o di lavoro in centro; prenota tramite HotelsDrop con deep link CJ verso la scheda Booking ufficiale.",
+      "description_en": "Hôtel Hermitage Monte-Carlo is at Square Beaumarchais, Monte Carlo City Centre, Monaco, GPS coordinates 43.7384432, 7.4259517. Known as the Hôtel des Connaisseurs, it stands moments from Place du Casino with Mediterranean and Rock views. A strong HotelsDrop base for Monaco stays spanning casino events, Grand Prix weekend and walks to Port Hercule.\n\nHeated saltwater pools indoors and out, on-site spa, covered valet parking with EV charging, plus complimentary access to Thermes Marins Monte-Carlo and Monte-Carlo Beach Club. Refined rooms and suites suit romantic or business city breaks; complete booking via HotelsDrop's CJ-verified Booking.com partner link.",
+      "imported": true,
+      "slug": "hotel-hermitage-monte-carlo"
+    },
+    {
+      "name": "Hôtel Métropole Monte-Carlo - Spa Guerlain",
+      "city": "Monte Carlo",
+      "zone": "Monte Carlo City Centre",
+      "booking_com_url": "https://www.booking.com/hotel/mc/metropole-monte-carlo.fr.html",
+      "address": "4 Avenue De La Madone, Monte Carlo City Centre, Monaco",
+      "confirmed_amenities": [
+        "piscina esterna",
+        "Spa Guerlain",
+        "sauna",
+        "parcheggio con valet",
+        "colazione"
+      ],
+      "photo_urls": [],
+      "latitude": 43.740932099999995,
+      "longitude": 7.427932600000001,
+      "website": "https://www.metropole.com/fr",
+      "place_id": "ChIJXegNVX3CzRIRrR3oUcS2iCU",
+      "description": "L'Hôtel Métropole Monte-Carlo - Spa Guerlain si trova in 4 Avenue De La Madone, Monte Carlo City Centre, Monaco, coordinate GPS 43.740932099999995, 7.427932600000001. Nel cuore di Monte Carlo vicino alla Terrazza del Casinò, unisce eleganza Belle Époque e benessere firmato Guerlain. Pubblicato su HotelsDrop per confrontare offerte dirette e prenotazione partner su Booking.com con URL property pulita.\n\nPiscina esterna riscaldata di acqua salata, Spa Guerlain con sauna, parcheggio coperto con valet e ricarica EV, colazione a buffet, americana e opzioni senza glutine. Check-in 15:00–00:00 e check-out 06:00–11:30. Il soggiorno combina shopping di lusso, mare e vita notturna monegasca con assistenza Booking sul CTA «Viaggia sereno, prenota con Booking.com».",
+      "description_en": "Hôtel Métropole Monte-Carlo - Spa Guerlain is at 4 Avenue De La Madone, Monte Carlo City Centre, Monaco, GPS coordinates 43.740932099999995, 7.427932600000001. In central Monte Carlo near the Casino terrace, it pairs Belle Époque style with Guerlain wellness. Listed on HotelsDrop to compare direct intent and Booking partner checkout with a clean property URL.\n\nHeated outdoor saltwater pool, Guerlain Spa with sauna, covered valet parking and EV charging, buffet, American and gluten-free breakfast options. Check-in 3:00 p.m.–midnight and check-out 6:00 a.m.–11:30 a.m. Combine luxury retail, sea views and Monaco nightlife; use the HotelsDrop Booking CTA for Booking reservation support.",
+      "imported": true,
+      "slug": "hotel-metropole-monte-carlo-spa-guerlain-monte-carlo"
+    },
+    {
+      "name": "Fairmont Monte Carlo",
+      "city": "Monte Carlo",
+      "zone": "Monte Carlo City Centre",
+      "booking_com_url": "https://www.booking.com/hotel/mc/fairmont-monte-carlo.it.html",
+      "address": "12 Avenue Des Spélugues, Monte Carlo City Centre, Monaco",
+      "confirmed_amenities": [
+        "piscina sul tetto",
+        "spa",
+        "palestra",
+        "parcheggio",
+        "ricarica EV"
+      ],
+      "photo_urls": [],
+      "latitude": 43.739931,
+      "longitude": 7.4300314,
+      "website": "https://www.fairmont.com/en/hotels/monte-carlo/fairmont-monte-carlo.html?goto=fiche_hotel&code_hotel=A598&merchantid=seo-maps-MC-A598&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "place_id": "ChIJvy5c613YtRIR1FdK2I_FRgs",
+      "description": "Il Fairmont Monte Carlo si trova in 12 Avenue Des Spélugues, Monte Carlo City Centre, Monaco, coordinate GPS 43.739931, 7.4300314. Hotel quattro stelle tra il Mar Mediterraneo e il Casinò di Monte Carlo, con terrazze e camere che guardano mare, giardino o la curva Hairpin del Circuito di Monaco. Scheda HotelsDrop con link CJ reale verso Booking.com per prenotazioni assistite.\n\nDue piscine all'aperto riscaldate sul tetto, spa e palestra, parcheggio coperto con ricarica EV. Ideale per Grand Prix, congressi e weekend balneari sulla Costa Azzurra. Confronta questa struttura con altre nel catalogo Monte Carlo e completa su Booking tramite il partner link generato dalle API CJ.",
+      "description_en": "Fairmont Monte Carlo is at 12 Avenue Des Spélugues, Monte Carlo City Centre, Monaco, GPS coordinates 43.739931, 7.4300314. A four-star hotel between the Mediterranean and Monte Carlo Casino, with terraces and rooms facing the sea, gardens or the Hairpin bend of the Monaco circuit. HotelsDrop publishes a CJ API-minted deep link to the official Booking property page.\n\nTwo heated rooftop outdoor pools, spa and gym, covered parking with EV charging. Suited to Grand Prix weekends, meetings and beach breaks on the French Riviera. Compare with other Monte Carlo listings on HotelsDrop, then book via the Booking partner CTA.",
+      "imported": true,
+      "slug": "fairmont-monte-carlo"
+    },
+    {
+      "name": "Monte-Carlo Bay Hotel & Resort",
+      "city": "Monte Carlo",
+      "zone": "Monte Carlo",
+      "booking_com_url": "https://www.booking.com/hotel/mc/monte-carlo-bay.it.html",
+      "address": "40 Avenue Princesse Grace, Monte Carlo, Monaco",
+      "confirmed_amenities": [
+        "piscina",
+        "spa",
+        "parcheggio",
+        "ricarica EV",
+        "ristoranti"
+      ],
+      "photo_urls": [],
+      "latitude": 43.748815099999995,
+      "longitude": 7.438724199999999,
+      "website": "https://www.montecarlosbm.com/fr/hotel-monaco/monte-carlo-bay-hotel-resort",
+      "place_id": "ChIJfwGc-9fpzRIRJxtMa-2nlWQ",
+      "description": "Il Monte-Carlo Bay Hotel & Resort si trova in 40 Avenue Princesse Grace, Monte Carlo, Monaco, coordinate GPS 43.748815099999995, 7.438724199999999. Su una penisola privata circondata da giardini lungo Avenue Princesse Grace, offre atmosfera resort a pochi minuti dal Casinò. Presente su HotelsDrop come struttura verificata con deep link affiliate CJ verso la pagina Booking pulita.\n\nDue piscine di acqua salata riscaldata (coperta e all'aperto), spa con sauna e idromassaggio, parcheggio con ricarica EV e tre ristoranti: L'Orange Verte, Blue Bay Marcel Ravin, Las Brisas. Check-in dalle 16:00 e check-out entro le 12:00. Prenotazione consigliata dal CTA partner per promozioni Booking ove disponibili.",
+      "description_en": "Monte-Carlo Bay Hotel & Resort is at 40 Avenue Princesse Grace, Monte Carlo, Monaco, GPS coordinates 43.748815099999995, 7.438724199999999. On a garden-wrapped private peninsula along Avenue Princesse Grace, it delivers resort calm minutes from the Casino. On HotelsDrop with a CJ-minted deep link to the clean Booking.com property URL.\n\nHeated saltwater pools indoors and out, spa with sauna and whirlpool, parking with EV charging, and three restaurants: L'Orange Verte, Blue Bay Marcel Ravin, Las Brisas. Check-in from 4:00 p.m., check-out by noon. Use the HotelsDrop Booking partner CTA for promotions where available and Booking support.",
+      "imported": true,
+      "slug": "monte-carlo-bay-hotel-resort-monte-carlo"
+    },
+    {
+      "name": "Le Méridien Beach Plaza",
+      "city": "Monte Carlo",
+      "zone": "Monte Carlo",
+      "booking_com_url": "https://www.booking.com/hotel/mc/lemeridienbeachplaza.it.html",
+      "address": "22 Avenue Princesse Grace, Monte Carlo, Monaco",
+      "confirmed_amenities": [
+        "spiaggia privata",
+        "piscina",
+        "parcheggio",
+        "ricarica EV",
+        "Wi-Fi"
+      ],
+      "photo_urls": [],
+      "latitude": 43.748348199999995,
+      "longitude": 7.4358689,
+      "website": "https://www.marriott.com/en-us/hotels/mcmmd-le-meridien-beach-plaza/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+      "place_id": "ChIJz7OESXjCzRIRW7ogYCdhzAs",
+      "description": "Il Le Méridien Beach Plaza si trova in 22 Avenue Princesse Grace, Monte Carlo, Monaco, coordinate GPS 43.748348199999995, 7.4358689. Affacciato sul Mediterraneo con spiaggia privata, a due minuti a piedi dal Grimaldi Forum e sette dal Museo Nazionale di Monaco. Scheda indexabile su HotelsDrop con CTA «Viaggia sereno» alimentato da clickUrl CJ e url= Booking verificato.\n\nDue piscine di acqua salata riscaldata (coperta e all'aperto), parcheggio con ricarica EV, camere vista mare per famiglie e business traveller. Collegamenti rapidi verso Larvotto e il centro per eventi e yacht show. Completa la prenotazione su Booking.com tramite il link partner mintato dalle API CJ sul profilo HotelsDrop.",
+      "description_en": "Le Méridien Beach Plaza is at 22 Avenue Princesse Grace, Monte Carlo, Monaco, GPS coordinates 43.748348199999995, 7.4358689. On the Mediterranean with a private beach, two minutes on foot to Grimaldi Forum and seven to the National Museum of Monaco. An indexable HotelsDrop listing whose Booking CTA uses a CJ API clickUrl plus verified property url= parameter.\n\nHeated saltwater pools indoors and out, parking with EV charging, sea-view rooms for families and business guests. Quick links to Larvotto and downtown for events and yacht shows. Finish booking on Booking.com via the CJ-minted partner link on the HotelsDrop property page.",
+      "imported": true,
+      "slug": "le-meridien-beach-plaza-monte-carlo"
+    }
+  ]
+}

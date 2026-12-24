@@ -5,6 +5,7 @@ import { AppFooter } from "@/components/legal/AppFooter";
 import { CookieBanner } from "@/components/legal/CookieBanner";
 import { LanguageProvider } from "@/components/i18n/LanguageProvider";
 import { ConditionalSiteHeader } from "@/components/navigation/ConditionalSiteHeader";
+import { MicrosoftClarityScript } from "@/components/analytics/MicrosoftClarity";
 import { CjAffiliateSiteTag } from "@/components/affiliate/CjAffiliateSiteTag";
 import { GlobalJsonLd } from "@/components/seo/GlobalJsonLd";
 import { getServerLocale, getServerTranslations } from "@/lib/i18n/get-translations";
@@ -64,6 +65,9 @@ export default async function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
       style={{ colorScheme: "light" }}
     >
+      <head>
+        <MicrosoftClarityScript />
+      </head>
       <body className="flex min-h-full flex-col overflow-x-clip bg-zinc-50 text-zinc-900">
         <GlobalJsonLd />
         <LanguageProvider initialLocale={initialLocale}>
