@@ -1,0 +1,513 @@
+{
+  "batch": "batch-002",
+  "offset": 100,
+  "limit": 100,
+  "preflight": true,
+  "audit_file": null,
+  "started_at": "2026-12-24T21:13:42.891Z",
+  "slugs": [
+    {
+      "slug": "b-b-maggiora-131-acqui-terme",
+      "cj_sid": "b-b-maggiora-131-acqui-terme",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "b-b-mamaral-agerola",
+      "cj_sid": "b-b-mamaral-agerola",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "b-b-mon-reve-agerola-agerola",
+      "cj_sid": "b-b-mon-reve-agerola-agerola",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "b-b-monte-san-pietro-acqualagna",
+      "cj_sid": "b-b-monte-san-pietro-acqualagna",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "b-b-montemare-agrigento",
+      "cj_sid": "b-b-montemare-agrigento",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "b-b-my-home-agrigento",
+      "cj_sid": "b-b-my-home-agrigento",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "b-b-patty-s-house-adrano",
+      "cj_sid": "b-b-patty-s-house-adrano",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "b-b-piazza-kolbe-acquaviva-delle-fonti",
+      "cj_sid": "b-b-piazza-kolbe-acquaviva-delle-fonti",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "b-b-pozzo-innamorato-acquaviva-collecroce",
+      "cj_sid": "b-b-pozzo-innamorato-acquaviva-collecroce",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "b-b-predio-san-fernando-acquapendente",
+      "cj_sid": "b-b-predio-san-fernando-acquapendente",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "b-b-reccia-luxury-rooms-frattamaggiore",
+      "cj_sid": "b-b-reccia-luxury-rooms-frattamaggiore",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "b-b-rena-majore-aglientu",
+      "cj_sid": "b-b-rena-majore-aglientu",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "b-b-san-trifone-adelfia",
+      "cj_sid": "b-b-san-trifone-adelfia",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "b-b-sandro-pertini-acri",
+      "cj_sid": "b-b-sandro-pertini-acri",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "b-b-santa-maria-agerola-agerola",
+      "cj_sid": "b-b-santa-maria-agerola-agerola",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "b-b-santu-chilgu-aggius",
+      "cj_sid": "b-b-santu-chilgu-aggius",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "b-b-stella-marina-aci-castello",
+      "cj_sid": "b-b-stella-marina-aci-castello",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "b-b-tirassegno-agnone",
+      "cj_sid": "b-b-tirassegno-agnone",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "b-b-ventoditramontana-agrigento",
+      "cj_sid": "b-b-ventoditramontana-agrigento",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "b-b-verdemare-acquaviva-picena",
+      "cj_sid": "b-b-verdemare-acquaviva-picena",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "b-b-via-del-sole-acquaro",
+      "cj_sid": "b-b-via-del-sole-acquaro",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "b-b-vicolo-del-chiostro-aci-sant-antonio",
+      "cj_sid": "b-b-vicolo-del-chiostro-aci-sant-antonio",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "b-b-villa-italia-amalfi",
+      "cj_sid": "b-b-villa-italia-amalfi",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "b-b-villa-viola-agra",
+      "cj_sid": "b-b-villa-viola-agra",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "badrutt-s-palace-hotel-st-moritz",
+      "cj_sid": "badrutt-s-palace-hotel-st-moritz",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "baita-tosca-adrara-san-martino",
+      "cj_sid": "baita-tosca-adrara-san-martino",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "baumanburi-hotel-phuket",
+      "cj_sid": "baumanburi-hotel-phuket",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "baviera-mokinba-hotels-milano",
+      "cj_sid": "baviera-mokinba-hotels-milano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "beat-house-apartments-agrate-brianza",
+      "cj_sid": "beat-house-apartments-agrate-brianza",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "beb-nonna-sicilia-acquedolci",
+      "cj_sid": "beb-nonna-sicilia-acquedolci",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "bed-and-bike-antico-mulino-aglientu",
+      "cj_sid": "bed-and-bike-antico-mulino-aglientu",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "bed-and-breakfast-le-casette-di-lu-cin-it084001c-agrigento",
+      "cj_sid": "bed-and-breakfast-le-casette-di-lu-cin-it084001c-agrigento",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "bed-and-breakfast-mielezenzero-agrigento",
+      "cj_sid": "bed-and-breakfast-mielezenzero-agrigento",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "bed-and-breakfast-montagna-antica-agordo",
+      "cj_sid": "bed-and-breakfast-montagna-antica-agordo",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "bed-breakfast-casa-bolla-acqui-terme",
+      "cj_sid": "bed-breakfast-casa-bolla-acqui-terme",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "bed-breakfast-hotel-corte-zen-adria",
+      "cj_sid": "bed-breakfast-hotel-corte-zen-adria",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "bed-breakfast-il-mandorlo-cin-it084001c1fgzqdgcs-agrigento",
+      "cj_sid": "bed-breakfast-il-mandorlo-cin-it084001c1fgzqdgcs-agrigento",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "bed-breakfast-la-primavera-acerra",
+      "cj_sid": "bed-breakfast-la-primavera-acerra",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "bed-breakfast-profumo-d-estate-agliana",
+      "cj_sid": "bed-breakfast-profumo-d-estate-agliana",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "bedbreakfast-portadimare-agrigento-agrigento",
+      "cj_sid": "bedbreakfast-portadimare-agrigento-agrigento",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "belstay-milano-linate-milano",
+      "cj_sid": "belstay-milano-linate-milano",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "bervius-agrate-brianza",
+      "cj_sid": "bervius-agrate-brianza",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "best-western-hotel-city-milano",
+      "cj_sid": "best-western-hotel-city-milano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "best-western-hotel-garda-affi",
+      "cj_sid": "best-western-hotel-garda-affi",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "best-western-hotel-madison-milano",
+      "cj_sid": "best-western-hotel-madison-milano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "best-western-hotel-plaza-napoli",
+      "cj_sid": "best-western-hotel-plaza-napoli",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "best-western-hotel-santa-caterina-acireale",
+      "cj_sid": "best-western-hotel-santa-caterina-acireale",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "best-western-hotel-tritone-venezia",
+      "cj_sid": "best-western-hotel-tritone-venezia",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "best-western-plus-hotel-bologna-venezia",
+      "cj_sid": "best-western-plus-hotel-bologna-venezia",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "best-western-plus-hotel-universo-roma",
+      "cj_sid": "best-western-plus-hotel-universo-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "best-western-premier-hotel-royal-santina-roma",
+      "cj_sid": "best-western-premier-hotel-royal-santina-roma",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "bettoja-hotel-atlantico-roma",
+      "cj_sid": "bettoja-hotel-atlantico-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "bettoja-hotel-massimo-d-azeglio-roma",
+      "cj_sid": "bettoja-hotel-massimo-d-azeglio-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "bettoja-hotel-mediterraneo-roma",
+      "cj_sid": "bettoja-hotel-mediterraneo-roma",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "blu-d-or-rapallo",
+      "cj_sid": "blu-d-or-rapallo",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "borgo-dei-pescatori-resort-aglientu",
+      "cj_sid": "borgo-dei-pescatori-resort-aglientu",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "borgo-majella-abbateggio",
+      "cj_sid": "borgo-majella-abbateggio",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "borgo-san-pietro-agnone",
+      "cj_sid": "borgo-san-pietro-agnone",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "boutique-hotel-pileo-courmayeur",
+      "cj_sid": "boutique-hotel-pileo-courmayeur",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "bulgari-hotel-milano-milano",
+      "cj_sid": "bulgari-hotel-milano-milano",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "bulgari-hotel-roma",
+      "cj_sid": "bulgari-hotel-roma",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "burasari-phuket",
+      "cj_sid": "burasari-phuket",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "business-hotel-3-stelle-roma-centro-hotel-lazio-roma",
+      "cj_sid": "business-hotel-3-stelle-roma-centro-hotel-lazio-roma",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "c-hotels-atlantic-milano",
+      "cj_sid": "c-hotels-atlantic-milano",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "caesar-augustus-anacapri",
+      "cj_sid": "caesar-augustus-anacapri",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "callort-adrara-san-rocco",
+      "cj_sid": "callort-adrara-san-rocco",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "camere-a-sud-agrigento",
+      "cj_sid": "camere-a-sud-agrigento",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "camere-della-perla-acquanegra-sul-chiese",
+      "cj_sid": "camere-della-perla-acquanegra-sul-chiese",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "capo-sperone-resort-scilla",
+      "cj_sid": "capo-sperone-resort-scilla",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "capri-inn-capri-2",
+      "cj_sid": "capri-inn-capri-2",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "capridreaming-capri",
+      "cj_sid": "capridreaming-capri",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "casa-dell-orso-abbateggio",
+      "cj_sid": "casa-dell-orso-abbateggio",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "casa-della-nonna-abbadia-lariana",
+      "cj_sid": "casa-della-nonna-abbadia-lariana",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "casa-della-seta-abbadia-lariana",
+      "cj_sid": "casa-della-seta-abbadia-lariana",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "casa-di-capri",
+      "cj_sid": "casa-di-capri",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "casa-di-luca-agrigento",
+      "cj_sid": "casa-di-luca-agrigento",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "casa-giulia-acerra",
+      "cj_sid": "casa-giulia-acerra",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "casa-la-rosa-abbadia-lariana-abbadia-lariana",
+      "cj_sid": "casa-la-rosa-abbadia-lariana-abbadia-lariana",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "casa-lagana-reggio-calabria",
+      "cj_sid": "casa-lagana-reggio-calabria",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "casa-lu-abbadia-lariana",
+      "cj_sid": "casa-lu-abbadia-lariana",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "casa-maria-rosa-agliano-terme",
+      "cj_sid": "casa-maria-rosa-agliano-terme",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "casa-mariantonia-anacapri-2",
+      "cj_sid": "casa-mariantonia-anacapri-2",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "casa-normanna-acerenza",
+      "cj_sid": "casa-normanna-acerenza",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "casa-paradiso-ospitalita-diffusa-acquaviva-platani",
+      "cj_sid": "casa-paradiso-ospitalita-diffusa-acquaviva-platani",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "casa-romeo-adrano",
+      "cj_sid": "casa-romeo-adrano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "casa-sansovino-agna",
+      "cj_sid": "casa-sansovino-agna",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "casa-torre-agerola",
+      "cj_sid": "casa-torre-agerola",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "casa-vacanze-da-carla-abbadia-lariana",
+      "cj_sid": "casa-vacanze-da-carla-abbadia-lariana",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "casa-vella-aprtament-agrigento",
+      "cj_sid": "casa-vella-aprtament-agrigento",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "casa-violetta-b-b-agrate-conturbia",
+      "cj_sid": "casa-violetta-b-b-agrate-conturbia",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "cascina-bressanella-agriturismo-ortofrutta-km0-agrate-brianza",
+      "cj_sid": "cascina-bressanella-agriturismo-ortofrutta-km0-agrate-brianza",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "cascina-dani-albergo-e-ristorante-agliano-terme",
+      "cj_sid": "cascina-dani-albergo-e-ristorante-agliano-terme",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "cascina-marcantonio-acqui-terme",
+      "cj_sid": "cascina-marcantonio-acqui-terme",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "cascina-poscallone-abbiategrasso",
+      "cj_sid": "cascina-poscallone-abbiategrasso",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "cascina-tre-botti-agliano-terme",
+      "cj_sid": "cascina-tre-botti-agliano-terme",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "case-al-borgo-albergo-diffuso-agira",
+      "cj_sid": "case-al-borgo-albergo-diffuso-agira",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "case-al-borgo-food-beverage-agira",
+      "cj_sid": "case-al-borgo-food-beverage-agira",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "cbh-sicitaly-group-aci-castello",
+      "cj_sid": "cbh-sicitaly-group-aci-castello",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "central-station-rooms-reggio-calabria",
+      "cj_sid": "central-station-rooms-reggio-calabria",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "cerana-relax-hotel-madonna-di-campiglio",
+      "cj_sid": "cerana-relax-hotel-madonna-di-campiglio",
+      "host": "www.jdoqocy.com"
+    }
+  ],
+  "skipped": [],
+  "finished_at": "2026-12-24T21:19:13.287Z",
+  "remaining_after_batch": 662
+}
