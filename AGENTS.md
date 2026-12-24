@@ -46,11 +46,13 @@ Flusso ufficiale: **URL Booking → struttura HotelsDrop → deep link CJ mintat
 
 **Regole agente (non negoziabili)**
 
-1. Lista URL utente → `booking-urls-to-dataset.mjs` → **`npm run booking-first:batch -- --file …`** (enrich → import → **mint** → verify).
+1. Lista URL utente → dataset JSON (`booking-urls-to-dataset.mjs` o manuale) → **`npm run booking-first:batch -- --file … --places`** (enrich → import → **mint** → verify). Prompt utente: `data/booking-first/PROMPT-BATCH-UTENTE.md`.
 2. **Mai** considerare completato un hotel senza voce in `lib/affiliate/cj-minted-deep-link-by-slug.ts` (commissioni property = mint; senza mint il CTA usa solo l’hop CJ fisso, non link fabbricati).
 3. **Mai** `import-urban-hotels.mjs --skip-cj-deep-link` su batch commissioni utente.
-4. PR: commit dataset + `booking-hotel-url-by-slug.ts` + `cj-minted-deep-link-by-slug.ts`; poi spot-check `https://www.hotelsdrop.com/it/hotel/<slug>`.
-5. CTA runtime: mint → hop unminted fisso → generico; **no** assembly runtime `clickBase+url=` su property in catalogo.
+4. PR: commit dataset + `booking-hotel-url-by-slug.ts` + `cj-minted-deep-link-by-slug.ts`. **Batch finito solo dopo merge su `main` + deploy Vercel** — import Supabase da solo non aggiorna il CTA in produzione.
+5. Post-deploy: verifica CTA hero su `https://www.hotelsdrop.com/it/hotel/<slug>` (href con `click-101940249` e `url=` = property Booking; non `is75vpyvpx…` generico).
+6. CTA runtime: mint → hop unminted fisso → generico; **no** assembly runtime `clickBase+url=` su property in catalogo.
+7. Scheda già in catalogo: aggiorna URL Booking canonico + mint, **non** duplicare slug. Places: region corretta (US/GB/FR/…); correggere geo/foto se match errato.
 
 ```bash
 # Batch link utente (ordine completo)

@@ -62,6 +62,8 @@ curl -sS -o /dev/null -w '%{http_code}\n' 'https://www.hotelsdrop.com/it/hotel/<
 curl -sS 'https://www.hotelsdrop.com/it/hotel/<slug>' | grep -o 'click-[0-9]*-15734767[^"]*'
 ```
 
+**Definizione di “fatto” (agente):** import Supabase + verify locale **non** bastano. Il batch è completo solo se (1) PR mergiata su `main`, (2) deploy Vercel terminato, (3) CTA hero in prod contiene `url=` verso il path Booking della property (non il CJ generico `is75vpyvpx…`). Prompt utente copia-incolla: [`data/booking-first/PROMPT-BATCH-UTENTE.md`](../data/booking-first/PROMPT-BATCH-UTENTE.md).
+
 ### CTA in produzione (`lib/affiliate/cj-booking.ts`)
 
 Per ogni slug, il bottone «prenota su Booking.com» riceve **un solo** href, in questo ordine:
