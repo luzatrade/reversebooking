@@ -307,14 +307,21 @@ function structureRequiresMintedCjDeepLink(key: string): boolean {
 }
 
 /**
- * Href CTA scheda/card: solo deep link CJ mintato (Link Search API, file `cj-minted-deep-link-by-slug.ts`).
- * Senza mint valido non si mostra CTA (niente link generico Booking Italia).
+ * Href CTA scheda/card:
+ * - deep link mintato (CJ Link Search API + sid per hotel) se presente in mappa;
+ * - altrimenti link generico CJ solo se **non** c'è URL property in catalogo;
+ * - con URL property ma mint ancora in coda batch: nessun CTA finché non è rimintato.
  */
 export function getCjBookingAffiliateHrefForStructureSlug(
   slug: string | null | undefined,
   _sid?: string,
 ): string | null {
-  return mintedCjDeepLinkForSlug(slug);
+  const key = normalizeStructureSlug(slug);
+  if (!key) return genericBookingAffiliateUrl();
+  const minted = mintedCjDeepLinkForSlug(slug);
+  if (minted) return minted;
+  if (bookingHotelUrlForStructureSlug(key) || isGaribaldiRoomsSlug(key)) return null;
+  return genericBookingAffiliateUrl();
 }
 
 export async function getCjBookingAffiliateHrefForStructureSlugAsync(

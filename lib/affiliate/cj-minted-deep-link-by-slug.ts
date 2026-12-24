@@ -31,7 +31,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-breuil-breuil-cervinia":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbreuil.it.html&sid=bookinghotelsdrop",
   "albergo-canazei":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-canazei.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-canazei.it.html&sid=albergo-canazei",
   "hotel-san-martino-san-martino-di-castrozza":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-martino-san-martino-di-castrozza.it.html&sid=bookinghotelsdrop",
   "relais-roccaraso":
@@ -173,7 +173,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "dimora-dei-bronzi-reggio-calabria":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fdimora-dei-bronzi.it.html&sid=bookinghotelsdrop",
   "a-due-passi-dal-mare-reggio-calabria":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-due-passi-dal-mare-reggio-calabria.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-due-passi-dal-mare-reggio-calabria.it.html&sid=a-due-passi-dal-mare-reggio-calabria",
   "central-station-rooms-reggio-calabria":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcentral-station-rooms-reggio-calabria.it.html&sid=bookinghotelsdrop",
   "royal-palace-reggio-calabria":
@@ -345,7 +345,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-giolitti-rome-roma":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgordon.html&sid=bookinghotelsdrop",
   "47-steps-roma":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F47-steps.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F47-steps.it.html&sid=47-steps-roma",
   "residenza-roma-centro-roma":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frelais-ottocento.it.html&sid=bookinghotelsdrop",
   "novotel-milano-linate-aeroporto-milano":
@@ -465,7 +465,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-toledo-napoli":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftoledonapoli.it.html&sid=bookinghotelsdrop",
   "albergo-firenze":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-firenze.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-firenze.it.html&sid=albergo-firenze",
   "hotel-piazza-santa-maria-novella-firenze":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelsantamarianovella.it.html&sid=bookinghotelsdrop",
   "hotel-santa-croce-firenze-2":
@@ -487,7 +487,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-brignole-genova-2":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbrignole.html&sid=bookinghotelsdrop",
   "albergo-mazzanti-verona-2":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-mazzanti.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-mazzanti.it.html&sid=albergo-mazzanti-verona-2",
   "hotel-politeama-palermo-2":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpoliteama-palace.it.html&sid=bookinghotelsdrop",
   "hotel-duomo-firenze-2":
@@ -507,7 +507,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-unicorno-firenze-2":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelunicornofirenze.it.html&sid=bookinghotelsdrop",
   "albergo-3-stelle-a-roma-in-zona-stazione-termini-roma":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftermini.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftermini.it.html&sid=albergo-3-stelle-a-roma-in-zona-stazione-termini-roma",
   "hotel-roma-vaticano-boutique-hotel-nel-cuore-di-roma":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhrv-deluxe.it.html&sid=bookinghotelsdrop",
   "hotel-prati-roma":
@@ -557,31 +557,31 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-cecil-rome-roma":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcecil.it.html&sid=bookinghotelsdrop",
   "a-due-passi-da-aci-sant-antonio":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-due-passi-da.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-due-passi-da.it.html&sid=a-due-passi-da-aci-sant-antonio",
   "a-fior-di-lago-abbadia-lariana":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-fior-di-lago.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-fior-di-lago.it.html&sid=a-fior-di-lago-abbadia-lariana",
   "abano-grand-hotel-abano-terme":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fabano-grand.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fabano-grand.it.html&sid=abano-grand-hotel-abano-terme",
   "affittacamere-cigole-acquanegra-sul-chiese":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faffittacamere-cigole.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faffittacamere-cigole.it.html&sid=affittacamere-cigole-acquanegra-sul-chiese",
   "agriturismo-corte-d-acqua-padova":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorte-d-39-acqua.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorte-d-39-acqua.html&sid=agriturismo-corte-d-acqua-padova",
   "agriturismo-i-leprotti-abbiategrasso":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-i-leprotti.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-i-leprotti.it.html&sid=agriturismo-i-leprotti-abbiategrasso",
   "agriturismo-podernuovo-acquapendente-acquapendente":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-podernuovo-acquapendente.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-podernuovo-acquapendente.it.html&sid=agriturismo-podernuovo-acquapendente-acquapendente",
   "al-settimo-cielo-acquaviva-collecroce":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fal-settimo-cielo.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fal-settimo-cielo.it.html&sid=al-settimo-cielo-acquaviva-collecroce",
   "albergo-diffuso-borgo-delle-fonti-acquaviva-collecroce":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fborgo-delle-fonti-acquaviva-collecroce.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fborgo-delle-fonti-acquaviva-collecroce.it.html&sid=albergo-diffuso-borgo-delle-fonti-acquaviva-collecroce",
   "albergo-generale-cantore-monte-amiata-arcidosso":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-generale-cantore-monte-amiata.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-generale-cantore-monte-amiata.it.html&sid=albergo-generale-cantore-monte-amiata-arcidosso",
   "albergo-giulia-gonzaga-acquanegra-sul-chiese":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgiulia-gonzaga.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgiulia-gonzaga.it.html&sid=albergo-giulia-gonzaga-acquanegra-sul-chiese",
   "albergo-la-bussola-abbadia-san-salvatore":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-la-bussola.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-la-bussola.it.html&sid=albergo-la-bussola-abbadia-san-salvatore",
   "albergo-leon-d-oro-acqualagna":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-leon-d-39-oro-maniago.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-leon-d-39-oro-maniago.it.html&sid=albergo-leon-d-oro-acqualagna",
   "albergo-shine-acqualagna-acqualagna":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergoshineacqualagna.it.html&sid=bookinghotelsdrop",
   "albertario-b-b-e-affittacamere-acquaviva-delle-fonti":
@@ -975,7 +975,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "supriani-luxury-bed-breakfast-acquaviva-delle-fonti":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsupriani-luxury-bed-breakfast-acquaviva-delle-fonti.it.html&sid=bookinghotelsdrop",
   "agriturismo-aqua-viva-acquaviva-picena":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-aqua-viva-acquaviva-picena.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-aqua-viva-acquaviva-picena.it.html&sid=agriturismo-aqua-viva-acquaviva-picena",
   "b-b-il-giardino-mediterraneo-acquaviva-picena":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-il-giardino-mediterraneo-acquaviva-picena.it.html&sid=bookinghotelsdrop",
   "b-b-verdemare-acquaviva-picena":
@@ -989,11 +989,11 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "tenuta-lanza-il-mulino-acquaviva-platani":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftenuta-lanza-il-mulino-acquaviva-platani.it.html&sid=bookinghotelsdrop",
   "agriturismo-antico-frantoio-salmeri-acquedolci":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-antico-frantoio-salmeri-acquedolci.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-antico-frantoio-salmeri-acquedolci.it.html&sid=agriturismo-antico-frantoio-salmeri-acquedolci",
   "agriturismo-la-valle-degli-ulivi-nebrodi-acquedolci":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-la-valle-degli-ulivi-nebrodi-acquedolci.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-la-valle-degli-ulivi-nebrodi-acquedolci.it.html&sid=agriturismo-la-valle-degli-ulivi-nebrodi-acquedolci",
   "agriturismo-villa-ortoleva-acquedolci":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-villa-ortoleva-acquedolci.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-villa-ortoleva-acquedolci.it.html&sid=agriturismo-villa-ortoleva-acquedolci",
   "assabinirica-acquedolci":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fassabinirica-acquedolci.it.html&sid=bookinghotelsdrop",
   "beb-nonna-sicilia-acquedolci":
@@ -1009,7 +1009,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "thea-b-b-acquedolci":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fthea-b-b-acquedolci.it.html&sid=bookinghotelsdrop",
   "agriturismo-costa-dei-platani-acqui-terme":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-costa-dei-platani-acqui-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-costa-dei-platani-acqui-terme.it.html&sid=agriturismo-costa-dei-platani-acqui-terme",
   "albergo-nuovo-gianduja-cassine":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-nuovo-gianduja-cassine.it.html&sid=bookinghotelsdrop",
   "b-b-borgo-inferiore-24-acqui-terme":
@@ -1043,7 +1043,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "villa-gioia-country-house-acqui-terme":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-gioia-country-house-acqui-terme.it.html&sid=bookinghotelsdrop",
   "agriturismo-3-elle-blues-of-rivers-acri":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-3-elle-blues-of-rivers-acri.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-3-elle-blues-of-rivers-acri.it.html&sid=agriturismo-3-elle-blues-of-rivers-acri",
   "b-b-sandro-pertini-acri":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-sandro-pertini-acri.it.html&sid=bookinghotelsdrop",
   "civico-185-acri":
@@ -1065,13 +1065,13 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "supersonik-hotel-ristorante-pizzeria-acri":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsupersonik-hotel-ristorante-pizzeria-acri.it.html&sid=bookinghotelsdrop",
   "agriturismo-cisogna-acuto":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-cisogna-acuto.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-cisogna-acuto.it.html&sid=agriturismo-cisogna-acuto",
   "agriturismo-le-valli-acuto":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-le-valli-acuto.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-le-valli-acuto.it.html&sid=agriturismo-le-valli-acuto",
   "la-panoramica-acuto":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-panoramica-acuto.it.html&sid=bookinghotelsdrop",
   "ai-palmenti-b-b-adelfia":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fai-palmenti-b-b-adelfia.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fai-palmenti-b-b-adelfia.it.html&sid=ai-palmenti-b-b-adelfia",
   "alla-niviera-b-b-adelfia-adelfia":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falla-niviera-b-b-adelfia-adelfia.it.html&sid=bookinghotelsdrop",
   "b-b-aca-suite-luxury-adelfia":
@@ -1093,7 +1093,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "nama-stay-bed-and-breakfast-adelfia":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnama-stay-bed-and-breakfast-adelfia.it.html&sid=bookinghotelsdrop",
   "agriturismo-corte-aragonese-adrano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-corte-aragonese-adrano.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-corte-aragonese-adrano.it.html&sid=agriturismo-corte-aragonese-adrano",
   "b-b-eurelios-adrano":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-eurelios-adrano.it.html&sid=bookinghotelsdrop",
   "b-b-la-marica-adrano":
@@ -1113,7 +1113,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "siculea-home-adrano":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsiculea-home-adrano.it.html&sid=bookinghotelsdrop",
   "agriturismo-grammelot-adrara-san-martino":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-grammelot-adrara-san-martino.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-grammelot-adrara-san-martino.it.html&sid=agriturismo-grammelot-adrara-san-martino",
   "b-b-casa-del-nonno-adrara-san-martino":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-casa-del-nonno-adrara-san-martino.it.html&sid=bookinghotelsdrop",
   "baita-tosca-adrara-san-martino":
@@ -1133,9 +1133,9 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "le-camille-ristorante-pizzeria-locanda-agna":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-camille-ristorante-pizzeria-locanda-agna.it.html&sid=bookinghotelsdrop",
   "adria-bnb-nature-resort-adria":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fadria-bnb-nature-resort-adria.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fadria-bnb-nature-resort-adria.it.html&sid=adria-bnb-nature-resort-adria",
   "albergo-minuetto-adria":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-minuetto-adria.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-minuetto-adria.it.html&sid=albergo-minuetto-adria",
   "b-b-ca-bianca-adria":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-ca-bianca-adria.it.html&sid=bookinghotelsdrop",
   "b-b-la-mandragola-adria":
@@ -1159,7 +1159,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "la-bicocca-b-b-adria":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-bicocca-b-b-adria.it.html&sid=bookinghotelsdrop",
   "al-lago-adro":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fal-lago-adro.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fal-lago-adro.it.html&sid=al-lago-adro",
   "b-b-a-due-passi-dal-lago-adro":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-a-due-passi-dal-lago-adro.it.html&sid=bookinghotelsdrop",
   "hotel-empire-resort-adro":
@@ -1167,9 +1167,9 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "relaisfranciacorta-adro":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frelaisfranciacorta-adro.it.html&sid=bookinghotelsdrop",
   "agriturismo-ai-progni-affi":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-ai-progni-affi.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-ai-progni-affi.it.html&sid=agriturismo-ai-progni-affi",
   "agriturismo-riondel-affi":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-riondel-affi.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-riondel-affi.it.html&sid=agriturismo-riondel-affi",
   "b-b-da-patty-affi":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-da-patty-affi.it.html&sid=bookinghotelsdrop",
   "b-b-hotel-affi-lago-di-garda-affi":
@@ -1209,7 +1209,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "punto-verde-africo":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpunto-verde-africo.it.html&sid=bookinghotelsdrop",
   "a-casa-di-elli-agazzano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-di-elli-agazzano.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-di-elli-agazzano.it.html&sid=a-casa-di-elli-agazzano",
   "albergo-ristorante-il-cervo-agazzano":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-ristorante-il-cervo-agazzano.it.html&sid=bookinghotelsdrop",
   "i-galli-bed-and-breakfast-agazzano":
@@ -1219,9 +1219,9 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "ristorante-il-calle-agazzano":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fristorante-il-calle-agazzano.it.html&sid=bookinghotelsdrop",
   "affittacamere-leonardo-s-agerola-costiera-amalfi-agerola":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faffittacamere-leonardo-s-agerola-costiera-amalfi-agerola.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faffittacamere-leonardo-s-agerola-costiera-amalfi-agerola.it.html&sid=affittacamere-leonardo-s-agerola-costiera-amalfi-agerola",
   "agriturismo-punta-san-lazzaro-agerola":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-punta-san-lazzaro-agerola.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-punta-san-lazzaro-agerola.it.html&sid=agriturismo-punta-san-lazzaro-agerola",
   "b-b-mamaral-agerola":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-mamaral-agerola.it.html&sid=bookinghotelsdrop",
   "b-b-mon-reve-agerola-agerola":
@@ -1257,7 +1257,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "zia-adele-agerola":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fzia-adele-agerola.it.html&sid=bookinghotelsdrop",
   "agriturismo-il-muto-di-gallura-aggius":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-il-muto-di-gallura-aggius.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-il-muto-di-gallura-aggius.it.html&sid=agriturismo-il-muto-di-gallura-aggius",
   "b-b-la-tasgia-aggius":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-tasgia-aggius.it.html&sid=bookinghotelsdrop",
   "b-b-lo-stazzo-aggius":
@@ -1283,9 +1283,9 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "fratelli-mazzurco-agira":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffratelli-mazzurco-agira.it.html&sid=bookinghotelsdrop",
   "agriturismo-saliceto-agliana":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-saliceto-agliana.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-saliceto-agliana.it.html&sid=agriturismo-saliceto-agliana",
   "albergo-la-bussola-agliana":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-la-bussola-agliana.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-la-bussola-agliana.it.html&sid=albergo-la-bussola-agliana",
   "b-b-buscemi-agliana":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-buscemi-agliana.it.html&sid=bookinghotelsdrop",
   "bed-breakfast-profumo-d-estate-agliana":
@@ -1299,13 +1299,13 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "villarte-agliana":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvillarte-agliana.it.html&sid=bookinghotelsdrop",
   "agriturismo-le-giustizie-agliano-terme":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-le-giustizie-agliano-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-le-giustizie-agliano-terme.it.html&sid=agriturismo-le-giustizie-agliano-terme",
   "agriturismo-c-era-una-volta-agliano-terme-agliano-terme":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-c-era-una-volta-agliano-terme-agliano-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-c-era-una-volta-agliano-terme-agliano-terme.it.html&sid=agriturismo-c-era-una-volta-agliano-terme-agliano-terme",
   "agriturismo-dacapo-agliano-terme":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-dacapo-agliano-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-dacapo-agliano-terme.it.html&sid=agriturismo-dacapo-agliano-terme",
   "agriturismo-vecchio-torchio-agliano-terme":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-vecchio-torchio-agliano-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-vecchio-torchio-agliano-terme.it.html&sid=agriturismo-vecchio-torchio-agliano-terme",
   "casa-maria-rosa-agliano-terme":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasa-maria-rosa-agliano-terme.it.html&sid=bookinghotelsdrop",
   "cascina-dani-albergo-e-ristorante-agliano-terme":
@@ -1329,9 +1329,9 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-laura-agli":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-laura-agli.it.html&sid=bookinghotelsdrop",
   "agriturismo-lu-nodu-trinita-d-aglutu-e-vignola-aglientu":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-lu-nodu-trinita-d-aglutu-e-vignola-aglientu.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-lu-nodu-trinita-d-aglutu-e-vignola-aglientu.it.html&sid=agriturismo-lu-nodu-trinita-d-aglutu-e-vignola-aglientu",
   "agriturismo-lu-stabbiacciu-aglientu":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-lu-stabbiacciu-aglientu.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-lu-stabbiacciu-aglientu.it.html&sid=agriturismo-lu-stabbiacciu-aglientu",
   "azienda-agricola-li-pireddi-aglientu":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fazienda-agricola-li-pireddi-aglientu.it.html&sid=bookinghotelsdrop",
   "b-b-rena-majore-aglientu":
@@ -1371,7 +1371,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "villamarina-aglientu":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvillamarina-aglientu.it.html&sid=bookinghotelsdrop",
   "agriturismo-zennare-agna":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-zennare-agna.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-zennare-agna.it.html&sid=agriturismo-zennare-agna",
   "casa-sansovino-agna":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasa-sansovino-agna.it.html&sid=bookinghotelsdrop",
   "la-gastaldia-agna":
@@ -1393,9 +1393,9 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-ristorante-miramare-agnana-calabra":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-ristorante-miramare-agnana-calabra.it.html&sid=bookinghotelsdrop",
   "agriturismo-masseria-santa-lucia-agnone":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-masseria-santa-lucia-agnone.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-masseria-santa-lucia-agnone.it.html&sid=agriturismo-masseria-santa-lucia-agnone",
   "albergo-italia-agnone":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-italia-agnone.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-italia-agnone.it.html&sid=albergo-italia-agnone",
   "b-b-l-abbraccio-agnone-agnone":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-l-abbraccio-agnone-agnone.it.html&sid=bookinghotelsdrop",
   "b-b-il-tomolo-agnone":
@@ -1425,9 +1425,9 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "corte-torchio-b-b-agnosine":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorte-torchio-b-b-agnosine.it.html&sid=bookinghotelsdrop",
   "agordo-cerbiatto-agordo":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagordo-cerbiatto-agordo.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagordo-cerbiatto-agordo.it.html&sid=agordo-cerbiatto-agordo",
   "agordo-suite-agordo":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagordo-suite-agordo.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagordo-suite-agordo.it.html&sid=agordo-suite-agordo",
   "albergo-pensione-2-angeli-agordo":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-pensione-2-angeli-agordo.it.html&sid=bookinghotelsdrop",
   "bed-and-breakfast-montagna-antica-agordo":
@@ -1445,7 +1445,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "le-calecatine-agosta":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-calecatine-agosta.it.html&sid=bookinghotelsdrop",
   "al-rost-b-b-agra":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fal-rost-b-b-agra.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fal-rost-b-b-agra.it.html&sid=al-rost-b-b-agra",
   "b-b-villa-viola-agra":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-villa-viola-agra.it.html&sid=bookinghotelsdrop",
   "garni-viggiona-agra":
@@ -1455,7 +1455,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "residence-eden-rock-cannobio-agra":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-eden-rock-cannobio-agra.it.html&sid=bookinghotelsdrop",
   "agriturismo-cascina-magana-agrate-brianza":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-cascina-magana-agrate-brianza.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-cascina-magana-agrate-brianza.it.html&sid=agriturismo-cascina-magana-agrate-brianza",
   "azienda-agricola-bio-e-agriturismo-brusignone-agrate-brianza":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fazienda-agricola-bio-e-agriturismo-brusignone-agrate-brianza.it.html&sid=bookinghotelsdrop",
   "b-b-irene-affittacamere-agrate-brianza":
@@ -1481,9 +1481,9 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "villa-letizia-agrate-conturbia":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-letizia-agrate-conturbia.it.html&sid=bookinghotelsdrop",
   "a-due-passi-dal-centro-sweet-rooms-agrigento":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-due-passi-dal-centro-sweet-rooms-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-due-passi-dal-centro-sweet-rooms-agrigento.it.html&sid=a-due-passi-dal-centro-sweet-rooms-agrigento",
   "agrigento-bed-agrigento":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagrigento-bed-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagrigento-bed-agrigento.it.html&sid=agrigento-bed-agrigento",
   "alcova-camere-agrigento":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falcova-camere-agrigento.it.html&sid=bookinghotelsdrop",
   "alloggio-della-posta-vecchia-agrigento":
@@ -1551,7 +1551,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "dopo-il-settimo-cielo-lubriano":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbed-and-breakfast-dopo-il-settimo-cielo.it.html&sid=bookinghotelsdrop",
   "agriturismo-ciociaro-il-colle-hotel-ristorante-ceprano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-ciociaro-quot-il-colle-quot.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-ciociaro-quot-il-colle-quot.it.html&sid=agriturismo-ciociaro-il-colle-hotel-ristorante-ceprano",
   "da-nati-locanda-e-b-b-arba":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocanda-b-amp-b-da-nati-arba.it.html&sid=bookinghotelsdrop",
   "la-corte-di-aldo-rozzano":
@@ -1573,79 +1573,79 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "and-hostel-hommachi-east-osaka":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fjp%2Famp-and-hostel-honmachi-east.it.html&sid=bookinghotelsdrop",
   "039-maggioni-b-b-aicurzio":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F039-maggioni-b-amp-b.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F039-maggioni-b-amp-b.it.html&sid=039-maggioni-b-b-aicurzio",
   "051-room-breakfast-bologna":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-zero-cinque-uno.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-zero-cinque-uno.it.html&sid=051-room-breakfast-bologna",
   "1-7-4-via-roma-b-b-palermo":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F1-7-4-via-roma.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F1-7-4-via-roma.it.html&sid=1-7-4-via-roma-b-b-palermo",
   "1-e-resort-agriturismo-maliandi-atena-lucana":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-maliandi.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-maliandi.it.html&sid=1-e-resort-agriturismo-maliandi-atena-lucana",
   "1-hotel-brooklyn-bridge-brooklyn":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2F1-brooklyn-bridge.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2F1-brooklyn-bridge.it.html&sid=1-hotel-brooklyn-bridge-brooklyn",
   "1-hotel-central-park-new-york":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2F1-hotel-central-park.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2F1-hotel-central-park.it.html&sid=1-hotel-central-park-new-york",
   "10-minutes-b-b-bed-breakfast-verona":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F10-minutes.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F10-minutes.it.html&sid=10-minutes-b-b-bed-breakfast-verona",
   "103-boutique-hotel-stintino-stintino":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F103-stintino-boutique.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F103-stintino-boutique.it.html&sid=103-boutique-hotel-stintino-stintino",
   "108-b-b-acquapendente":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F108-b-amp-b.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F108-b-amp-b.it.html&sid=108-b-b-acquapendente",
   "138-liberdade-hotel-lisbon":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fpt%2F138-liberdade.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fpt%2F138-liberdade.it.html&sid=138-liberdade-hotel-lisbon",
   "14bnb-sassari":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F14-bnb-sassari.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F14-bnb-sassari.it.html&sid=14bnb-sassari",
   "1711-luxury-guest-house-brivio":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-borgo-luxury-guest-house-arlate.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-borgo-luxury-guest-house-arlate.it.html&sid=1711-luxury-guest-house-brivio",
   "1870-bed-breakfast-arpino":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F1870-bed-amp-breakfast.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F1870-bed-amp-breakfast.it.html&sid=1870-bed-breakfast-arpino",
   "1928-guest-house-pogno":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F1928-guest-house.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F1928-guest-house.it.html&sid=1928-guest-house-pogno",
   "38-aira-hotels-palermo":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmoderno-gestione-gesa.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmoderno-gestione-gesa.it.html&sid=38-aira-hotels-palermo",
   "384-guesthouse-enna":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F384-rooms-amp-apartment.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F384-rooms-amp-apartment.it.html&sid=384-guesthouse-enna",
   "3b-bed-and-breakfast-firenze-centro-firenze":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F3b-bed-amp-breakfast-firenze-centro.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F3b-bed-amp-breakfast-firenze-centro.it.html&sid=3b-bed-and-breakfast-firenze-centro-firenze",
   "3per3-busto-arsizio":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F3per3.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F3per3.it.html&sid=3per3-busto-arsizio",
   "3rome-salaria-monterotondo":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-3rome-salaria.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-3rome-salaria.it.html&sid=3rome-salaria-monterotondo",
   "4-mori-family-village-muravera":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-club-4-mori.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-club-4-mori.it.html&sid=4-mori-family-village-muravera",
   "4-racconti-brumano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F4-racconti.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F4-racconti.html&sid=4-racconti-brumano",
   "4f-boutique-hotel-florence-firenze":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F4f-boutique-florence.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F4f-boutique-florence.it.html&sid=4f-boutique-hotel-florence-firenze",
   "4flats-in-orto-di-venanzio-barrea":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-orto-di-venanzio.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-orto-di-venanzio.it.html&sid=4flats-in-orto-di-venanzio-barrea",
   "4rooms-guest-house-salerno-salerno":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F4rooms-guest-house-salerno.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F4rooms-guest-house-salerno.it.html&sid=4rooms-guest-house-salerno-salerno",
   "501-hotel-vibo-valentia":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel501.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel501.it.html&sid=501-hotel-vibo-valentia",
   "50m2-suite-apartment-capurso":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F50m2-suite.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F50m2-suite.it.html&sid=50m2-suite-apartment-capurso",
   "7ba-hotel-milano-milano":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F7ba-milano.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F7ba-milano.it.html&sid=7ba-hotel-milano-milano",
   "939-hotel-roma":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmarcusroma.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmarcusroma.it.html&sid=939-hotel-roma",
   "a-badia-castelbuono":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbadia-castelbuono.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbadia-castelbuono.it.html&sid=a-badia-castelbuono",
   "a-carubba-du-bungiurnu-borgio-verezzi":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-carubba-du-bungiurnu.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-carubba-du-bungiurnu.it.html&sid=a-carubba-du-bungiurnu-borgio-verezzi",
   "a-casa-da-elide-aymavilles":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-camere-di-elide.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-camere-di-elide.it.html&sid=a-casa-da-elide-aymavilles",
   "a-casa-dei-gonzaga-mantova":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-dei-gonzaga-it.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-dei-gonzaga-it.it.html&sid=a-casa-dei-gonzaga-mantova",
   "a-casa-del-nonno-isnello":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-del-nonno.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-del-nonno.html&sid=a-casa-del-nonno-isnello",
   "a-casa-di-agata-capua":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-di-agata-capua.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-di-agata-capua.it.html&sid=a-casa-di-agata-capua",
   "a-casa-di-alfonso-malpensa-airport-cardano-al-campo":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-di-alfonso-malpensa-airport.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-di-alfonso-malpensa-airport.it.html&sid=a-casa-di-alfonso-malpensa-airport-cardano-al-campo",
   "a-casa-di-alice-pulsano":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-di-alice-pulsano.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-di-alice-pulsano.it.html&sid=a-casa-di-alice-pulsano",
   "a-casa-di-angela-praia-a-mare":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-di-angela-b-amp-b-praia-a-mare.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-di-angela-b-amp-b-praia-a-mare.it.html&sid=a-casa-di-angela-praia-a-mare",
   "boutique-hotel-pileo-courmayeur":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fboutique-hotel-pileo.it.html&sid=bookinghotelsdrop",
   "hotel-croux-courmayeur":
@@ -1685,7 +1685,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "albergo-roma-courmayeur":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-roma-courmayeur.it.html&sid=bookinghotelsdrop",
   "albergo-du-tunnel-courmayeur":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-du-tunnel.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-du-tunnel.it.html&sid=albergo-du-tunnel-courmayeur",
   "albergo-tournon-courmayeur":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-tournon.it.html&sid=bookinghotelsdrop",
   "hotel-dolonne-courmayeur":
@@ -1693,7 +1693,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "la-buvette-courmayeur":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-buvette.it.html&sid=bookinghotelsdrop",
   "albergo-la-brenva-courmayeur":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-la-brenva.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-la-brenva.it.html&sid=albergo-la-brenva-courmayeur",
   "chalet-svizzero-courmayeur":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fchalet-svizzero.it.html&sid=bookinghotelsdrop",
   "maison-saint-jean-courmayeur":
@@ -1701,7 +1701,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "locanda-bellevue-pre-saint-didier":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocanda-bellevue-pre-saint-didier.it.html&sid=bookinghotelsdrop",
   "albergo-bucaneve-pre-saint-didier":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-bucaneve-pre-saint-didier.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-bucaneve-pre-saint-didier.it.html&sid=albergo-bucaneve-pre-saint-didier",
   "hotel-universo-pre-saint-didier":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Funiverso-pre-saint-didier.it.html&sid=bookinghotelsdrop",
   "hotel-il-capri":
@@ -1713,7 +1713,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-belvedere-e-tre-re-capri-2":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbelvedere-e-tre-re.it.html&sid=bookinghotelsdrop",
   "al-capri-suite-capri":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fal-capri-suite-isola-di-capri.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fal-capri-suite-isola-di-capri.it.html&sid=al-capri-suite-capri",
   "piazzetta-suite-capri":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiazzetta-suite-capri.it.html&sid=bookinghotelsdrop",
   "piazzetta-diefenbach-capri":
@@ -1837,7 +1837,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-canali-rapallo":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcanali.it.html&sid=bookinghotelsdrop",
   "aedes-hotel-astoria-rapallo":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faedeshotelastoria.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faedeshotelastoria.it.html&sid=aedes-hotel-astoria-rapallo",
   "rhoma-luxury-suite-roma":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frhoma-luxury-suite.it.html&sid=bookinghotelsdrop",
   "luxury-boutique-hotel-roma":
@@ -1907,7 +1907,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "grosvenor-house-a-luxury-collection-hotel-dubai":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fgrosvenor-house-west-marina-beach-dubai.it.html&sid=bookinghotelsdrop",
   "al-maha-a-luxury-collection-desert-resort-spa-dubai-murquab":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fal-maha-a-luxury-collection-desert-resort-and-spa.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fal-maha-a-luxury-collection-desert-resort-and-spa.it.html&sid=al-maha-a-luxury-collection-desert-resort-spa-dubai-murquab",
   "dubai-luxury-suites-dubai":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fdubai-luxury-suites.es-ar.html&sid=bookinghotelsdrop",
   "luxe-grand-hotel-dubai":

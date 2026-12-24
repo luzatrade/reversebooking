@@ -1,0 +1,510 @@
+{
+  "batch": "batch-001",
+  "offset": 0,
+  "limit": 100,
+  "started_at": "2026-12-24T20:26:24.325Z",
+  "slugs": [
+    {
+      "slug": "039-maggioni-b-b-aicurzio",
+      "cj_sid": "039-maggioni-b-b-aicurzio",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "051-room-breakfast-bologna",
+      "cj_sid": "051-room-breakfast-bologna",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "1-7-4-via-roma-b-b-palermo",
+      "cj_sid": "1-7-4-via-roma-b-b-palermo",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "1-e-resort-agriturismo-maliandi-atena-lucana",
+      "cj_sid": "1-e-resort-agriturismo-maliandi-atena-lucana",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "1-hotel-brooklyn-bridge-brooklyn",
+      "cj_sid": "1-hotel-brooklyn-bridge-brooklyn",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "1-hotel-central-park-new-york",
+      "cj_sid": "1-hotel-central-park-new-york",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "10-minutes-b-b-bed-breakfast-verona",
+      "cj_sid": "10-minutes-b-b-bed-breakfast-verona",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "103-boutique-hotel-stintino-stintino",
+      "cj_sid": "103-boutique-hotel-stintino-stintino",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "108-b-b-acquapendente",
+      "cj_sid": "108-b-b-acquapendente",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "138-liberdade-hotel-lisbon",
+      "cj_sid": "138-liberdade-hotel-lisbon",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "14bnb-sassari",
+      "cj_sid": "14bnb-sassari",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "1711-luxury-guest-house-brivio",
+      "cj_sid": "1711-luxury-guest-house-brivio",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "1870-bed-breakfast-arpino",
+      "cj_sid": "1870-bed-breakfast-arpino",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "1928-guest-house-pogno",
+      "cj_sid": "1928-guest-house-pogno",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "38-aira-hotels-palermo",
+      "cj_sid": "38-aira-hotels-palermo",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "384-guesthouse-enna",
+      "cj_sid": "384-guesthouse-enna",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "3b-bed-and-breakfast-firenze-centro-firenze",
+      "cj_sid": "3b-bed-and-breakfast-firenze-centro-firenze",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "3per3-busto-arsizio",
+      "cj_sid": "3per3-busto-arsizio",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "3rome-salaria-monterotondo",
+      "cj_sid": "3rome-salaria-monterotondo",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "4-mori-family-village-muravera",
+      "cj_sid": "4-mori-family-village-muravera",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "4-racconti-brumano",
+      "cj_sid": "4-racconti-brumano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "47-steps-roma",
+      "cj_sid": "47-steps-roma",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "4f-boutique-hotel-florence-firenze",
+      "cj_sid": "4f-boutique-hotel-florence-firenze",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "4flats-in-orto-di-venanzio-barrea",
+      "cj_sid": "4flats-in-orto-di-venanzio-barrea",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "4rooms-guest-house-salerno-salerno",
+      "cj_sid": "4rooms-guest-house-salerno-salerno",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "501-hotel-vibo-valentia",
+      "cj_sid": "501-hotel-vibo-valentia",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "50m2-suite-apartment-capurso",
+      "cj_sid": "50m2-suite-apartment-capurso",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "7ba-hotel-milano-milano",
+      "cj_sid": "7ba-hotel-milano-milano",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "939-hotel-roma",
+      "cj_sid": "939-hotel-roma",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "a-badia-castelbuono",
+      "cj_sid": "a-badia-castelbuono",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "a-carubba-du-bungiurnu-borgio-verezzi",
+      "cj_sid": "a-carubba-du-bungiurnu-borgio-verezzi",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "a-casa-da-elide-aymavilles",
+      "cj_sid": "a-casa-da-elide-aymavilles",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "a-casa-dei-gonzaga-mantova",
+      "cj_sid": "a-casa-dei-gonzaga-mantova",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "a-casa-del-nonno-isnello",
+      "cj_sid": "a-casa-del-nonno-isnello",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "a-casa-di-agata-capua",
+      "cj_sid": "a-casa-di-agata-capua",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "a-casa-di-alfonso-malpensa-airport-cardano-al-campo",
+      "cj_sid": "a-casa-di-alfonso-malpensa-airport-cardano-al-campo",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "a-casa-di-alice-pulsano",
+      "cj_sid": "a-casa-di-alice-pulsano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "a-casa-di-angela-praia-a-mare",
+      "cj_sid": "a-casa-di-angela-praia-a-mare",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "a-casa-di-elli-agazzano",
+      "cj_sid": "a-casa-di-elli-agazzano",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "a-due-passi-da-aci-sant-antonio",
+      "cj_sid": "a-due-passi-da-aci-sant-antonio",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "a-due-passi-dal-centro-sweet-rooms-agrigento",
+      "cj_sid": "a-due-passi-dal-centro-sweet-rooms-agrigento",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "a-due-passi-dal-mare-reggio-calabria",
+      "cj_sid": "a-due-passi-dal-mare-reggio-calabria",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "a-fior-di-lago-abbadia-lariana",
+      "cj_sid": "a-fior-di-lago-abbadia-lariana",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "abano-grand-hotel-abano-terme",
+      "cj_sid": "abano-grand-hotel-abano-terme",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "adria-bnb-nature-resort-adria",
+      "cj_sid": "adria-bnb-nature-resort-adria",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "aedes-hotel-astoria-rapallo",
+      "cj_sid": "aedes-hotel-astoria-rapallo",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "affittacamere-cigole-acquanegra-sul-chiese",
+      "cj_sid": "affittacamere-cigole-acquanegra-sul-chiese",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "affittacamere-leonardo-s-agerola-costiera-amalfi-agerola",
+      "cj_sid": "affittacamere-leonardo-s-agerola-costiera-amalfi-agerola",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "agordo-cerbiatto-agordo",
+      "cj_sid": "agordo-cerbiatto-agordo",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "agordo-suite-agordo",
+      "cj_sid": "agordo-suite-agordo",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "agrigento-bed-agrigento",
+      "cj_sid": "agrigento-bed-agrigento",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "agriturismo-3-elle-blues-of-rivers-acri",
+      "cj_sid": "agriturismo-3-elle-blues-of-rivers-acri",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "agriturismo-ai-progni-affi",
+      "cj_sid": "agriturismo-ai-progni-affi",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "agriturismo-antico-frantoio-salmeri-acquedolci",
+      "cj_sid": "agriturismo-antico-frantoio-salmeri-acquedolci",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "agriturismo-aqua-viva-acquaviva-picena",
+      "cj_sid": "agriturismo-aqua-viva-acquaviva-picena",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "agriturismo-c-era-una-volta-agliano-terme-agliano-terme",
+      "cj_sid": "agriturismo-c-era-una-volta-agliano-terme-agliano-terme",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "agriturismo-cascina-magana-agrate-brianza",
+      "cj_sid": "agriturismo-cascina-magana-agrate-brianza",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "agriturismo-ciociaro-il-colle-hotel-ristorante-ceprano",
+      "cj_sid": "agriturismo-ciociaro-il-colle-hotel-ristorante-ceprano",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "agriturismo-cisogna-acuto",
+      "cj_sid": "agriturismo-cisogna-acuto",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "agriturismo-corte-aragonese-adrano",
+      "cj_sid": "agriturismo-corte-aragonese-adrano",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "agriturismo-corte-d-acqua-padova",
+      "cj_sid": "agriturismo-corte-d-acqua-padova",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "agriturismo-costa-dei-platani-acqui-terme",
+      "cj_sid": "agriturismo-costa-dei-platani-acqui-terme",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "agriturismo-dacapo-agliano-terme",
+      "cj_sid": "agriturismo-dacapo-agliano-terme",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "agriturismo-grammelot-adrara-san-martino",
+      "cj_sid": "agriturismo-grammelot-adrara-san-martino",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "agriturismo-i-leprotti-abbiategrasso",
+      "cj_sid": "agriturismo-i-leprotti-abbiategrasso",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "agriturismo-il-muto-di-gallura-aggius",
+      "cj_sid": "agriturismo-il-muto-di-gallura-aggius",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "agriturismo-la-valle-degli-ulivi-nebrodi-acquedolci",
+      "cj_sid": "agriturismo-la-valle-degli-ulivi-nebrodi-acquedolci",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "agriturismo-le-giustizie-agliano-terme",
+      "cj_sid": "agriturismo-le-giustizie-agliano-terme",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "agriturismo-le-valli-acuto",
+      "cj_sid": "agriturismo-le-valli-acuto",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "agriturismo-lu-nodu-trinita-d-aglutu-e-vignola-aglientu",
+      "cj_sid": "agriturismo-lu-nodu-trinita-d-aglutu-e-vignola-aglientu",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "agriturismo-lu-stabbiacciu-aglientu",
+      "cj_sid": "agriturismo-lu-stabbiacciu-aglientu",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "agriturismo-masseria-santa-lucia-agnone",
+      "cj_sid": "agriturismo-masseria-santa-lucia-agnone",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "agriturismo-podernuovo-acquapendente-acquapendente",
+      "cj_sid": "agriturismo-podernuovo-acquapendente-acquapendente",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "agriturismo-punta-san-lazzaro-agerola",
+      "cj_sid": "agriturismo-punta-san-lazzaro-agerola",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "agriturismo-riondel-affi",
+      "cj_sid": "agriturismo-riondel-affi",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "agriturismo-saliceto-agliana",
+      "cj_sid": "agriturismo-saliceto-agliana",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "agriturismo-vecchio-torchio-agliano-terme",
+      "cj_sid": "agriturismo-vecchio-torchio-agliano-terme",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "agriturismo-villa-ortoleva-acquedolci",
+      "cj_sid": "agriturismo-villa-ortoleva-acquedolci",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "agriturismo-zennare-agna",
+      "cj_sid": "agriturismo-zennare-agna",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "ai-palmenti-b-b-adelfia",
+      "cj_sid": "ai-palmenti-b-b-adelfia",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "al-capri-suite-capri",
+      "cj_sid": "al-capri-suite-capri",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "al-lago-adro",
+      "cj_sid": "al-lago-adro",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "al-maha-a-luxury-collection-desert-resort-spa-dubai-murquab",
+      "cj_sid": "al-maha-a-luxury-collection-desert-resort-spa-dubai-murquab",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "al-rost-b-b-agra",
+      "cj_sid": "al-rost-b-b-agra",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "al-settimo-cielo-acquaviva-collecroce",
+      "cj_sid": "al-settimo-cielo-acquaviva-collecroce",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "albergo-3-stelle-a-roma-in-zona-stazione-termini-roma",
+      "cj_sid": "albergo-3-stelle-a-roma-in-zona-stazione-termini-roma",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "albergo-bucaneve-pre-saint-didier",
+      "cj_sid": "albergo-bucaneve-pre-saint-didier",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "albergo-canazei",
+      "cj_sid": "albergo-canazei",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "albergo-diffuso-borgo-delle-fonti-acquaviva-collecroce",
+      "cj_sid": "albergo-diffuso-borgo-delle-fonti-acquaviva-collecroce",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "albergo-du-tunnel-courmayeur",
+      "cj_sid": "albergo-du-tunnel-courmayeur",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "albergo-firenze",
+      "cj_sid": "albergo-firenze",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "albergo-generale-cantore-monte-amiata-arcidosso",
+      "cj_sid": "albergo-generale-cantore-monte-amiata-arcidosso",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "albergo-giulia-gonzaga-acquanegra-sul-chiese",
+      "cj_sid": "albergo-giulia-gonzaga-acquanegra-sul-chiese",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "albergo-italia-agnone",
+      "cj_sid": "albergo-italia-agnone",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "albergo-la-brenva-courmayeur",
+      "cj_sid": "albergo-la-brenva-courmayeur",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "albergo-la-bussola-abbadia-san-salvatore",
+      "cj_sid": "albergo-la-bussola-abbadia-san-salvatore",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "albergo-la-bussola-agliana",
+      "cj_sid": "albergo-la-bussola-agliana",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "albergo-leon-d-oro-acqualagna",
+      "cj_sid": "albergo-leon-d-oro-acqualagna",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "albergo-mazzanti-verona-2",
+      "cj_sid": "albergo-mazzanti-verona-2",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "albergo-minuetto-adria",
+      "cj_sid": "albergo-minuetto-adria",
+      "host": "www.jdoqocy.com"
+    }
+  ],
+  "finished_at": "2026-12-24T20:31:07.885Z",
+  "remaining_after_batch": 862
+}
