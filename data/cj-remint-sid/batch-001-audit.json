@@ -1,0 +1,1513 @@
+{
+  "generated_at": "2026-12-24T21:11:44.727Z",
+  "summary": {
+    "total": 100,
+    "ok": 0,
+    "booking_404": 0,
+    "slug_path_mismatch": 17,
+    "needs_review": 83,
+    "errors": 0
+  },
+  "rows": [
+    {
+      "slug": "039-maggioni-b-b-aicurzio",
+      "nome": "039 Maggioni B&B",
+      "city": "Montevecchia",
+      "booking_url": "https://www.booking.com/hotel/it/039-maggioni-b-amp-b.it.html",
+      "booking_path_slug": "039-maggioni-b-amp-b",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/039-maggioni-b-amp-b.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "051-room-breakfast-bologna",
+      "nome": "051 Room & Breakfast",
+      "city": "Bologna",
+      "booking_url": "https://www.booking.com/hotel/it/b-amp-b-zero-cinque-uno.it.html",
+      "booking_path_slug": "b-amp-b-zero-cinque-uno",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/b-amp-b-zero-cinque-uno.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "1-7-4-via-roma-b-b-palermo",
+      "nome": "1 7 4 Via Roma B&B",
+      "city": "Palermo",
+      "booking_url": "https://www.booking.com/hotel/it/1-7-4-via-roma.it.html",
+      "booking_path_slug": "1-7-4-via-roma",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/1-7-4-via-roma.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "1-e-resort-agriturismo-maliandi-atena-lucana",
+      "nome": "1 e Resort Agriturismo Maliandi",
+      "city": "Atena Lucana",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-maliandi.it.html",
+      "booking_path_slug": "agriturismo-maliandi",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-maliandi.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "1-hotel-brooklyn-bridge-brooklyn",
+      "nome": "1 Hotel Brooklyn Bridge",
+      "city": "Brooklyn",
+      "booking_url": "https://www.booking.com/hotel/us/1-brooklyn-bridge.it.html",
+      "booking_path_slug": "1-brooklyn-bridge",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/us/1-brooklyn-bridge.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "1-hotel-central-park-new-york",
+      "nome": "1 Hotel Central Park",
+      "city": "New York",
+      "booking_url": "https://www.booking.com/hotel/us/1-hotel-central-park.it.html",
+      "booking_path_slug": "1-hotel-central-park",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/us/1-hotel-central-park.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "10-minutes-b-b-bed-breakfast-verona",
+      "nome": "10 Minutes B&B Bed & Breakfast",
+      "city": "Verona",
+      "booking_url": "https://www.booking.com/hotel/it/10-minutes.it.html",
+      "booking_path_slug": "10-minutes",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/10-minutes.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "103-boutique-hotel-stintino-stintino",
+      "nome": "103 Boutique Hotel Stintino",
+      "city": "Stintino",
+      "booking_url": "https://www.booking.com/hotel/it/103-stintino-boutique.it.html",
+      "booking_path_slug": "103-stintino-boutique",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/103-stintino-boutique.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "108-b-b-acquapendente",
+      "nome": "108 b&b",
+      "city": "Grotte",
+      "booking_url": "https://www.booking.com/hotel/it/108-b-amp-b.it.html",
+      "booking_path_slug": "108-b-amp-b",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/108-b-amp-b.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "138-liberdade-hotel-lisbon",
+      "nome": "138 Liberdade Hotel",
+      "city": "Lisbon",
+      "booking_url": "https://www.booking.com/hotel/pt/138-liberdade.it.html",
+      "booking_path_slug": "138-liberdade",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/pt/138-liberdade.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "14bnb-sassari",
+      "nome": "14bnb",
+      "city": "Sassari",
+      "booking_url": "https://www.booking.com/hotel/it/14-bnb-sassari.it.html",
+      "booking_path_slug": "14-bnb-sassari",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/14-bnb-sassari.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "1711-luxury-guest-house-brivio",
+      "nome": "1711 - Luxury Guest House",
+      "city": "Brivio",
+      "booking_url": "https://www.booking.com/hotel/it/il-borgo-luxury-guest-house-arlate.it.html",
+      "booking_path_slug": "il-borgo-luxury-guest-house-arlate",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/il-borgo-luxury-guest-house-arlate.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "1870-bed-breakfast-arpino",
+      "nome": "1870 - Bed & Breakfast",
+      "city": "Arpino",
+      "booking_url": "https://www.booking.com/hotel/it/1870-bed-amp-breakfast.it.html",
+      "booking_path_slug": "1870-bed-amp-breakfast",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/1870-bed-amp-breakfast.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "1928-guest-house-pogno",
+      "nome": "1928 Guest House",
+      "city": "Pogno",
+      "booking_url": "https://www.booking.com/hotel/it/1928-guest-house.it.html",
+      "booking_path_slug": "1928-guest-house",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/1928-guest-house.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "38-aira-hotels-palermo",
+      "nome": "38 Aira Hotels",
+      "city": "Palermo",
+      "booking_url": "https://www.booking.com/hotel/it/moderno-gestione-gesa.it.html",
+      "booking_path_slug": "moderno-gestione-gesa",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/moderno-gestione-gesa.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "384-guesthouse-enna",
+      "nome": "384 Guesthouse",
+      "city": "Enna",
+      "booking_url": "https://www.booking.com/hotel/it/384-rooms-amp-apartment.it.html",
+      "booking_path_slug": "384-rooms-amp-apartment",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/384-rooms-amp-apartment.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "3b-bed-and-breakfast-firenze-centro-firenze",
+      "nome": "3B Bed and Breakfast Firenze Centro",
+      "city": "Firenze",
+      "booking_url": "https://www.booking.com/hotel/it/3b-bed-amp-breakfast-firenze-centro.it.html",
+      "booking_path_slug": "3b-bed-amp-breakfast-firenze-centro",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/3b-bed-amp-breakfast-firenze-centro.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "3per3-busto-arsizio",
+      "nome": "3per3",
+      "city": "Busto Arsizio",
+      "booking_url": "https://www.booking.com/hotel/it/3per3.it.html",
+      "booking_path_slug": "3per3",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/3per3.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "3rome-salaria-monterotondo",
+      "nome": "3Rome Salaria",
+      "city": "Monterotondo",
+      "booking_url": "https://www.booking.com/hotel/it/b-amp-b-3rome-salaria.it.html",
+      "booking_path_slug": "b-amp-b-3rome-salaria",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/b-amp-b-3rome-salaria.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "4-mori-family-village-muravera",
+      "nome": "4 Mori Family Village",
+      "city": "Muravera",
+      "booking_url": "https://www.booking.com/hotel/it/residence-club-4-mori.it.html",
+      "booking_path_slug": "residence-club-4-mori",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/residence-club-4-mori.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "4-racconti-brumano",
+      "nome": "4 Racconti",
+      "city": "Brumano",
+      "booking_url": "https://www.booking.com/hotel/it/4-racconti.html",
+      "booking_path_slug": "4-racconti",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/4-racconti.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "47-steps-roma",
+      "nome": "47 Steps",
+      "city": "Roma",
+      "booking_url": "https://www.booking.com/hotel/it/47-steps.it.html",
+      "booking_path_slug": "47-steps",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/47-steps.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "4f-boutique-hotel-florence-firenze",
+      "nome": "4F Boutique Hotel Florence",
+      "city": "Firenze",
+      "booking_url": "https://www.booking.com/hotel/it/4f-boutique-florence.it.html",
+      "booking_path_slug": "4f-boutique-florence",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/4f-boutique-florence.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "4flats-in-orto-di-venanzio-barrea",
+      "nome": "4Flats in Orto Di Venanzio",
+      "city": "Barrea",
+      "booking_url": "https://www.booking.com/hotel/it/residence-orto-di-venanzio.it.html",
+      "booking_path_slug": "residence-orto-di-venanzio",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/residence-orto-di-venanzio.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "4rooms-guest-house-salerno-salerno",
+      "nome": "4Rooms Guest House Salerno",
+      "city": "Salerno",
+      "booking_url": "https://www.booking.com/hotel/it/4rooms-guest-house-salerno.it.html",
+      "booking_path_slug": "4rooms-guest-house-salerno",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/4rooms-guest-house-salerno.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "501-hotel-vibo-valentia",
+      "nome": "501 Hotel",
+      "city": "Vibo Valentia",
+      "booking_url": "https://www.booking.com/hotel/it/hotel501.it.html",
+      "booking_path_slug": "hotel501",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/hotel501.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "50m2-suite-apartment-capurso",
+      "nome": "50m2 Suite & Apartment",
+      "city": "Capurso",
+      "booking_url": "https://www.booking.com/hotel/it/50m2-suite.it.html",
+      "booking_path_slug": "50m2-suite",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/50m2-suite.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "7ba-hotel-milano-milano",
+      "nome": "7BA Hotel Milano",
+      "city": "Milano",
+      "booking_url": "https://www.booking.com/hotel/it/7ba-milano.it.html",
+      "booking_path_slug": "7ba-milano",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/7ba-milano.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "939-hotel-roma",
+      "nome": "939 Hotel",
+      "city": "Roma",
+      "booking_url": "https://www.booking.com/hotel/it/marcusroma.it.html",
+      "booking_path_slug": "marcusroma",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/marcusroma.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "a-badia-castelbuono",
+      "nome": "a Badia",
+      "city": "Castelbuono",
+      "booking_url": "https://www.booking.com/hotel/it/badia-castelbuono.it.html",
+      "booking_path_slug": "badia-castelbuono",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/badia-castelbuono.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "a-carubba-du-bungiurnu-borgio-verezzi",
+      "nome": "A Carubba du bungiurnu",
+      "city": "Borgio Verezzi",
+      "booking_url": "https://www.booking.com/hotel/it/a-carubba-du-bungiurnu.it.html",
+      "booking_path_slug": "a-carubba-du-bungiurnu",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/a-carubba-du-bungiurnu.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "a-casa-da-elide-aymavilles",
+      "nome": "A casa da Elide",
+      "city": "Aymavilles",
+      "booking_url": "https://www.booking.com/hotel/it/le-camere-di-elide.it.html",
+      "booking_path_slug": "le-camere-di-elide",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/le-camere-di-elide.it.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "a-casa-dei-gonzaga-mantova",
+      "nome": "A Casa dei Gonzaga",
+      "city": "Mantova",
+      "booking_url": "https://www.booking.com/hotel/it/a-casa-dei-gonzaga-it.it.html",
+      "booking_path_slug": "a-casa-dei-gonzaga-it",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/a-casa-dei-gonzaga-it.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "a-casa-del-nonno-isnello",
+      "nome": "A casa del Nonno",
+      "city": "Isnello",
+      "booking_url": "https://www.booking.com/hotel/it/a-casa-del-nonno.html",
+      "booking_path_slug": "a-casa-del-nonno",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/a-casa-del-nonno.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "a-casa-di-agata-capua",
+      "nome": "A casa di Agata",
+      "city": "Capua",
+      "booking_url": "https://www.booking.com/hotel/it/a-casa-di-agata-capua.it.html",
+      "booking_path_slug": "a-casa-di-agata-capua",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/a-casa-di-agata-capua.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "a-casa-di-alfonso-malpensa-airport-cardano-al-campo",
+      "nome": "A casa di Alfonso Malpensa Airport",
+      "city": "Cardano al Campo",
+      "booking_url": "https://www.booking.com/hotel/it/a-casa-di-alfonso-malpensa-airport.it.html",
+      "booking_path_slug": "a-casa-di-alfonso-malpensa-airport",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/a-casa-di-alfonso-malpensa-airport.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "a-casa-di-alice-pulsano",
+      "nome": "A CASA DI ALICE",
+      "city": "Pulsano",
+      "booking_url": "https://www.booking.com/hotel/it/a-casa-di-alice-pulsano.it.html",
+      "booking_path_slug": "a-casa-di-alice-pulsano",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/a-casa-di-alice-pulsano.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "a-casa-di-angela-praia-a-mare",
+      "nome": "A Casa di Angela",
+      "city": "Praia a Mare",
+      "booking_url": "https://www.booking.com/hotel/it/a-casa-di-angela-b-amp-b-praia-a-mare.it.html",
+      "booking_path_slug": "a-casa-di-angela-b-amp-b-praia-a-mare",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/a-casa-di-angela-b-amp-b-praia-a-mare.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "a-casa-di-elli-agazzano",
+      "nome": "A casa di Elli",
+      "city": "Agazzano",
+      "booking_url": "https://www.booking.com/hotel/it/a-casa-di-elli-agazzano.it.html",
+      "booking_path_slug": "a-casa-di-elli-agazzano",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/a-casa-di-elli-agazzano.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "a-due-passi-da-aci-sant-antonio",
+      "nome": "A due passi da...",
+      "city": "Aci Sant'Antonio",
+      "booking_url": "https://www.booking.com/hotel/it/a-due-passi-da.it.html",
+      "booking_path_slug": "a-due-passi-da",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/a-due-passi-da.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "a-due-passi-dal-centro-sweet-rooms-agrigento",
+      "nome": "A Due Passi Dal Centro Sweet rooms",
+      "city": "Agrigento",
+      "booking_url": "https://www.booking.com/hotel/it/a-due-passi-dal-centro-sweet-rooms-agrigento.it.html",
+      "booking_path_slug": "a-due-passi-dal-centro-sweet-rooms-agrigento",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/a-due-passi-dal-centro-sweet-rooms-agrigento.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "a-due-passi-dal-mare-reggio-calabria",
+      "nome": "A Due Passi dal Mare",
+      "city": "Reggio Calabria",
+      "booking_url": "https://www.booking.com/hotel/it/a-due-passi-dal-mare-reggio-calabria.it.html",
+      "booking_path_slug": "a-due-passi-dal-mare-reggio-calabria",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/a-due-passi-dal-mare-reggio-calabria.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "a-fior-di-lago-abbadia-lariana",
+      "nome": "A fior di lago",
+      "city": "Abbadia Lariana",
+      "booking_url": "https://www.booking.com/hotel/it/a-fior-di-lago.it.html",
+      "booking_path_slug": "a-fior-di-lago",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/a-fior-di-lago.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "abano-grand-hotel-abano-terme",
+      "nome": "Abano Grand Hotel",
+      "city": "Abano Terme",
+      "booking_url": "https://www.booking.com/hotel/it/abano-grand.it.html",
+      "booking_path_slug": "abano-grand",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/abano-grand.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "adria-bnb-nature-resort-adria",
+      "nome": "Adria bnb Nature Resort",
+      "city": "Adria",
+      "booking_url": "https://www.booking.com/hotel/it/adria-bnb-nature-resort-adria.it.html",
+      "booking_path_slug": "adria-bnb-nature-resort-adria",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/adria-bnb-nature-resort-adria.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "aedes-hotel-astoria-rapallo",
+      "nome": "Aedes Hotel Astoria",
+      "city": "Rapallo",
+      "booking_url": "https://www.booking.com/hotel/it/aedeshotelastoria.it.html",
+      "booking_path_slug": "aedeshotelastoria",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/aedeshotelastoria.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "affittacamere-cigole-acquanegra-sul-chiese",
+      "nome": "Affittacamere Cigole",
+      "city": "Acquanegra sul Chiese",
+      "booking_url": "https://www.booking.com/hotel/it/affittacamere-cigole.it.html",
+      "booking_path_slug": "affittacamere-cigole",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/affittacamere-cigole.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "affittacamere-leonardo-s-agerola-costiera-amalfi-agerola",
+      "nome": "Affittacamere Leonardo's – Agerola | Costiera Amalfitana.",
+      "city": "Agerola",
+      "booking_url": "https://www.booking.com/hotel/it/affittacamere-leonardo-s-agerola-costiera-amalfi-agerola.it.html",
+      "booking_path_slug": "affittacamere-leonardo-s-agerola-costiera-amalfi-agerola",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/affittacamere-leonardo-s-agerola-costiera-amalfi-agerola.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agordo-cerbiatto-agordo",
+      "nome": "Agordo Cerbiatto",
+      "city": "Agordo",
+      "booking_url": "https://www.booking.com/hotel/it/agordo-cerbiatto-agordo.it.html",
+      "booking_path_slug": "agordo-cerbiatto-agordo",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agordo-cerbiatto-agordo.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agordo-suite-agordo",
+      "nome": "Agordo Suite",
+      "city": "Agordo",
+      "booking_url": "https://www.booking.com/hotel/it/agordo-suite-agordo.it.html",
+      "booking_path_slug": "agordo-suite-agordo",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agordo-suite-agordo.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agrigento-bed-agrigento",
+      "nome": "Agrigento Bed",
+      "city": "Agrigento",
+      "booking_url": "https://www.booking.com/hotel/it/agrigento-bed-agrigento.it.html",
+      "booking_path_slug": "agrigento-bed-agrigento",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agrigento-bed-agrigento.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-3-elle-blues-of-rivers-acri",
+      "nome": "Agriturismo 3 Elle Blues of Rivers",
+      "city": "Acri",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-3-elle-blues-of-rivers-acri.it.html",
+      "booking_path_slug": "agriturismo-3-elle-blues-of-rivers-acri",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-3-elle-blues-of-rivers-acri.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-ai-progni-affi",
+      "nome": "Agriturismo \"Ai Progni \"",
+      "city": "Affi",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-ai-progni-affi.it.html",
+      "booking_path_slug": "agriturismo-ai-progni-affi",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-ai-progni-affi.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-antico-frantoio-salmeri-acquedolci",
+      "nome": "Agriturismo Antico Frantoio Salmeri",
+      "city": "Acquedolci",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-antico-frantoio-salmeri-acquedolci.it.html",
+      "booking_path_slug": "agriturismo-antico-frantoio-salmeri-acquedolci",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-antico-frantoio-salmeri-acquedolci.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-aqua-viva-acquaviva-picena",
+      "nome": "Agriturismo Aqua Viva",
+      "city": "Acquaviva Picena",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-aqua-viva-acquaviva-picena.it.html",
+      "booking_path_slug": "agriturismo-aqua-viva-acquaviva-picena",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-aqua-viva-acquaviva-picena.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-c-era-una-volta-agliano-terme-agliano-terme",
+      "nome": "Agriturismo C'Era Una Volta Agliano Terme",
+      "city": "Agliano Terme",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-c-era-una-volta-agliano-terme-agliano-terme.it.html",
+      "booking_path_slug": "agriturismo-c-era-una-volta-agliano-terme-agliano-terme",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-c-era-una-volta-agliano-terme-agliano-terme.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-cascina-magana-agrate-brianza",
+      "nome": "Agriturismo Cascina Magana",
+      "city": "Agrate Brianza",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-cascina-magana-agrate-brianza.it.html",
+      "booking_path_slug": "agriturismo-cascina-magana-agrate-brianza",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-cascina-magana-agrate-brianza.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-ciociaro-il-colle-hotel-ristorante-ceprano",
+      "nome": "\"Agriturismo Ciociaro il Colle\" Hotel Ristorante",
+      "city": "Ceprano",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-ciociaro-quot-il-colle-quot.it.html",
+      "booking_path_slug": "agriturismo-ciociaro-quot-il-colle-quot",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-ciociaro-quot-il-colle-quot.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-cisogna-acuto",
+      "nome": "Agriturismo Cisogna",
+      "city": "Acuto",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-cisogna-acuto.it.html",
+      "booking_path_slug": "agriturismo-cisogna-acuto",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-cisogna-acuto.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-corte-aragonese-adrano",
+      "nome": "Agriturismo Corte Aragonese",
+      "city": "Adrano",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-corte-aragonese-adrano.it.html",
+      "booking_path_slug": "agriturismo-corte-aragonese-adrano",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-corte-aragonese-adrano.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-corte-d-acqua-padova",
+      "nome": "Agriturismo Corte d'acqua",
+      "city": "Abano Terme",
+      "booking_url": "https://www.booking.com/hotel/it/corte-d-39-acqua.html",
+      "booking_path_slug": "corte-d-39-acqua",
+      "issue": "slug_path_mismatch",
+      "mismatch": true,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/corte-d-39-acqua.html"
+      },
+      "serper_suggested": "serper_error:Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+    },
+    {
+      "slug": "agriturismo-costa-dei-platani-acqui-terme",
+      "nome": "Agriturismo - Costa dei Platani",
+      "city": "Acqui Terme",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-costa-dei-platani-acqui-terme.it.html",
+      "booking_path_slug": "agriturismo-costa-dei-platani-acqui-terme",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-costa-dei-platani-acqui-terme.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-dacapo-agliano-terme",
+      "nome": "Agriturismo Dacapo",
+      "city": "Agliano Terme",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-dacapo-agliano-terme.it.html",
+      "booking_path_slug": "agriturismo-dacapo-agliano-terme",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-dacapo-agliano-terme.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-grammelot-adrara-san-martino",
+      "nome": "Agriturismo Grammelot",
+      "city": "Adrara San Martino",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-grammelot-adrara-san-martino.it.html",
+      "booking_path_slug": "agriturismo-grammelot-adrara-san-martino",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-grammelot-adrara-san-martino.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-i-leprotti-abbiategrasso",
+      "nome": "Agriturismo i Leprotti",
+      "city": "Abbiategrasso",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-i-leprotti.it.html",
+      "booking_path_slug": "agriturismo-i-leprotti",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-i-leprotti.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-il-muto-di-gallura-aggius",
+      "nome": "Agriturismo Il Muto di Gallura",
+      "city": "Aggius",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-il-muto-di-gallura-aggius.it.html",
+      "booking_path_slug": "agriturismo-il-muto-di-gallura-aggius",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-il-muto-di-gallura-aggius.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-la-valle-degli-ulivi-nebrodi-acquedolci",
+      "nome": "Agriturismo La Valle degli Ulivi | Nebrodi",
+      "city": "Acquedolci",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-la-valle-degli-ulivi-nebrodi-acquedolci.it.html",
+      "booking_path_slug": "agriturismo-la-valle-degli-ulivi-nebrodi-acquedolci",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-la-valle-degli-ulivi-nebrodi-acquedolci.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-le-giustizie-agliano-terme",
+      "nome": "Agriturismo “Le Giustizie”",
+      "city": "Agliano Terme",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-le-giustizie-agliano-terme.it.html",
+      "booking_path_slug": "agriturismo-le-giustizie-agliano-terme",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-le-giustizie-agliano-terme.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-le-valli-acuto",
+      "nome": "Agriturismo Le Valli",
+      "city": "Acuto",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-le-valli-acuto.it.html",
+      "booking_path_slug": "agriturismo-le-valli-acuto",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-le-valli-acuto.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-lu-nodu-trinita-d-aglutu-e-vignola-aglientu",
+      "nome": "Agriturismo Lu Nodu - Trinita d'Aglutu e Vignola",
+      "city": "Aglientu",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-lu-nodu-trinita-d-aglutu-e-vignola-aglientu.it.html",
+      "booking_path_slug": "agriturismo-lu-nodu-trinita-d-aglutu-e-vignola-aglientu",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-lu-nodu-trinita-d-aglutu-e-vignola-aglientu.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-lu-stabbiacciu-aglientu",
+      "nome": "Agriturismo Lu Stabbiacciu",
+      "city": "Aglientu",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-lu-stabbiacciu-aglientu.it.html",
+      "booking_path_slug": "agriturismo-lu-stabbiacciu-aglientu",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-lu-stabbiacciu-aglientu.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-masseria-santa-lucia-agnone",
+      "nome": "Agriturismo Masseria Santa Lucia",
+      "city": "Agnone",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-masseria-santa-lucia-agnone.it.html",
+      "booking_path_slug": "agriturismo-masseria-santa-lucia-agnone",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-masseria-santa-lucia-agnone.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-podernuovo-acquapendente-acquapendente",
+      "nome": "Agriturismo Podernuovo Acquapendente",
+      "city": "Acquapendente",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-podernuovo-acquapendente.it.html",
+      "booking_path_slug": "agriturismo-podernuovo-acquapendente",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-podernuovo-acquapendente.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-punta-san-lazzaro-agerola",
+      "nome": "Agriturismo Punta San Lazzaro",
+      "city": "Agerola",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-punta-san-lazzaro-agerola.it.html",
+      "booking_path_slug": "agriturismo-punta-san-lazzaro-agerola",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-punta-san-lazzaro-agerola.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-riondel-affi",
+      "nome": "Agriturismo Riondel",
+      "city": "Affi",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-riondel-affi.it.html",
+      "booking_path_slug": "agriturismo-riondel-affi",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-riondel-affi.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-saliceto-agliana",
+      "nome": "Agriturismo Saliceto",
+      "city": "Agliana",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-saliceto-agliana.it.html",
+      "booking_path_slug": "agriturismo-saliceto-agliana",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-saliceto-agliana.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-vecchio-torchio-agliano-terme",
+      "nome": "Agriturismo Vecchio Torchio",
+      "city": "Agliano Terme",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-vecchio-torchio-agliano-terme.it.html",
+      "booking_path_slug": "agriturismo-vecchio-torchio-agliano-terme",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-vecchio-torchio-agliano-terme.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-villa-ortoleva-acquedolci",
+      "nome": "Agriturismo Villa Ortoleva",
+      "city": "Acquedolci",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-villa-ortoleva-acquedolci.it.html",
+      "booking_path_slug": "agriturismo-villa-ortoleva-acquedolci",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-villa-ortoleva-acquedolci.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "agriturismo-zennare-agna",
+      "nome": "Agriturismo Zennare",
+      "city": "Agna",
+      "booking_url": "https://www.booking.com/hotel/it/agriturismo-zennare-agna.it.html",
+      "booking_path_slug": "agriturismo-zennare-agna",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/agriturismo-zennare-agna.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "ai-palmenti-b-b-adelfia",
+      "nome": "AI PALMENTI B&B",
+      "city": "Adelfia",
+      "booking_url": "https://www.booking.com/hotel/it/ai-palmenti-b-b-adelfia.it.html",
+      "booking_path_slug": "ai-palmenti-b-b-adelfia",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/ai-palmenti-b-b-adelfia.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "al-capri-suite-capri",
+      "nome": "Al Capri Suite",
+      "city": "Capri",
+      "booking_url": "https://www.booking.com/hotel/it/al-capri-suite-isola-di-capri.it.html",
+      "booking_path_slug": "al-capri-suite-isola-di-capri",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/al-capri-suite-isola-di-capri.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "al-lago-adro",
+      "nome": "Al Lago",
+      "city": "Adro",
+      "booking_url": "https://www.booking.com/hotel/it/al-lago-adro.it.html",
+      "booking_path_slug": "al-lago-adro",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/al-lago-adro.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "al-maha-a-luxury-collection-desert-resort-spa-dubai-murquab",
+      "nome": "Al Maha, a Luxury Collection Desert Resort & Spa, Dubai",
+      "city": "Murquab",
+      "booking_url": "https://www.booking.com/hotel/ae/al-maha-a-luxury-collection-desert-resort-and-spa.it.html",
+      "booking_path_slug": "al-maha-a-luxury-collection-desert-resort-and-spa",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/ae/al-maha-a-luxury-collection-desert-resort-and-spa.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "al-rost-b-b-agra",
+      "nome": "Al Rost B&B",
+      "city": "Agra",
+      "booking_url": "https://www.booking.com/hotel/it/al-rost-b-b-agra.it.html",
+      "booking_path_slug": "al-rost-b-b-agra",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/al-rost-b-b-agra.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "al-settimo-cielo-acquaviva-collecroce",
+      "nome": "Al Settimo Cielo",
+      "city": "Acquaviva Collecroce",
+      "booking_url": "https://www.booking.com/hotel/it/al-settimo-cielo.it.html",
+      "booking_path_slug": "al-settimo-cielo",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/al-settimo-cielo.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "albergo-3-stelle-a-roma-in-zona-stazione-termini-roma",
+      "nome": "Albergo 3 stelle a Roma in zona Stazione Termini",
+      "city": "Roma",
+      "booking_url": "https://www.booking.com/hotel/it/termini.it.html",
+      "booking_path_slug": "termini",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/termini.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "albergo-bucaneve-pre-saint-didier",
+      "nome": "Albergo Bucaneve",
+      "city": "Prè-Saint-Didier",
+      "booking_url": "https://www.booking.com/hotel/it/albergo-bucaneve-pre-saint-didier.it.html",
+      "booking_path_slug": "albergo-bucaneve-pre-saint-didier",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/albergo-bucaneve-pre-saint-didier.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "albergo-canazei",
+      "nome": "Albergo Canazei",
+      "city": "Canazei",
+      "booking_url": "https://www.booking.com/hotel/it/albergo-canazei.it.html",
+      "booking_path_slug": "albergo-canazei",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/albergo-canazei.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "albergo-diffuso-borgo-delle-fonti-acquaviva-collecroce",
+      "nome": "Albergo Diffuso \"Borgo delle Fonti\"",
+      "city": "Acquaviva Collecroce",
+      "booking_url": "https://www.booking.com/hotel/it/borgo-delle-fonti-acquaviva-collecroce.it.html",
+      "booking_path_slug": "borgo-delle-fonti-acquaviva-collecroce",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/borgo-delle-fonti-acquaviva-collecroce.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "albergo-du-tunnel-courmayeur",
+      "nome": "Albergo du Tunnel",
+      "city": "Courmayeur",
+      "booking_url": "https://www.booking.com/hotel/it/albergo-du-tunnel.it.html",
+      "booking_path_slug": "albergo-du-tunnel",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/albergo-du-tunnel.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "albergo-firenze",
+      "nome": "Albergo Firenze",
+      "city": "Firenze",
+      "booking_url": "https://www.booking.com/hotel/it/albergo-firenze.it.html",
+      "booking_path_slug": "albergo-firenze",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/albergo-firenze.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "albergo-generale-cantore-monte-amiata-arcidosso",
+      "nome": "Albergo Generale Cantore - Monte Amiata -",
+      "city": "Abbadia San Salvatore",
+      "booking_url": "https://www.booking.com/hotel/it/albergo-generale-cantore-monte-amiata.it.html",
+      "booking_path_slug": "albergo-generale-cantore-monte-amiata",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/albergo-generale-cantore-monte-amiata.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "albergo-giulia-gonzaga-acquanegra-sul-chiese",
+      "nome": "Albergo Giulia Gonzaga",
+      "city": "Acquanegra sul Chiese",
+      "booking_url": "https://www.booking.com/hotel/it/giulia-gonzaga.it.html",
+      "booking_path_slug": "giulia-gonzaga",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/giulia-gonzaga.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "albergo-italia-agnone",
+      "nome": "Albergo Italia",
+      "city": "Agnone",
+      "booking_url": "https://www.booking.com/hotel/it/albergo-italia-agnone.it.html",
+      "booking_path_slug": "albergo-italia-agnone",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/albergo-italia-agnone.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "albergo-la-brenva-courmayeur",
+      "nome": "Albergo La Brenva",
+      "city": "Courmayeur",
+      "booking_url": "https://www.booking.com/hotel/it/albergo-la-brenva.it.html",
+      "booking_path_slug": "albergo-la-brenva",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/albergo-la-brenva.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "albergo-la-bussola-abbadia-san-salvatore",
+      "nome": "Albergo La Bussola",
+      "city": "Abbadia San Salvatore",
+      "booking_url": "https://www.booking.com/hotel/it/albergo-la-bussola.it.html",
+      "booking_path_slug": "albergo-la-bussola",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/albergo-la-bussola.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "albergo-la-bussola-agliana",
+      "nome": "Albergo La Bussola",
+      "city": "Agliana",
+      "booking_url": "https://www.booking.com/hotel/it/albergo-la-bussola-agliana.it.html",
+      "booking_path_slug": "albergo-la-bussola-agliana",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/albergo-la-bussola-agliana.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "albergo-leon-d-oro-acqualagna",
+      "nome": "Albergo Leon D'Oro",
+      "city": "Acqualagna",
+      "booking_url": "https://www.booking.com/hotel/it/albergo-leon-d-39-oro-maniago.it.html",
+      "booking_path_slug": "albergo-leon-d-39-oro-maniago",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/albergo-leon-d-39-oro-maniago.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "albergo-mazzanti-verona-2",
+      "nome": "Albergo Mazzanti",
+      "city": "Verona",
+      "booking_url": "https://www.booking.com/hotel/it/albergo-mazzanti.it.html",
+      "booking_path_slug": "albergo-mazzanti",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/albergo-mazzanti.it.html"
+      },
+      "serper_suggested": null
+    },
+    {
+      "slug": "albergo-minuetto-adria",
+      "nome": "Albergo Minuetto",
+      "city": "Adria",
+      "booking_url": "https://www.booking.com/hotel/it/albergo-minuetto.it.html",
+      "booking_path_slug": "albergo-minuetto",
+      "issue": "probe_inconclusive",
+      "mismatch": false,
+      "probe": {
+        "status": "inconclusive",
+        "http": 202,
+        "finalUrl": "https://www.booking.com/hotel/it/albergo-minuetto.it.html"
+      },
+      "serper_suggested": null
+    }
+  ]
+}
