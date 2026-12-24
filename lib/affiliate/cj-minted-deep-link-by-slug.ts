@@ -1894,4 +1894,14 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmonte-carlo-bay.it.html&sid=bookinghotelsdrop",
   "le-meridien-beach-plaza-monte-carlo":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Flemeridienbeachplaza.it.html&sid=bookinghotelsdrop",
+  "columbus-hotel-monte-carlo-curio-collection-by-hilton-monte-carlo":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fcolumbus-monaco.it.html&sid=bookinghotelsdrop",
+  "ambassador-monaco-monte-carlo":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fambassador-monaco.it.html&sid=bookinghotelsdrop",
+  "novotel-monte-carlo":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmonte-carlo-3.it.html&sid=bookinghotelsdrop",
+  "monaco-monte-carlo-formula-one-monte-carlo":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmonaco-monte-carlo-formula-one-prime-luxury.it.html&sid=bookinghotelsdrop",
+  "monaco-premium-suites-monte-carlo":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmonaco-premium-suites.it.html&sid=bookinghotelsdrop",
 };

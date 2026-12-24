@@ -1,0 +1,118 @@
+{
+  "label": "monte-carlo-user-dec24-batch2",
+  "city": "Monte Carlo",
+  "target": 5,
+  "source": "user_booking_urls",
+  "hotels": [
+    {
+      "name": "Columbus Hotel Monte-Carlo, Curio Collection by Hilton",
+      "city": "Monte Carlo",
+      "zone": "Monte Carlo",
+      "booking_com_url": "https://www.booking.com/hotel/mc/columbus-monaco.it.html",
+      "address": "23 Avenue Des Papalins, Monte Carlo, Monaco",
+      "confirmed_amenities": [
+        "piscina esterna",
+        "parcheggio con valet",
+        "ricarica EV",
+        "animali ammessi"
+      ],
+      "photo_urls": [],
+      "latitude": 43.7275494,
+      "longitude": 7.4200205,
+      "website": "https://www.hilton.com/en/hotels/ncecoqq-columbus-hotel-monte-carlo/?SEO_id=GMB-EMEA-QQ-NCECOQQ",
+      "place_id": "ChIJ2SPK34jCzRIR9Adfyg5mVUk",
+      "description": "Il Columbus Hotel Monte-Carlo, Curio Collection by Hilton si trova in 23 Avenue Des Papalins, Monte Carlo, Monaco, coordinate GPS 43.7275494, 7.4200205. Hotel Hilton Curio nel Principato con piscina all'aperto riscaldata e zona acqua bassa, a circa 1,5 km dal Palazzo di Monaco e collegamenti verso Nizza e la Costa Azzurra. Scheda HotelsDrop con deep link CJ verso Booking.com e confronto senza commissioni per il viaggiatore sul marketplace.\n\nParcheggio coperto con valet e ricarica EV, animali ammessi su richiesta. Camere contemporanee per vacanze urbane o soggiorni di lavoro tra porto e giardini esotici. Completa la prenotazione tramite il CTA «Viaggia sereno, prenota con Booking.com» con url property verificato e assistenza Booking sul viaggio.",
+      "description_en": "Columbus Hotel Monte-Carlo, Curio Collection by Hilton is at 23 Avenue Des Papalins, Monte Carlo, Monaco, GPS coordinates 43.7275494, 7.4200205. A Hilton Curio property in the Principality with a heated outdoor pool and shallow area, about 1.5 km from the Prince's Palace with links to Nice and the French Riviera. HotelsDrop listing with a CJ deep link to Booking.com and no traveller commission on the marketplace quote.\n\nCovered valet parking with EV charging; pets allowed on request. Contemporary rooms for city breaks or business near the port and exotic gardens. Book via the HotelsDrop Booking partner CTA with verified property url and Booking reservation support.",
+      "imported": true,
+      "slug": "columbus-hotel-monte-carlo-curio-collection-by-hilton-monte-carlo"
+    },
+    {
+      "name": "Ambassador-Monaco",
+      "city": "Monte Carlo",
+      "zone": "Monte Carlo",
+      "booking_com_url": "https://www.booking.com/hotel/mc/ambassador-monaco.it.html",
+      "address": "10 Avenue Prince Pierre, Monte Carlo, Monaco",
+      "confirmed_amenities": [
+        "ristorante",
+        "bar",
+        "colazione a buffet",
+        "parcheggio",
+        "ricarica EV"
+      ],
+      "photo_urls": [],
+      "latitude": 43.7329145,
+      "longitude": 7.417962600000001,
+      "website": "http://www.ambassadormonaco.com/",
+      "place_id": "ChIJyYezF43CzRIRtE8qDS4ojd4",
+      "description": "L'Ambassador-Monaco si trova in 10 Avenue Prince Pierre, Monte Carlo, Monaco, coordinate GPS 43.7329145, 7.417962600000001. Hotel nel cuore del Principato con pizzeria interna di cucina italiana, bar e colazione a buffet, Port Hercule a circa 850 metri. Pubblicato su HotelsDrop per confrontare offerte dirette e prenotazione partner su Booking con URL mc/ pulito. Il profilo HotelsDrop collega hub Monte Carlo, schede correlate e canale Booking partner per un confronto trasparente prima della conferma.\n\nParcheggio coperto con ricarica EV; check-in 14:00–00:00 e check-out entro le 11:00. Ideale per weekend monegaschi tra yacht club, Casinò e passeggiate sul porto. Il link CJ mintato dalle API punta alla scheda Booking ufficiale dell'Ambassador-Monaco. Il profilo HotelsDrop collega hub Monte Carlo, schede correlate e canale Booking partner per un confronto trasparente prima della conferma.",
+      "description_en": "Ambassador-Monaco is at 10 Avenue Prince Pierre, Monte Carlo, Monaco, GPS coordinates 43.7329145, 7.417962600000001. A Principality hotel with an Italian pizzeria, bar and buffet breakfast, Port Hercule about 850 m away. Listed on HotelsDrop to compare direct intent and Booking partner checkout with a clean mc/ property URL.\n\nCovered parking with EV charging; check-in 2:00 p.m.–midnight and check-out by 11:00 a.m. Suited to Monaco weekends between the yacht club, Casino and harbour walks. The CJ API-minted link targets the official Ambassador-Monaco Booking page.",
+      "imported": true,
+      "slug": "ambassador-monaco-monte-carlo"
+    },
+    {
+      "name": "Novotel Monte-Carlo",
+      "city": "Monte Carlo",
+      "zone": "Monte Carlo City Centre",
+      "booking_com_url": "https://www.booking.com/hotel/mc/monte-carlo-3.it.html",
+      "address": "16 Bld Princesse Charlotte, Monte Carlo City Centre, Monaco",
+      "confirmed_amenities": [
+        "piscina esterna",
+        "sauna",
+        "palestra",
+        "bar",
+        "parcheggio"
+      ],
+      "photo_urls": [],
+      "latitude": 43.738962699999995,
+      "longitude": 7.4217979,
+      "website": "https://www.novotelmontecarlo.com/",
+      "place_id": "ChIJw2fiKIrCzRIRbo9gF_D98Eg",
+      "description": "Il Novotel Monte-Carlo si trova in 16 Bld Princesse Charlotte, Monte Carlo City Centre, Monaco, coordinate GPS 43.738962699999995, 7.4217979. A 600 metri dal Casinò di Monte Carlo nel city centre, catena Novotel con piscina all'aperto e zona acqua bassa, sauna, palestra e bar Azzurra. Scheda indexabile su HotelsDrop con CTA affiliate CJ property-specific. Il profilo HotelsDrop collega hub Monte Carlo, schede correlate e canale Booking partner per un confronto trasparente prima della conferma.\n\nParcheggio convenzionato The Roqueville con ricarica EV; camere family-friendly e business. Il soggiorno unisce comfort mid-scale e accesso a bus navetta, shopping e Grand Prix. Prenota su Booking.com tramite deep link partner sul profilo HotelsDrop. Il profilo HotelsDrop collega hub Monte Carlo, schede correlate e canale Booking partner per un confronto trasparente prima della conferma.",
+      "description_en": "Novotel Monte-Carlo is at 16 Bld Princesse Charlotte, Monte Carlo City Centre, Monaco, GPS coordinates 43.738962699999995, 7.4217979. About 600 m from Monte Carlo Casino in the city centre, a Novotel with outdoor pool and shallow area, sauna, gym and Azzurra bar. Indexable HotelsDrop listing with a property-specific CJ affiliate CTA.\n\nThe Roqueville partner parking with EV charging; family-friendly and business rooms. Combines mid-scale comfort with shuttle access, shopping and Grand Prix season. Book on Booking.com via the partner deep link on the HotelsDrop profile.",
+      "imported": true,
+      "slug": "novotel-monte-carlo"
+    },
+    {
+      "name": "Monaco Monte-Carlo Formula One",
+      "city": "Monte Carlo",
+      "zone": "Monte Carlo",
+      "booking_com_url": "https://www.booking.com/hotel/mc/monaco-monte-carlo-formula-one-prime-luxury.it.html",
+      "address": "27 Boulevard Albert 1er, Monte Carlo, Monaco",
+      "confirmed_amenities": [
+        "piscina",
+        "idromassaggio",
+        "sauna",
+        "vista mare"
+      ],
+      "photo_urls": [],
+      "latitude": 43.7341516,
+      "longitude": 7.421746400000001,
+      "website": "https://acm.mc/en/",
+      "place_id": "ChIJf7zZWwDDzRIRnsiqeeeFPMI",
+      "description": "Il Monaco Monte-Carlo Formula One si trova in 27 Boulevard Albert 1er, Monte Carlo, Monaco, coordinate GPS 43.7341516, 7.421746400000001. B&B e struttura privata Prime Luxury a 500 metri dal centro, con piscina scoperta riscaldata di acqua salata, vasca idromassaggio, sauna e viste mare o città. Inserito su HotelsDrop con link Booking partner verificato per il Grand Prix e soggiorni brevi. Il profilo HotelsDrop collega hub Monte Carlo, schede correlate e canale Booking partner per un confronto trasparente prima della conferma.\n\nCheck-in 17:00–23:30 e check-out entro le 09:00; atmosfera boutique per appassionati F1 e coppie. Il CTA HotelsDrop usa clickUrl CJ reale e url= verso la pagina mc/monaco-monte-carlo-formula-one-prime-luxury su Booking. Il profilo HotelsDrop collega hub Monte Carlo, schede correlate e canale Booking partner per un confronto trasparente prima della conferma.",
+      "description_en": "Monaco Monte-Carlo Formula One is at 27 Boulevard Albert 1er, Monte Carlo, Monaco, GPS coordinates 43.7341516, 7.421746400000001. A Prime Luxury B&B/private stay 500 m from downtown with heated outdoor saltwater pool, hot tub, sauna and sea or city views. On HotelsDrop with verified Booking partner link for Grand Prix weekends and short breaks.\n\nCheck-in 5:00 p.m.–11:30 p.m. and check-out by 9:00 a.m.; boutique feel for F1 fans and couples. The HotelsDrop CTA uses a real CJ clickUrl and url= to the mc/formula-one property on Booking.",
+      "imported": true,
+      "slug": "monaco-monte-carlo-formula-one-monte-carlo"
+    },
+    {
+      "name": "Monaco Premium Suites",
+      "city": "Monte Carlo",
+      "zone": "Monte Carlo",
+      "booking_com_url": "https://www.booking.com/hotel/mc/monaco-premium-suites.it.html",
+      "address": "5 Boulevard du General Leclerc, Monte Carlo, Monaco",
+      "confirmed_amenities": [
+        "angolo cottura",
+        "parcheggio",
+        "ricarica EV"
+      ],
+      "photo_urls": [],
+      "latitude": 43.7420391,
+      "longitude": 7.425862099999999,
+      "place_id": "ChIJr1k0NQDDzRIRjjaMwxFedT0",
+      "description": "Il Monaco Premium Suites si trova in 5 Boulevard du General Leclerc, Monte Carlo, Monaco, coordinate GPS 43.7420391, 7.425862099999999. Appartamenti e suite a 200 metri dal centro di Monte Carlo con angolo cottura privato, parcheggio coperto e ricarica EV. Scheda HotelsDrop per confronto diretto e checkout Booking tramite deep link CJ mintato dalle API. Il profilo HotelsDrop collega hub Monte Carlo, schede correlate e canale Booking partner per un confronto trasparente prima della conferma.\n\nIdeale per soggiorni più lunghi, famiglie o gruppi tra Casinò e Larvotto; check-in dalle 15:00 e check-out fino alle 11:30. Completa sulla scheda Booking ufficiale mc/monaco-premium-suites con assistenza partner sul CTA HotelsDrop. Il profilo HotelsDrop collega hub Monte Carlo, schede correlate e canale Booking partner per un confronto trasparente prima della conferma.",
+      "description_en": "Monaco Premium Suites is at 5 Boulevard du General Leclerc, Monte Carlo, Monaco, GPS coordinates 43.7420391, 7.425862099999999. Apartments and suites 200 m from downtown Monte Carlo with private kitchenettes, covered parking and EV charging. HotelsDrop listing for direct comparison and Booking checkout via CJ API-minted deep link.\n\nSuited to longer stays, families or groups between the Casino and Larvotto; check-in from 3:00 p.m. and check-out until 11:30 a.m. Finish on the official mc/monaco-premium-suites Booking page with partner support on the HotelsDrop CTA.",
+      "imported": true,
+      "slug": "monaco-premium-suites-monte-carlo"
+    }
+  ]
+}
