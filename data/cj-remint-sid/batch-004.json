@@ -1,0 +1,513 @@
+{
+  "batch": "batch-004",
+  "offset": 300,
+  "limit": 100,
+  "preflight": true,
+  "audit_file": null,
+  "started_at": "2026-12-24T21:32:13.043Z",
+  "slugs": [
+    {
+      "slug": "hotel-regina-cristina-capri",
+      "cj_sid": "hotel-regina-cristina-capri",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-regina-elena-santa-margherita-ligure",
+      "cj_sid": "hotel-regina-elena-santa-margherita-ligure",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-repubblica-hotel-roma-italia-prenota-ora-2026-prez-roma",
+      "cj_sid": "hotel-repubblica-hotel-roma-italia-prenota-ora-2026-prez-roma",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-residence-isotta-agrate-conturbia",
+      "cj_sid": "hotel-residence-isotta-agrate-conturbia",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-richard-agliana-pt-beautiful-bedrooms-agliana",
+      "cj_sid": "hotel-richard-agliana-pt-beautiful-bedrooms-agliana",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-ristorante-casa-del-gourmet-agnana-calabra",
+      "cj_sid": "hotel-ristorante-casa-del-gourmet-agnana-calabra",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-ristorante-miramare-agnana-calabra",
+      "cj_sid": "hotel-ristorante-miramare-agnana-calabra",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-ristorante-miranda-adrara-san-rocco",
+      "cj_sid": "hotel-ristorante-miranda-adrara-san-rocco",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-ristorante-panama-africo",
+      "cj_sid": "hotel-ristorante-panama-africo",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-ristorante-pasticceria-stella-alpina-agordo",
+      "cj_sid": "hotel-ristorante-pasticceria-stella-alpina-agordo",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-ristorante-pizzeria-la-sorgente-aglientu",
+      "cj_sid": "hotel-ristorante-pizzeria-la-sorgente-aglientu",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-ristorante-stellamiata-abbadia-san-salvatore",
+      "cj_sid": "hotel-ristorante-stellamiata-abbadia-san-salvatore",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-rodian-acquappesa",
+      "cj_sid": "hotel-rodian-acquappesa",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-roma-testaccio-in-the-heart-of-authentic-rome-roma",
+      "cj_sid": "hotel-roma-testaccio-in-the-heart-of-authentic-rome-roma",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-roma-vaticano-boutique-hotel-nel-cuore-di-roma",
+      "cj_sid": "hotel-roma-vaticano-boutique-hotel-nel-cuore-di-roma",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-romantica-roma",
+      "cj_sid": "hotel-romantica-roma",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-royal-continental-napoli",
+      "cj_sid": "hotel-royal-continental-napoli",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-sacher-wien-vienna",
+      "cj_sid": "hotel-sacher-wien-vienna",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-san-carlo-torino",
+      "cj_sid": "hotel-san-carlo-torino",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-san-donato-bologna-centro-bologna",
+      "cj_sid": "hotel-san-donato-bologna-centro-bologna",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-san-felice-a-bologna-hotel-san-felice-3-stelle-in-bologna",
+      "cj_sid": "hotel-san-felice-a-bologna-hotel-san-felice-3-stelle-in-bologna",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-san-giovanni-roma",
+      "cj_sid": "hotel-san-giovanni-roma",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-san-giuliano-accettura",
+      "cj_sid": "hotel-san-giuliano-accettura",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-san-marco-gubbio",
+      "cj_sid": "hotel-san-marco-gubbio",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-san-martino-san-martino-di-castrozza",
+      "cj_sid": "hotel-san-martino-san-martino-di-castrozza",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-san-michele-anacapri",
+      "cj_sid": "hotel-san-michele-anacapri",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-san-pietro-napoli",
+      "cj_sid": "hotel-san-pietro-napoli",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-san-pietro-verona",
+      "cj_sid": "hotel-san-pietro-verona",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-sanpi-milano",
+      "cj_sid": "hotel-sanpi-milano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-sant-ambrogio-milano",
+      "cj_sid": "hotel-sant-ambrogio-milano",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-sant-orsola-bologna",
+      "cj_sid": "hotel-sant-orsola-bologna",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-santa-croce-firenze-2",
+      "cj_sid": "hotel-santa-croce-firenze-2",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-santa-maria-aglientu",
+      "cj_sid": "hotel-santa-maria-aglientu",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-saturno-lido-di-jesolo",
+      "cj_sid": "hotel-saturno-lido-di-jesolo",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-savoia-therm-spa-abano-terme",
+      "cj_sid": "hotel-savoia-therm-spa-abano-terme",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-serena-roma",
+      "cj_sid": "hotel-serena-roma",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-smeraldo-terme-abano-terme",
+      "cj_sid": "hotel-smeraldo-terme-abano-terme",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-sole-roma",
+      "cj_sid": "hotel-sole-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-spinale-madonna-di-campiglio",
+      "cj_sid": "hotel-spinale-madonna-di-campiglio",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-sporting-agordo",
+      "cj_sid": "hotel-sporting-agordo",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-stella-d-italia-adria",
+      "cj_sid": "hotel-stella-d-italia-adria",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-svizzero-courmayeur",
+      "cj_sid": "hotel-svizzero-courmayeur",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-syrene-capri",
+      "cj_sid": "hotel-syrene-capri",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-tania-acri",
+      "cj_sid": "hotel-tania-acri",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-taschenbergpalais-kempinski-dresden",
+      "cj_sid": "hotel-taschenbergpalais-kempinski-dresden",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-tavernier-courmayeur",
+      "cj_sid": "hotel-tavernier-courmayeur",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-terme-belvedere-abano-terme",
+      "cj_sid": "hotel-terme-belvedere-abano-terme",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-terme-firenze-abano-terme",
+      "cj_sid": "hotel-terme-firenze-abano-terme",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-terme-formentin-abano-terme",
+      "cj_sid": "hotel-terme-formentin-abano-terme",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-terme-internazionale-abano-terme",
+      "cj_sid": "hotel-terme-internazionale-abano-terme",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-terme-metropole-abano-terme",
+      "cj_sid": "hotel-terme-metropole-abano-terme",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-terme-milano-abano-terme",
+      "cj_sid": "hotel-terme-milano-abano-terme",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-terme-patria-abano-terme",
+      "cj_sid": "hotel-terme-patria-abano-terme",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-terme-salus-abano-terme",
+      "cj_sid": "hotel-terme-salus-abano-terme",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-terme-venezia-abano-terme",
+      "cj_sid": "hotel-terme-venezia-abano-terme",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-terminal-roma",
+      "cj_sid": "hotel-terminal-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-tessarin-adria",
+      "cj_sid": "hotel-tessarin-adria",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-the-square-milano-duomo-milano",
+      "cj_sid": "hotel-the-square-milano-duomo-milano",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-toledo-napoli",
+      "cj_sid": "hotel-toledo-napoli",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-torrione-reggio-calabria",
+      "cj_sid": "hotel-torrione-reggio-calabria",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-touring-livigno",
+      "cj_sid": "hotel-touring-livigno",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-trastevere-rome-roma",
+      "cj_sid": "hotel-trastevere-rome-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-tre-monti-acciano",
+      "cj_sid": "hotel-tre-monti-acciano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-triana-courmayeur",
+      "cj_sid": "hotel-triana-courmayeur",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-unicorno-firenze-2",
+      "cj_sid": "hotel-unicorno-firenze-2",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-universo-pre-saint-didier",
+      "cj_sid": "hotel-universo-pre-saint-didier",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-val-selva-di-val-gardena",
+      "cj_sid": "hotel-val-selva-di-val-gardena",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-valentino-acqui-terme-acqui-terme",
+      "cj_sid": "hotel-valentino-acqui-terme-acqui-terme",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-vallee-blanche-courmayeur",
+      "cj_sid": "hotel-vallee-blanche-courmayeur",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-verona-centro-verona",
+      "cj_sid": "hotel-verona-centro-verona",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-vicino-a-campo-de-fiori-roma-offerte-incredibili-roma",
+      "cj_sid": "hotel-vicino-a-campo-de-fiori-roma-offerte-incredibili-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-victoria-torino",
+      "cj_sid": "hotel-victoria-torino",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-villa-imperina-agordo",
+      "cj_sid": "hotel-villa-imperina-agordo",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-vintage-milano-centrale-milano",
+      "cj_sid": "hotel-vintage-milano-centrale-milano",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-vitruvio-by-cp-hotels-milano",
+      "cj_sid": "hotel-vitruvio-by-cp-hotels-milano",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-vittoria-courmayeur",
+      "cj_sid": "hotel-vittoria-courmayeur",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-weber-ambassador-capri",
+      "cj_sid": "hotel-weber-ambassador-capri",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-windsor-milano",
+      "cj_sid": "hotel-windsor-milano",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "house-sabbioneta-acquanegra-sul-chiese",
+      "cj_sid": "house-sabbioneta-acquanegra-sul-chiese",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "https-www-sanremoroma-com-it-hotel-3-stelle-roma",
+      "cj_sid": "https-www-sanremoroma-com-it-hotel-3-stelle-roma",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hydria-guest-house-art-gallery-acquaviva-delle-fonti",
+      "cj_sid": "hydria-guest-house-art-gallery-acquaviva-delle-fonti",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "i-galli-bed-and-breakfast-agazzano",
+      "cj_sid": "i-galli-bed-and-breakfast-agazzano",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "ibis-milano-fiera-milano",
+      "cj_sid": "ibis-milano-fiera-milano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "ih-hotels-milano-ambasciatori-milano",
+      "cj_sid": "ih-hotels-milano-ambasciatori-milano",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "ih-hotels-milano-centrale-milano",
+      "cj_sid": "ih-hotels-milano-centrale-milano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "il-borgo-agerola",
+      "cj_sid": "il-borgo-agerola",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "il-casato-dimore-storiche-scilla",
+      "cj_sid": "il-casato-dimore-storiche-scilla",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "il-feudo-di-agnadello-hotel-eventi-agnadello",
+      "cj_sid": "il-feudo-di-agnadello-hotel-eventi-agnadello",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "il-filo-rosso-b-b-padova",
+      "cj_sid": "il-filo-rosso-b-b-padova",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "il-giardino-dei-templi-agrigento",
+      "cj_sid": "il-giardino-dei-templi-agrigento",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "il-giardino-segreto-agra",
+      "cj_sid": "il-giardino-segreto-agra",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "il-mirto-appartamenti-ac-e-wifi-gallura-aglientu",
+      "cj_sid": "il-mirto-appartamenti-ac-e-wifi-gallura-aglientu",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "il-pigno-affi",
+      "cj_sid": "il-pigno-affi",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "il-rifugio-adelfia",
+      "cj_sid": "il-rifugio-adelfia",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "il-salice-b-b-agrate-conturbia",
+      "cj_sid": "il-salice-b-b-agrate-conturbia",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "il-sambuco-innamorato-country-house-acqui-terme",
+      "cj_sid": "il-sambuco-innamorato-country-house-acqui-terme",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "il-teatro-alloggio-turistico-acquapendente",
+      "cj_sid": "il-teatro-alloggio-turistico-acquapendente",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "il-vecchio-sentiero-acireale",
+      "cj_sid": "il-vecchio-sentiero-acireale",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "il-vigneto-di-nonno-pietro-fraz-pianillo-agerola",
+      "cj_sid": "il-vigneto-di-nonno-pietro-fraz-pianillo-agerola",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "imperiale-palace-santa-margherita-ligure",
+      "cj_sid": "imperiale-palace-santa-margherita-ligure",
+      "host": "www.kqzyfj.com"
+    }
+  ],
+  "skipped": [],
+  "finished_at": "2026-12-24T21:37:40.144Z",
+  "remaining_after_batch": 262
+}
