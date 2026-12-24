@@ -1866,6 +1866,16 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/mc/monte-carlo-bay.it.html",
   "le-meridien-beach-plaza-monte-carlo":
     "https://www.booking.com/hotel/mc/lemeridienbeachplaza.it.html",
+  "columbus-hotel-monte-carlo-curio-collection-by-hilton-monte-carlo":
+    "https://www.booking.com/hotel/mc/columbus-monaco.it.html",
+  "ambassador-monaco-monte-carlo":
+    "https://www.booking.com/hotel/mc/ambassador-monaco.it.html",
+  "novotel-monte-carlo":
+    "https://www.booking.com/hotel/mc/monte-carlo-3.it.html",
+  "monaco-monte-carlo-formula-one-monte-carlo":
+    "https://www.booking.com/hotel/mc/monaco-monte-carlo-formula-one-prime-luxury.it.html",
+  "monaco-premium-suites-monte-carlo":
+    "https://www.booking.com/hotel/mc/monaco-premium-suites.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -2318,4 +2328,9 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "fairmont-monte-carlo",
   "monte-carlo-bay-hotel-resort-monte-carlo",
   "le-meridien-beach-plaza-monte-carlo",
+  "columbus-hotel-monte-carlo-curio-collection-by-hilton-monte-carlo",
+  "ambassador-monaco-monte-carlo",
+  "novotel-monte-carlo",
+  "monaco-monte-carlo-formula-one-monte-carlo",
+  "monaco-premium-suites-monte-carlo",
 ]);
