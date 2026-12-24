@@ -57,8 +57,17 @@ function mintedCjDeepLinkForSlug(slug: string | null | undefined): string | null
   if (!key) return null;
   const direct = CJ_MINTED_DEEP_LINK_BY_SLUG[key];
   if (direct) return direct;
+  /** Import batch duplicato (es. `foo-venezia` + `foo-venezia-2`): riusa mint della variante `-2`. */
+  const duplicateSuffix = CJ_MINTED_DEEP_LINK_BY_SLUG[`${key}-2`];
+  if (duplicateSuffix) return duplicateSuffix;
   const base = structureSlugBase(key);
-  if (base !== key) return CJ_MINTED_DEEP_LINK_BY_SLUG[base] ?? null;
+  if (base !== key) {
+    return (
+      CJ_MINTED_DEEP_LINK_BY_SLUG[base] ??
+      CJ_MINTED_DEEP_LINK_BY_SLUG[`${base}-2`] ??
+      null
+    );
+  }
   return null;
 }
 
@@ -298,22 +307,14 @@ function structureRequiresMintedCjDeepLink(key: string): boolean {
 }
 
 /**
- * Href CTA: mint API (`CJ_MINTED_DEEP_LINK_BY_SLUG`); property in catalogo senza mint → hop CJ fisso;
- * mai ricostruzione runtime clickBase+url=.
+ * Href CTA scheda/card: solo deep link CJ mintato (Link Search API, file `cj-minted-deep-link-by-slug.ts`).
+ * Senza mint valido non si mostra CTA (niente link generico Booking Italia).
  */
 export function getCjBookingAffiliateHrefForStructureSlug(
   slug: string | null | undefined,
   _sid?: string,
 ): string | null {
-  const minted = mintedCjDeepLinkForSlug(slug);
-  if (minted) return minted;
-
-  const key = normalizeStructureSlug(slug);
-  if (key && structureRequiresMintedCjDeepLink(key)) {
-    return unmintedCatalogBookingAffiliateUrl();
-  }
-
-  return genericBookingAffiliateUrl();
+  return mintedCjDeepLinkForSlug(slug);
 }
 
 export async function getCjBookingAffiliateHrefForStructureSlugAsync(

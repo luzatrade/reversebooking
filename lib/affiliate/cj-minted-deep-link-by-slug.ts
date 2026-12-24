@@ -1942,4 +1942,10 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-clemente-palace-resort.it.html&sid=bookinghotelsdrop",
   "ameron-zurich-bellerive-au-lac-zurich":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fameron-zurich-bellerive-au-lac-boutique.it.html&sid=bookinghotelsdrop",
+  "nolinski-venezia-evok-collection-venezia":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnolinski-venezia.it.html&sid=bookinghotelsdrop",
+  "hotel-nani-mocenigo-palace-venezia":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnani-mocenigo-palace.it.html&sid=bookinghotelsdrop",
+  "the-venice-venice-hotel-venezia":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fthe-venice-venice.it.html&sid=bookinghotelsdrop",
 };
