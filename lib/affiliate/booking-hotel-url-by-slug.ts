@@ -1914,6 +1914,12 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/san-clemente-palace-resort.it.html",
   "ameron-zurich-bellerive-au-lac-zurich":
     "https://www.booking.com/hotel/ch/ameron-zurich-bellerive-au-lac-boutique.it.html",
+  "nolinski-venezia-evok-collection-venezia":
+    "https://www.booking.com/hotel/it/nolinski-venezia.it.html",
+  "hotel-nani-mocenigo-palace-venezia":
+    "https://www.booking.com/hotel/it/nani-mocenigo-palace.it.html",
+  "the-venice-venice-hotel-venezia":
+    "https://www.booking.com/hotel/it/the-venice-venice.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
