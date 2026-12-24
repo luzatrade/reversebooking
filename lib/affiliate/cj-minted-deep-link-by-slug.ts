@@ -1972,4 +1972,10 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fatlantis-the-palm.it.html&sid=atlantis-the-palm-dubai",
   "bilderberg-bellevue-hotel-dresden":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fde%2Fbilderberg-bellevue-hotel-dresden.it.html&sid=bilderberg-bellevue-dresden",
+  "five-jumeirah-village-dubai":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Ffive-jumeirah-village.it.html&sid=five-jumeirah-village-dubai",
+  "renaissance-warsaw-airport-hotel-warsaw":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fpl%2Frenaissance-warsaw.it.html&sid=renaissance-warsaw-airport",
+  "disney-explorers-lodge-hong-kong":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fhk%2Fdisney-explorers-lodge.it.html&sid=disney-explorers-lodge-hong-kong",
 };
