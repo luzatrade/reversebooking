@@ -64,8 +64,9 @@ for (const h of j.hotels ?? []) {
   if (booking && !mint.includes(encoded) && !mint.includes(booking)) {
     failures.push({ slug, check: "minted_url_param", detail: booking });
   }
-  if (!mint.includes("sid=bookinghotelsdrop")) {
-    failures.push({ slug, check: "minted_sid", detail: "missing sid" });
+  const expectedSid = (h.cj_sid?.trim() || slug).toLowerCase().replace(/[^a-z0-9_-]/g, "-");
+  if (!mint.includes(`sid=${expectedSid}`) && !mint.includes(`sid=${encodeURIComponent(expectedSid)}`)) {
+    failures.push({ slug, check: "minted_sid", detail: `expected sid=${expectedSid}` });
   }
 }
 

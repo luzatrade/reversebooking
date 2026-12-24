@@ -1,0 +1,109 @@
+{
+  "label": "cj-sid-pilot-5hotels-dec24",
+  "city": "mixed",
+  "target": 5,
+  "source": "user_booking_urls",
+  "hotels": [
+    {
+      "name": "Hotel101 - Madrid",
+      "city": "Madrid",
+      "zone": "IFEMA, aeroporto Barajas",
+      "booking_com_url": "https://www.booking.com/hotel/es/hotel101-madrid.it.html",
+      "cj_sid": "hotel101-madrid",
+      "confirmed_amenities": [
+        "navetta per IFEMA e aeroporto di Barajas"
+      ],
+      "website": null,
+      "photo_urls": [],
+      "address": "Av. de las Fuerzas Armadas, 328, Hortaleza, 28055 Madrid",
+      "latitude": 40.4814608,
+      "longitude": -3.6206305999999997,
+      "place_id": "ChIJv5OxYgAvQg0RgnEam-diy3s",
+      "description": "Il Hotel101 - Madrid si trova in Av. de las Fuerzas Armadas, 328, Hortaleza, 28055 Madrid, coordinate GPS 40.4814608, -3.6206305999999997. La struttura è nel cuore di Madrid, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono navetta per IFEMA e aeroporto di Barajas. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hotel101 - Madrid is at Av. de las Fuerzas Armadas, 328, Hortaleza, 28055 Madrid, GPS coordinates 40.4814608, -3.6206305999999997. The property sits in Madrid, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include navetta per IFEMA and aeroporto di Barajas. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Madrid: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "hotel101-madrid"
+    },
+    {
+      "name": "Narita Tobu Hotel Airport",
+      "city": "Narita",
+      "zone": "aeroporto Narita",
+      "booking_com_url": "https://www.booking.com/hotel/jp/holiday-inn-tobu-narita.it.html",
+      "cj_sid": "narita-tobu-hotel-airport",
+      "confirmed_amenities": [
+        "navetta gratuita per l'aeroporto di Narita"
+      ],
+      "website": null,
+      "photo_urls": [],
+      "address": "320-1 Tokkō, Narita, Chiba 286-0106",
+      "latitude": 35.779986799999996,
+      "longitude": 140.380852,
+      "place_id": "ChIJUWMYboL0ImARA61M7zzQbKY",
+      "description": "Il Narita Tobu Hotel Airport si trova in 320-1 Tokkō, Narita, Chiba 286-0106, coordinate GPS 35.779986799999996, 140.380852. La struttura è nel cuore di Narita, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono navetta gratuita per l'aeroporto di Narita. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Narita Tobu Hotel Airport is at 320-1 Tokkō, Narita, Chiba 286-0106, GPS coordinates 35.779986799999996, 140.380852. The property sits in Narita, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include navetta gratuita per l'aeroporto di Narita. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Narita: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "narita-tobu-hotel-airport-narita"
+    },
+    {
+      "name": "Toyoko Inn Narita Airport Honkan",
+      "city": "Narita",
+      "zone": "aeroporto Narita",
+      "booking_com_url": "https://www.booking.com/hotel/jp/toyoko-inn-narita-airport-honkan.it.html",
+      "cj_sid": "toyoko-inn-narita-airport-honkan",
+      "confirmed_amenities": [
+        "formula business/transito vicino aeroporto Narita"
+      ],
+      "website": null,
+      "photo_urls": [],
+      "address": "560 Tokkō, Narita, Chiba 286-0106",
+      "latitude": 35.7819583,
+      "longitude": 140.3842137,
+      "place_id": "ChIJK-JTEH7zImARQ3R63byYZXw",
+      "description": "Il Toyoko Inn Narita Airport Honkan si trova in 560 Tokkō, Narita, Chiba 286-0106, coordinate GPS 35.7819583, 140.3842137. La struttura è nel cuore di Narita, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono formula business/transito vicino aeroporto Narita. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Toyoko Inn Narita Airport Honkan is at 560 Tokkō, Narita, Chiba 286-0106, GPS coordinates 35.7819583, 140.3842137. The property sits in Narita, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include formula business/transito vicino aeroporto Narita. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Narita: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "toyoko-inn-narita-airport-honkan-narita"
+    },
+    {
+      "name": "Zedwell Hotel Piccadilly Circus",
+      "city": "London",
+      "zone": "Piccadilly Circus",
+      "booking_com_url": "https://www.booking.com/hotel/gb/zedwell-trocadero.it.html",
+      "cj_sid": "zedwell-hotel-piccadilly-circus",
+      "confirmed_amenities": [
+        "posizione centrale Piccadilly Circus"
+      ],
+      "website": null,
+      "photo_urls": [],
+      "address": "Great Windmill St, London W1D 7DH",
+      "latitude": 51.5105066,
+      "longitude": -0.1334589,
+      "place_id": "ChIJCxpE2tMEdkgRSYWJsDh7OOA",
+      "description": "Il Zedwell Hotel Piccadilly Circus si trova in Great Windmill St, London W1D 7DH, coordinate GPS 51.5105066, -0.1334589. La struttura è nel cuore di London, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono posizione centrale Piccadilly Circus. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Zedwell Hotel Piccadilly Circus is at Great Windmill St, London W1D 7DH, GPS coordinates 51.5105066, -0.1334589. The property sits in London, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include posizione centrale Piccadilly Circus. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for London: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "zedwell-hotel-piccadilly-circus-london"
+    },
+    {
+      "name": "Address Jabal Omar Makkah",
+      "city": "Makkah",
+      "zone": "Jabal Omar",
+      "booking_com_url": "https://www.booking.com/hotel/sa/address-jabal-omar-makkah.it.html",
+      "cj_sid": "address-jabal-omar-makkah",
+      "confirmed_amenities": [
+        "complesso Jabal Omar"
+      ],
+      "website": null,
+      "photo_urls": [],
+      "address": "7123 Prince Mohammed Bin Salman Road, 3472, Dist, Jabal Omar, Ash Shubaikah, Makkah 24231",
+      "latitude": 21.4215625,
+      "longitude": 39.8188125,
+      "place_id": "ChIJ-VVoC_gFwhURXU6HCe3w2_c",
+      "description": "Il Address Jabal Omar Makkah si trova in 7123 Prince Mohammed Bin Salman Road, 3472, Dist, Jabal Omar, Ash Shubaikah, Makkah 24231, coordinate GPS 21.4215625, 39.8188125. La struttura è nel cuore di Makkah, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono complesso Jabal Omar. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Address Jabal Omar Makkah is at 7123 Prince Mohammed Bin Salman Road, 3472, Dist, Jabal Omar, Ash Shubaikah, Makkah 24231, GPS coordinates 21.4215625, 39.8188125. The property sits in Makkah, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include complesso Jabal Omar. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Makkah: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "address-jabal-omar-makkah"
+    }
+  ],
+  "generated_at": "2026-12-24T19:41:14.055Z"
+}

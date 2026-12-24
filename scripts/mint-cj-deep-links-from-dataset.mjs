@@ -16,7 +16,17 @@ dotenv.config({ path: resolve(__dirname, "../.env.local"), override: true });
 const ROOT = resolve(__dirname, "..");
 const OUT_TS = resolve(ROOT, "lib/affiliate/cj-minted-deep-link-by-slug.ts");
 const LINK_SEARCH = "https://link-search.api.cj.com/v2/link-search";
-const SID = "bookinghotelsdrop";
+const DEFAULT_SID = "bookinghotelsdrop";
+
+function sanitizeCjSid(raw) {
+  const s = String(raw ?? "")
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9_-]/g, "-")
+    .replace(/-+/g, "-")
+    .replace(/^-|-$/g, "");
+  return s.slice(0, 64) || DEFAULT_SID;
+}
 const GAP_MS = 2600;
 
 function argValue(flag) {
@@ -62,7 +72,7 @@ function writeTsFile(mintedMap) {
  * Deep link CJ mintati uno per slug.
  * Ogni voce è il clickUrl restituito da CJ Link Search API
  * (advertiser Booking.com Italy, link 15734767, allow-deep-linking)
- * con url= della property e sid=${SID}.
+ * con url= della property e sid= per hotel (campo cj_sid nel dataset, default slug).
  * Il CTA legge questa mappa e usa l'href così com'è.
  */
 export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
@@ -105,11 +115,11 @@ async function linkSearchOnce() {
   throw new Error("CJ rate limit");
 }
 
-function deepLink(clickUrl, bookingUrl) {
+function deepLink(clickUrl, bookingUrl, cjSid) {
   const clean = canonicalBookingHotelUrl(bookingUrl)?.split("?")[0].split("#")[0];
   const u = new URL(clickUrl);
   u.searchParams.set("url", clean);
-  u.searchParams.set("sid", SID);
+  u.searchParams.set("sid", sanitizeCjSid(cjSid));
   return u.toString();
 }
 
@@ -125,6 +135,7 @@ function collectFromDataset(path) {
       name: h.name,
       city: h.city,
       booking_com_url: booking,
+      cj_sid: h.cj_sid?.trim() || h.slug,
     });
   }
   return rows;
@@ -143,9 +154,10 @@ async function main() {
   for (let i = 0; i < todo.length; i++) {
     const h = todo[i];
     const clickUrl = await linkSearchOnce();
-    const cj_deep_link = deepLink(clickUrl, h.booking_com_url);
+    const cj_deep_link = deepLink(clickUrl, h.booking_com_url, h.cj_sid);
     minted.set(h.slug, cj_deep_link);
-    console.log(`${i + 1}/${todo.length} ${h.slug} → ${new URL(clickUrl).host}`);
+    const sid = sanitizeCjSid(h.cj_sid);
+    console.log(`${i + 1}/${todo.length} ${h.slug} sid=${sid} → ${new URL(clickUrl).host}`);
     if (i < todo.length - 1) await sleep(GAP_MS);
   }
 
