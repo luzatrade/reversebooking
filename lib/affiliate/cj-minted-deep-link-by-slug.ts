@@ -7,7 +7,7 @@
  */
 export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-olaga-valdaora":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Folaga.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Folaga.it.html&sid=hotel-olaga-valdaora",
   "hotel-clelia-ustica":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fclelia-isola-di-ustica.it.html&sid=hotel-clelia-ustica",
   "hotel-arcobaleno-fai-della-paganella":
@@ -27,7 +27,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-funivia-bardonecchia":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffunivia.it.html&sid=hotel-funivia-bardonecchia",
   "grand-hotel-sestriere":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-sestriere.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-sestriere.it.html&sid=grand-hotel-sestriere",
   "hotel-breuil-breuil-cervinia":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbreuil.it.html&sid=hotel-breuil-breuil-cervinia",
   "albergo-canazei":
@@ -35,53 +35,53 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-san-martino-san-martino-di-castrozza":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-martino-san-martino-di-castrozza.it.html&sid=hotel-san-martino-san-martino-di-castrozza",
   "relais-roccaraso":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Froccaraso-relais.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Froccaraso-relais.it.html&sid=relais-roccaraso",
   "hotel-camigliatello-camigliatello-silano":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcamigliatello-camigliatello-silano.it.html&sid=hotel-camigliatello-camigliatello-silano",
   "therme-meran-merano":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftherme-meran.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftherme-meran.it.html&sid=therme-meran-merano",
   "hotel-bus-bolzano":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbus.it.html&sid=hotel-bus-bolzano",
   "b-b-bolzano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-bolzano.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-bolzano.it.html&sid=b-b-bolzano",
   "hotel-post-bruneck-brunico":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbruneck.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbruneck.it.html&sid=hotel-post-bruneck-brunico",
   "hotel-klammer-fie-allo-sciliar":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fklammer.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fklammer.it.html&sid=hotel-klammer-fie-allo-sciliar",
   "terme-di-saturnia":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fterme-di-saturnia-srl.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fterme-di-saturnia-srl.it.html&sid=terme-di-saturnia",
   "hotel-firenze-capitale-firenze":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffirenze-capitale.it.html&sid=hotel-firenze-capitale-firenze",
   "suite-armony-firenze":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsuite-armony.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsuite-armony.it.html&sid=suite-armony-firenze",
   "hotel-innsbruck":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fat%2Fhotelinnsbruck.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fat%2Fhotelinnsbruck.it.html&sid=hotel-innsbruck",
   "nh-collection-salzburg-city-salzburg":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fat%2Fnhsalzburg.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fat%2Fnhsalzburg.it.html&sid=nh-collection-salzburg-city-salzburg",
   "parkhotel-beau-site-zermatt":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fparkhotel-beau-site.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fparkhotel-beau-site.it.html&sid=parkhotel-beau-site-zermatt",
   "la-folie-douce-chamonix-chamonix-mont-blanc":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fla-folie-douce-chamonix.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fla-folie-douce-chamonix.it.html&sid=la-folie-douce-chamonix-chamonix-mont-blanc",
   "santa-claus-holiday-village-rovaniemi":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffi%2Fsanta-claus-holiday-village.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffi%2Fsanta-claus-holiday-village.it.html&sid=santa-claus-holiday-village-rovaniemi",
   "troms-camping-troms":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fno%2Ftromso-camping.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fno%2Ftromso-camping.it.html&sid=troms-camping-troms",
   "reykjavik-lights-reykjavik":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fis%2Freykjavik-lights.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fis%2Freykjavik-lights.it.html&sid=reykjavik-lights-reykjavik",
   "vienna-suites-vienna":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fat%2Fvienna-suites.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fat%2Fvienna-suites.it.html&sid=vienna-suites-vienna",
   "prague-centre-plaza-prague":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fcz%2Fpraguecentreplaza.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fcz%2Fpraguecentreplaza.it.html&sid=prague-centre-plaza-prague",
   "tenerife-holidays-playa-de-las-americas":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fes%2Ftenerife-holidays.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fes%2Ftenerife-holidays.it.html&sid=tenerife-holidays-playa-de-las-americas",
   "stadthotel-citta-bolzano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fstadthotel-citta-bolzano.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fstadthotel-citta-bolzano.it.html&sid=stadthotel-citta-bolzano",
   "hotel-corona-bressanone":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorona-brixen.it.html&sid=hotel-corona-bressanone",
   "grand-hotel-trento":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-hotel-trento.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-hotel-trento.it.html&sid=grand-hotel-trento",
   "hotel-america-trento":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Famerica-trento.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Famerica-trento.it.html&sid=hotel-america-trento",
   "hotel-europa-tyrol-levico-terme":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Feuropa-tyrol.it.html&sid=hotel-europa-tyrol-levico-terme",
   "hotel-cristallo-levico-terme":
@@ -89,125 +89,125 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-san-marco-gubbio":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-marco-gubbio.it.html&sid=hotel-san-marco-gubbio",
   "grand-hotel-rimini":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-hotel-rimini.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-hotel-rimini.it.html&sid=grand-hotel-rimini",
   "hotel-san-carlo-torino":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-carlo-torino.it.html&sid=hotel-san-carlo-torino",
   "starhotels-rosa-grand-milano":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fstarhotels-rosa-grand.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fstarhotels-rosa-grand.it.html&sid=starhotels-rosa-grand-milano",
   "nh-collection-napoli-piazza-napoli":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnh-collection-napoli.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnh-collection-napoli.it.html&sid=nh-collection-napoli-piazza-napoli",
   "palazzo-gatto-art-hotel-novara":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-gatto-art-hotel.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-gatto-art-hotel.it.html&sid=palazzo-gatto-art-hotel-novara",
   "savoia-excelsior-palace-trieste":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsavoia-excelsior-palace.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsavoia-excelsior-palace.it.html&sid=savoia-excelsior-palace-trieste",
   "albergo-monaco-grand-canal-venezia":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-monaco-amp-grand-canal.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-monaco-amp-grand-canal.it.html&sid=albergo-monaco-grand-canal-venezia",
   "maison-rouge-strasbourg":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fmaison-rouge.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fmaison-rouge.it.html&sid=maison-rouge-strasbourg",
   "la-maison-des-tetes-colmar":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fla-maison-des-tetes.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fla-maison-des-tetes.it.html&sid=la-maison-des-tetes-colmar",
   "le-parc-hotel-obernai":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fle-parc-obernai.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fle-parc-obernai.it.html&sid=le-parc-hotel-obernai",
   "hotel-platzl-munchen":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fde%2Fplatzl.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fde%2Fplatzl.it.html&sid=hotel-platzl-munchen",
   "sheraton-carlton-hotel-nurnberg":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fde%2Fsheraton-carlton-nuernberg.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fde%2Fsheraton-carlton-nuernberg.it.html&sid=sheraton-carlton-hotel-nurnberg",
   "hotel-taschenbergpalais-kempinski-dresden":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fde%2Ftaschenbergpalais-kempinski.it.html&sid=hotel-taschenbergpalais-kempinski-dresden",
   "excelsior-hotel-ernst-koln":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fde%2Fexcelsior-hotel-ernst.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fde%2Fexcelsior-hotel-ernst.it.html&sid=excelsior-hotel-ernst-koln",
   "hotel-eisenhut-rothenburg-ob-der-tauber":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fde%2Feisenhut.it.html&sid=hotel-eisenhut-rothenburg-ob-der-tauber",
   "hotel-sacher-wien-vienna":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fat%2Fhotel-sacher-wien.it.html&sid=hotel-sacher-wien-vienna",
   "hotel-goldener-hirsch-salzburg":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fat%2Fgoldener-hirsch.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fat%2Fgoldener-hirsch.it.html&sid=hotel-goldener-hirsch-salzburg",
   "grand-hotel-les-trois-rois-basel":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fhotel-les-trois-rois.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fhotel-les-trois-rois.it.html&sid=grand-hotel-les-trois-rois-basel",
   "storchen-zurich":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fstorchen-zurich.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fstorchen-zurich.it.html&sid=storchen-zurich",
   "hotel-amigo-bruxelles":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fbe%2Famigo.it.html&sid=hotel-amigo-bruxelles",
   "hotel-de-tuilerieen-bruges":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fbe%2Fde-tuilerieen.it.html&sid=hotel-de-tuilerieen-bruges",
   "nimb-hotel-copenhagen":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fdk%2Fnimb.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fdk%2Fnimb.it.html&sid=nimb-hotel-copenhagen",
   "the-savoy-london":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgb%2Fthe-savoy.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgb%2Fthe-savoy.it.html&sid=the-savoy-london",
   "grand-hotel-excelsior-reggio-calabria-2":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-excelsior-reggio-calabria.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-excelsior-reggio-calabria.it.html&sid=grand-hotel-excelsior-reggio-calabria-2",
   "hotel-continental-reggio-calabria-2":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcontinental-reggio-di-calabria.it.html&sid=hotel-continental-reggio-calabria-2",
   "hotel-torrione-reggio-calabria":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftorrione.it.html&sid=hotel-torrione-reggio-calabria",
   "palace-mascara-reggio-calabria":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalace-mascara.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalace-mascara.it.html&sid=palace-mascara-reggio-calabria",
   "medinblu-hotel-reggio-calabria":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmedinblu.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmedinblu.it.html&sid=medinblu-hotel-reggio-calabria",
   "hotel-lungomare-reggio-calabria":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flungomare-reggio-calabria.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flungomare-reggio-calabria.it.html&sid=hotel-lungomare-reggio-calabria",
   "hotel-albanuova-reggio-calabria-2":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbanuova.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbanuova.it.html&sid=hotel-albanuova-reggio-calabria-2",
   "e-hotel-reggio-calabria":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fe-hotel.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fe-hotel.it.html&sid=e-hotel-reggio-calabria",
   "hotel-lido-reggio-calabria":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flido-reggio-calabria.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flido-reggio-calabria.it.html&sid=hotel-lido-reggio-calabria",
   "hotel-miramare-reggio-calabria":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmiramare-reggio-calabria.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmiramare-reggio-calabria.it.html&sid=hotel-miramare-reggio-calabria",
   "residence-lido-reggio-calabria":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidencelido.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidencelido.it.html&sid=residence-lido-reggio-calabria",
   "casa-lagana-reggio-calabria":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasa-lagana-reggio-calabria.it.html&sid=casa-lagana-reggio-calabria",
   "la-casa-di-giu-reggio-calabria":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-casa-di-giu-reggio-di-calabria.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-casa-di-giu-reggio-di-calabria.it.html&sid=la-casa-di-giu-reggio-calabria",
   "town-house-cavour-reggio-calabria":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftown-house-cavour.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftown-house-cavour.it.html&sid=town-house-cavour-reggio-calabria",
   "rhegion-b-b-reggio-calabria":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frhegion-b-amp-b.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frhegion-b-amp-b.it.html&sid=rhegion-b-b-reggio-calabria",
   "b-b-del-corso-reggio-calabria":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-del-corso-reggio-calabria.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-del-corso-reggio-calabria.it.html&sid=b-b-del-corso-reggio-calabria",
   "via-marina-62-reggio-calabria":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvia-marina-62.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvia-marina-62.it.html&sid=via-marina-62-reggio-calabria",
   "sunset-suites-reggio-calabria":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsunset-suites-reggio-calabria.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsunset-suites-reggio-calabria.it.html&sid=sunset-suites-reggio-calabria",
   "dimora-dei-bronzi-reggio-calabria":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fdimora-dei-bronzi.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fdimora-dei-bronzi.it.html&sid=dimora-dei-bronzi-reggio-calabria",
   "a-due-passi-dal-mare-reggio-calabria":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-due-passi-dal-mare-reggio-calabria.it.html&sid=a-due-passi-dal-mare-reggio-calabria",
   "central-station-rooms-reggio-calabria":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcentral-station-rooms-reggio-calabria.it.html&sid=central-station-rooms-reggio-calabria",
   "royal-palace-reggio-calabria":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Froyal-palace-reggio-calabria.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Froyal-palace-reggio-calabria.it.html&sid=royal-palace-reggio-calabria",
   "la-terrazza-sullo-stretto-reggio-calabria":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-terrazza-sullo-stretto-reggio-calabria.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-terrazza-sullo-stretto-reggio-calabria.it.html&sid=la-terrazza-sullo-stretto-reggio-calabria",
   "porto-bolaro-rooms-reggio-calabria":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fporto-bolaro-rooms.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fporto-bolaro-rooms.it.html&sid=porto-bolaro-rooms-reggio-calabria",
   "altafiumara-resort-spa-villa-san-giovanni-2":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faltafiumara-resort-amp-spa.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faltafiumara-resort-amp-spa.it.html&sid=altafiumara-resort-spa-villa-san-giovanni-2",
   "principe-di-scilla":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fprincipe-di-scilla.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fprincipe-di-scilla.it.html&sid=principe-di-scilla",
   "il-casato-dimore-storiche-scilla":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-casato-dimore-storiche.it.html&sid=il-casato-dimore-storiche-scilla",
   "le-terrazze-di-scilla":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-terrazze-di-scilla.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-terrazze-di-scilla.it.html&sid=le-terrazze-di-scilla",
   "b-b-chianalea-54-scilla":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-chianalea-54.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-chianalea-54.it.html&sid=b-b-chianalea-54-scilla",
   "capo-sperone-resort-scilla":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcapo-sperone-resort.it.html&sid=capo-sperone-resort-scilla",
   "atlantis-the-royal-dubai":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fthe-royal-atlantis.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fthe-royal-atlantis.it.html&sid=atlantis-the-royal-dubai",
   "four-seasons-hotel-george-v-paris":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Ffour-seasons-george-v-paris.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Ffour-seasons-george-v-paris.it.html&sid=four-seasons-hotel-george-v-paris",
   "mandarin-oriental-ritz-madrid":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fes%2Fritz-madrid.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fes%2Fritz-madrid.it.html&sid=mandarin-oriental-ritz-madrid",
   "mandarin-oriental-hyde-park-london":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgb%2Fmandarin-oriental-hyde-park-london.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgb%2Fmandarin-oriental-hyde-park-london.it.html&sid=mandarin-oriental-hyde-park-london",
   "badrutt-s-palace-hotel-st-moritz":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fbadrutt-s-palace-st-moritz.it.html&sid=badrutt-s-palace-hotel-st-moritz",
   "four-seasons-astir-palace-hotel-athens":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgr%2Ffour-seasons-astir-palace-athens.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgr%2Ffour-seasons-astir-palace-athens.it.html&sid=four-seasons-astir-palace-hotel-athens",
   "the-oberoi-marrakech-marrakesh":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fma%2Fthe-oberoi-marrakech.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fma%2Fthe-oberoi-marrakech.it.html&sid=the-oberoi-marrakech-marrakesh",
   "belmond-hotel-cipriani-venezia":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcipriani-venezia.it.html&sid=bookinghotelsdrop",
   "passalacqua-moltrasio":
@@ -215,19 +215,19 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "san-domenico-palace-taormina-a-four-seasons-hotel-taormina":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-domenico-palace.it.html&sid=bookinghotelsdrop",
   "rocco-forte-hotel-de-russie-roma":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fde-russie.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fde-russie.it.html&sid=rocco-forte-hotel-de-russie-roma",
   "hotel-villa-cimbrone-ravello":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-cimbrone.it.html&sid=bookinghotelsdrop",
   "mandarin-oriental-milano":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmandarin-oriental-milan.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmandarin-oriental-milan.it.html&sid=mandarin-oriental-milano",
   "bvlgari-hotel-milano":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbulgari-resorts.it.html&sid=bookinghotelsdrop",
   "four-seasons-hotel-milano":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffour-seasons-milano.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffour-seasons-milano.it.html&sid=four-seasons-hotel-milano",
   "armani-hotel-milano":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Farmani-milano.it.html&sid=bookinghotelsdrop",
   "excelsior-hotel-gallia-milano":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fexcelsior-hotel-gallia.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fexcelsior-hotel-gallia.it.html&sid=excelsior-hotel-gallia-milano",
   "bulgari-hotel-roma":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbulgari-roma.it.html&sid=bulgari-hotel-roma",
   "bettoja-hotel-mediterraneo-roma":
@@ -237,129 +237,129 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "bettoja-hotel-atlantico-roma":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelatlanticoroma.it.html&sid=bettoja-hotel-atlantico-roma",
   "moderno-hotel-roma-adults-only-bzar-hotels-roma":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsmart-roma.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsmart-roma.it.html&sid=moderno-hotel-roma-adults-only-bzar-hotels-roma",
   "hotel-royal-continental-napoli":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Froyalcontinentalnapoli.html&sid=hotel-royal-continental-napoli",
   "holiday-inn-napoli":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fholiday-inn-naples.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fholiday-inn-naples.html&sid=holiday-inn-napoli",
   "hotel-orto-de-medici-firenze":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fortodeimedici.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fortodeimedici.it.html&sid=hotel-orto-de-medici-firenze",
   "hotel-berchielli-firenze":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fberchielli.it.html&sid=hotel-berchielli-firenze",
   "leonardo-royal-hotel-venice-mestre-venezia":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fleonardo-royal-venice-mestre.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fleonardo-royal-venice-mestre.it.html&sid=leonardo-royal-hotel-venice-mestre-venezia",
   "park-hotel-ai-pini-venezia":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpark-ai-pini.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpark-ai-pini.it.html&sid=park-hotel-ai-pini-venezia",
   "best-western-plus-hotel-bologna-venezia":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbestwestern.it.html&sid=best-western-plus-hotel-bologna-venezia",
   "best-western-hotel-tritone-venezia":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftritoneveneziamestre.it.html&sid=best-western-hotel-tritone-venezia",
   "art-hotel-commercianti-bologna":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcommercianti.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcommercianti.it.html&sid=art-hotel-commercianti-bologna",
   "art-hotel-orologio-bologna":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Forologiohotel.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Forologiohotel.it.html&sid=art-hotel-orologio-bologna",
   "turin-palace-hotel-true-stay-collection-torino":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fturin-palace.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fturin-palace.html&sid=turin-palace-hotel-true-stay-collection-torino",
   "starhotels-majestic-torino":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-majestic.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-majestic.it.html&sid=starhotels-majestic-torino",
   "hotel-dei-pittori-torino":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fdei-pittori.it.html&sid=hotel-dei-pittori-torino",
   "starhotels-president-genova":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpresident.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpresident.it.html&sid=starhotels-president-genova",
   "hotel-continental-genova":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsavoia-genova.it.html&sid=hotel-continental-genova",
   "hotel-astoria-genova":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fastoria-genova.it.html&sid=hotel-astoria-genova",
   "hotel-palazzo-grillo-genova":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-grillo.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-grillo.it.html&sid=hotel-palazzo-grillo-genova",
   "porta-di-castro-hotel-spa-palermo":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fporta-di-castro.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fporta-di-castro.it.html&sid=porta-di-castro-hotel-spa-palermo",
   "b-b-hotel-roma-trastevere-roma":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-roma21.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-roma21.it.html&sid=b-b-hotel-roma-trastevere-roma",
   "best-western-plus-hotel-universo-roma":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbest-western-plus-universo.it.html&sid=best-western-plus-hotel-universo-roma",
   "unahotels-deco-roma":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Funa-roma.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Funa-roma.it.html&sid=unahotels-deco-roma",
   "best-western-premier-hotel-royal-santina-roma":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-royal-santina.it.html&sid=best-western-premier-hotel-royal-santina-roma",
   "hotel-ariston-roma":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fariston-roma.it.html&sid=hotel-ariston-roma",
   "hotel-morgana-roma":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelmorganaroma.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelmorganaroma.it.html&sid=hotel-morgana-roma",
   "hotel-palladium-palace-roma":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalladium.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalladium.it.html&sid=hotel-palladium-palace-roma",
   "hotel-serena-roma":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fserena-roma.it.html&sid=hotel-serena-roma",
   "hotel-d-este-roma":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fd-este.it.html&sid=hotel-d-este-roma",
   "the-cross-hotel-roma":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelbledrome.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelbledrome.it.html&sid=the-cross-hotel-roma",
   "the-liberty-boutique-hotel-roma":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fthe-liberty-boutique.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fthe-liberty-boutique.html&sid=the-liberty-boutique-hotel-roma",
   "hotel-aphrodite-roma":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faphrodite.it.html&sid=hotel-aphrodite-roma",
   "room-mate-collection-mia-rome-colosseum-roma":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcapo-d-africa.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcapo-d-africa.html&sid=room-mate-collection-mia-rome-colosseum-roma",
   "hotel-condotti-roma":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcondotti.it.html&sid=hotel-condotti-roma",
   "hotel-alpi-roma":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falpi.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falpi.it.html&sid=hotel-alpi-roma",
   "palazzo-navona-hotel-roma":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-navona-roma.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-navona-roma.it.html&sid=palazzo-navona-hotel-roma",
   "hotel-luce-roma":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fluce.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fluce.it.html&sid=hotel-luce-roma",
   "hotel-terminal-roma":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fterminal-roma.it.html&sid=hotel-terminal-roma",
   "hotel-champagne-palace-roma":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fchampagne-palace.it.html&sid=hotel-champagne-palace-roma",
   "hotel-igea-roma":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Figea-roma.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Figea-roma.it.html&sid=hotel-igea-roma",
   "hotel-amalfi-roma":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Famalfi-roma.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Famalfi-roma.it.html&sid=hotel-amalfi-roma",
   "hotel-77-seventy-seven-roma":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F77-seventy-seven-maison-d-39-art-collection.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F77-seventy-seven-maison-d-39-art-collection.it.html&sid=hotel-77-seventy-seven-roma",
   "hotel-romantica-roma":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fromantica.it.html&sid=hotel-romantica-roma",
   "hotel-infinito-gruppo-blam-hotels-roma":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fprestige-portamaggiore.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fprestige-portamaggiore.html&sid=hotel-infinito-gruppo-blam-hotels-roma",
   "hotel-center-3-roma":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvicious.html&sid=hotel-center-3-roma",
   "otivm-hotel-roma":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fotivm.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fotivm.it.html&sid=otivm-hotel-roma",
   "hotel-milo-gi-al-srl-roma":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmilo.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmilo.it.html&sid=hotel-milo-gi-al-srl-roma",
   "hotel-campo-de-fiori-roma":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcampo-de-fiori.it.html&sid=hotel-campo-de-fiori-roma",
   "hotel-agora-roma":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagora-roma.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagora-roma.it.html&sid=hotel-agora-roma",
   "hotel-max-roma":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmax.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmax.it.html&sid=hotel-max-roma",
   "hotel-novecento-roma":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnovecento-roma.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnovecento-roma.it.html&sid=hotel-novecento-roma",
   "hotel-balilla-roma":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbalilla.it.html&sid=hotel-balilla-roma",
   "hotel-caracciolo-roma":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcaracciolo-roma.it.html&sid=hotel-caracciolo-roma",
   "hotel-montreal-roma":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmontreal-roma2.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmontreal-roma2.it.html&sid=hotel-montreal-roma",
   "hotel-giolitti-rome-roma":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgordon.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgordon.html&sid=hotel-giolitti-rome-roma",
   "47-steps-roma":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F47-steps.it.html&sid=47-steps-roma",
   "residenza-roma-centro-roma":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frelais-ottocento.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frelais-ottocento.it.html&sid=residenza-roma-centro-roma",
   "novotel-milano-linate-aeroporto-milano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnovotelmilanoestaeroporto.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnovotelmilanoestaeroporto.it.html&sid=novotel-milano-linate-aeroporto-milano",
   "hotel-nh-milano-fiera-milano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnh-milano-fiera.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnh-milano-fiera.it.html&sid=hotel-nh-milano-fiera-milano",
   "the-westin-palace-milan-milano":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fwestinpalacemilano.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fwestinpalacemilano.it.html&sid=the-westin-palace-milan-milano",
   "doria-grand-hotel-milano":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fdoriagrand.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fdoriagrand.it.html&sid=doria-grand-hotel-milano",
   "hotel-berna-milano":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelbernamilano.it.html&sid=hotel-berna-milano",
   "spice-hotel-milano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Famadeus.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Famadeus.it.html&sid=spice-hotel-milano",
   "c-hotels-atlantic-milano":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fc-hotels-atlantic.it.html&sid=c-hotels-atlantic-milano",
   "best-western-hotel-madison-milano":
@@ -367,121 +367,121 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-delle-nazioni-milano":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftidellenazioni.it.html&sid=hotel-delle-nazioni-milano",
   "me-milan-il-duca-milano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fme-milan-ii-duca.es-ar.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fme-milan-ii-duca.es-ar.html&sid=me-milan-il-duca-milano",
   "hotel-sanpi-milano":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelsanpimilano.it.html&sid=hotel-sanpi-milano",
   "hotel-bernina-milano":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelbernina.it.html&sid=hotel-bernina-milano",
   "hd8-hotel-milano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhd8-milano.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhd8-milano.it.html&sid=hd8-hotel-milano",
   "innside-by-melia-milano-torre-galfa-milano":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Finnside-milano-torre-galfa.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Finnside-milano-torre-galfa.it.html&sid=innside-by-melia-milano-torre-galfa-milano",
   "hotel-demo-milano":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhoteldemomilan.it.html&sid=hotel-demo-milano",
   "club-hotel-milano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fclub.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fclub.it.html&sid=club-hotel-milano",
   "hotel-nh-linate-milano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flinate.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flinate.it.html&sid=hotel-nh-linate-milano",
   "belstay-milano-linate-milano":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbelstaymilanolinate.it.html&sid=belstay-milano-linate-milano",
   "hotel-vitruvio-by-cp-hotels-milano":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgonzaga.html&sid=hotel-vitruvio-by-cp-hotels-milano",
   "hotel-nettuno-milano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnettuno-milano.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnettuno-milano.it.html&sid=hotel-nettuno-milano",
   "hotel-fiera-rho-milano":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffiera-rho.it.html&sid=hotel-fiera-rho-milano",
   "hotel-vintage-milano-centrale-milano":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fleonardo-milano-centrale.it.html&sid=hotel-vintage-milano-centrale-milano",
   "alpen-suite-hotel-madonna-di-campiglio":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falpen-suite.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falpen-suite.it.html&sid=alpen-suite-hotel-madonna-di-campiglio",
   "dv-chalet-madonna-di-campiglio":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fdv-chalet-boutique-hotel-spa.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fdv-chalet-boutique-hotel-spa.it.html&sid=dv-chalet-madonna-di-campiglio",
   "hotel-chalet-del-sogno-madonna-di-campiglio":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-chalet-del-sogno.it.html&sid=hotel-chalet-del-sogno-madonna-di-campiglio",
   "hotel-lorenzetti-madonna-di-campiglio":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Florenzetti.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Florenzetti.it.html&sid=hotel-lorenzetti-madonna-di-campiglio",
   "cerana-relax-hotel-madonna-di-campiglio":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcerana-relax.it.html&sid=cerana-relax-hotel-madonna-di-campiglio",
   "hotel-spinale-madonna-di-campiglio":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fspinale.it.html&sid=hotel-spinale-madonna-di-campiglio",
   "th-golf-hotel-madonna-di-campiglio":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgolf-campiglio.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgolf-campiglio.it.html&sid=th-golf-hotel-madonna-di-campiglio",
   "hotel-bertelli-madonna-di-campiglio":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbertelli.it.html&sid=hotel-bertelli-madonna-di-campiglio",
   "savoia-palace-hotel-madonna-di-campiglio":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsavoia-palace.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsavoia-palace.it.html&sid=savoia-palace-hotel-madonna-di-campiglio",
   "style-hotel-grifone-madonna-di-campiglio":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrifone-madonna-di-campiglio.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrifone-madonna-di-campiglio.it.html&sid=style-hotel-grifone-madonna-di-campiglio",
   "design-oberosler-hotel-madonna-di-campiglio":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fdesign-oberosler.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fdesign-oberosler.it.html&sid=design-oberosler-hotel-madonna-di-campiglio",
   "hotel-cristallo-madonna-di-campiglio":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcristallo-madonna-di-campiglio1.it.html&sid=hotel-cristallo-madonna-di-campiglio",
   "nira-montana-madonna-di-campiglio":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnira-montana.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnira-montana.it.html&sid=nira-montana-madonna-di-campiglio",
   "club-relais-des-alpes-madonna-di-campiglio":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fclub-relais-des-alpes.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fclub-relais-des-alpes.it.html&sid=club-relais-des-alpes-madonna-di-campiglio",
   "hotel-diana-madonna-di-campiglio":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fdiana-madonna-di-campiglio.it.html&sid=hotel-diana-madonna-di-campiglio",
   "cristal-palace-hotel-madonna-di-campiglio":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcristal-palace-madonna-di-campiglio-tn.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcristal-palace-madonna-di-campiglio-tn.it.html&sid=cristal-palace-hotel-madonna-di-campiglio",
   "hotel-garni-arnica-madonna-di-campiglio":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-garni-arnica.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-garni-arnica.it.html&sid=hotel-garni-arnica-madonna-di-campiglio",
   "pineta-palace-hotel-madonna-di-campiglio":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpineta-palace.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpineta-palace.it.html&sid=pineta-palace-hotel-madonna-di-campiglio",
   "hotel-montana-madonna-di-campiglio":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmontana-madonna-di-campiglio.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmontana-madonna-di-campiglio.it.html&sid=hotel-montana-madonna-di-campiglio",
   "hotel-orso-grigio-madonna-di-campiglio":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Forso-grigio.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Forso-grigio.it.html&sid=hotel-orso-grigio-madonna-di-campiglio",
   "hotel-laurentia-roma":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flaurentia-roma.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flaurentia-roma.it.html&sid=hotel-laurentia-roma",
   "hotel-barberini-roma":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelbarberiniroma.it.html&sid=hotel-barberini-roma",
   "princeps-boutique-hotel-roma":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fprinceps.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fprinceps.it.html&sid=princeps-boutique-hotel-roma",
   "hotel-fontana-trevi-roma":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffontana.it.html&sid=hotel-fontana-trevi-roma",
   "hotel-san-giovanni-roma":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-giovanni-roma.it.html&sid=hotel-san-giovanni-roma",
   "b-b-hotel-milano-sant-ambrogio-milano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-milano-sant-39-ambrogio.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-milano-sant-39-ambrogio.it.html&sid=b-b-hotel-milano-sant-ambrogio-milano",
   "best-western-hotel-city-milano":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbestwesternhotelcitymilano.it.html&sid=best-western-hotel-city-milano",
   "hotel-milano-porta-romana-milano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fportaromana.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fportaromana.it.html&sid=hotel-milano-porta-romana-milano",
   "hotel-a-milano-porta-venezia-milano":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmilano-milano6.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmilano-milano6.it.html&sid=hotel-a-milano-porta-venezia-milano",
   "hotel-citta-studi-milano":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcitta-studi.it.html&sid=hotel-citta-studi-milano",
   "hotel-sant-ambrogio-milano":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-milano-sant-39-ambrogio.it.html&sid=hotel-sant-ambrogio-milano",
   "hotel-milano-sant-ambrogio-milano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-milano-sant-39-ambrogio.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-milano-sant-39-ambrogio.it.html&sid=hotel-milano-sant-ambrogio-milano",
   "b-b-hotel-napoli":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-and-b-napoli.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-and-b-napoli.it.html&sid=b-b-hotel-napoli",
   "hotel-garibaldi-napoli":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgaribaldi-136.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgaribaldi-136.it.html&sid=hotel-garibaldi-napoli",
   "napolit-amo-hotel-principe-napoli":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fprincipe-napolit-amo.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fprincipe-napolit-amo.it.html&sid=napolit-amo-hotel-principe-napoli",
   "hotel-toledo-napoli":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftoledonapoli.it.html&sid=hotel-toledo-napoli",
   "albergo-firenze":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-firenze.it.html&sid=albergo-firenze",
   "hotel-piazza-santa-maria-novella-firenze":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelsantamarianovella.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelsantamarianovella.it.html&sid=hotel-piazza-santa-maria-novella-firenze",
   "hotel-santa-croce-firenze-2":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelsantacroce.it.html&sid=hotel-santa-croce-firenze-2",
   "hotel-a-dorsoduro-venezia":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsestiere-dorsoduro-venezia-a-due-passi-dal-ponte-dei-pugni.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsestiere-dorsoduro-venezia-a-due-passi-dal-ponte-dei-pugni.it.html&sid=hotel-a-dorsoduro-venezia",
   "hotel-pensione-accademia-venezia":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpensione-accademia-villa-maravege.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpensione-accademia-villa-maravege.it.html&sid=hotel-pensione-accademia-venezia",
   "hotel-olimpia-venezia-2":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Folimpia.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Folimpia.it.html&sid=hotel-olimpia-venezia-2",
   "hotel-maggiore-bologna":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-maggiore.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-maggiore.it.html&sid=hotel-maggiore-bologna",
   "hotel-sant-orsola-bologna":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergogiardinettobologna.html&sid=hotel-sant-orsola-bologna",
   "hotel-in-zona-santo-stefano-bologna":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-santo-stefano.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-santo-stefano.it.html&sid=hotel-in-zona-santo-stefano-bologna",
   "hotel-brignole-genova":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbrignole.it.html&sid=hotel-brignole-genova",
   "hotel-brignole-genova-2":
@@ -489,15 +489,15 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "albergo-mazzanti-verona-2":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-mazzanti.it.html&sid=albergo-mazzanti-verona-2",
   "hotel-politeama-palermo-2":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpoliteama-palace.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpoliteama-palace.it.html&sid=hotel-politeama-palermo-2",
   "hotel-duomo-firenze-2":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelduomofirenze.it.html&sid=hotel-duomo-firenze-2",
   "hotel-verona-centro-verona":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelveronaverona.it.html&sid=hotel-verona-centro-verona",
   "hotel-mastino-verona-2":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelmastino.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelmastino.it.html&sid=hotel-mastino-verona-2",
   "sole-hotel-verona-2":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsole-verona-verona.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsole-verona-verona.it.html&sid=sole-hotel-verona-2",
   "hotel-del-centro-palermo-2":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcentropalermo.it.html&sid=hotel-del-centro-palermo-2",
   "hotel-trastevere-rome-roma":
@@ -511,9 +511,9 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-roma-vaticano-boutique-hotel-nel-cuore-di-roma":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhrv-deluxe.it.html&sid=hotel-roma-vaticano-boutique-hotel-nel-cuore-di-roma",
   "hotel-prati-roma":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fprati-roma.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fprati-roma.it.html&sid=hotel-prati-roma",
   "home-the-boutique-hotel-roma":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fjoli-roma.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fjoli-roma.it.html&sid=home-the-boutique-hotel-roma",
   "hotel-flavio-roma":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmamiani.it.html&sid=hotel-flavio-roma",
   "hotel-esquilino-a-roma-offerte-economiche-per-roma":
@@ -523,7 +523,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "business-hotel-3-stelle-roma-centro-hotel-lazio-roma":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flazio.it.html&sid=business-hotel-3-stelle-roma-centro-hotel-lazio-roma",
   "hotel-al-colosseo-roma":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcolosseo-roma.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcolosseo-roma.it.html&sid=hotel-al-colosseo-roma",
   "https-www-sanremoroma-com-it-hotel-3-stelle-roma":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-remo.it.html&sid=https-www-sanremoroma-com-it-hotel-3-stelle-roma",
   "hotel-vicino-a-campo-de-fiori-roma-offerte-incredibili-roma":
@@ -531,19 +531,19 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-arcangelo-roma":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Farcangelo-roma.it.html&sid=hotel-arcangelo-roma",
   "hotel-in-esquilino-a-roma":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fprinceps.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fprinceps.it.html&sid=hotel-in-esquilino-a-roma",
   "hotel-roma-testaccio-in-the-heart-of-authentic-rome-roma":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fht6-roma.html&sid=hotel-roma-testaccio-in-the-heart-of-authentic-rome-roma",
   "recensione-dell-hotel-campo-de-fiori-roma":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcampo-de-fiori.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcampo-de-fiori.it.html&sid=recensione-dell-hotel-campo-de-fiori-roma",
   "hotel-repubblica-hotel-roma-italia-prenota-ora-2026-prez-roma":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffloris.html&sid=hotel-repubblica-hotel-roma-italia-prenota-ora-2026-prez-roma",
   "hotel-sole-roma":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-sole-roma.it.html&sid=hotel-sole-roma",
   "hotel-3-stelle-roma":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvicious.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvicious.it.html&sid=hotel-3-stelle-roma",
   "royal-central-room-bologna":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhouses-in-dreams.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhouses-in-dreams.it.html&sid=royal-central-room-bologna",
   "hotel-san-felice-a-bologna-hotel-san-felice-3-stelle-in-bologna":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-felice.it.html&sid=hotel-san-felice-a-bologna-hotel-san-felice-3-stelle-in-bologna",
   "the-mark-new-york":
@@ -583,55 +583,55 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "albergo-leon-d-oro-acqualagna":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-leon-d-39-oro-maniago.it.html&sid=albergo-leon-d-oro-acqualagna",
   "albergo-shine-acqualagna-acqualagna":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergoshineacqualagna.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergoshineacqualagna.it.html&sid=albergo-shine-acqualagna-acqualagna",
   "albertario-b-b-e-affittacamere-acquaviva-delle-fonti":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbertario.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbertario.it.html&sid=albertario-b-b-e-affittacamere-acquaviva-delle-fonti",
   "alloggi-per-uso-turistico-a-m-acquapendente":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falloggi-per-uso-turistico-a-amp-m.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falloggi-per-uso-turistico-a-amp-m.it.html&sid=alloggi-per-uso-turistico-a-m-acquapendente",
   "amiata-suite-abbadia-san-salvatore":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Famiata-suite-abbadia-san-salvatore.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Famiata-suite-abbadia-san-salvatore.it.html&sid=amiata-suite-abbadia-san-salvatore",
   "aqua-letto-e-colazione-acquaviva-delle-fonti":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faqua-letto-e-colazione.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faqua-letto-e-colazione.it.html&sid=aqua-letto-e-colazione-acquaviva-delle-fonti",
   "armani-hotel-milan":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Farmani-milano.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Farmani-milano.it.html&sid=armani-hotel-milan",
   "athena-palace-hotel-acquappesa":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fathena-palace-acquappesa-cs.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fathena-palace-acquappesa-cs.it.html&sid=athena-palace-hotel-acquappesa",
   "atlantic-terme-natural-spa-hotel-abano-terme":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fatlantic-terme-natural-spa.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fatlantic-terme-natural-spa.html&sid=atlantic-terme-natural-spa-hotel-abano-terme",
   "aura-glamping-accettura":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faura-glamping-experience.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faura-glamping-experience.it.html&sid=aura-glamping-accettura",
   "b-b-acireale-il-cavalluccio-marino-fronte-mare-acireale":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-cavalluccio-marino-affitta-camere.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-cavalluccio-marino-affitta-camere.it.html&sid=b-b-acireale-il-cavalluccio-marino-fronte-mare-acireale",
   "b-b-bellini-appartamento-acquaviva-delle-fonti":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-bellini-appartamento-acquaviva-delle-fonti.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-bellini-appartamento-acquaviva-delle-fonti.it.html&sid=b-b-bellini-appartamento-acquaviva-delle-fonti",
   "b-b-borgo-marinaro-aci-castello":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-borgo-marinaro-porto-san-giorgio.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-borgo-marinaro-porto-san-giorgio.it.html&sid=b-b-borgo-marinaro-aci-castello",
   "b-b-brezza-di-mare-aci-castello":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-brezza-di-mare-aci-castello.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-brezza-di-mare-aci-castello.it.html&sid=b-b-brezza-di-mare-aci-castello",
   "b-b-casalotto-inn-aci-sant-antonio":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasalotto-inn.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasalotto-inn.it.html&sid=b-b-casalotto-inn-aci-sant-antonio",
   "b-b-epos-acitrezza-aci-castello":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-epos-acitrezza.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-epos-acitrezza.it.html&sid=b-b-epos-acitrezza-aci-castello",
   "b-b-gli-archi-abbadia-san-salvatore":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-gli-archi-abbadia-san-salvatore.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-gli-archi-abbadia-san-salvatore.it.html&sid=b-b-gli-archi-abbadia-san-salvatore",
   "b-b-goriano-valli-acciano":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-goriano-valli-san-pio-delle-camere8.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-goriano-valli-san-pio-delle-camere8.it.html&sid=b-b-goriano-valli-acciano",
   "b-b-il-biancospino-abbadia-san-salvatore":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-il-biancospino-abbadia-san-salvatore.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-il-biancospino-abbadia-san-salvatore.it.html&sid=b-b-il-biancospino-abbadia-san-salvatore",
   "b-b-il-vulcano-aci-catena":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-il-vulcano.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-il-vulcano.it.html&sid=b-b-il-vulcano-aci-catena",
   "b-b-la-casa-sul-fiume-acquanegra-sul-chiese":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-casa-sul-fiume-provincia-di-mantova.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-casa-sul-fiume-provincia-di-mantova.it.html&sid=b-b-la-casa-sul-fiume-acquanegra-sul-chiese",
   "b-b-la-casetta-aci-bonaccorsi":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-la-casetta-aci-bonaccorsi.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-la-casetta-aci-bonaccorsi.it.html&sid=b-b-la-casetta-aci-bonaccorsi",
   "b-b-la-castellina-abbadia-san-salvatore":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-la-castellina-abbadia-san-salvatore.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-la-castellina-abbadia-san-salvatore.it.html&sid=b-b-la-castellina-abbadia-san-salvatore",
   "b-b-la-stazione-acquaviva-delle-fonti":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-la-stazione.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-la-stazione.html&sid=b-b-la-stazione-acquaviva-delle-fonti",
   "b-b-le-colombine-abbadia-lariana":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-le-colombine.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-le-colombine.html&sid=b-b-le-colombine-abbadia-lariana",
   "b-b-le-scalette-b-b-san-marco-abbadia-san-salvatore":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-marco-abbadia-san-salvatore.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-marco-abbadia-san-salvatore.it.html&sid=b-b-le-scalette-b-b-san-marco-abbadia-san-salvatore",
   "b-b-monte-san-pietro-acqualagna":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-amp-b-monte-san-pietro.it.html&sid=b-b-monte-san-pietro-acqualagna",
   "b-b-piazza-kolbe-acquaviva-delle-fonti":
@@ -685,43 +685,43 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "cbh-sicitaly-group-aci-castello":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcbh-sicitaly-group.it.html&sid=cbh-sicitaly-group-aci-castello",
   "charme-in-perillis-acciano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcharme-in-perillis.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcharme-in-perillis.it.html&sid=charme-in-perillis-acciano",
   "corte-manzoglio-acquanegra-sul-chiese":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fappartamento-manzoglio.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fappartamento-manzoglio.it.html&sid=corte-manzoglio-acquanegra-sul-chiese",
   "corte-pioppazza-acquanegra-sul-chiese":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorte-pioppazza.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorte-pioppazza.it.html&sid=corte-pioppazza-acquanegra-sul-chiese",
   "country-house-antiche-dimore-abbateggio":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcountry-house-antiche-dimore.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcountry-house-antiche-dimore.it.html&sid=country-house-antiche-dimore-abbateggio",
   "country-house-il-vecchio-ippocastano-accumoli":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcountry-house-il-vecchio-ippocastano-cascia.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcountry-house-il-vecchio-ippocastano-cascia.it.html&sid=country-house-il-vecchio-ippocastano-accumoli",
   "cremona-palace-hotel-acquanegra-cremonese":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcremona-palace.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcremona-palace.it.html&sid=cremona-palace-hotel-acquanegra-cremonese",
   "duomo-hotel-apartments-milano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fduomo-apartments-enjoy-palace.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fduomo-apartments-enjoy-palace.it.html&sid=duomo-hotel-apartments-milano",
   "eurostars-centrale-palace-palermo":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Feurostars-centrale-palace.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Feurostars-centrale-palace.it.html&sid=eurostars-centrale-palace-palermo",
   "garibaldi-house-b-b-luxury-acquaviva-delle-fonti":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgaribaldi-house-b-amp-b-luxury.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgaribaldi-house-b-amp-b-luxury.it.html&sid=garibaldi-house-b-b-luxury-acquaviva-delle-fonti",
   "gh-baraka-village-acate":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgh-baraka-village-scoglitti.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgh-baraka-village-scoglitti.html&sid=gh-baraka-village-acate",
   "glam-hotel-milano":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fglam-milano.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fglam-milano.html&sid=glam-hotel-milano",
   "gold-tower-lifestyle-hotel-napoli":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgold-tower-lifestyle.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgold-tower-lifestyle.it.html&sid=gold-tower-lifestyle-hotel-napoli",
   "grand-hotel-baia-verde-aci-castello":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-baia-verde.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-baia-verde.it.html&sid=grand-hotel-baia-verde-aci-castello",
   "grand-hotel-cavour-firenze":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrandhotelcavour.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrandhotelcavour.it.html&sid=grand-hotel-cavour-firenze",
   "grand-hotel-faraglioni-aci-castello":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-faraglioni-aci-castello.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-faraglioni-aci-castello.it.html&sid=grand-hotel-faraglioni-aci-castello",
   "grand-hotel-piazza-borsa-palermo":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-piazza-borsa.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-piazza-borsa.it.html&sid=grand-hotel-piazza-borsa-palermo",
   "grande-albergo-maugeri-acireale":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrande-albergo-maugeri.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrande-albergo-maugeri.it.html&sid=grande-albergo-maugeri-acireale",
   "heart-hotel-milano":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcervo.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcervo.it.html&sid=heart-hotel-milano",
   "hotel-accademia-verona":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faccademia-verona.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faccademia-verona.it.html&sid=hotel-accademia-verona",
   "hotel-ariston-molino-buja-abano-terme":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fariston-molno-terme.html&sid=hotel-ariston-molino-buja-abano-terme",
   "hotel-artemide-roma":
@@ -759,47 +759,47 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-firenze-verona":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffirenze-srl.it.html&sid=hotel-firenze-verona",
   "hotel-hassler-roma":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhassler.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhassler.it.html&sid=hotel-hassler-roma",
   "hotel-ibis-milano-centro-milano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fibismilanocentromilano.pl.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fibismilanocentromilano.pl.html&sid=hotel-ibis-milano-centro-milano",
   "hotel-lanterna-abano-terme":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flanterna.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flanterna.html&sid=hotel-lanterna-abano-terme",
   "hotel-manin-milano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgthotelmanin.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgthotelmanin.it.html&sid=hotel-manin-milano",
   "hotel-mediolanum-milano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmediolanum.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmediolanum.it.html&sid=hotel-mediolanum-milano",
   "hotel-mioni-pezzato-abano-terme":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fterme-mioni-pezzato-spa.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fterme-mioni-pezzato-spa.it.html&sid=hotel-mioni-pezzato-abano-terme",
   "hotel-nh-collection-milano-porta-nuova-milano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnh-milano-grand-hotel-verdi.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnh-milano-grand-hotel-verdi.it.html&sid=hotel-nh-collection-milano-porta-nuova-milano",
   "hotel-nh-collection-milano-touring-milano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnh-collection-milano-touring.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnh-collection-milano-touring.it.html&sid=hotel-nh-collection-milano-touring-milano",
   "hotel-nh-genova-centro-genova":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnh-genova-plaza.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnh-genova-plaza.html&sid=hotel-nh-genova-centro-genova",
   "hotel-nh-milano-machiavelli-milano":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnh-milano-machiavelli.pl.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnh-milano-machiavelli.pl.html&sid=hotel-nh-milano-machiavelli-milano",
   "hotel-nh-palermo":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fjolly-palermo.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fjolly-palermo.it.html&sid=hotel-nh-palermo",
   "hotel-nh-torino-centro-torino":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnh-torino-ambasciatori.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnh-torino-ambasciatori.it.html&sid=hotel-nh-torino-centro-torino",
   "hotel-nord-nuova-roma":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelnordroma.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelnordroma.it.html&sid=hotel-nord-nuova-roma",
   "hotel-orizzonte-acireale-acireale":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Forizzonte-acireale.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Forizzonte-acireale.it.html&sid=hotel-orizzonte-acireale-acireale",
   "hotel-parco-delle-rose-acquappesa":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fparco-delle-rose-acquappesa.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fparco-delle-rose-acquappesa.it.html&sid=hotel-parco-delle-rose-acquappesa",
   "hotel-parco-erosa-abbadia-san-salvatore":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fparco-erosa.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fparco-erosa.it.html&sid=hotel-parco-erosa-abbadia-san-salvatore",
   "hotel-piccolo-mondo-acquappesa":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiccolo-mondo.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiccolo-mondo.it.html&sid=hotel-piccolo-mondo-acquappesa",
   "hotel-plaza-abano-terme-abano-terme":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpanoramic-plaza.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpanoramic-plaza.html&sid=hotel-plaza-abano-terme-abano-terme",
   "hotel-plaza-venice-venezia":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fplaza-mestre.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fplaza-mestre.html&sid=hotel-plaza-venice-venezia",
   "hotel-porta-san-mamolo-bologna":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvicino-al-areoporto.es-mx.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvicino-al-areoporto.es-mx.html&sid=hotel-porta-san-mamolo-bologna",
   "hotel-principe-terme-abano-terme":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fterme-principe-abano-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fterme-principe-abano-terme.it.html&sid=hotel-principe-terme-abano-terme",
   "hotel-ristorante-stellamiata-abbadia-san-salvatore":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fristorante-stellamiata.it.html&sid=hotel-ristorante-stellamiata-abbadia-san-salvatore",
   "hotel-rodian-acquappesa":
@@ -859,135 +859,135 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "il-vecchio-sentiero-acireale":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-vecchio-sentiero.it.html&sid=il-vecchio-sentiero-acireale",
   "infinity-suite-acerra":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Finfinity-suite-acerra2.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Finfinity-suite-acerra2.html&sid=infinity-suite-acerra",
   "inloco-natural-experience-acqualagna":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Finloco-natural-experience.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Finloco-natural-experience.it.html&sid=inloco-natural-experience-acqualagna",
   "inn-puglia-guest-house-al":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Finn-puglia-guest-house.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Finn-puglia-guest-house.it.html&sid=inn-puglia-guest-house-al",
   "interno-4-maselli-acquaviva-delle-fonti":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Finterno-4-via-maselli.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Finterno-4-via-maselli.it.html&sid=interno-4-maselli-acquaviva-delle-fonti",
   "iq-hotel-roma":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fiq-roma.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fiq-roma.it.html&sid=iq-hotel-roma",
   "italiana-hotels-milano-rho-fiera-milano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fholiday-inn-milan-rho-fair.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fholiday-inn-milan-rho-fair.it.html&sid=italiana-hotels-milano-rho-fiera-milano",
   "italians-b-b-luxury-suite-acquaviva-delle-fonti":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fitalians-b-amp-b-luxury-suite.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fitalians-b-amp-b-luxury-suite.it.html&sid=italians-b-b-luxury-suite-acquaviva-delle-fonti",
   "just-hotel-milano":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faugustus-milano.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faugustus-milano.it.html&sid=just-hotel-milano",
   "king-mokinba-hotels-milano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelkingmilano.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelkingmilano.html&sid=king-mokinba-hotels-milano",
   "l-antico-camino-alloggio-turistico-acquapendente":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fantico-camino-alloggio-turistico.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fantico-camino-alloggio-turistico.it.html&sid=l-antico-camino-alloggio-turistico-acquapendente",
   "la-bocca-di-bacco-abbadia-san-salvatore":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-ristorante-pizzeria-la-bocca-di-bacco.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-ristorante-pizzeria-la-bocca-di-bacco.it.html&sid=la-bocca-di-bacco-abbadia-san-salvatore",
   "la-casa-di-nonna-anita-abbadia-lariana":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-casa-di-nonna-anita.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-casa-di-nonna-anita.it.html&sid=la-casa-di-nonna-anita-abbadia-lariana",
   "la-cascina-della-vigna-del-viandante-abbadia-lariana":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-cascina-della-vigna-del-viandante.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-cascina-della-vigna-del-viandante.it.html&sid=la-cascina-della-vigna-del-viandante-abbadia-lariana",
   "la-corteccia-del-faggio-arcidosso":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-corteccia-del-faggio.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-corteccia-del-faggio.it.html&sid=la-corteccia-del-faggio-arcidosso",
   "la-dolce-sosta-acerra":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-dolce-sosta-acerra.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-dolce-sosta-acerra.it.html&sid=la-dolce-sosta-acerra",
   "la-dolce-vita-abriola":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-dolce-vita-salerno3.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-dolce-vita-salerno3.html&sid=la-dolce-vita-abriola",
   "la-piazzetta-goito-acquanegra-sul-chiese":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-cantinetta-goito.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-cantinetta-goito.it.html&sid=la-piazzetta-goito-acquanegra-sul-chiese",
   "la-terrazza-sul-mare-aci-castello":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-terrazza-sul-mare-modern-apartment.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-terrazza-sul-mare-modern-apartment.it.html&sid=la-terrazza-sul-mare-aci-castello",
   "locanda-mistral-acceglio":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-locanda-mistral.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-locanda-mistral.it.html&sid=locanda-mistral-acceglio",
   "luxury-b-b-euphorbia-acireale":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fluxury-b-amp-b-euphorbia.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fluxury-b-amp-b-euphorbia.it.html&sid=luxury-b-b-euphorbia-acireale",
   "mantra-suite-room-acerenza":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmantra-suite-amp-rooms.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmantra-suite-amp-rooms.it.html&sid=mantra-suite-room-acerenza",
   "monica-hotel-fiera-milano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmonica-fiera.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmonica-fiera.it.html&sid=monica-hotel-fiera-milano",
   "nido-nel-borgo-acerenza":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnido-nel-borgo-acerenza4.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnido-nel-borgo-acerenza4.it.html&sid=nido-nel-borgo-acerenza",
   "nuovo-hotel-italia-abbiategrasso":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnuovo-italia-abbiategrasso.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnuovo-italia-abbiategrasso.it.html&sid=nuovo-hotel-italia-abbiategrasso",
   "oriana-homel-verona":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Foriana-suites-verona.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Foriana-suites-verona.it.html&sid=oriana-homel-verona",
   "palazzo-brunaccini-boutique-hotel-palermo":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-brunaccini.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-brunaccini.it.html&sid=palazzo-brunaccini-boutique-hotel-palermo",
   "palazzo-giovanni-bed-and-breakfast-acireale":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-giovanni-bed-and-breakfast.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-giovanni-bed-and-breakfast.it.html&sid=palazzo-giovanni-bed-and-breakfast-acireale",
   "phi-hotel-bologna":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falcappellorossohotelbologna.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falcappellorossohotelbologna.it.html&sid=phi-hotel-bologna",
   "piccolo-hotel-aurora-abbadia-san-salvatore":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiccolo-aurora.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiccolo-aurora.it.html&sid=piccolo-hotel-aurora-abbadia-san-salvatore",
   "regia-hotel-abbasanta":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fregia-abbasanta1234.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fregia-abbasanta1234.it.html&sid=regia-hotel-abbasanta",
   "residenza-cavour-acireale":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidenza-cavour-acireale.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidenza-cavour-acireale.it.html&sid=residenza-cavour-acireale",
   "residenza-riva-abetone-cutigliano":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidenza-riva-abetone.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidenza-riva-abetone.it.html&sid=residenza-riva-abetone-cutigliano",
   "riflessi-acireale-palace-suites-acireale":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Friflessi-acireale-palace-suites.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Friflessi-acireale-palace-suites.it.html&sid=riflessi-acireale-palace-suites-acireale",
   "river-palace-hotel-roma":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Friverpalacehotel.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Friverpalacehotel.it.html&sid=river-palace-hotel-roma",
   "rocca-acate":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasaleroccafiorita.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasaleroccafiorita.it.html&sid=rocca-acate",
   "rome-cavalieri-a-waldorf-astoria-hotel-roma":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fwaldorf-astoria-rome-cavalieri.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fwaldorf-astoria-rome-cavalieri.it.html&sid=rome-cavalieri-a-waldorf-astoria-hotel-roma",
   "rosa-dei-venti-rooms-abbasanta":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frosa-dei-venti-rooms.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frosa-dei-venti-rooms.it.html&sid=rosa-dei-venti-rooms-abbasanta",
   "sanmartino67-abbiategrasso":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsanmartino67.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsanmartino67.it.html&sid=sanmartino67-abbiategrasso",
   "sbirziola-hotels-terme-roma-abano-terme":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fterme-roma.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fterme-roma.html&sid=sbirziola-hotels-terme-roma-abano-terme",
   "scarlatti-hotel-milano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcristallo-milano.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcristallo-milano.it.html&sid=scarlatti-hotel-milano",
   "smart-hotel-milano":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fidea-milano-centrale.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fidea-milano-centrale.it.html&sid=smart-hotel-milano",
   "sport-village-hotel-spa-acquaviva-d-isernia":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsport-village.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsport-village.it.html&sid=sport-village-hotel-spa-acquaviva-d-isernia",
   "terme-di-acquasanta-hotel-italia-spa-accumoli":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fitalia-acquasanta-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fitalia-acquasanta-terme.it.html&sid=terme-di-acquasanta-hotel-italia-spa-accumoli",
   "termeterna-longevity-spring-resort-abano-terme":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fterme-orvieto.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fterme-orvieto.html&sid=termeterna-longevity-spring-resort-abano-terme",
   "the-best-hotel-milano":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fthebesthotelmilano.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fthebesthotelmilano.it.html&sid=the-best-hotel-milano",
   "the-corner-duomo-hotel-milano":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fthe-corner-duomo-milano.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fthe-corner-duomo-milano.it.html&sid=the-corner-duomo-hotel-milano",
   "the-st-regis-rome":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fst-regis-rome.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fst-regis-rome.it.html&sid=the-st-regis-rome",
   "val-di-luce-spa-resort-abetone-cutigliano":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fval-di-luce-spa-resort.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fval-di-luce-spa-resort.it.html&sid=val-di-luce-spa-resort-abetone-cutigliano",
   "villa-arianna-acireale-acireale":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-arianna-acireale.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-arianna-acireale.it.html&sid=villa-arianna-acireale-acireale",
   "villa-delle-palme-aci-castello":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-delle-palme-aci-castello.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-delle-palme-aci-castello.it.html&sid=villa-delle-palme-aci-castello",
   "villa-patrizia-abetone-cutigliano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-patrizia-cortona1.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-patrizia-cortona1.html&sid=villa-patrizia-abetone-cutigliano",
   "visaisa-taverna-foresteria-acceglio":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvisaisa-foresteria.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvisaisa-foresteria.it.html&sid=visaisa-taverna-foresteria-acceglio",
   "zaffiro-lavico-rooms-etna-nature-sea-aci-sant-antonio":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fzaffiro-lavico-rooms-etna-nature-sea.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fzaffiro-lavico-rooms-etna-nature-sea.it.html&sid=zaffiro-lavico-rooms-etna-nature-sea-aci-sant-antonio",
   "garibaldi-rooms-reggio-calabria-2":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgaribaldi-rooms-reggio-calabria.it.html&sid=bookinghotelsdrop",
   "la-maison-casamassima":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-maison-casamassima.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-maison-casamassima.it.html&sid=la-maison-casamassima",
   "palace-b-b-acquaviva-delle-fonti":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalace-b-b-acquaviva-delle-fonti.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalace-b-b-acquaviva-delle-fonti.it.html&sid=palace-b-b-acquaviva-delle-fonti",
   "pumo-home-apulian-luxury-rooms-acquaviva-delle-fonti":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpumo-home-apulian-luxury-rooms-acquaviva-delle-fonti.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpumo-home-apulian-luxury-rooms-acquaviva-delle-fonti.it.html&sid=pumo-home-apulian-luxury-rooms-acquaviva-delle-fonti",
   "supriani-luxury-bed-breakfast-acquaviva-delle-fonti":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsupriani-luxury-bed-breakfast-acquaviva-delle-fonti.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsupriani-luxury-bed-breakfast-acquaviva-delle-fonti.it.html&sid=supriani-luxury-bed-breakfast-acquaviva-delle-fonti",
   "agriturismo-aqua-viva-acquaviva-picena":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-aqua-viva-acquaviva-picena.it.html&sid=agriturismo-aqua-viva-acquaviva-picena",
   "b-b-il-giardino-mediterraneo-acquaviva-picena":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-il-giardino-mediterraneo-acquaviva-picena.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-il-giardino-mediterraneo-acquaviva-picena.it.html&sid=b-b-il-giardino-mediterraneo-acquaviva-picena",
   "b-b-verdemare-acquaviva-picena":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-verdemare-acquaviva-picena.it.html&sid=b-b-verdemare-acquaviva-picena",
   "hotel-oviv-la-dimora-del-borgo-acquaviva-picena":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-oviv-la-dimora-del-borgo-acquaviva-picena.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-oviv-la-dimora-del-borgo-acquaviva-picena.it.html&sid=hotel-oviv-la-dimora-del-borgo-acquaviva-picena",
   "b-b-acquaviva-acquaviva-platani":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-acquaviva-acquaviva-platani.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-acquaviva-acquaviva-platani.it.html&sid=b-b-acquaviva-acquaviva-platani",
   "casa-paradiso-ospitalita-diffusa-acquaviva-platani":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasa-paradiso-ospitalita-diffusa-acquaviva-platani.it.html&sid=casa-paradiso-ospitalita-diffusa-acquaviva-platani",
   "tenuta-lanza-il-mulino-acquaviva-platani":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftenuta-lanza-il-mulino-acquaviva-platani.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftenuta-lanza-il-mulino-acquaviva-platani.it.html&sid=tenuta-lanza-il-mulino-acquaviva-platani",
   "agriturismo-antico-frantoio-salmeri-acquedolci":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-antico-frantoio-salmeri-acquedolci.it.html&sid=agriturismo-antico-frantoio-salmeri-acquedolci",
   "agriturismo-la-valle-degli-ulivi-nebrodi-acquedolci":
@@ -995,29 +995,29 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "agriturismo-villa-ortoleva-acquedolci":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-villa-ortoleva-acquedolci.it.html&sid=agriturismo-villa-ortoleva-acquedolci",
   "assabinirica-acquedolci":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fassabinirica-acquedolci.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fassabinirica-acquedolci.it.html&sid=assabinirica-acquedolci",
   "beb-nonna-sicilia-acquedolci":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbeb-nonna-sicilia-acquedolci.it.html&sid=beb-nonna-sicilia-acquedolci",
   "hotel-bed-and-breakfast-il-geranio-acquedolci":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-bed-and-breakfast-il-geranio-acquedolci.it.html&sid=hotel-bed-and-breakfast-il-geranio-acquedolci",
   "le-tre-stelle-marine-acquedolci":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-tre-stelle-marine-acquedolci.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-tre-stelle-marine-acquedolci.it.html&sid=le-tre-stelle-marine-acquedolci",
   "palazzo-fortunato-s-r-l-acquedolci":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-fortunato-s-r-l-acquedolci.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-fortunato-s-r-l-acquedolci.it.html&sid=palazzo-fortunato-s-r-l-acquedolci",
   "syfar-palace-hotel-acquedolci":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsyfar-palace-hotel-acquedolci.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsyfar-palace-hotel-acquedolci.it.html&sid=syfar-palace-hotel-acquedolci",
   "thea-b-b-acquedolci":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fthea-b-b-acquedolci.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fthea-b-b-acquedolci.it.html&sid=thea-b-b-acquedolci",
   "agriturismo-costa-dei-platani-acqui-terme":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-costa-dei-platani-acqui-terme.it.html&sid=agriturismo-costa-dei-platani-acqui-terme",
   "albergo-nuovo-gianduja-cassine":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-nuovo-gianduja-cassine.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-nuovo-gianduja-cassine.it.html&sid=albergo-nuovo-gianduja-cassine",
   "b-b-borgo-inferiore-24-acqui-terme":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-borgo-inferiore-24-acqui-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-borgo-inferiore-24-acqui-terme.it.html&sid=b-b-borgo-inferiore-24-acqui-terme",
   "b-b-dei-cappuccini-acqui-terme":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-dei-cappuccini-acqui-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-dei-cappuccini-acqui-terme.it.html&sid=b-b-dei-cappuccini-acqui-terme",
   "b-b-la-lacia-acqui-terme":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-lacia-acqui-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-lacia-acqui-terme.it.html&sid=b-b-la-lacia-acqui-terme",
   "b-b-maggiora-131-acqui-terme":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-maggiora-131-acqui-terme.it.html&sid=b-b-maggiora-131-acqui-terme",
   "bed-breakfast-casa-bolla-acqui-terme":
@@ -1025,199 +1025,199 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "cascina-marcantonio-acqui-terme":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcascina-marcantonio-acqui-terme.it.html&sid=cascina-marcantonio-acqui-terme",
   "giarvino-boutique-guest-house-ristorante-acqui-terme":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgiarvino-boutique-guest-house-ristorante-acqui-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgiarvino-boutique-guest-house-ristorante-acqui-terme.it.html&sid=giarvino-boutique-guest-house-ristorante-acqui-terme",
   "habilita-villa-igea-residence-artemisia-acqui-terme":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhabilita-villa-igea-residence-artemisia-acqui-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhabilita-villa-igea-residence-artemisia-acqui-terme.it.html&sid=habilita-villa-igea-residence-artemisia-acqui-terme",
   "hotel-acqui-acqui-terme":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-acqui-acqui-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-acqui-acqui-terme.it.html&sid=hotel-acqui-acqui-terme",
   "hotel-la-meridiana-acqui-terme":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-la-meridiana-acqui-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-la-meridiana-acqui-terme.it.html&sid=hotel-la-meridiana-acqui-terme",
   "hotel-valentino-acqui-terme-acqui-terme":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-valentino-acqui-terme-acqui-terme.it.html&sid=hotel-valentino-acqui-terme-acqui-terme",
   "il-sambuco-innamorato-country-house-acqui-terme":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-sambuco-innamorato-country-house-acqui-terme.it.html&sid=il-sambuco-innamorato-country-house-acqui-terme",
   "la-contea-b-b-acqui-terme":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-contea-b-b-acqui-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-contea-b-b-acqui-terme.it.html&sid=la-contea-b-b-acqui-terme",
   "verdmont-acqui-terme":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fverdmont-acqui-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fverdmont-acqui-terme.it.html&sid=verdmont-acqui-terme",
   "villa-gioia-country-house-acqui-terme":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-gioia-country-house-acqui-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-gioia-country-house-acqui-terme.it.html&sid=villa-gioia-country-house-acqui-terme",
   "agriturismo-3-elle-blues-of-rivers-acri":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-3-elle-blues-of-rivers-acri.it.html&sid=agriturismo-3-elle-blues-of-rivers-acri",
   "b-b-sandro-pertini-acri":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-sandro-pertini-acri.it.html&sid=b-b-sandro-pertini-acri",
   "civico-185-acri":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcivico-185-acri.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcivico-185-acri.it.html&sid=civico-185-acri",
   "hotel-660-acri":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-660-acri.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-660-acri.it.html&sid=hotel-660-acri",
   "hotel-ausonia-acri":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-ausonia-acri.it.html&sid=hotel-ausonia-acri",
   "hotel-tania-acri":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-tania-acri.it.html&sid=hotel-tania-acri",
   "la-rosa-dei-venti-acri":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-rosa-dei-venti-acri.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-rosa-dei-venti-acri.it.html&sid=la-rosa-dei-venti-acri",
   "le-stanze-di-nu-cafe-acri":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-stanze-di-nu-cafe-acri.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-stanze-di-nu-cafe-acri.it.html&sid=le-stanze-di-nu-cafe-acri",
   "relais-il-mulino-acri":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frelais-il-mulino-acri.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frelais-il-mulino-acri.it.html&sid=relais-il-mulino-acri",
   "residence-vittoria-acri":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-vittoria-acri.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-vittoria-acri.it.html&sid=residence-vittoria-acri",
   "supersonik-hotel-ristorante-pizzeria-acri":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsupersonik-hotel-ristorante-pizzeria-acri.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsupersonik-hotel-ristorante-pizzeria-acri.it.html&sid=supersonik-hotel-ristorante-pizzeria-acri",
   "agriturismo-cisogna-acuto":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-cisogna-acuto.it.html&sid=agriturismo-cisogna-acuto",
   "agriturismo-le-valli-acuto":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-le-valli-acuto.it.html&sid=agriturismo-le-valli-acuto",
   "la-panoramica-acuto":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-panoramica-acuto.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-panoramica-acuto.it.html&sid=la-panoramica-acuto",
   "ai-palmenti-b-b-adelfia":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fai-palmenti-b-b-adelfia.it.html&sid=ai-palmenti-b-b-adelfia",
   "alla-niviera-b-b-adelfia-adelfia":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falla-niviera-b-b-adelfia-adelfia.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falla-niviera-b-b-adelfia-adelfia.it.html&sid=alla-niviera-b-b-adelfia-adelfia",
   "b-b-aca-suite-luxury-adelfia":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-aca-suite-luxury-adelfia.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-aca-suite-luxury-adelfia.it.html&sid=b-b-aca-suite-luxury-adelfia",
   "b-b-don-franco-adelfia":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-don-franco-adelfia.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-don-franco-adelfia.it.html&sid=b-b-don-franco-adelfia",
   "b-b-due-rioni-adelfia":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-due-rioni-adelfia.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-due-rioni-adelfia.it.html&sid=b-b-due-rioni-adelfia",
   "b-b-san-trifone-adelfia":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-san-trifone-adelfia.it.html&sid=b-b-san-trifone-adelfia",
   "gilu-luxury-suite-jacuzzi-adelfia":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgilu-luxury-suite-jacuzzi-adelfia.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgilu-luxury-suite-jacuzzi-adelfia.it.html&sid=gilu-luxury-suite-jacuzzi-adelfia",
   "il-rifugio-adelfia":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-rifugio-adelfia.it.html&sid=il-rifugio-adelfia",
   "luxury-living-suite-b-b-adelfia":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fluxury-living-suite-b-b-adelfia.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fluxury-living-suite-b-b-adelfia.it.html&sid=luxury-living-suite-b-b-adelfia",
   "marbel-suite-adelfia":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmarbel-suite-adelfia.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmarbel-suite-adelfia.it.html&sid=marbel-suite-adelfia",
   "nama-stay-bed-and-breakfast-adelfia":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnama-stay-bed-and-breakfast-adelfia.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnama-stay-bed-and-breakfast-adelfia.it.html&sid=nama-stay-bed-and-breakfast-adelfia",
   "agriturismo-corte-aragonese-adrano":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-corte-aragonese-adrano.it.html&sid=agriturismo-corte-aragonese-adrano",
   "b-b-eurelios-adrano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-eurelios-adrano.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-eurelios-adrano.it.html&sid=b-b-eurelios-adrano",
   "b-b-la-marica-adrano":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-marica-adrano.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-marica-adrano.it.html&sid=b-b-la-marica-adrano",
   "b-b-patty-s-house-adrano":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-patty-s-house-adrano.it.html&sid=b-b-patty-s-house-adrano",
   "casa-romeo-adrano":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasa-romeo-adrano.it.html&sid=casa-romeo-adrano",
   "corten-hotel-adrano":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorten-hotel-adrano.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorten-hotel-adrano.it.html&sid=corten-hotel-adrano",
   "etna-morada-adrano-adrano":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fetna-morada-adrano-adrano.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fetna-morada-adrano-adrano.it.html&sid=etna-morada-adrano-adrano",
   "hotel-paradise-adrano":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-paradise-adrano.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-paradise-adrano.it.html&sid=hotel-paradise-adrano",
   "locale-dimora-rurale-adrano":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocale-dimora-rurale-adrano.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocale-dimora-rurale-adrano.it.html&sid=locale-dimora-rurale-adrano",
   "siculea-home-adrano":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsiculea-home-adrano.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsiculea-home-adrano.it.html&sid=siculea-home-adrano",
   "agriturismo-grammelot-adrara-san-martino":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-grammelot-adrara-san-martino.it.html&sid=agriturismo-grammelot-adrara-san-martino",
   "b-b-casa-del-nonno-adrara-san-martino":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-casa-del-nonno-adrara-san-martino.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-casa-del-nonno-adrara-san-martino.it.html&sid=b-b-casa-del-nonno-adrara-san-martino",
   "baita-tosca-adrara-san-martino":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbaita-tosca-adrara-san-martino.it.html&sid=baita-tosca-adrara-san-martino",
   "colletto-agribio-relais-adrara-san-martino":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcolletto-agribio-relais-adrara-san-martino.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcolletto-agribio-relais-adrara-san-martino.it.html&sid=colletto-agribio-relais-adrara-san-martino",
   "b-b-il-santo-pellegrino-chiuso-definitivamente-adrara-san-rocco":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-il-santo-pellegrino-chiuso-definitivamente-adrara-san-rocco.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-il-santo-pellegrino-chiuso-definitivamente-adrara-san-rocco.it.html&sid=b-b-il-santo-pellegrino-chiuso-definitivamente-adrara-san-rocco",
   "callort-adrara-san-rocco":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcallort-adrara-san-rocco.it.html&sid=callort-adrara-san-rocco",
   "hotel-ristorante-miranda-adrara-san-rocco":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-ristorante-miranda-adrara-san-rocco.it.html&sid=hotel-ristorante-miranda-adrara-san-rocco",
   "la-romanella-adrara-san-rocco":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-romanella-adrara-san-rocco.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-romanella-adrara-san-rocco.it.html&sid=la-romanella-adrara-san-rocco",
   "riviera-86-adrara-san-rocco":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Friviera-86-adrara-san-rocco.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Friviera-86-adrara-san-rocco.it.html&sid=riviera-86-adrara-san-rocco",
   "le-camille-ristorante-pizzeria-locanda-agna":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-camille-ristorante-pizzeria-locanda-agna.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-camille-ristorante-pizzeria-locanda-agna.it.html&sid=le-camille-ristorante-pizzeria-locanda-agna",
   "adria-bnb-nature-resort-adria":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fadria-bnb-nature-resort-adria.it.html&sid=adria-bnb-nature-resort-adria",
   "albergo-minuetto-adria":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-minuetto.it.html&sid=albergo-minuetto-adria",
   "b-b-ca-bianca-adria":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-ca-bianca-adria.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-ca-bianca-adria.it.html&sid=b-b-ca-bianca-adria",
   "b-b-la-mandragola-adria":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-mandragola-adria.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-mandragola-adria.it.html&sid=b-b-la-mandragola-adria",
   "bed-breakfast-hotel-corte-zen-adria":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbed-breakfast-hotel-corte-zen-adria.it.html&sid=bed-breakfast-hotel-corte-zen-adria",
   "hotel-adria-adria":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-adria-adria.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-adria-adria.it.html&sid=hotel-adria-adria",
   "hotel-adria-adria-4":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-adria-adria-4.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-adria-adria-4.it.html&sid=hotel-adria-adria-4",
   "hotel-adria-beach-club-adria":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-adria-beach-club-adria.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-adria-beach-club-adria.it.html&sid=hotel-adria-beach-club-adria",
   "hotel-leon-bianco-adria":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-leon-bianco-adria.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-leon-bianco-adria.it.html&sid=hotel-leon-bianco-adria",
   "hotel-mauro-adria":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-mauro-adria.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-mauro-adria.it.html&sid=hotel-mauro-adria",
   "hotel-stella-d-italia-adria":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-stella-d-italia-adria.it.html&sid=hotel-stella-d-italia-adria",
   "hotel-tessarin-adria":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-tessarin-adria.it.html&sid=hotel-tessarin-adria",
   "la-bicocca-b-b-adria":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-bicocca-b-b-adria.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-bicocca-b-b-adria.it.html&sid=la-bicocca-b-b-adria",
   "al-lago-adro":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fal-lago-adro.it.html&sid=al-lago-adro",
   "b-b-a-due-passi-dal-lago-adro":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-a-due-passi-dal-lago-adro.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-a-due-passi-dal-lago-adro.it.html&sid=b-b-a-due-passi-dal-lago-adro",
   "hotel-empire-resort-adro":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-empire-resort-adro.it.html&sid=hotel-empire-resort-adro",
   "relaisfranciacorta-adro":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frelaisfranciacorta-adro.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frelaisfranciacorta-adro.it.html&sid=relaisfranciacorta-adro",
   "agriturismo-ai-progni-affi":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-ai-progni-affi.it.html&sid=agriturismo-ai-progni-affi",
   "agriturismo-riondel-affi":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-riondel-affi.it.html&sid=agriturismo-riondel-affi",
   "b-b-da-patty-affi":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-da-patty-affi.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-da-patty-affi.it.html&sid=b-b-da-patty-affi",
   "b-b-hotel-affi-lago-di-garda-affi":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-hotel-affi-lago-di-garda-affi.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-hotel-affi-lago-di-garda-affi.it.html&sid=b-b-hotel-affi-lago-di-garda-affi",
   "b-b-la-corte-affi":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-corte-affi.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-corte-affi.it.html&sid=b-b-la-corte-affi",
   "b-b-la-magnolia-affi":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-magnolia-affi.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-magnolia-affi.it.html&sid=b-b-la-magnolia-affi",
   "best-western-hotel-garda-affi":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbest-western-hotel-garda-affi.it.html&sid=best-western-hotel-garda-affi",
   "corte-castello-affi":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorte-castello-affi.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorte-castello-affi.it.html&sid=corte-castello-affi",
   "corte-impero-hotel-restaurant-affi":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorte-impero-hotel-restaurant-affi.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorte-impero-hotel-restaurant-affi.it.html&sid=corte-impero-hotel-restaurant-affi",
   "hotel-fortuna-affi":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-fortuna-affi.it.html&sid=hotel-fortuna-affi",
   "il-pigno-affi":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-pigno-affi.it.html&sid=il-pigno-affi",
   "le-cocche-affi":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-cocche-affi.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-cocche-affi.it.html&sid=le-cocche-affi",
   "nido-del-nibbio-affile":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnido-del-nibbio-affile.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnido-del-nibbio-affile.it.html&sid=nido-del-nibbio-affile",
   "storico-hotel-italia-affile":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fstorico-hotel-italia-affile.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fstorico-hotel-italia-affile.it.html&sid=storico-hotel-italia-affile",
   "amaranto-hotel-afragola":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Famaranto-hotel-afragola.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Famaranto-hotel-afragola.it.html&sid=amaranto-hotel-afragola",
   "life-hotel-afragola":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flife-hotel-afragola.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flife-hotel-afragola.it.html&sid=life-hotel-afragola",
   "b-b-casa-cosmano-africo":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-casa-cosmano-africo.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-casa-cosmano-africo.it.html&sid=b-b-casa-cosmano-africo",
   "hotel-lungomare-africo":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-lungomare-africo.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-lungomare-africo.it.html&sid=hotel-lungomare-africo",
   "hotel-ristorante-panama-africo":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-ristorante-panama-africo.it.html&sid=hotel-ristorante-panama-africo",
   "palazzo-reginella-hotel-residence-africo":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-reginella-hotel-residence-africo.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-reginella-hotel-residence-africo.it.html&sid=palazzo-reginella-hotel-residence-africo",
   "punto-verde-africo":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpunto-verde-africo.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpunto-verde-africo.it.html&sid=punto-verde-africo",
   "a-casa-di-elli-agazzano":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-casa-di-elli-agazzano.it.html&sid=a-casa-di-elli-agazzano",
   "albergo-ristorante-il-cervo-agazzano":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-ristorante-il-cervo-agazzano.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-ristorante-il-cervo-agazzano.it.html&sid=albergo-ristorante-il-cervo-agazzano",
   "i-galli-bed-and-breakfast-agazzano":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fi-galli-bed-and-breakfast-agazzano.it.html&sid=i-galli-bed-and-breakfast-agazzano",
   "residence-luisa-agazzano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-luisa-agazzano.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-luisa-agazzano.it.html&sid=residence-luisa-agazzano",
   "ristorante-il-calle-agazzano":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fristorante-il-calle-agazzano.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fristorante-il-calle-agazzano.it.html&sid=ristorante-il-calle-agazzano",
   "affittacamere-leonardo-s-agerola-costiera-amalfi-agerola":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faffittacamere-leonardo-s-agerola-costiera-amalfi-agerola.it.html&sid=affittacamere-leonardo-s-agerola-costiera-amalfi-agerola",
   "agriturismo-punta-san-lazzaro-agerola":
@@ -1237,67 +1237,67 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "il-vigneto-di-nonno-pietro-fraz-pianillo-agerola":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-vigneto-di-nonno-pietro-fraz-pianillo-agerola.it.html&sid=il-vigneto-di-nonno-pietro-fraz-pianillo-agerola",
   "la-dolce-vita-agerola":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-dolce-vita-agerola.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-dolce-vita-agerola.it.html&sid=la-dolce-vita-agerola",
   "la-villa-carmelina-agerola":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-villa-carmelina-agerola.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-villa-carmelina-agerola.it.html&sid=la-villa-carmelina-agerola",
   "le-5-perle-agerola":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-5-perle-agerola.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-5-perle-agerola.it.html&sid=le-5-perle-agerola",
   "o-spritt-house-agerola":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fo-spritt-house-agerola.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fo-spritt-house-agerola.it.html&sid=o-spritt-house-agerola",
   "quota-646-agerola":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fquota-646-agerola.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fquota-646-agerola.it.html&sid=quota-646-agerola",
   "relais-milo-agerola":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frelais-milo-agerola.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frelais-milo-agerola.it.html&sid=relais-milo-agerola",
   "rossy-palace-amalficoast-suites-agerola":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frossy-palace-amalficoast-suites-agerola.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frossy-palace-amalficoast-suites-agerola.it.html&sid=rossy-palace-amalficoast-suites-agerola",
   "silvana-s-house-agerola":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsilvana-s-house-agerola.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsilvana-s-house-agerola.it.html&sid=silvana-s-house-agerola",
   "terrazza-72-deluxe-room-breakfast-agerola":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fterrazza-72-deluxe-room-breakfast-agerola.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fterrazza-72-deluxe-room-breakfast-agerola.it.html&sid=terrazza-72-deluxe-room-breakfast-agerola",
   "zia-adele-agerola":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fzia-adele-agerola.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fzia-adele-agerola.it.html&sid=zia-adele-agerola",
   "agriturismo-il-muto-di-gallura-aggius":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-il-muto-di-gallura-aggius.it.html&sid=agriturismo-il-muto-di-gallura-aggius",
   "b-b-la-tasgia-aggius":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-tasgia-aggius.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-tasgia-aggius.it.html&sid=b-b-la-tasgia-aggius",
   "b-b-lo-stazzo-aggius":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-lo-stazzo-aggius.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-lo-stazzo-aggius.it.html&sid=b-b-lo-stazzo-aggius",
   "b-b-santu-chilgu-aggius":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-santu-chilgu-aggius.it.html&sid=b-b-santu-chilgu-aggius",
   "hotel-gabbiano-aggius":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-gabbiano-aggius.it.html&sid=hotel-gabbiano-aggius",
   "la-casa-di-babbai-aggius":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-casa-di-babbai-aggius.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-casa-di-babbai-aggius.it.html&sid=la-casa-di-babbai-aggius",
   "la-vignaredda-residenza-di-charme-aggius":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-vignaredda-residenza-di-charme-aggius.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-vignaredda-residenza-di-charme-aggius.it.html&sid=la-vignaredda-residenza-di-charme-aggius",
   "li-manni-aggius":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fli-manni-aggius.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fli-manni-aggius.it.html&sid=li-manni-aggius",
   "stazzu-coiga-aggius":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fstazzu-coiga-aggius.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fstazzu-coiga-aggius.it.html&sid=stazzu-coiga-aggius",
   "b-b-casalbergo-la-terza-stella-agira":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-casalbergo-la-terza-stella-agira.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-casalbergo-la-terza-stella-agira.it.html&sid=b-b-casalbergo-la-terza-stella-agira",
   "case-al-borgo-albergo-diffuso-agira":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcase-al-borgo-albergo-diffuso-agira.it.html&sid=case-al-borgo-albergo-diffuso-agira",
   "case-al-borgo-food-beverage-agira":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcase-al-borgo-food-beverage-agira.it.html&sid=case-al-borgo-food-beverage-agira",
   "fratelli-mazzurco-agira":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffratelli-mazzurco-agira.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffratelli-mazzurco-agira.it.html&sid=fratelli-mazzurco-agira",
   "agriturismo-saliceto-agliana":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-saliceto-agliana.it.html&sid=agriturismo-saliceto-agliana",
   "albergo-la-bussola-agliana":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-la-bussola-agliana.it.html&sid=albergo-la-bussola-agliana",
   "b-b-buscemi-agliana":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-buscemi-agliana.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-buscemi-agliana.it.html&sid=b-b-buscemi-agliana",
   "bed-breakfast-profumo-d-estate-agliana":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbed-breakfast-profumo-d-estate-agliana.it.html&sid=bed-breakfast-profumo-d-estate-agliana",
   "hotel-richard-agliana-pt-beautiful-bedrooms-agliana":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-richard-agliana-pt-beautiful-bedrooms-agliana.it.html&sid=hotel-richard-agliana-pt-beautiful-bedrooms-agliana",
   "locanda-fuoriporta-agliana":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocanda-fuoriporta-agliana.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocanda-fuoriporta-agliana.it.html&sid=locanda-fuoriporta-agliana",
   "osteria-hotel-bellavista-san-baronto-agliana":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fosteria-hotel-bellavista-san-baronto-agliana.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fosteria-hotel-bellavista-san-baronto-agliana.it.html&sid=osteria-hotel-bellavista-san-baronto-agliana",
   "villarte-agliana":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvillarte-agliana.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvillarte-agliana.it.html&sid=villarte-agliana",
   "agriturismo-le-giustizie-agliano-terme":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-le-giustizie-agliano-terme.it.html&sid=agriturismo-le-giustizie-agliano-terme",
   "agriturismo-c-era-una-volta-agliano-terme-agliano-terme":
@@ -1313,43 +1313,43 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "cascina-tre-botti-agliano-terme":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcascina-tre-botti-agliano-terme.it.html&sid=cascina-tre-botti-agliano-terme",
   "international-camping-le-fonti-agliano-terme":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Finternational-camping-le-fonti-agliano-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Finternational-camping-le-fonti-agliano-terme.it.html&sid=international-camping-le-fonti-agliano-terme",
   "locanda-della-luna-rossa-agliano-terme":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocanda-della-luna-rossa-agliano-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocanda-della-luna-rossa-agliano-terme.it.html&sid=locanda-della-luna-rossa-agliano-terme",
   "locanda-san-giacomo-agliano-terme":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocanda-san-giacomo-agliano-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocanda-san-giacomo-agliano-terme.it.html&sid=locanda-san-giacomo-agliano-terme",
   "naturalmente-srl-agliano-terme":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnaturalmente-srl-agliano-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnaturalmente-srl-agliano-terme.it.html&sid=naturalmente-srl-agliano-terme",
   "piemonte-country-house-agliano-terme":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiemonte-country-house-agliano-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiemonte-country-house-agliano-terme.it.html&sid=piemonte-country-house-agliano-terme",
   "villa-fontana-relais-suites-spa-agliano-terme":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-fontana-relais-suites-spa-agliano-terme.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-fontana-relais-suites-spa-agliano-terme.it.html&sid=villa-fontana-relais-suites-spa-agliano-terme",
   "hotel-italia-agli":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-italia-agli.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-italia-agli.it.html&sid=hotel-italia-agli",
   "hotel-laura-agli":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-laura-agli.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-laura-agli.it.html&sid=hotel-laura-agli",
   "agriturismo-lu-nodu-trinita-d-aglutu-e-vignola-aglientu":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-lu-nodu-trinita-d-aglutu-e-vignola-aglientu.it.html&sid=agriturismo-lu-nodu-trinita-d-aglutu-e-vignola-aglientu",
   "agriturismo-lu-stabbiacciu-aglientu":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-lu-stabbiacciu-aglientu.it.html&sid=agriturismo-lu-stabbiacciu-aglientu",
   "azienda-agricola-li-pireddi-aglientu":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fazienda-agricola-li-pireddi-aglientu.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fazienda-agricola-li-pireddi-aglientu.it.html&sid=azienda-agricola-li-pireddi-aglientu",
   "b-b-rena-majore-aglientu":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-rena-majore-aglientu.it.html&sid=b-b-rena-majore-aglientu",
   "b-b-li-salcuneddi-aglientu":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-li-salcuneddi-aglientu.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-li-salcuneddi-aglientu.it.html&sid=b-b-li-salcuneddi-aglientu",
   "bed-and-bike-antico-mulino-aglientu":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbed-and-bike-antico-mulino-aglientu.it.html&sid=bed-and-bike-antico-mulino-aglientu",
   "borgo-dei-pescatori-resort-aglientu":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fborgo-dei-pescatori-resort-aglientu.it.html&sid=borgo-dei-pescatori-resort-aglientu",
   "club-esse-gallura-beach-aglientu":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fclub-esse-gallura-beach-aglientu.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fclub-esse-gallura-beach-aglientu.it.html&sid=club-esse-gallura-beach-aglientu",
   "club-hotel-ragno-d-oro-aglientu":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fclub-hotel-ragno-d-oro-aglientu.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fclub-hotel-ragno-d-oro-aglientu.it.html&sid=club-hotel-ragno-d-oro-aglientu",
   "hotel-boutique-jatika-aglientu":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-boutique-jatika-aglientu.it.html&sid=hotel-boutique-jatika-aglientu",
   "hotel-petri-marini-aglientu":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-petri-marini-aglientu.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-petri-marini-aglientu.it.html&sid=hotel-petri-marini-aglientu",
   "hotel-ristorante-pizzeria-la-sorgente-aglientu":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-ristorante-pizzeria-la-sorgente-aglientu.it.html&sid=hotel-ristorante-pizzeria-la-sorgente-aglientu",
   "hotel-santa-maria-aglientu":
@@ -1357,37 +1357,37 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "il-mirto-appartamenti-ac-e-wifi-gallura-aglientu":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-mirto-appartamenti-ac-e-wifi-gallura-aglientu.it.html&sid=il-mirto-appartamenti-ac-e-wifi-gallura-aglientu",
   "la-casa-del-poeta-aglientu":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-casa-del-poeta-aglientu.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-casa-del-poeta-aglientu.it.html&sid=la-casa-del-poeta-aglientu",
   "on-the-beach-la-rena-beddha-aglientu":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fon-the-beach-la-rena-beddha-aglientu.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fon-the-beach-la-rena-beddha-aglientu.it.html&sid=on-the-beach-la-rena-beddha-aglientu",
   "residence-baia-dei-mirti-aglientu":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-baia-dei-mirti-aglientu.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-baia-dei-mirti-aglientu.it.html&sid=residence-baia-dei-mirti-aglientu",
   "residence-lu-lamoni-costa-nord-aglientu":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-lu-lamoni-costa-nord-aglientu.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-lu-lamoni-costa-nord-aglientu.it.html&sid=residence-lu-lamoni-costa-nord-aglientu",
   "residence-pierre-vacances-vignola-mare-aglientu":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-pierre-vacances-vignola-mare-aglientu.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-pierre-vacances-vignola-mare-aglientu.it.html&sid=residence-pierre-vacances-vignola-mare-aglientu",
   "sardinia-beach-apartments-aglientu":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsardinia-beach-apartments-aglientu.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsardinia-beach-apartments-aglientu.it.html&sid=sardinia-beach-apartments-aglientu",
   "villamarina-aglientu":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvillamarina-aglientu.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvillamarina-aglientu.it.html&sid=villamarina-aglientu",
   "agriturismo-zennare-agna":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-zennare-agna.it.html&sid=agriturismo-zennare-agna",
   "casa-sansovino-agna":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasa-sansovino-agna.it.html&sid=casa-sansovino-agna",
   "la-gastaldia-agna":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-gastaldia-agna.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-gastaldia-agna.it.html&sid=la-gastaldia-agna",
   "la-rebosola-agna":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-rebosola-agna.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-rebosola-agna.it.html&sid=la-rebosola-agna",
   "b-b-cremona-la-casa-del-nonno-agnadello":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-cremona-la-casa-del-nonno-agnadello.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-cremona-la-casa-del-nonno-agnadello.it.html&sid=b-b-cremona-la-casa-del-nonno-agnadello",
   "il-feudo-di-agnadello-hotel-eventi-agnadello":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-feudo-di-agnadello-hotel-eventi-agnadello.it.html&sid=il-feudo-di-agnadello-hotel-eventi-agnadello",
   "albergo-ristorante-da-rocco-agnana-calabra":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-ristorante-da-rocco-agnana-calabra.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-ristorante-da-rocco-agnana-calabra.it.html&sid=albergo-ristorante-da-rocco-agnana-calabra",
   "country-house-paola-agnana-calabra":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcountry-house-paola-agnana-calabra.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcountry-house-paola-agnana-calabra.it.html&sid=country-house-paola-agnana-calabra",
   "fontanella-hotel-agnana-calabra":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffontanella-hotel-agnana-calabra.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffontanella-hotel-agnana-calabra.it.html&sid=fontanella-hotel-agnana-calabra",
   "hotel-ristorante-casa-del-gourmet-agnana-calabra":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-ristorante-casa-del-gourmet-agnana-calabra.it.html&sid=hotel-ristorante-casa-del-gourmet-agnana-calabra",
   "hotel-ristorante-miramare-agnana-calabra":
@@ -1397,45 +1397,45 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "albergo-italia-agnone":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-italia-agnone.it.html&sid=albergo-italia-agnone",
   "b-b-l-abbraccio-agnone-agnone":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-l-abbraccio-agnone-agnone.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-l-abbraccio-agnone-agnone.it.html&sid=b-b-l-abbraccio-agnone-agnone",
   "b-b-il-tomolo-agnone":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-il-tomolo-agnone.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-il-tomolo-agnone.it.html&sid=b-b-il-tomolo-agnone",
   "b-b-ivan-agnone":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-ivan-agnone.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-ivan-agnone.it.html&sid=b-b-ivan-agnone",
   "b-b-la-marella-agnone":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-marella-agnone.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-marella-agnone.it.html&sid=b-b-la-marella-agnone",
   "b-b-largo-alighieri-agnone":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-largo-alighieri-agnone.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-largo-alighieri-agnone.it.html&sid=b-b-largo-alighieri-agnone",
   "b-b-tirassegno-agnone":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-tirassegno-agnone.it.html&sid=b-b-tirassegno-agnone",
   "borgo-san-pietro-agnone":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fborgo-san-pietro-agnone.it.html&sid=borgo-san-pietro-agnone",
   "chevalier-claudio-agnone":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fchevalier-claudio-agnone.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fchevalier-claudio-agnone.it.html&sid=chevalier-claudio-agnone",
   "hotel-il-duca-del-sannio-agnone":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-il-duca-del-sannio-agnone.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-il-duca-del-sannio-agnone.it.html&sid=hotel-il-duca-del-sannio-agnone",
   "hotel-la-rampa-agnone":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-la-rampa-agnone.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-la-rampa-agnone.it.html&sid=hotel-la-rampa-agnone",
   "locanda-la-campana-agnone":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocanda-la-campana-agnone.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocanda-la-campana-agnone.it.html&sid=locanda-la-campana-agnone",
   "masseria-acquasalsa-agnone":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmasseria-acquasalsa-agnone.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmasseria-acquasalsa-agnone.it.html&sid=masseria-acquasalsa-agnone",
   "palazzo-della-citta-agnone":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-della-citta-agnone.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpalazzo-della-citta-agnone.it.html&sid=palazzo-della-citta-agnone",
   "corte-torchio-b-b-agnosine":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorte-torchio-b-b-agnosine.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorte-torchio-b-b-agnosine.it.html&sid=corte-torchio-b-b-agnosine",
   "agordo-cerbiatto-agordo":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagordo-cerbiatto-agordo.it.html&sid=agordo-cerbiatto-agordo",
   "agordo-suite-agordo":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagordo-suite-agordo.it.html&sid=agordo-suite-agordo",
   "albergo-pensione-2-angeli-agordo":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-pensione-2-angeli-agordo.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-pensione-2-angeli-agordo.it.html&sid=albergo-pensione-2-angeli-agordo",
   "bed-and-breakfast-montagna-antica-agordo":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbed-and-breakfast-montagna-antica-agordo.it.html&sid=bed-and-breakfast-montagna-antica-agordo",
   "hotel-erice-agordo-agordo":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-erice-agordo-agordo.it.html&sid=hotel-erice-agordo-agordo",
   "hotel-pineta-agordo":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-pineta-agordo.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-pineta-agordo.it.html&sid=hotel-pineta-agordo",
   "hotel-ristorante-pasticceria-stella-alpina-agordo":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-ristorante-pasticceria-stella-alpina-agordo.it.html&sid=hotel-ristorante-pasticceria-stella-alpina-agordo",
   "hotel-sporting-agordo":
@@ -1443,23 +1443,23 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-villa-imperina-agordo":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-villa-imperina-agordo.it.html&sid=hotel-villa-imperina-agordo",
   "le-calecatine-agosta":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-calecatine-agosta.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-calecatine-agosta.it.html&sid=le-calecatine-agosta",
   "al-rost-b-b-agra":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fal-rost-b-b-agra.it.html&sid=al-rost-b-b-agra",
   "b-b-villa-viola-agra":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-villa-viola-agra.it.html&sid=b-b-villa-viola-agra",
   "garni-viggiona-agra":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgarni-viggiona-agra.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgarni-viggiona-agra.it.html&sid=garni-viggiona-agra",
   "il-giardino-segreto-agra":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-giardino-segreto-agra.it.html&sid=il-giardino-segreto-agra",
   "residence-eden-rock-cannobio-agra":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-eden-rock-cannobio-agra.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-eden-rock-cannobio-agra.it.html&sid=residence-eden-rock-cannobio-agra",
   "agriturismo-cascina-magana-agrate-brianza":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-cascina-magana-agrate-brianza.it.html&sid=agriturismo-cascina-magana-agrate-brianza",
   "azienda-agricola-bio-e-agriturismo-brusignone-agrate-brianza":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fazienda-agricola-bio-e-agriturismo-brusignone-agrate-brianza.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fazienda-agricola-bio-e-agriturismo-brusignone-agrate-brianza.it.html&sid=azienda-agricola-bio-e-agriturismo-brusignone-agrate-brianza",
   "b-b-irene-affittacamere-agrate-brianza":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-irene-affittacamere-agrate-brianza.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-irene-affittacamere-agrate-brianza.it.html&sid=b-b-irene-affittacamere-agrate-brianza",
   "beat-house-apartments-agrate-brianza":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbeat-house-apartments-agrate-brianza.it.html&sid=beat-house-apartments-agrate-brianza",
   "bervius-agrate-brianza":
@@ -1467,49 +1467,49 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "cascina-bressanella-agriturismo-ortofrutta-km0-agrate-brianza":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcascina-bressanella-agriturismo-ortofrutta-km0-agrate-brianza.it.html&sid=cascina-bressanella-agriturismo-ortofrutta-km0-agrate-brianza",
   "mercure-milano-agrate-brianza-agrate-brianza":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmercure-milano-agrate-brianza-agrate-brianza.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmercure-milano-agrate-brianza-agrate-brianza.it.html&sid=mercure-milano-agrate-brianza-agrate-brianza",
   "casa-violetta-b-b-agrate-conturbia":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasa-violetta-b-b-agrate-conturbia.it.html&sid=casa-violetta-b-b-agrate-conturbia",
   "golf-hotel-castelconturbia-agrate-conturbia":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgolf-hotel-castelconturbia-agrate-conturbia.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgolf-hotel-castelconturbia-agrate-conturbia.it.html&sid=golf-hotel-castelconturbia-agrate-conturbia",
   "hotel-residence-isotta-agrate-conturbia":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-residence-isotta-agrate-conturbia.it.html&sid=hotel-residence-isotta-agrate-conturbia",
   "il-salice-b-b-agrate-conturbia":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-salice-b-b-agrate-conturbia.it.html&sid=il-salice-b-b-agrate-conturbia",
   "les-arcs-agrate-conturbia":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fles-arcs-agrate-conturbia.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fles-arcs-agrate-conturbia.it.html&sid=les-arcs-agrate-conturbia",
   "villa-letizia-agrate-conturbia":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-letizia-agrate-conturbia.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-letizia-agrate-conturbia.it.html&sid=villa-letizia-agrate-conturbia",
   "a-due-passi-dal-centro-sweet-rooms-agrigento":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fa-due-passi-dal-centro-sweet-rooms-agrigento.it.html&sid=a-due-passi-dal-centro-sweet-rooms-agrigento",
   "agrigento-bed-agrigento":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagrigento-bed-agrigento.it.html&sid=agrigento-bed-agrigento",
   "alcova-camere-agrigento":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falcova-camere-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falcova-camere-agrigento.it.html&sid=alcova-camere-agrigento",
   "alloggio-della-posta-vecchia-agrigento":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falloggio-della-posta-vecchia-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falloggio-della-posta-vecchia-agrigento.it.html&sid=alloggio-della-posta-vecchia-agrigento",
   "b-b-a-robba-de-pupi-agrigento":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-a-robba-de-pupi-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-a-robba-de-pupi-agrigento.it.html&sid=b-b-a-robba-de-pupi-agrigento",
   "b-b-agrigento-agrigento":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-agrigento-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-agrigento-agrigento.it.html&sid=b-b-agrigento-agrigento",
   "b-b-agrigento-gioeniventidue-agrigento":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-agrigento-gioeniventidue-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-agrigento-gioeniventidue-agrigento.it.html&sid=b-b-agrigento-gioeniventidue-agrigento",
   "b-b-al-dammuso-agrigento":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-al-dammuso-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-al-dammuso-agrigento.it.html&sid=b-b-al-dammuso-agrigento",
   "b-b-dimora-di-girgenti-agrigento":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-dimora-di-girgenti-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-dimora-di-girgenti-agrigento.it.html&sid=b-b-dimora-di-girgenti-agrigento",
   "b-b-ercole-agrigento":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-ercole-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-ercole-agrigento.it.html&sid=b-b-ercole-agrigento",
   "b-b-eyexei-domus-bompensiere":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-eyexei-domus-bompensiere.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-eyexei-domus-bompensiere.it.html&sid=b-b-eyexei-domus-bompensiere",
   "b-b-il-conte-agrigento":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-il-conte-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-il-conte-agrigento.it.html&sid=b-b-il-conte-agrigento",
   "b-b-la-casa-di-nonna-agrigento":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-casa-di-nonna-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-casa-di-nonna-agrigento.it.html&sid=b-b-la-casa-di-nonna-agrigento",
   "b-b-la-citta-degli-dei-agrigento":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-citta-degli-dei-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-la-citta-degli-dei-agrigento.it.html&sid=b-b-la-citta-degli-dei-agrigento",
   "b-b-le-vie-d-arte-agrigento":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-le-vie-d-arte-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-le-vie-d-arte-agrigento.it.html&sid=b-b-le-vie-d-arte-agrigento",
   "b-b-montemare-agrigento":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-montemare-agrigento.it.html&sid=b-b-montemare-agrigento",
   "b-b-my-home-agrigento":
@@ -1531,47 +1531,47 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "casa-vella-aprtament-agrigento":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasa-vella-aprtament-agrigento.it.html&sid=casa-vella-aprtament-agrigento",
   "corte-della-jbsa-agrigento":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorte-della-jbsa-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcorte-della-jbsa-agrigento.it.html&sid=corte-della-jbsa-agrigento",
   "cortile-baronello-agrigento":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcortile-baronello-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcortile-baronello-agrigento.it.html&sid=cortile-baronello-agrigento",
   "dimora-fraula-casa-vacanze-agrigento":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fdimora-fraula-casa-vacanze-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fdimora-fraula-casa-vacanze-agrigento.it.html&sid=dimora-fraula-casa-vacanze-agrigento",
   "guest-house-artemide-agrigento":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fguest-house-artemide-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fguest-house-artemide-agrigento.it.html&sid=guest-house-artemide-agrigento",
   "hotel-akrabello-agrigento":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-akrabello-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-akrabello-agrigento.it.html&sid=hotel-akrabello-agrigento",
   "hotel-del-viale-agrigento":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-del-viale-agrigento.it.html&sid=hotel-del-viale-agrigento",
   "hotel-exclusive-agrigento":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-exclusive-agrigento.it.html&sid=hotel-exclusive-agrigento",
   "hotel-kore-agrigento":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-kore-agrigento.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-kore-agrigento.it.html&sid=hotel-kore-agrigento",
   "il-giardino-dei-templi-agrigento":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-giardino-dei-templi-agrigento.it.html&sid=il-giardino-dei-templi-agrigento",
   "dopo-il-settimo-cielo-lubriano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbed-and-breakfast-dopo-il-settimo-cielo.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbed-and-breakfast-dopo-il-settimo-cielo.it.html&sid=dopo-il-settimo-cielo-lubriano",
   "agriturismo-ciociaro-il-colle-hotel-ristorante-ceprano":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fagriturismo-ciociaro-quot-il-colle-quot.it.html&sid=agriturismo-ciociaro-il-colle-hotel-ristorante-ceprano",
   "da-nati-locanda-e-b-b-arba":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocanda-b-amp-b-da-nati-arba.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocanda-b-amp-b-da-nati-arba.it.html&sid=da-nati-locanda-e-b-b-arba",
   "la-corte-di-aldo-rozzano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fquot-la-corte-di-aldo-quot.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fquot-la-corte-di-aldo-quot.it.html&sid=la-corte-di-aldo-rozzano",
   "la-locanda-di-perico-paola-gattico-veruno":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-locanda-di-perico-paola.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-locanda-di-perico-paola.it.html&sid=la-locanda-di-perico-paola-gattico-veruno",
   "la-pintadera-sarda-carbonia":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-pintadera-sarda-iun-r6887.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-pintadera-sarda-iun-r6887.it.html&sid=la-pintadera-sarda-carbonia",
   "la-stufa-rossa-sondrio":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-stufa-rossa.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-stufa-rossa.it.html&sid=la-stufa-rossa-sondrio",
   "la-taverna-b-b-airuno":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fquot-la-taverna-quot-b-amp-b.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fquot-la-taverna-quot-b-amp-b.it.html&sid=la-taverna-b-b-airuno",
   "la-terrazza-sul-naviglio-b-b-bernate-ticino":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-terrazza-sul-naviglio-b-amp-b.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-terrazza-sul-naviglio-b-amp-b.it.html&sid=la-terrazza-sul-naviglio-b-b-bernate-ticino",
   "le-rive-tufo":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Feno-vacanza-a-tufo-av.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Feno-vacanza-a-tufo-av.it.html&sid=le-rive-tufo",
   "mo-sci-bottega-cucina-castelvecchio-calvisio":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmo-sci-rooms.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmo-sci-rooms.it.html&sid=mo-sci-bottega-cucina-castelvecchio-calvisio",
   "and-hostel-hommachi-east-osaka":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fjp%2Famp-and-hostel-honmachi-east.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fjp%2Famp-and-hostel-honmachi-east.it.html&sid=and-hostel-hommachi-east-osaka",
   "039-maggioni-b-b-aicurzio":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2F039-maggioni-b-amp-b.it.html&sid=039-maggioni-b-b-aicurzio",
   "051-room-breakfast-bologna":
@@ -1657,11 +1657,11 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-tavernier-courmayeur":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftavernier.it.html&sid=hotel-tavernier-courmayeur",
   "hotel-lo-scoiattolo-courmayeur":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flo-scoiattolo-courmayeur.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flo-scoiattolo-courmayeur.it.html&sid=hotel-lo-scoiattolo-courmayeur",
   "hotel-vallee-blanche-courmayeur":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvallee-blanche-courmayeur.it.html&sid=hotel-vallee-blanche-courmayeur",
   "hotel-pilier-d-angle-courmayeur":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpilier-d-angle.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpilier-d-angle.it.html&sid=hotel-pilier-d-angle-courmayeur",
   "hotel-funivia-courmayeur":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffunivia-courmayeur.it.html&sid=hotel-funivia-courmayeur",
   "hotel-triana-courmayeur":
@@ -1669,45 +1669,45 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-vittoria-courmayeur":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvittoria-courmayeur.it.html&sid=hotel-vittoria-courmayeur",
   "hotel-la-chancellerie-courmayeur":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-la-chancellerie.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-la-chancellerie.it.html&sid=hotel-la-chancellerie-courmayeur",
   "hotel-svizzero-courmayeur":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsvizzero-courmayeur.it.html&sid=hotel-svizzero-courmayeur",
   "gran-baita-courmayeur":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgran-baita-courmayeur.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgran-baita-courmayeur.it.html&sid=gran-baita-courmayeur",
   "hotel-edelweiss-courmayeur":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fedelvweiss-courmayeur.it.html&sid=hotel-edelweiss-courmayeur",
   "hotel-miramonti-courmayeur":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmiramonti-courmayeur.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmiramonti-courmayeur.it.html&sid=hotel-miramonti-courmayeur",
   "hotel-mont-blanc-courmayeur":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmont-blanc-courmayeur.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmont-blanc-courmayeur.it.html&sid=hotel-mont-blanc-courmayeur",
   "hotel-berthod-courmayeur":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fberthod.it.html&sid=hotel-berthod-courmayeur",
   "albergo-roma-courmayeur":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-roma-courmayeur.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-roma-courmayeur.it.html&sid=albergo-roma-courmayeur",
   "albergo-du-tunnel-courmayeur":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-du-tunnel.it.html&sid=albergo-du-tunnel-courmayeur",
   "albergo-tournon-courmayeur":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-tournon.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-tournon.it.html&sid=albergo-tournon-courmayeur",
   "hotel-dolonne-courmayeur":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotel-dolonne.it.html&sid=hotel-dolonne-courmayeur",
   "la-buvette-courmayeur":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-buvette.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-buvette.it.html&sid=la-buvette-courmayeur",
   "albergo-la-brenva-courmayeur":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-la-brenva.it.html&sid=albergo-la-brenva-courmayeur",
   "chalet-svizzero-courmayeur":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fchalet-svizzero.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fchalet-svizzero.it.html&sid=chalet-svizzero-courmayeur",
   "maison-saint-jean-courmayeur":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmaison-saint-jean.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmaison-saint-jean.it.html&sid=maison-saint-jean-courmayeur",
   "locanda-bellevue-pre-saint-didier":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocanda-bellevue-pre-saint-didier.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flocanda-bellevue-pre-saint-didier.it.html&sid=locanda-bellevue-pre-saint-didier",
   "albergo-bucaneve-pre-saint-didier":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-bucaneve-pre-saint-didier.it.html&sid=albergo-bucaneve-pre-saint-didier",
   "hotel-universo-pre-saint-didier":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Funiverso-pre-saint-didier.it.html&sid=hotel-universo-pre-saint-didier",
   "hotel-il-capri":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-capri.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fil-capri.it.html&sid=hotel-il-capri",
   "grand-hotel-quisisana-capri":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fquisisana-capri.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fquisisana-capri.it.html&sid=grand-hotel-quisisana-capri",
   "hotel-san-michele-anacapri":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-michele-anacapri.it.html&sid=hotel-san-michele-anacapri",
   "hotel-belvedere-e-tre-re-capri-2":
@@ -1715,11 +1715,11 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "al-capri-suite-capri":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fal-capri-suite-isola-di-capri.it.html&sid=al-capri-suite-capri",
   "piazzetta-suite-capri":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiazzetta-suite-capri.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiazzetta-suite-capri.it.html&sid=piazzetta-suite-capri",
   "piazzetta-diefenbach-capri":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiazzetta-diefenbach.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiazzetta-diefenbach.it.html&sid=piazzetta-diefenbach-capri",
   "piazzetta-house-capri":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiazzetta-house.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiazzetta-house.it.html&sid=piazzetta-house-capri",
   "capri-inn-capri-2":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcapri-inn.it.html&sid=capri-inn-capri-2",
   "casa-di-capri":
@@ -1727,147 +1727,147 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "capridreaming-capri":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcapridreaming.it.html&sid=capridreaming-capri",
   "hotel-punta-tragara-capri":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpunta-tragara.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpunta-tragara.it.html&sid=hotel-punta-tragara-capri",
   "la-residenza-capri":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-residenza-capri.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-residenza-capri.it.html&sid=la-residenza-capri",
   "hotel-flora-capri":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fflora-capri.it.html&sid=hotel-flora-capri",
   "hotel-syrene-capri":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsyrene.it.html&sid=hotel-syrene-capri",
   "hotel-gatto-bianco-capri":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgatto-bianco.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgatto-bianco.it.html&sid=hotel-gatto-bianco-capri",
   "hotel-la-minerva-capri":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-minerva-capri.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-minerva-capri.it.html&sid=hotel-la-minerva-capri",
   "hotel-regina-cristina-capri":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fregina-cristina.it.html&sid=hotel-regina-cristina-capri",
   "hotel-excelsior-parco-capri":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fexcelsior-parco.it.html&sid=hotel-excelsior-parco-capri",
   "villa-brunella-capri":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-brunella.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-brunella.it.html&sid=villa-brunella-capri",
   "hotel-la-palma-capri":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-palma-capri.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-palma-capri.it.html&sid=hotel-la-palma-capri",
   "hotel-mamela-capri":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmamela.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmamela.it.html&sid=hotel-mamela-capri",
   "villa-sarah-capri":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-sarah.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-sarah.it.html&sid=villa-sarah-capri",
   "hotel-canasta-capri":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcanasta-capri.it.html&sid=hotel-canasta-capri",
   "hotel-la-floridiana-capri":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-floridiana.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fla-floridiana.it.html&sid=hotel-la-floridiana-capri",
   "hotel-weber-ambassador-capri":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fweber-ambassador.it.html&sid=hotel-weber-ambassador-capri",
   "caesar-augustus-anacapri":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcaesar-augustus.it.html&sid=caesar-augustus-anacapri",
   "hotel-orlando-anacapri":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Forlando-anacapri.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Forlando-anacapri.it.html&sid=hotel-orlando-anacapri",
   "villa-eva-anacapri":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-eva-anacapri.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fvilla-eva-anacapri.it.html&sid=villa-eva-anacapri",
   "casa-mariantonia-anacapri-2":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcasa-mariantonia.it.html&sid=casa-mariantonia-anacapri-2",
   "amari-coral-beach-resort-spa-phuket":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Famari-coral-beach-resort-spa.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Famari-coral-beach-resort-spa.it.html&sid=amari-coral-beach-resort-spa-phuket",
   "holiday-inn-resort-phuket":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fholiday-inn-resort-phuket.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fholiday-inn-resort-phuket.it.html&sid=holiday-inn-resort-phuket",
   "grand-mercure-phuket-patong-phuket":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fgrand-mercure-phuket-patong.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fgrand-mercure-phuket-patong.it.html&sid=grand-mercure-phuket-patong-phuket",
   "impiana-phuket-cabana-resort-spa-phuket":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fimpiana-phuket-cabana-resort-spa.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fimpiana-phuket-cabana-resort-spa.it.html&sid=impiana-phuket-cabana-resort-spa-phuket",
   "phuket-graceland-resort-and-spa-phuket":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fphuket-graceland-resort-and-spa.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fphuket-graceland-resort-and-spa.it.html&sid=phuket-graceland-resort-and-spa-phuket",
   "la-flora-resort-patong-phuket":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fla-flora-resort-patong.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fla-flora-resort-patong.it.html&sid=la-flora-resort-patong-phuket",
   "burasari-phuket":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fburasari.it.html&sid=burasari-phuket",
   "diamond-cliff-resort-spa-phuket":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fdiamond-cliff-resort-spa.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fdiamond-cliff-resort-spa.it.html&sid=diamond-cliff-resort-spa-phuket",
   "avista-hideaway-resort-spa-phuket":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Favista-hideaway-resort-amp-spa-phuket.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Favista-hideaway-resort-amp-spa-phuket.it.html&sid=avista-hideaway-resort-spa-phuket",
   "rosewood-phuket":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Frosewood-phuket.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Frosewood-phuket.it.html&sid=rosewood-phuket",
   "four-points-by-sheraton-phuket-patong-beach-resort-phuket":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Ffour-points-by-sheraton-phuket-patong-beach-resort.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Ffour-points-by-sheraton-phuket-patong-beach-resort.it.html&sid=four-points-by-sheraton-phuket-patong-beach-resort-phuket",
   "hotel-indigo-phuket-patong-phuket":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Findigo-phuket-patong.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Findigo-phuket-patong.it.html&sid=hotel-indigo-phuket-patong-phuket",
   "courtyard-by-marriott-phuket-patong-beach-resort-phuket":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fcourtyard-by-marriott-phuket-patong-beach-resort.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fcourtyard-by-marriott-phuket-patong-beach-resort.it.html&sid=courtyard-by-marriott-phuket-patong-beach-resort-phuket",
   "novotel-phuket-resort-phuket":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fnovotelphuketresort.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fnovotelphuketresort.it.html&sid=novotel-phuket-resort-phuket",
   "novotel-phuket-vintage-park-phuket":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fnovotel-phuket-vintage-park.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fnovotel-phuket-vintage-park.it.html&sid=novotel-phuket-vintage-park-phuket",
   "movenpick-myth-hotel-phuket-patong-phuket":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fmovenpick-myth-phuket-patong-resort.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fmovenpick-myth-phuket-patong-resort.it.html&sid=movenpick-myth-hotel-phuket-patong-phuket",
   "phuket-marriott-resort-and-spa-merlin-beach-phuket":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fphuket-marriott-resort-and-spa-merlin-beach.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fphuket-marriott-resort-and-spa-merlin-beach.it.html&sid=phuket-marriott-resort-and-spa-merlin-beach-phuket",
   "baumanburi-hotel-phuket":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fbaumanburi.it.html&sid=baumanburi-hotel-phuket",
   "sleep-with-me-hotel-patong-phuket":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fsleep-with-me-patong-beach.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fsleep-with-me-patong-beach.it.html&sid=sleep-with-me-hotel-patong-phuket",
   "the-nap-patong-phuket":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fthe-nap-patong.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fthe-nap-patong.it.html&sid=the-nap-patong-phuket",
   "the-charm-resort-phuket":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fthe-charm-resort-phuket.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fthe-charm-resort-phuket.it.html&sid=the-charm-resort-phuket",
   "deevana-patong-resort-spa-phuket":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fdeevana-patong-resort-spa.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fdeevana-patong-resort-spa.it.html&sid=deevana-patong-resort-spa-phuket",
   "deevana-plaza-phuket":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fdeevana-plaza-phuket.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fdeevana-plaza-phuket.it.html&sid=deevana-plaza-phuket",
   "lub-d-phuket-patong-phuket":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Flub-d-phuket-patong.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Flub-d-phuket-patong.it.html&sid=lub-d-phuket-patong-phuket",
   "crest-resort-pool-villas-phuket":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fcrest-resort-and-pool-villas.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fcrest-resort-and-pool-villas.it.html&sid=crest-resort-pool-villas-phuket",
   "piccolo-hotel-portofino":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiccolo-portofino.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fpiccolo-portofino.it.html&sid=piccolo-hotel-portofino",
   "hotel-nazionale-portofino-2":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnazionale-portofino.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnazionale-portofino.it.html&sid=hotel-nazionale-portofino-2",
   "splendido-mare-portofino":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsplendido-mare-portofino.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsplendido-mare-portofino.it.html&sid=splendido-mare-portofino",
   "imperiale-palace-santa-margherita-ligure":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fimperiale-palace.it.html&sid=imperiale-palace-santa-margherita-ligure",
   "grand-hotel-miramare-santa-margherita-ligure":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-miramare-santa-margherita-ligure.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-miramare-santa-margherita-ligure.it.html&sid=grand-hotel-miramare-santa-margherita-ligure",
   "hotel-regina-elena-santa-margherita-ligure":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fregina-elena.it.html&sid=hotel-regina-elena-santa-margherita-ligure",
   "hotel-laurin-santa-margherita-ligure":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flaurin.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Flaurin.it.html&sid=hotel-laurin-santa-margherita-ligure",
   "blu-d-or-rapallo":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fbludite.it.html&sid=blu-d-or-rapallo",
   "hotel-italia-e-lido-rapallo-2":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelitaliaelidorapallo.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelitaliaelidorapallo.it.html&sid=hotel-italia-e-lido-rapallo-2",
   "hotel-miramare-rapallo":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmiramare-rapallo.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmiramare-rapallo.it.html&sid=hotel-miramare-rapallo",
   "hotel-canali-rapallo":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcanali.it.html&sid=hotel-canali-rapallo",
   "aedes-hotel-astoria-rapallo":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Faedeshotelastoria.it.html&sid=aedes-hotel-astoria-rapallo",
   "rhoma-luxury-suite-roma":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frhoma-luxury-suite.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frhoma-luxury-suite.it.html&sid=rhoma-luxury-suite-roma",
   "luxury-boutique-hotel-roma":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fluxury-boutique.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fluxury-boutique.it.html&sid=luxury-boutique-hotel-roma",
   "milan-marriott-hotel-milano":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmilan-marriott.fr.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fmilan-marriott.fr.html&sid=milan-marriott-hotel-milano",
   "radisson-blu-hotel-milano":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fradisson-blu-milan.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fradisson-blu-milan.it.html&sid=radisson-blu-hotel-milano",
   "grand-hotel-et-de-milan-milano":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-et-de-milan.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgrand-et-de-milan.it.html&sid=grand-hotel-et-de-milan-milano",
   "fh-florence-hotel-spa-firenze":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffh-florence-amp-spa.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ffh-florence-amp-spa.it.html&sid=fh-florence-hotel-spa-firenze",
   "italiana-hotels-florence-firenze":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fitaliana-hotels-florence.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fitaliana-hotels-florence.it.html&sid=italiana-hotels-florence-firenze",
   "san-francesco-resort-assisi":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-francesco-resort.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-francesco-resort.it.html&sid=san-francesco-resort-assisi",
   "hotel-amalfi-coast-amalfi":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Famalfi-coast.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Famalfi-coast.it.html&sid=hotel-amalfi-coast-amalfi",
   "hotel-caruso-ravello":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcaruso.it.html&sid=hotel-caruso-ravello",
   "hotel-naples-napoli":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnaples.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnaples.it.html&sid=hotel-naples-napoli",
   "renaissance-naples-hotel-mediterraneo-napoli":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frenaissance-naples-mediterraneo.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Frenaissance-naples-mediterraneo.it.html&sid=renaissance-naples-hotel-mediterraneo-napoli",
   "le-dune-sicily-marina-di-ragusa":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-dune-sicily.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fle-dune-sicily.it.html&sid=le-dune-sicily-marina-di-ragusa",
   "hotel-boston-lido-di-jesolo":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fboston-jesolo.it.html&sid=hotel-boston-lido-di-jesolo",
   "hotel-marco-polo-lido-di-jesolo":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelmarcopololido.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fhotelmarcopololido.it.html&sid=hotel-marco-polo-lido-di-jesolo",
   "hotel-capri-lido-di-jesolo":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fcapri-lido-di-jesolo.it.html&sid=hotel-capri-lido-di-jesolo",
   "hotel-arborea-lido-di-jesolo":
@@ -1877,77 +1877,77 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "hotel-edera-lido-di-jesolo":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Federa-jesolo-lido.it.html&sid=hotel-edera-lido-di-jesolo",
   "appartamento-fronte-mare-lido-di-jesolo":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fappartamento-fronte-mare-jesolo-lido.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fappartamento-fronte-mare-jesolo-lido.it.html&sid=appartamento-fronte-mare-lido-di-jesolo",
   "appartamento-piazza-drago-lido-di-jesolo":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fappartamento-jesolo-piazza-drago.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fappartamento-jesolo-piazza-drago.it.html&sid=appartamento-piazza-drago-lido-di-jesolo",
   "residence-al-mare-lido-di-jesolo":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-al-mare-lido-di-jesolo.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-al-mare-lido-di-jesolo.it.html&sid=residence-al-mare-lido-di-jesolo",
   "hotel-de-paris-monte-carlo":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fha-tel-de-paris.it.html&sid=hotel-de-paris-monte-carlo",
   "hotel-hermitage-monte-carlo":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fha-tel-hermitage.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fha-tel-hermitage.it.html&sid=hotel-hermitage-monte-carlo",
   "hotel-metropole-monte-carlo-spa-guerlain-monte-carlo":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmetropole-monte-carlo.fr.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmetropole-monte-carlo.fr.html&sid=hotel-metropole-monte-carlo-spa-guerlain-monte-carlo",
   "fairmont-monte-carlo":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Ffairmont-monte-carlo.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Ffairmont-monte-carlo.it.html&sid=fairmont-monte-carlo",
   "monte-carlo-bay-hotel-resort-monte-carlo":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmonte-carlo-bay.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmonte-carlo-bay.it.html&sid=monte-carlo-bay-hotel-resort-monte-carlo",
   "le-meridien-beach-plaza-monte-carlo":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Flemeridienbeachplaza.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Flemeridienbeachplaza.it.html&sid=le-meridien-beach-plaza-monte-carlo",
   "columbus-hotel-monte-carlo-curio-collection-by-hilton-monte-carlo":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fcolumbus-monaco.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fcolumbus-monaco.it.html&sid=columbus-hotel-monte-carlo-curio-collection-by-hilton-monte-carl",
   "ambassador-monaco-monte-carlo":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fambassador-monaco.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fambassador-monaco.it.html&sid=ambassador-monaco-monte-carlo",
   "novotel-monte-carlo":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmonte-carlo-3.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmonte-carlo-3.it.html&sid=novotel-monte-carlo",
   "monaco-monte-carlo-formula-one-monte-carlo":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmonaco-monte-carlo-formula-one-prime-luxury.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmonaco-monte-carlo-formula-one-prime-luxury.it.html&sid=monaco-monte-carlo-formula-one-monte-carlo",
   "monaco-premium-suites-monte-carlo":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmonaco-premium-suites.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmonaco-premium-suites.it.html&sid=monaco-premium-suites-monte-carlo",
   "grosvenor-house-a-luxury-collection-hotel-dubai":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fgrosvenor-house-west-marina-beach-dubai.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fgrosvenor-house-west-marina-beach-dubai.it.html&sid=grosvenor-house-a-luxury-collection-hotel-dubai",
   "al-maha-a-luxury-collection-desert-resort-spa-dubai-murquab":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fal-maha-a-luxury-collection-desert-resort-and-spa.it.html&sid=al-maha-a-luxury-collection-desert-resort-spa-dubai-murquab",
   "dubai-luxury-suites-dubai":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fdubai-luxury-suites.es-ar.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fdubai-luxury-suites.es-ar.html&sid=dubai-luxury-suites-dubai",
   "luxe-grand-hotel-dubai":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fluxe-grand-formerly-abjar-grand.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fluxe-grand-formerly-abjar-grand.it.html&sid=luxe-grand-hotel-dubai",
   "meeru-maldives-resort-island-dhiffushi":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmv%2Fmeeru-island-resort-amp-spa.it.html&sid=bookinghotelsdrop",
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmv%2Fmeeru-island-resort-amp-spa.it.html&sid=meeru-maldives-resort-island-dhiffushi",
   "new-yorker-by-lotte-hotels-new-york":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2Fthe-new-yorker1.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2Fthe-new-yorker1.it.html&sid=new-yorker-by-lotte-hotels-new-york",
   "london":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgb%2Flondon-greater-london1.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgb%2Flondon-greater-london1.it.html&sid=london",
   "london-rooms-london":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgb%2Flondon-rooms-greater-london3.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgb%2Flondon-rooms-greater-london3.it.html&sid=london-rooms-london",
   "paris-france-hotel-paris":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fparis-france.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fparis-france.it.html&sid=paris-france-hotel-paris",
   "the-new-york-edition-new-york":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2Fthe-new-york-edition-hotel-45.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2Fthe-new-york-edition-hotel-45.it.html&sid=the-new-york-edition-new-york",
   "le-parisis-paris-tour-eiffel-paris":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Framada-paris-toureiffel.fr.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Framada-paris-toureiffel.fr.html&sid=le-parisis-paris-tour-eiffel-paris",
   "paris-city-center-vibrant-paris":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fparis-city-center-vibrant.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fparis-city-center-vibrant.it.html&sid=paris-city-center-vibrant-paris",
   "hotel-gabrielli-venezia-starhotels-collezione-venezia":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgabrielli-venezia.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgabrielli-venezia.it.html&sid=hotel-gabrielli-venezia-starhotels-collezione-venezia",
   "nolinski-venezia-evok-collection-venezia-2":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnolinski-venezia.it.html&sid=bookinghotelsdrop",
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnolinski-venezia.it.html&sid=nolinski-venezia-evok-collection-venezia-2",
   "hotel-nani-mocenigo-palace-venezia-2":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnani-mocenigo-palace.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnani-mocenigo-palace.it.html&sid=hotel-nani-mocenigo-palace-venezia-2",
   "the-venice-venice-hotel-venezia-2":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fthe-venice-venice.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fthe-venice-venice.it.html&sid=the-venice-venice-hotel-venezia-2",
   "radisson-collection-hotel-palazzo-nani-venice-venezia":
-    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fradisson-collection-palazzo-nani-venice.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fradisson-collection-palazzo-nani-venice.it.html&sid=radisson-collection-hotel-palazzo-nani-venice-venezia",
   "san-clemente-palace-venice-venezia":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-clemente-palace-resort.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fsan-clemente-palace-resort.it.html&sid=san-clemente-palace-venice-venezia",
   "ameron-zurich-bellerive-au-lac-zurich":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fameron-zurich-bellerive-au-lac-boutique.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fameron-zurich-bellerive-au-lac-boutique.it.html&sid=ameron-zurich-bellerive-au-lac-zurich",
   "nolinski-venezia-evok-collection-venezia":
-    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnolinski-venezia.it.html&sid=bookinghotelsdrop",
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnolinski-venezia.it.html&sid=nolinski-venezia-evok-collection-venezia",
   "hotel-nani-mocenigo-palace-venezia":
-    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnani-mocenigo-palace.it.html&sid=bookinghotelsdrop",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnani-mocenigo-palace.it.html&sid=hotel-nani-mocenigo-palace-venezia",
   "the-venice-venice-hotel-venezia":
-    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fthe-venice-venice.it.html&sid=bookinghotelsdrop",
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fthe-venice-venice.it.html&sid=the-venice-venice-hotel-venezia",
   "hotel101-madrid":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fes%2Fhotel101-madrid.it.html&sid=hotel101-madrid",
   "narita-tobu-hotel-airport-narita":
@@ -1978,4 +1978,6 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fpl%2Frenaissance-warsaw.it.html&sid=renaissance-warsaw-airport",
   "disney-explorers-lodge-hong-kong":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fhk%2Fdisney-explorers-lodge.it.html&sid=disney-explorers-lodge-hong-kong",
+  "garibaldi-rooms-reggio-calabria":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgaribaldi-rooms-reggio-calabria.it.html&sid=garibaldi-rooms-reggio-calabria",
 };
