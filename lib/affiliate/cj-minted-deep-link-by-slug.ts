@@ -1958,4 +1958,18 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgb%2Fzedwell-trocadero.it.html&sid=zedwell-hotel-piccadilly-circus",
   "address-jabal-omar-makkah":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fsa%2Faddress-jabal-omar-makkah.it.html&sid=address-jabal-omar-makkah",
+  "villa-fontaine-grand-haneda-airport-tokyo":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fjp%2Fvilla-fontaine-grand-haneda-airport.it.html&sid=villa-fontaine-grand-haneda",
+  "flamingo-las-vegas-hotel-casino-las-vegas":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2Fflamingo-casino.it.html&sid=flamingo-las-vegas",
+  "planet-hollywood-las-vegas-resort-casino-las-vegas":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2Fplanet-hollywood.it.html&sid=planet-hollywood-las-vegas",
+  "hilton-hotel-convention-jabal-omar-makkah":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fsa%2Fhilton-makkah-convention.it.html&sid=hilton-jabal-omar-makkah",
+  "five-palm-jumeirah-dubai":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Ffive-palm-jumeirah-dubai.it.html&sid=five-palm-jumeirah-dubai",
+  "atlantis-the-palm-dubai":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fatlantis-the-palm.it.html&sid=atlantis-the-palm-dubai",
+  "bilderberg-bellevue-hotel-dresden":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fde%2Fbilderberg-bellevue-hotel-dresden.it.html&sid=bilderberg-bellevue-dresden",
 };

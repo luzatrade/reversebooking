@@ -1930,6 +1930,20 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/gb/zedwell-trocadero.it.html",
   "address-jabal-omar-makkah":
     "https://www.booking.com/hotel/sa/address-jabal-omar-makkah.it.html",
+  "villa-fontaine-grand-haneda-airport-tokyo":
+    "https://www.booking.com/hotel/jp/villa-fontaine-grand-haneda-airport.it.html",
+  "flamingo-las-vegas-hotel-casino-las-vegas":
+    "https://www.booking.com/hotel/us/flamingo-casino.it.html",
+  "planet-hollywood-las-vegas-resort-casino-las-vegas":
+    "https://www.booking.com/hotel/us/planet-hollywood.it.html",
+  "hilton-hotel-convention-jabal-omar-makkah":
+    "https://www.booking.com/hotel/sa/hilton-makkah-convention.it.html",
+  "five-palm-jumeirah-dubai":
+    "https://www.booking.com/hotel/ae/five-palm-jumeirah-dubai.it.html",
+  "atlantis-the-palm-dubai":
+    "https://www.booking.com/hotel/ae/atlantis-the-palm.it.html",
+  "bilderberg-bellevue-hotel-dresden":
+    "https://www.booking.com/hotel/de/bilderberg-bellevue-hotel-dresden.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -2411,4 +2425,11 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "toyoko-inn-narita-airport-honkan-narita",
   "zedwell-hotel-piccadilly-circus-london",
   "address-jabal-omar-makkah",
+  "villa-fontaine-grand-haneda-airport-tokyo",
+  "flamingo-las-vegas-hotel-casino-las-vegas",
+  "planet-hollywood-las-vegas-resort-casino-las-vegas",
+  "hilton-hotel-convention-jabal-omar-makkah",
+  "five-palm-jumeirah-dubai",
+  "atlantis-the-palm-dubai",
+  "bilderberg-bellevue-hotel-dresden",
 ]);

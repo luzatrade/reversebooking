@@ -1,0 +1,159 @@
+{
+  "label": "transit-luxury-batch2-7dec24",
+  "city": "mixed",
+  "target": 7,
+  "source": "user_booking_urls",
+  "hotels": [
+    {
+      "name": "Villa Fontaine Grand Haneda Airport",
+      "city": "Tokyo",
+      "zone": "Haneda Airport Terminal 3",
+      "booking_com_url": "https://www.booking.com/hotel/jp/villa-fontaine-grand-haneda-airport.it.html",
+      "cj_sid": "villa-fontaine-grand-haneda",
+      "confirmed_amenities": [
+        "collegato al Terminal 3 di Haneda",
+        "onsen",
+        "check-in automatizzato"
+      ],
+      "website": null,
+      "photo_urls": [],
+      "address": "2-chōme-7-1 Hanedakūkō, Ota City, Tokyo 144-0041, Japan",
+      "latitude": 35.5437002,
+      "longitude": 139.765892,
+      "place_id": "ChIJQbZRKBNhGGARgwcvrSUzqgk",
+      "description": "Il Villa Fontaine Grand Haneda Airport si trova in 2-chōme-7-1 Hanedakūkō, Ota City, Tokyo 144-0041, Japan, coordinate GPS 35.5437002, 139.765892. La struttura è nel cuore di Tokyo, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono collegato al Terminal 3 di Haneda, onsen e check-in automatizzato. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Villa Fontaine Grand Haneda Airport is at 2-chōme-7-1 Hanedakūkō, Ota City, Tokyo 144-0041, Japan, GPS coordinates 35.5437002, 139.765892. The property sits in Tokyo, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include collegato al Terminal 3 di Haneda, onsen and check-in automatizzato. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Tokyo: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "villa-fontaine-grand-haneda-airport-tokyo"
+    },
+    {
+      "name": "Flamingo Las Vegas Hotel & Casino",
+      "city": "Las Vegas",
+      "zone": "Las Vegas Strip",
+      "booking_com_url": "https://www.booking.com/hotel/us/flamingo-casino.it.html",
+      "cj_sid": "flamingo-las-vegas",
+      "confirmed_amenities": [
+        "casinò sulla Strip",
+        "2 piscine",
+        "self check-in e check-out"
+      ],
+      "website": null,
+      "photo_urls": [],
+      "address": "3555 Las Vegas Boulevard South, Las Vegas Strip, Las Vegas, NV",
+      "latitude": 36.1164253,
+      "longitude": -115.1723637,
+      "description": "Il Flamingo Las Vegas Hotel & Casino si trova in 3555 Las Vegas Boulevard South, Las Vegas Strip, Las Vegas, NV, coordinate GPS 36.1164253, -115.1723637. La struttura è nel cuore di Las Vegas, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono casinò sulla Strip, 2 piscine e self check-in e check-out. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Flamingo Las Vegas Hotel & Casino is at 3555 Las Vegas Boulevard South, Las Vegas Strip, Las Vegas, NV, GPS coordinates 36.1164253, -115.1723637. The property sits in Las Vegas, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include casinò sulla Strip, 2 piscine and self check-in and check-out. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Las Vegas: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "flamingo-las-vegas-hotel-casino-las-vegas"
+    },
+    {
+      "name": "Planet Hollywood Las Vegas Resort & Casino",
+      "city": "Las Vegas",
+      "zone": "Las Vegas Strip",
+      "booking_com_url": "https://www.booking.com/hotel/us/planet-hollywood.it.html",
+      "cj_sid": "planet-hollywood-las-vegas",
+      "confirmed_amenities": [
+        "posizione centrale sulla Strip",
+        "spa",
+        "piscina all'aperto"
+      ],
+      "website": null,
+      "photo_urls": [],
+      "address": "3667 Las Vegas Blvd S, Las Vegas Strip, Las Vegas, NV",
+      "latitude": 36.1100625,
+      "longitude": -115.1715131,
+      "description": "Il Planet Hollywood Las Vegas Resort & Casino si trova in 3667 Las Vegas Blvd S, Las Vegas Strip, Las Vegas, NV, coordinate GPS 36.1100625, -115.1715131. La struttura è nel cuore di Las Vegas, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono posizione centrale sulla Strip, spa e piscina all'aperto. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Planet Hollywood Las Vegas Resort & Casino is at 3667 Las Vegas Blvd S, Las Vegas Strip, Las Vegas, NV, GPS coordinates 36.1100625, -115.1715131. The property sits in Las Vegas, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include posizione centrale sulla Strip, spa and piscina all'aperto. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Las Vegas: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "planet-hollywood-las-vegas-resort-casino-las-vegas"
+    },
+    {
+      "name": "Hilton Hotel & Convention Jabal Omar Makkah",
+      "city": "Makkah",
+      "zone": "Jabal Omar",
+      "booking_com_url": "https://www.booking.com/hotel/sa/hilton-makkah-convention.it.html",
+      "cj_sid": "hilton-jabal-omar-makkah",
+      "confirmed_amenities": [
+        "hotel 5 stelle e centro congressi",
+        "area Jabal Omar"
+      ],
+      "website": null,
+      "photo_urls": [],
+      "address": "Jabal Omar, Ibrahim Al Khalil St, Ash Shubaikah, Makkah 21955, Saudi Arabia",
+      "latitude": 21.4229064,
+      "longitude": 39.819554,
+      "description": "Il Hilton Hotel & Convention Jabal Omar Makkah si trova in Jabal Omar, Ibrahim Al Khalil St, Ash Shubaikah, Makkah 21955, Saudi Arabia, coordinate GPS 21.4229064, 39.819554. La struttura è nel cuore di Makkah, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono hotel 5 stelle e centro congressi e area Jabal Omar. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Hilton Hotel & Convention Jabal Omar Makkah is at Jabal Omar, Ibrahim Al Khalil St, Ash Shubaikah, Makkah 21955, Saudi Arabia, GPS coordinates 21.4229064, 39.819554. The property sits in Makkah, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include hotel 5 stelle and centro congressi and area Jabal Omar. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Makkah: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "place_id": "ChIJIa5SVrQEwhURmiYmPIIrIis",
+      "imported": true,
+      "slug": "hilton-hotel-convention-jabal-omar-makkah"
+    },
+    {
+      "name": "FIVE Palm Jumeirah Dubai",
+      "city": "Dubai",
+      "zone": "Palm Jumeirah",
+      "booking_com_url": "https://www.booking.com/hotel/ae/five-palm-jumeirah-dubai.it.html",
+      "cj_sid": "five-palm-jumeirah-dubai",
+      "confirmed_amenities": [
+        "resort luxury",
+        "spiaggia privata",
+        "2 piscine"
+      ],
+      "website": null,
+      "photo_urls": [],
+      "address": "No. 1 Palm - Nakhlat Jumeira - Dubai - United Arab Emirates",
+      "latitude": 25.1043988,
+      "longitude": 55.1484354,
+      "description": "Il FIVE Palm Jumeirah Dubai si trova in No. 1 Palm - Nakhlat Jumeira - Dubai - United Arab Emirates, coordinate GPS 25.1043988, 55.1484354. La struttura è nel cuore di Dubai, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono resort luxury, spiaggia privata e 2 piscine. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "FIVE Palm Jumeirah Dubai is at No. 1 Palm - Nakhlat Jumeira - Dubai - United Arab Emirates, GPS coordinates 25.1043988, 55.1484354. The property sits in Dubai, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include resort luxury, spiaggia privata and 2 piscine. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Dubai: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "place_id": "ChIJ_-wTYzdrXz4RrrhErFCw21o",
+      "imported": true,
+      "slug": "five-palm-jumeirah-dubai"
+    },
+    {
+      "name": "Atlantis, The Palm",
+      "city": "Dubai",
+      "zone": "Palm Jumeirah",
+      "booking_com_url": "https://www.booking.com/hotel/ae/atlantis-the-palm.it.html",
+      "cj_sid": "atlantis-the-palm-dubai",
+      "confirmed_amenities": [
+        "resort iconico su The Palm",
+        "parco acquatico",
+        "spa"
+      ],
+      "website": null,
+      "photo_urls": [],
+      "address": "Crescent Rd - Palm Jumeirah - Dubai - United Arab Emirates",
+      "latitude": 25.130438,
+      "longitude": 55.117188,
+      "description": "Il Atlantis, The Palm si trova in Crescent Rd - Palm Jumeirah - Dubai - United Arab Emirates, coordinate GPS 25.130438, 55.117188. La struttura è nel cuore di Dubai, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono resort iconico su The Palm, parco acquatico e spa. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Atlantis, The Palm is at Crescent Rd - Palm Jumeirah - Dubai - United Arab Emirates, GPS coordinates 25.130438, 55.117188. The property sits in Dubai, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include resort iconico su The Palm, parco acquatico and spa. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Dubai: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "place_id": "ChIJeckJNj4VXz4RxUqAikFalAU",
+      "imported": true,
+      "slug": "atlantis-the-palm-dubai"
+    },
+    {
+      "name": "Bilderberg Bellevue Hotel Dresden",
+      "city": "Dresden",
+      "zone": "centro",
+      "booking_com_url": "https://www.booking.com/hotel/de/bilderberg-bellevue-hotel-dresden.it.html",
+      "cj_sid": "bilderberg-bellevue-dresden",
+      "confirmed_amenities": [
+        "piscina coperta",
+        "sala fitness"
+      ],
+      "website": null,
+      "photo_urls": [],
+      "address": "Große Meißner Str. 15, 01097 Dresden, Germany",
+      "latitude": 51.0574803,
+      "longitude": 13.7389509,
+      "description": "Il Bilderberg Bellevue Hotel Dresden si trova in Große Meißner Str. 15, 01097 Dresden, Germany, coordinate GPS 51.0574803, 13.7389509. La struttura è nel cuore di Dresden, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono piscina coperta e sala fitness. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Bilderberg Bellevue Hotel Dresden is at Große Meißner Str. 15, 01097 Dresden, Germany, GPS coordinates 51.0574803, 13.7389509. The property sits in Dresden, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include piscina coperta and sala fitness. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Dresden: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "place_id": "ChIJqzNulWvPCUcRiJ_ols0eLWA",
+      "imported": true,
+      "slug": "bilderberg-bellevue-hotel-dresden"
+    }
+  ],
+  "generated_at": "2026-12-24T19:52:22.140Z"
+}
