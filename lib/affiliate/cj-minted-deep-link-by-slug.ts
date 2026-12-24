@@ -1914,4 +1914,18 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fluxe-grand-formerly-abjar-grand.it.html&sid=bookinghotelsdrop",
   "meeru-maldives-resort-island-dhiffushi":
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmv%2Fmeeru-island-resort-amp-spa.it.html&sid=bookinghotelsdrop",
+  "new-yorker-by-lotte-hotels-new-york":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2Fthe-new-yorker1.it.html&sid=bookinghotelsdrop",
+  "london":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgb%2Flondon-greater-london1.it.html&sid=bookinghotelsdrop",
+  "london-rooms-london":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgb%2Flondon-rooms-greater-london3.it.html&sid=bookinghotelsdrop",
+  "paris-france-hotel-paris":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fparis-france.it.html&sid=bookinghotelsdrop",
+  "the-new-york-edition-new-york":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2Fthe-new-york-edition-hotel-45.it.html&sid=bookinghotelsdrop",
+  "le-parisis-paris-tour-eiffel-paris":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Framada-paris-toureiffel.fr.html&sid=bookinghotelsdrop",
+  "paris-city-center-vibrant-paris":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fparis-city-center-vibrant.it.html&sid=bookinghotelsdrop",
 };

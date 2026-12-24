@@ -1,0 +1,133 @@
+{
+  "label": "nyc-london-paris-user-dec24",
+  "city": "mixed",
+  "target": 7,
+  "source": "user_booking_urls",
+  "hotels": [
+    {
+      "name": "The New York EDITION",
+      "city": "New York",
+      "zone": "Madison Square Park",
+      "booking_com_url": "https://www.booking.com/hotel/us/the-new-york-edition-hotel-45.it.html",
+      "confirmed_amenities": [
+        "ristorante stellato",
+        "WiFi"
+      ],
+      "address": "5 Madison Avenue, Flatiron District, New York, NY 10010, United States",
+      "latitude": 40.741286,
+      "longitude": -73.987358,
+      "website": "https://www.marriott.com/en-us/hotels/nyceb-the-new-york-edition/overview/",
+      "place_id": "ChIJA5pwNqZZwokRTaC4N7JC2nE",
+      "description": "Il The New York EDITION si trova nel Metropolitan Life Clock Tower a circa 22 metri da Madison Square Park, nel distretto Flatiron di Manhattan (5 Madison Avenue, New York). La scheda Booking.com verificata dall'utente (us/the-new-york-edition-hotel-45) evidenzia ristorante stellato e WiFi tra i servizi principali.\n\nHotelsDrop collega questo indirizzo al deep link CJ property-specific sul CTA partner Booking.com, senza commissioni per il viaggiatore sulla quotazione marketplace. Confronta la struttura con altre opzioni a New York e completa la prenotazione sull'URL Booking canonico.",
+      "description_en": "The New York EDITION occupies the Metropolitan Life Clock Tower about 22 metres from Madison Square Park in Manhattan's Flatiron District (5 Madison Avenue, New York). The user-verified Booking.com listing (us/the-new-york-edition-hotel-45) highlights a Michelin-starred restaurant and WiFi among core amenities.\n\nHotelsDrop links this address to a property-specific CJ deep link on the Booking partner CTA without traveller commission on the marketplace quote. Compare with other New York options and complete booking on the canonical Booking url.",
+      "imported": true,
+      "slug": "the-new-york-edition-new-york"
+    },
+    {
+      "name": "New Yorker by Lotte Hotels",
+      "city": "New York",
+      "zone": "Midtown West",
+      "booking_com_url": "https://www.booking.com/hotel/us/the-new-yorker1.it.html",
+      "confirmed_amenities": [],
+      "address": "481 8th Avenue, New York, NY 10001, United States",
+      "latitude": 40.752732,
+      "longitude": -73.993629,
+      "website": "https://www.lottehotel.com/newyorker",
+      "description": "Il New Yorker by Lotte Hotels è in Midtown West su Manhattan (481 8th Avenue, New York), come da area indicata nella ricerca utente e indirizzo verificato su Google Places in fase di import.\n\nScheda HotelsDrop con URL Booking us/the-new-yorker1 e deep link CJ mintato dalle API Link Search. Nessun punteggio inventato in assenza di dato in fonte. Prenota tramite il CTA «Viaggia sereno, prenota con Booking.com».",
+      "description_en": "New Yorker by Lotte Hotels stands in Midtown West, Manhattan (481 8th Avenue, New York), matching the user-supplied area and the Google Places address used at import.\n\nHotelsDrop listing with Booking url us/the-new-yorker1 and a CJ API-minted deep link. No invented review scores where the source provided none. Book via the HotelsDrop Booking partner CTA.",
+      "imported": true,
+      "slug": "new-yorker-by-lotte-hotels-new-york"
+    },
+    {
+      "name": "London",
+      "city": "London",
+      "zone": "Hammersmith and Fulham",
+      "booking_com_url": "https://www.booking.com/hotel/gb/london-greater-london1.it.html",
+      "confirmed_amenities": [
+        "giardino",
+        "camere non fumatori",
+        "WiFi gratuito"
+      ],
+      "address": "2a Queensmill Road, Hammersmith and Fulham, London, SW6 6JS, United Kingdom",
+      "latitude": 51.4806296,
+      "longitude": -0.2184269,
+      "photo_urls": [
+        "https://q-xx.bstatic.com/xdata/images/hotel/1200x630/846195197.jpg?k=4ecb161da683fe4de8a57e521a6a1af04f9224aec4260dc714a2a5c9cd6c525f&o="
+      ],
+      "description": "London è un affittacamere a Hammersmith and Fulham (2a Queensmill Road, London SW6 6JS), come da scheda Booking gb/london-greater-london1 verificata dall'utente: giardino, camere non fumatori e WiFi gratuito in tutta la struttura; circa 1,9 km da Eventim Apollo secondo la descrizione Booking.\n\nPubblicato su HotelsDrop con deep link CJ verso l'URL property ufficiale. Il profilo aiuta a confrontare soggiorni diretti a Londra senza commissioni per il viaggiatore sulla quotazione catalogo.",
+      "description_en": "London is a guest house in Hammersmith and Fulham (2a Queensmill Road, London SW6 6JS), per the user-verified Booking listing gb/london-greater-london1: garden, non-smoking rooms and free WiFi; about 1.9 km from Eventim Apollo per Booking copy.\n\nListed on HotelsDrop with a CJ deep link to the official property url for direct-booking comparison without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "london"
+    },
+    {
+      "name": "London Rooms",
+      "city": "London",
+      "zone": "Tower Hamlets",
+      "booking_com_url": "https://www.booking.com/hotel/gb/london-rooms-greater-london3.it.html",
+      "confirmed_amenities": [
+        "WiFi gratuito"
+      ],
+      "address": "Cannon Street Road, Tower Hamlets, London, E1 2LJ, United Kingdom",
+      "latitude": 51.5121193,
+      "longitude": -0.06142,
+      "photo_urls": [
+        "https://q-xx.bstatic.com/xdata/images/hotel/1200x630/567646047.jpg?k=6d79dac5dec13f593130f5683a0c036b7c7e25fac30e6ad523dbc3b01fa512d5&o="
+      ],
+      "description": "London Rooms si trova in Tower Hamlets su Cannon Street Road (London E1 2LJ), come da URL Booking gb/london-rooms-greater-london3 fornito dall'utente, con WiFi gratuito. La scheda Booking indica circa 1,9 km da Sky Garden e 3,2 km da St Paul's Cathedral.\n\nAlloggio in famiglia pubblicato su HotelsDrop con link affiliate CJ property-specific. Nessun dato inventato su voti o recensioni ove non presenti nel messaggio utente.",
+      "description_en": "London Rooms is in Tower Hamlets on Cannon Street Road (London E1 2LJ), per the user-supplied Booking url gb/london-rooms-greater-london3, with free WiFi. Booking lists roughly 1.9 km to Sky Garden and 3.2 km to St Paul's Cathedral.\n\nFamily accommodation on HotelsDrop with a property-specific CJ affiliate link. No invented ratings where the user source omitted scores.",
+      "imported": true,
+      "slug": "london-rooms-london"
+    },
+    {
+      "name": "Paris France Hotel",
+      "city": "Paris",
+      "zone": "centre",
+      "booking_com_url": "https://www.booking.com/hotel/fr/paris-france.it.html",
+      "confirmed_amenities": [],
+      "address": "72 Rue de Turbigo, 75003 Paris, France",
+      "latitude": 48.866341,
+      "longitude": 2.360601,
+      "description": "Il Paris France Hotel si trova a circa 1,2 km dal centro di Parigi secondo gli snippet della ricerca utente; indirizzo verificato 72 Rue de Turbigo, 75003 Paris (scheda Booking fr/paris-france).\n\nHotelsDrop pubblica il confronto diretto e il CTA Booking con deep link CJ mintato dalle API. Completa la prenotazione sull'URL property canonico senza commissioni per il viaggiatore sul marketplace.",
+      "description_en": "Paris France Hotel is about 1.2 km from central Paris per the user research snippets; verified address 72 Rue de Turbigo, 75003 Paris (Booking fr/paris-france).\n\nHotelsDrop publishes direct-booking comparison and a Booking CTA with a CJ API-minted deep link on the canonical property url without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "paris-france-hotel-paris"
+    },
+    {
+      "name": "Le Parisis - Paris Tour Eiffel",
+      "city": "Paris",
+      "zone": "Tour Eiffel / La Motte-Picquet",
+      "booking_com_url": "https://www.booking.com/hotel/fr/ramada-paris-toureiffel.fr.html",
+      "confirmed_amenities": [
+        "WiFi"
+      ],
+      "address": "102 Boulevard de Grenelle, 75015 Paris, France",
+      "latitude": 48.8495251,
+      "longitude": 2.295556,
+      "website": "https://www.leparisishotel.com/",
+      "place_id": "ChIJW9ZV9Khu5kcR9nY8YPL7Vw0",
+      "photo_urls": [],
+      "description": "Le Parisis - Paris Tour Eiffel (102 Boulevard de Grenelle, 75015 Paris) è a circa 800 m dalla Senna e a due minuti a piedi dalla metro La Motte-Picquet-Grenelle, come dagli snippet utente; URL Booking fr/ramada-paris-toureiffel verificato.\n\nWiFi tra i servizi citati in fonte. Scheda HotelsDrop con deep link CJ property-specific sul CTA partner Booking.com.",
+      "description_en": "Le Parisis - Paris Tour Eiffel (102 Boulevard de Grenelle, 75015 Paris) is about 800 m from the Seine and a two-minute walk from La Motte-Picquet-Grenelle metro, per user snippets; verified Booking url fr/ramada-paris-toureiffel.\n\nWiFi among amenities noted in source. HotelsDrop listing with a property-specific CJ deep link on the Booking partner CTA.",
+      "imported": true,
+      "slug": "le-parisis-paris-tour-eiffel-paris"
+    },
+    {
+      "name": "Paris City Center Vibrant",
+      "city": "Paris",
+      "zone": "10e arrondissement",
+      "booking_com_url": "https://www.booking.com/hotel/fr/paris-city-center-vibrant.it.html",
+      "confirmed_amenities": [
+        "WiFi"
+      ],
+      "address": "5 Passage Lemoine, 75010 Paris, France",
+      "latitude": 48.868521,
+      "longitude": 2.352922,
+      "photo_urls": [],
+      "description": "Paris City Center Vibrant è un appartamento al 5 Passage Lemoine, 75010 Paris: WiFi gratuito, circa 1,4 km da Gare du Nord e 1,8 km da Opéra Garnier secondo la scheda Booking fr/paris-city-center-vibrant e gli snippet utente.\n\nPubblicato su HotelsDrop con URL Booking verificato e deep link CJ per il checkout partner. Nessun punteggio inventato.",
+      "description_en": "Paris City Center Vibrant is an apartment at 5 Passage Lemoine, 75010 Paris: free WiFi, about 1.4 km from Gare du Nord and 1.8 km from Opéra Garnier per the Booking listing fr/paris-city-center-vibrant and user snippets.\n\nOn HotelsDrop with verified Booking url and CJ deep link for partner checkout. No invented scores.",
+      "imported": true,
+      "slug": "paris-city-center-vibrant-paris"
+    }
+  ],
+  "generated_at": "2026-12-24T14:20:00.000Z"
+}
