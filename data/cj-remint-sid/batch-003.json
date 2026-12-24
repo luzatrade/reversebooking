@@ -1,0 +1,513 @@
+{
+  "batch": "batch-003",
+  "offset": 200,
+  "limit": 100,
+  "preflight": true,
+  "audit_file": null,
+  "started_at": "2026-12-24T21:23:09.071Z",
+  "slugs": [
+    {
+      "slug": "hotel-amigo-bruxelles",
+      "cj_sid": "hotel-amigo-bruxelles",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-aphrodite-roma",
+      "cj_sid": "hotel-aphrodite-roma",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-arborea-lido-di-jesolo",
+      "cj_sid": "hotel-arborea-lido-di-jesolo",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-arcangelo-roma",
+      "cj_sid": "hotel-arcangelo-roma",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-archimede-roma",
+      "cj_sid": "hotel-archimede-roma",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-arcobaleno-fai-della-paganella",
+      "cj_sid": "hotel-arcobaleno-fai-della-paganella",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-ariston-molino-buja-abano-terme",
+      "cj_sid": "hotel-ariston-molino-buja-abano-terme",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-ariston-roma",
+      "cj_sid": "hotel-ariston-roma",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-artemide-roma",
+      "cj_sid": "hotel-artemide-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-astoria-genova",
+      "cj_sid": "hotel-astoria-genova",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-ausonia-acri",
+      "cj_sid": "hotel-ausonia-acri",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-balilla-roma",
+      "cj_sid": "hotel-balilla-roma",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-barberini-roma",
+      "cj_sid": "hotel-barberini-roma",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-bed-and-breakfast-il-geranio-acquedolci",
+      "cj_sid": "hotel-bed-and-breakfast-il-geranio-acquedolci",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-belvedere-e-tre-re-capri-2",
+      "cj_sid": "hotel-belvedere-e-tre-re-capri-2",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-berchielli-firenze",
+      "cj_sid": "hotel-berchielli-firenze",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-berna-milano",
+      "cj_sid": "hotel-berna-milano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-bernina-milano",
+      "cj_sid": "hotel-bernina-milano",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-bertelli-madonna-di-campiglio",
+      "cj_sid": "hotel-bertelli-madonna-di-campiglio",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-berthod-courmayeur",
+      "cj_sid": "hotel-berthod-courmayeur",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-boston-lido-di-jesolo",
+      "cj_sid": "hotel-boston-lido-di-jesolo",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-boutique-jatika-aglientu",
+      "cj_sid": "hotel-boutique-jatika-aglientu",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-breuil-breuil-cervinia",
+      "cj_sid": "hotel-breuil-breuil-cervinia",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-brianza-milano",
+      "cj_sid": "hotel-brianza-milano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-brignole-genova",
+      "cj_sid": "hotel-brignole-genova",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-brignole-genova-2",
+      "cj_sid": "hotel-brignole-genova-2",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-bristol-buja-buja",
+      "cj_sid": "hotel-bristol-buja-buja",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-brunelleschi-milano",
+      "cj_sid": "hotel-brunelleschi-milano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-bus-bolzano",
+      "cj_sid": "hotel-bus-bolzano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-california-roma",
+      "cj_sid": "hotel-california-roma",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-camelia-roma",
+      "cj_sid": "hotel-camelia-roma",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-camigliatello-camigliatello-silano",
+      "cj_sid": "hotel-camigliatello-camigliatello-silano",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-campo-de-fiori-roma",
+      "cj_sid": "hotel-campo-de-fiori-roma",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-canali-rapallo",
+      "cj_sid": "hotel-canali-rapallo",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-canasta-capri",
+      "cj_sid": "hotel-canasta-capri",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-capri-lido-di-jesolo",
+      "cj_sid": "hotel-capri-lido-di-jesolo",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-caracciolo-roma",
+      "cj_sid": "hotel-caracciolo-roma",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-caruso-ravello",
+      "cj_sid": "hotel-caruso-ravello",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-cavour-milano",
+      "cj_sid": "hotel-cavour-milano",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-cecil-rome-roma",
+      "cj_sid": "hotel-cecil-rome-roma",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-center-3-roma",
+      "cj_sid": "hotel-center-3-roma",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-chalet-del-sogno-madonna-di-campiglio",
+      "cj_sid": "hotel-chalet-del-sogno-madonna-di-campiglio",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-champagne-palace-roma",
+      "cj_sid": "hotel-champagne-palace-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-citta-studi-hotel-milano",
+      "cj_sid": "hotel-citta-studi-hotel-milano",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-citta-studi-milano",
+      "cj_sid": "hotel-citta-studi-milano",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-clelia-ustica",
+      "cj_sid": "hotel-clelia-ustica",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-club-san-diego-acquafredda",
+      "cj_sid": "hotel-club-san-diego-acquafredda",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-colomba-d-oro-verona",
+      "cj_sid": "hotel-colomba-d-oro-verona",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-colosseum-roma",
+      "cj_sid": "hotel-colosseum-roma",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-colosseum-roma-2",
+      "cj_sid": "hotel-colosseum-roma-2",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-columbia-terme-abano-terme",
+      "cj_sid": "hotel-columbia-terme-abano-terme",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-condotti-roma",
+      "cj_sid": "hotel-condotti-roma",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-constellation-rimini",
+      "cj_sid": "hotel-constellation-rimini",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-continental-genova",
+      "cj_sid": "hotel-continental-genova",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-continental-reggio-calabria-2",
+      "cj_sid": "hotel-continental-reggio-calabria-2",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-corona-bressanone",
+      "cj_sid": "hotel-corona-bressanone",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-cortina-cortina-d-ampezzo-2",
+      "cj_sid": "hotel-cortina-cortina-d-ampezzo-2",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-courmayeur",
+      "cj_sid": "hotel-courmayeur",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-cristallo-levico-terme",
+      "cj_sid": "hotel-cristallo-levico-terme",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-cristallo-madonna-di-campiglio",
+      "cj_sid": "hotel-cristallo-madonna-di-campiglio",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-cristiania-courmayeur",
+      "cj_sid": "hotel-cristiania-courmayeur",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-croux-courmayeur",
+      "cj_sid": "hotel-croux-courmayeur",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-d-este-roma",
+      "cj_sid": "hotel-d-este-roma",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-de-paris-monte-carlo",
+      "cj_sid": "hotel-de-paris-monte-carlo",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-de-russie-rome",
+      "cj_sid": "hotel-de-russie-rome",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-de-tuilerieen-bruges",
+      "cj_sid": "hotel-de-tuilerieen-bruges",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-degli-orafi-firenze",
+      "cj_sid": "hotel-degli-orafi-firenze",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-dei-cavalieri-milano-duomo-milano",
+      "cj_sid": "hotel-dei-cavalieri-milano-duomo-milano",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-dei-pittori-torino",
+      "cj_sid": "hotel-dei-pittori-torino",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-del-centro-palermo-2",
+      "cj_sid": "hotel-del-centro-palermo-2",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-del-viale-agrigento",
+      "cj_sid": "hotel-del-viale-agrigento",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-delle-alpi-courmayeur",
+      "cj_sid": "hotel-delle-alpi-courmayeur",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-delle-nazioni-milano",
+      "cj_sid": "hotel-delle-nazioni-milano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-demo-milano",
+      "cj_sid": "hotel-demo-milano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-di-lusso-con-terrazza-panoramica-piazza-navona-rom-roma",
+      "cj_sid": "hotel-di-lusso-con-terrazza-panoramica-piazza-navona-rom-roma",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-diana-madonna-di-campiglio",
+      "cj_sid": "hotel-diana-madonna-di-campiglio",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-dolonne-courmayeur",
+      "cj_sid": "hotel-dolonne-courmayeur",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-duomo-firenze",
+      "cj_sid": "hotel-duomo-firenze",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-duomo-firenze-2",
+      "cj_sid": "hotel-duomo-firenze-2",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-edelweiss-courmayeur",
+      "cj_sid": "hotel-edelweiss-courmayeur",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-edera-lido-di-jesolo",
+      "cj_sid": "hotel-edera-lido-di-jesolo",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-eisenhut-rothenburg-ob-der-tauber",
+      "cj_sid": "hotel-eisenhut-rothenburg-ob-der-tauber",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-empire-resort-adro",
+      "cj_sid": "hotel-empire-resort-adro",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-enzo-moro-sutrio",
+      "cj_sid": "hotel-enzo-moro-sutrio",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-erice-agordo-agordo",
+      "cj_sid": "hotel-erice-agordo-agordo",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-esperia-milano",
+      "cj_sid": "hotel-esperia-milano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-esquilino-a-roma-offerte-economiche-per-roma",
+      "cj_sid": "hotel-esquilino-a-roma-offerte-economiche-per-roma",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-europa-tyrol-levico-terme",
+      "cj_sid": "hotel-europa-tyrol-levico-terme",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-excelsior-parco-capri",
+      "cj_sid": "hotel-excelsior-parco-capri",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-exclusive-agrigento",
+      "cj_sid": "hotel-exclusive-agrigento",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-fiera-rho-milano",
+      "cj_sid": "hotel-fiera-rho-milano",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-firenze-capitale-firenze",
+      "cj_sid": "hotel-firenze-capitale-firenze",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-firenze-verona",
+      "cj_sid": "hotel-firenze-verona",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-flavio-roma",
+      "cj_sid": "hotel-flavio-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-flora-capri",
+      "cj_sid": "hotel-flora-capri",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-fontana-trevi-roma",
+      "cj_sid": "hotel-fontana-trevi-roma",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-fortuna-affi",
+      "cj_sid": "hotel-fortuna-affi",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-funivia-bardonecchia",
+      "cj_sid": "hotel-funivia-bardonecchia",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-funivia-courmayeur",
+      "cj_sid": "hotel-funivia-courmayeur",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-gabbiano-aggius",
+      "cj_sid": "hotel-gabbiano-aggius",
+      "host": "www.jdoqocy.com"
+    }
+  ],
+  "skipped": [],
+  "finished_at": "2026-12-24T21:28:37.465Z",
+  "remaining_after_batch": 462
+}
