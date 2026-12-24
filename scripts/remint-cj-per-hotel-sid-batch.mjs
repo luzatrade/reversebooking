@@ -10,6 +10,11 @@ import { resolve, dirname } from "path";
 import { fileURLToPath } from "url";
 import dotenv from "dotenv";
 import { canonicalBookingHotelUrl } from "./lib/booking-com-url.mjs";
+import {
+  classifyBookingUrlIssue,
+  probeBookingUrl,
+  REMINT_SKIP_ISSUES,
+} from "./lib/booking-property-url-audit.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 dotenv.config({ path: resolve(__dirname, "../.env.local"), override: true });
@@ -31,6 +36,9 @@ function argValue(flag) {
 const limit = Math.max(1, Number.parseInt(argValue("--limit") || "100", 10));
 const offset = Math.max(0, Number.parseInt(argValue("--offset") || "0", 10));
 const dryRun = process.argv.includes("--dry-run");
+const preflight = process.argv.includes("--preflight");
+const auditFileArg = argValue("--audit-file");
+const PREFLIGHT_GAP_MS = 400;
 const batchLabel =
   argValue("--batch") || `batch-${String(Math.floor(offset / limit) + 1).padStart(3, "0")}`;
 const LOG_DIR = resolve(ROOT, "data/cj-remint-sid");
@@ -170,14 +178,25 @@ function collectCandidates(bookingBySlug, minted) {
     .sort((a, b) => a.localeCompare(b));
 }
 
+function loadAuditSkipSlugs(relPath) {
+  const full = resolve(ROOT, relPath);
+  const j = JSON.parse(readFileSync(full, "utf8"));
+  const skip = new Set();
+  for (const row of j.rows ?? []) {
+    if (REMINT_SKIP_ISSUES.has(row.issue)) skip.add(row.slug);
+  }
+  return skip;
+}
+
 async function main() {
   const bookingBySlug = loadSlugBookingUrls();
   const minted = loadMinted();
   const candidates = collectCandidates(bookingBySlug, minted);
   const slice = candidates.slice(offset, offset + limit);
+  const auditSkip = auditFileArg ? loadAuditSkipSlugs(auditFileArg) : null;
 
   console.log(
-    `Property URL in mappa: ${bookingBySlug.size} | da re-mint (sid assente o ${LEGACY_SID}): ${candidates.length} | batch ${batchLabel}: offset=${offset} limit=${limit} → ${slice.length} slug`,
+    `Property URL in mappa: ${bookingBySlug.size} | da re-mint (sid assente o ${LEGACY_SID}): ${candidates.length} | batch ${batchLabel}: offset=${offset} limit=${limit} → ${slice.length} slug${preflight ? " | preflight probe ON" : ""}${auditSkip ? ` | audit skip ${auditSkip.size}` : ""}`,
   );
 
   if (!slice.length) {
@@ -195,19 +214,40 @@ async function main() {
     batch: batchLabel,
     offset,
     limit,
+    preflight,
+    audit_file: auditFileArg ?? null,
     started_at: new Date().toISOString(),
     slugs: [],
+    skipped: [],
   };
 
+  let mintedCount = 0;
   for (let i = 0; i < slice.length; i++) {
     const slug = slice[i];
     const bookingUrl = bookingBySlug.get(slug);
+    if (auditSkip?.has(slug)) {
+      log.skipped.push({ slug, reason: "audit_file", issue: "blocked" });
+      console.log(`skip ${slug} (audit-file)`);
+      continue;
+    }
+    if (preflight && bookingUrl) {
+      const probe = await probeBookingUrl(bookingUrl);
+      const issue = classifyBookingUrlIssue({ slug, url: bookingUrl, probe });
+      if (REMINT_SKIP_ISSUES.has(issue)) {
+        log.skipped.push({ slug, reason: "preflight", issue, probe });
+        console.log(`skip ${slug} (preflight ${issue})`);
+        await sleep(PREFLIGHT_GAP_MS);
+        continue;
+      }
+      await sleep(PREFLIGHT_GAP_MS);
+    }
     const cjSid = sanitizeCjSid(slug);
     const clickUrl = await linkSearchOnce();
     const href = deepLink(clickUrl, bookingUrl, cjSid);
     minted.set(slug, href);
+    mintedCount++;
     log.slugs.push({ slug, cj_sid: cjSid, host: new URL(clickUrl).host });
-    console.log(`${i + 1}/${slice.length} ${slug} sid=${cjSid}`);
+    console.log(`${mintedCount}/${slice.length} mint ${slug} sid=${cjSid}`);
     if (i < slice.length - 1) await sleep(GAP_MS);
   }
 
