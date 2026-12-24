@@ -1980,4 +1980,34 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fhk%2Fdisney-explorers-lodge.it.html&sid=disney-explorers-lodge-hong-kong",
   "garibaldi-rooms-reggio-calabria":
     "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fgaribaldi-rooms-reggio-calabria.it.html&sid=garibaldi-rooms-reggio-calabria",
+  "excalibur-hotel-casino-las-vegas":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2Fexcalibur-casino.it.html&sid=excalibur-las-vegas",
+  "luxor-hotel-casino-las-vegas":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2Fluxor-casino.it.html&sid=luxor-las-vegas",
+  "marina-bay-sands-singapore":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fsg%2Fmarina-bay-sands.it.html&sid=marina-bay-sands-singapore",
+  "swissotel-the-stamford-singapore":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fsg%2Fswissotel-the-stamford.it.html&sid=swissotel-the-stamford-sg",
+  "shinjuku-gracery-hotel-tokyo":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fjp%2Fgracery-shinjuku.it.html&sid=shinjuku-gracery-tokyo",
+  "shinagawa-prince-hotel-tokyo":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fjp%2Fshinagawa-prince.it.html&sid=shinagawa-prince-tokyo",
+  "the-plaza-hotel-new-york":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2Fthe-plaza.it.html&sid=the-plaza-new-york",
+  "w-barcelona":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fes%2Fw-barcelona.it.html&sid=w-barcelona",
+  "park-plaza-westminster-bridge-london":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgb%2Fpark-plaza-westminster-bridge.it.html&sid=park-plaza-westminster-london",
+  "burj-al-arab-jumeirah-dubai":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fburj-al-arab.it.html&sid=burj-al-arab-dubai",
+  "hotel-riu-plaza-espana-madrid":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fes%2Friu-plaza-espana.it.html&sid=riu-plaza-espana-madrid",
+  "bellagio-hotel-and-casino-las-vegas":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2Fbellagio.it.html&sid=bellagio-las-vegas",
+  "the-venetian-resort-las-vegas":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2Fthe-venetian-resort-hotel-casino.it.html&sid=the-venetian-las-vegas",
+  "yotel-new-york-times-square-new-york":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fus%2Fyotel-new-york-at-times-square.it.html&sid=yotel-times-square-ny",
+  "pullman-paris-tour-eiffel-paris":
+    "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffr%2Fpullman-paris-tour-eiffel.it.html&sid=pullman-paris-tour-eiffel",
 };

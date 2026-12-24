@@ -27,7 +27,9 @@ if (!dataFile) {
 function loadMap(tsPath, exportName) {
   const src = readFileSync(tsPath, "utf8");
   const anchor = `export const ${exportName}`;
-  const slice = src.slice(src.indexOf(anchor), src.indexOf(anchor) + 200000);
+  const start = src.indexOf(anchor);
+  const close = src.indexOf("\n};", start);
+  const slice = close === -1 ? src.slice(start) : src.slice(start, close + 3);
   const map = new Map();
   const re = /"([^"]+)":\s*(?:\n\s*)?"(https:[^"]+)"/g;
   let m;
