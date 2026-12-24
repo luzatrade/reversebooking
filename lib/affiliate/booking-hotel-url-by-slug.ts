@@ -1900,6 +1900,20 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/fr/ramada-paris-toureiffel.fr.html",
   "paris-city-center-vibrant-paris":
     "https://www.booking.com/hotel/fr/paris-city-center-vibrant.it.html",
+  "hotel-gabrielli-venezia-starhotels-collezione-venezia":
+    "https://www.booking.com/hotel/it/gabrielli-venezia.it.html",
+  "nolinski-venezia-evok-collection-venezia-2":
+    "https://www.booking.com/hotel/it/nolinski-venezia.it.html",
+  "hotel-nani-mocenigo-palace-venezia-2":
+    "https://www.booking.com/hotel/it/nani-mocenigo-palace.it.html",
+  "the-venice-venice-hotel-venezia-2":
+    "https://www.booking.com/hotel/it/the-venice-venice.it.html",
+  "radisson-collection-hotel-palazzo-nani-venice-venezia":
+    "https://www.booking.com/hotel/it/radisson-collection-palazzo-nani-venice.it.html",
+  "san-clemente-palace-venice-venezia":
+    "https://www.booking.com/hotel/it/san-clemente-palace-resort.it.html",
+  "ameron-zurich-bellerive-au-lac-zurich":
+    "https://www.booking.com/hotel/ch/ameron-zurich-bellerive-au-lac-boutique.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -2369,4 +2383,11 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "paris-france-hotel-paris",
   "le-parisis-paris-tour-eiffel-paris",
   "paris-city-center-vibrant-paris",
+  "hotel-gabrielli-venezia-starhotels-collezione-venezia",
+  "nolinski-venezia-evok-collection-venezia-2",
+  "hotel-nani-mocenigo-palace-venezia-2",
+  "the-venice-venice-hotel-venezia-2",
+  "radisson-collection-hotel-palazzo-nani-venice-venezia",
+  "san-clemente-palace-venice-venezia",
+  "ameron-zurich-bellerive-au-lac-zurich",
 ]);
