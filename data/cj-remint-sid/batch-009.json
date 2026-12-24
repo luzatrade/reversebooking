@@ -1,0 +1,513 @@
+{
+  "batch": "batch-009",
+  "offset": 0,
+  "limit": 100,
+  "preflight": true,
+  "audit_file": null,
+  "started_at": "2026-12-24T22:02:52.655Z",
+  "slugs": [
+    {
+      "slug": "impiana-phuket-cabana-resort-spa-phuket",
+      "cj_sid": "impiana-phuket-cabana-resort-spa-phuket",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "infinity-suite-acerra",
+      "cj_sid": "infinity-suite-acerra",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "inloco-natural-experience-acqualagna",
+      "cj_sid": "inloco-natural-experience-acqualagna",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "inn-puglia-guest-house-al",
+      "cj_sid": "inn-puglia-guest-house-al",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "innside-by-melia-milano-torre-galfa-milano",
+      "cj_sid": "innside-by-melia-milano-torre-galfa-milano",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "international-camping-le-fonti-agliano-terme",
+      "cj_sid": "international-camping-le-fonti-agliano-terme",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "interno-4-maselli-acquaviva-delle-fonti",
+      "cj_sid": "interno-4-maselli-acquaviva-delle-fonti",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "iq-hotel-roma",
+      "cj_sid": "iq-hotel-roma",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "italiana-hotels-florence-firenze",
+      "cj_sid": "italiana-hotels-florence-firenze",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "italiana-hotels-milano-rho-fiera-milano",
+      "cj_sid": "italiana-hotels-milano-rho-fiera-milano",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "italians-b-b-luxury-suite-acquaviva-delle-fonti",
+      "cj_sid": "italians-b-b-luxury-suite-acquaviva-delle-fonti",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "just-hotel-milano",
+      "cj_sid": "just-hotel-milano",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "king-mokinba-hotels-milano",
+      "cj_sid": "king-mokinba-hotels-milano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "l-antico-camino-alloggio-turistico-acquapendente",
+      "cj_sid": "l-antico-camino-alloggio-turistico-acquapendente",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "la-bicocca-b-b-adria",
+      "cj_sid": "la-bicocca-b-b-adria",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "la-bocca-di-bacco-abbadia-san-salvatore",
+      "cj_sid": "la-bocca-di-bacco-abbadia-san-salvatore",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "la-buvette-courmayeur",
+      "cj_sid": "la-buvette-courmayeur",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "la-casa-del-poeta-aglientu",
+      "cj_sid": "la-casa-del-poeta-aglientu",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "la-casa-di-babbai-aggius",
+      "cj_sid": "la-casa-di-babbai-aggius",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "la-casa-di-giu-reggio-calabria",
+      "cj_sid": "la-casa-di-giu-reggio-calabria",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "la-casa-di-nonna-anita-abbadia-lariana",
+      "cj_sid": "la-casa-di-nonna-anita-abbadia-lariana",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "la-cascina-della-vigna-del-viandante-abbadia-lariana",
+      "cj_sid": "la-cascina-della-vigna-del-viandante-abbadia-lariana",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "la-contea-b-b-acqui-terme",
+      "cj_sid": "la-contea-b-b-acqui-terme",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "la-corte-di-aldo-rozzano",
+      "cj_sid": "la-corte-di-aldo-rozzano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "la-corteccia-del-faggio-arcidosso",
+      "cj_sid": "la-corteccia-del-faggio-arcidosso",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "la-dolce-sosta-acerra",
+      "cj_sid": "la-dolce-sosta-acerra",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "la-dolce-vita-abriola",
+      "cj_sid": "la-dolce-vita-abriola",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "la-dolce-vita-agerola",
+      "cj_sid": "la-dolce-vita-agerola",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "la-flora-resort-patong-phuket",
+      "cj_sid": "la-flora-resort-patong-phuket",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "la-folie-douce-chamonix-chamonix-mont-blanc",
+      "cj_sid": "la-folie-douce-chamonix-chamonix-mont-blanc",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "la-gastaldia-agna",
+      "cj_sid": "la-gastaldia-agna",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "la-locanda-di-perico-paola-gattico-veruno",
+      "cj_sid": "la-locanda-di-perico-paola-gattico-veruno",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "la-maison-casamassima",
+      "cj_sid": "la-maison-casamassima",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "la-maison-des-tetes-colmar",
+      "cj_sid": "la-maison-des-tetes-colmar",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "la-panoramica-acuto",
+      "cj_sid": "la-panoramica-acuto",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "la-piazzetta-goito-acquanegra-sul-chiese",
+      "cj_sid": "la-piazzetta-goito-acquanegra-sul-chiese",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "la-pintadera-sarda-carbonia",
+      "cj_sid": "la-pintadera-sarda-carbonia",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "la-rebosola-agna",
+      "cj_sid": "la-rebosola-agna",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "la-residenza-capri",
+      "cj_sid": "la-residenza-capri",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "la-romanella-adrara-san-rocco",
+      "cj_sid": "la-romanella-adrara-san-rocco",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "la-rosa-dei-venti-acri",
+      "cj_sid": "la-rosa-dei-venti-acri",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "la-stufa-rossa-sondrio",
+      "cj_sid": "la-stufa-rossa-sondrio",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "la-taverna-b-b-airuno",
+      "cj_sid": "la-taverna-b-b-airuno",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "la-terrazza-sul-mare-aci-castello",
+      "cj_sid": "la-terrazza-sul-mare-aci-castello",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "la-terrazza-sul-naviglio-b-b-bernate-ticino",
+      "cj_sid": "la-terrazza-sul-naviglio-b-b-bernate-ticino",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "la-terrazza-sullo-stretto-reggio-calabria",
+      "cj_sid": "la-terrazza-sullo-stretto-reggio-calabria",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "la-vignaredda-residenza-di-charme-aggius",
+      "cj_sid": "la-vignaredda-residenza-di-charme-aggius",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "la-villa-carmelina-agerola",
+      "cj_sid": "la-villa-carmelina-agerola",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "le-5-perle-agerola",
+      "cj_sid": "le-5-perle-agerola",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "le-calecatine-agosta",
+      "cj_sid": "le-calecatine-agosta",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "le-camille-ristorante-pizzeria-locanda-agna",
+      "cj_sid": "le-camille-ristorante-pizzeria-locanda-agna",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "le-cocche-affi",
+      "cj_sid": "le-cocche-affi",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "le-dune-sicily-marina-di-ragusa",
+      "cj_sid": "le-dune-sicily-marina-di-ragusa",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "le-meridien-beach-plaza-monte-carlo",
+      "cj_sid": "le-meridien-beach-plaza-monte-carlo",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "le-parc-hotel-obernai",
+      "cj_sid": "le-parc-hotel-obernai",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "le-parisis-paris-tour-eiffel-paris",
+      "cj_sid": "le-parisis-paris-tour-eiffel-paris",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "le-rive-tufo",
+      "cj_sid": "le-rive-tufo",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "le-stanze-di-nu-cafe-acri",
+      "cj_sid": "le-stanze-di-nu-cafe-acri",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "le-terrazze-di-scilla",
+      "cj_sid": "le-terrazze-di-scilla",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "le-tre-stelle-marine-acquedolci",
+      "cj_sid": "le-tre-stelle-marine-acquedolci",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "leonardo-royal-hotel-venice-mestre-venezia",
+      "cj_sid": "leonardo-royal-hotel-venice-mestre-venezia",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "les-arcs-agrate-conturbia",
+      "cj_sid": "les-arcs-agrate-conturbia",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "li-manni-aggius",
+      "cj_sid": "li-manni-aggius",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "life-hotel-afragola",
+      "cj_sid": "life-hotel-afragola",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "locale-dimora-rurale-adrano",
+      "cj_sid": "locale-dimora-rurale-adrano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "locanda-bellevue-pre-saint-didier",
+      "cj_sid": "locanda-bellevue-pre-saint-didier",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "locanda-della-luna-rossa-agliano-terme",
+      "cj_sid": "locanda-della-luna-rossa-agliano-terme",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "locanda-fuoriporta-agliana",
+      "cj_sid": "locanda-fuoriporta-agliana",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "locanda-la-campana-agnone",
+      "cj_sid": "locanda-la-campana-agnone",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "locanda-mistral-acceglio",
+      "cj_sid": "locanda-mistral-acceglio",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "locanda-san-giacomo-agliano-terme",
+      "cj_sid": "locanda-san-giacomo-agliano-terme",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "london",
+      "cj_sid": "london",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "london-rooms-london",
+      "cj_sid": "london-rooms-london",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "lub-d-phuket-patong-phuket",
+      "cj_sid": "lub-d-phuket-patong-phuket",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "luxe-grand-hotel-dubai",
+      "cj_sid": "luxe-grand-hotel-dubai",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "luxury-b-b-euphorbia-acireale",
+      "cj_sid": "luxury-b-b-euphorbia-acireale",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "luxury-boutique-hotel-roma",
+      "cj_sid": "luxury-boutique-hotel-roma",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "luxury-living-suite-b-b-adelfia",
+      "cj_sid": "luxury-living-suite-b-b-adelfia",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "maison-rouge-strasbourg",
+      "cj_sid": "maison-rouge-strasbourg",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "maison-saint-jean-courmayeur",
+      "cj_sid": "maison-saint-jean-courmayeur",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "mandarin-oriental-hyde-park-london",
+      "cj_sid": "mandarin-oriental-hyde-park-london",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "mandarin-oriental-milano",
+      "cj_sid": "mandarin-oriental-milano",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "mandarin-oriental-ritz-madrid",
+      "cj_sid": "mandarin-oriental-ritz-madrid",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "mantra-suite-room-acerenza",
+      "cj_sid": "mantra-suite-room-acerenza",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "marbel-suite-adelfia",
+      "cj_sid": "marbel-suite-adelfia",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "masseria-acquasalsa-agnone",
+      "cj_sid": "masseria-acquasalsa-agnone",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "me-milan-il-duca-milano",
+      "cj_sid": "me-milan-il-duca-milano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "medinblu-hotel-reggio-calabria",
+      "cj_sid": "medinblu-hotel-reggio-calabria",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "meeru-maldives-resort-island-dhiffushi",
+      "cj_sid": "meeru-maldives-resort-island-dhiffushi",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "mercure-milano-agrate-brianza-agrate-brianza",
+      "cj_sid": "mercure-milano-agrate-brianza-agrate-brianza",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "milan-marriott-hotel-milano",
+      "cj_sid": "milan-marriott-hotel-milano",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "mo-sci-bottega-cucina-castelvecchio-calvisio",
+      "cj_sid": "mo-sci-bottega-cucina-castelvecchio-calvisio",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "moderno-hotel-roma-adults-only-bzar-hotels-roma",
+      "cj_sid": "moderno-hotel-roma-adults-only-bzar-hotels-roma",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "monaco-monte-carlo-formula-one-monte-carlo",
+      "cj_sid": "monaco-monte-carlo-formula-one-monte-carlo",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "monaco-premium-suites-monte-carlo",
+      "cj_sid": "monaco-premium-suites-monte-carlo",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "monica-hotel-fiera-milano",
+      "cj_sid": "monica-hotel-fiera-milano",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "monte-carlo-bay-hotel-resort-monte-carlo",
+      "cj_sid": "monte-carlo-bay-hotel-resort-monte-carlo",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "movenpick-myth-hotel-phuket-patong-phuket",
+      "cj_sid": "movenpick-myth-hotel-phuket-patong-phuket",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "nama-stay-bed-and-breakfast-adelfia",
+      "cj_sid": "nama-stay-bed-and-breakfast-adelfia",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "napolit-amo-hotel-principe-napoli",
+      "cj_sid": "napolit-amo-hotel-principe-napoli",
+      "host": "www.tkqlhce.com"
+    }
+  ],
+  "skipped": [],
+  "finished_at": "2026-12-24T22:08:25.605Z",
+  "remaining_after_batch": 62
+}

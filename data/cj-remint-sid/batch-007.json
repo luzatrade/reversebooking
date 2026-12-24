@@ -1,0 +1,513 @@
+{
+  "batch": "batch-007",
+  "offset": 0,
+  "limit": 100,
+  "preflight": true,
+  "audit_file": null,
+  "started_at": "2026-12-24T21:51:59.136Z",
+  "slugs": [
+    {
+      "slug": "chalet-svizzero-courmayeur",
+      "cj_sid": "chalet-svizzero-courmayeur",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "charme-in-perillis-acciano",
+      "cj_sid": "charme-in-perillis-acciano",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "chevalier-claudio-agnone",
+      "cj_sid": "chevalier-claudio-agnone",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "civico-185-acri",
+      "cj_sid": "civico-185-acri",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "club-esse-gallura-beach-aglientu",
+      "cj_sid": "club-esse-gallura-beach-aglientu",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "club-hotel-milano",
+      "cj_sid": "club-hotel-milano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "club-hotel-ragno-d-oro-aglientu",
+      "cj_sid": "club-hotel-ragno-d-oro-aglientu",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "club-relais-des-alpes-madonna-di-campiglio",
+      "cj_sid": "club-relais-des-alpes-madonna-di-campiglio",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "colletto-agribio-relais-adrara-san-martino",
+      "cj_sid": "colletto-agribio-relais-adrara-san-martino",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "columbus-hotel-monte-carlo-curio-collection-by-hilton-monte-carlo",
+      "cj_sid": "columbus-hotel-monte-carlo-curio-collection-by-hilton-monte-carl",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "corte-castello-affi",
+      "cj_sid": "corte-castello-affi",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "corte-della-jbsa-agrigento",
+      "cj_sid": "corte-della-jbsa-agrigento",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "corte-impero-hotel-restaurant-affi",
+      "cj_sid": "corte-impero-hotel-restaurant-affi",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "corte-manzoglio-acquanegra-sul-chiese",
+      "cj_sid": "corte-manzoglio-acquanegra-sul-chiese",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "corte-pioppazza-acquanegra-sul-chiese",
+      "cj_sid": "corte-pioppazza-acquanegra-sul-chiese",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "corte-torchio-b-b-agnosine",
+      "cj_sid": "corte-torchio-b-b-agnosine",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "corten-hotel-adrano",
+      "cj_sid": "corten-hotel-adrano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "cortile-baronello-agrigento",
+      "cj_sid": "cortile-baronello-agrigento",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "country-house-antiche-dimore-abbateggio",
+      "cj_sid": "country-house-antiche-dimore-abbateggio",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "country-house-il-vecchio-ippocastano-accumoli",
+      "cj_sid": "country-house-il-vecchio-ippocastano-accumoli",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "country-house-paola-agnana-calabra",
+      "cj_sid": "country-house-paola-agnana-calabra",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "courtyard-by-marriott-phuket-patong-beach-resort-phuket",
+      "cj_sid": "courtyard-by-marriott-phuket-patong-beach-resort-phuket",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "cremona-palace-hotel-acquanegra-cremonese",
+      "cj_sid": "cremona-palace-hotel-acquanegra-cremonese",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "crest-resort-pool-villas-phuket",
+      "cj_sid": "crest-resort-pool-villas-phuket",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "cristal-palace-hotel-madonna-di-campiglio",
+      "cj_sid": "cristal-palace-hotel-madonna-di-campiglio",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "da-nati-locanda-e-b-b-arba",
+      "cj_sid": "da-nati-locanda-e-b-b-arba",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "deevana-patong-resort-spa-phuket",
+      "cj_sid": "deevana-patong-resort-spa-phuket",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "deevana-plaza-phuket",
+      "cj_sid": "deevana-plaza-phuket",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "design-oberosler-hotel-madonna-di-campiglio",
+      "cj_sid": "design-oberosler-hotel-madonna-di-campiglio",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "diamond-cliff-resort-spa-phuket",
+      "cj_sid": "diamond-cliff-resort-spa-phuket",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "dimora-dei-bronzi-reggio-calabria",
+      "cj_sid": "dimora-dei-bronzi-reggio-calabria",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "dimora-fraula-casa-vacanze-agrigento",
+      "cj_sid": "dimora-fraula-casa-vacanze-agrigento",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "dopo-il-settimo-cielo-lubriano",
+      "cj_sid": "dopo-il-settimo-cielo-lubriano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "doria-grand-hotel-milano",
+      "cj_sid": "doria-grand-hotel-milano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "dubai-luxury-suites-dubai",
+      "cj_sid": "dubai-luxury-suites-dubai",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "duomo-hotel-apartments-milano",
+      "cj_sid": "duomo-hotel-apartments-milano",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "dv-chalet-madonna-di-campiglio",
+      "cj_sid": "dv-chalet-madonna-di-campiglio",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "e-hotel-reggio-calabria",
+      "cj_sid": "e-hotel-reggio-calabria",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "etna-morada-adrano-adrano",
+      "cj_sid": "etna-morada-adrano-adrano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "eurostars-centrale-palace-palermo",
+      "cj_sid": "eurostars-centrale-palace-palermo",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "excelsior-hotel-ernst-koln",
+      "cj_sid": "excelsior-hotel-ernst-koln",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "excelsior-hotel-gallia-milano",
+      "cj_sid": "excelsior-hotel-gallia-milano",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "fairmont-monte-carlo",
+      "cj_sid": "fairmont-monte-carlo",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "fh-florence-hotel-spa-firenze",
+      "cj_sid": "fh-florence-hotel-spa-firenze",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "fontanella-hotel-agnana-calabra",
+      "cj_sid": "fontanella-hotel-agnana-calabra",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "four-points-by-sheraton-phuket-patong-beach-resort-phuket",
+      "cj_sid": "four-points-by-sheraton-phuket-patong-beach-resort-phuket",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "four-seasons-astir-palace-hotel-athens",
+      "cj_sid": "four-seasons-astir-palace-hotel-athens",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "four-seasons-hotel-george-v-paris",
+      "cj_sid": "four-seasons-hotel-george-v-paris",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "four-seasons-hotel-milano",
+      "cj_sid": "four-seasons-hotel-milano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "fratelli-mazzurco-agira",
+      "cj_sid": "fratelli-mazzurco-agira",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "garibaldi-house-b-b-luxury-acquaviva-delle-fonti",
+      "cj_sid": "garibaldi-house-b-b-luxury-acquaviva-delle-fonti",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "garibaldi-rooms-reggio-calabria",
+      "cj_sid": "garibaldi-rooms-reggio-calabria",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "garni-viggiona-agra",
+      "cj_sid": "garni-viggiona-agra",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "gh-baraka-village-acate",
+      "cj_sid": "gh-baraka-village-acate",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "giarvino-boutique-guest-house-ristorante-acqui-terme",
+      "cj_sid": "giarvino-boutique-guest-house-ristorante-acqui-terme",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "gilu-luxury-suite-jacuzzi-adelfia",
+      "cj_sid": "gilu-luxury-suite-jacuzzi-adelfia",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "glam-hotel-milano",
+      "cj_sid": "glam-hotel-milano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "gold-tower-lifestyle-hotel-napoli",
+      "cj_sid": "gold-tower-lifestyle-hotel-napoli",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "golf-hotel-castelconturbia-agrate-conturbia",
+      "cj_sid": "golf-hotel-castelconturbia-agrate-conturbia",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "gran-baita-courmayeur",
+      "cj_sid": "gran-baita-courmayeur",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "grand-hotel-baia-verde-aci-castello",
+      "cj_sid": "grand-hotel-baia-verde-aci-castello",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "grand-hotel-cavour-firenze",
+      "cj_sid": "grand-hotel-cavour-firenze",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "grand-hotel-et-de-milan-milano",
+      "cj_sid": "grand-hotel-et-de-milan-milano",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "grand-hotel-excelsior-reggio-calabria-2",
+      "cj_sid": "grand-hotel-excelsior-reggio-calabria-2",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "grand-hotel-faraglioni-aci-castello",
+      "cj_sid": "grand-hotel-faraglioni-aci-castello",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "grand-hotel-les-trois-rois-basel",
+      "cj_sid": "grand-hotel-les-trois-rois-basel",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "grand-hotel-miramare-santa-margherita-ligure",
+      "cj_sid": "grand-hotel-miramare-santa-margherita-ligure",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "grand-hotel-piazza-borsa-palermo",
+      "cj_sid": "grand-hotel-piazza-borsa-palermo",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "grand-hotel-quisisana-capri",
+      "cj_sid": "grand-hotel-quisisana-capri",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "grand-hotel-rimini",
+      "cj_sid": "grand-hotel-rimini",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "grand-hotel-sestriere",
+      "cj_sid": "grand-hotel-sestriere",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "grand-hotel-trento",
+      "cj_sid": "grand-hotel-trento",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "grand-mercure-phuket-patong-phuket",
+      "cj_sid": "grand-mercure-phuket-patong-phuket",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "grande-albergo-maugeri-acireale",
+      "cj_sid": "grande-albergo-maugeri-acireale",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "grosvenor-house-a-luxury-collection-hotel-dubai",
+      "cj_sid": "grosvenor-house-a-luxury-collection-hotel-dubai",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "guest-house-artemide-agrigento",
+      "cj_sid": "guest-house-artemide-agrigento",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "habilita-villa-igea-residence-artemisia-acqui-terme",
+      "cj_sid": "habilita-villa-igea-residence-artemisia-acqui-terme",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hd8-hotel-milano",
+      "cj_sid": "hd8-hotel-milano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "heart-hotel-milano",
+      "cj_sid": "heart-hotel-milano",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "holiday-inn-napoli",
+      "cj_sid": "holiday-inn-napoli",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "holiday-inn-resort-phuket",
+      "cj_sid": "holiday-inn-resort-phuket",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "home-the-boutique-hotel-roma",
+      "cj_sid": "home-the-boutique-hotel-roma",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-3-stelle-roma",
+      "cj_sid": "hotel-3-stelle-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-660-acri",
+      "cj_sid": "hotel-660-acri",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-77-seventy-seven-roma",
+      "cj_sid": "hotel-77-seventy-seven-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-a-dorsoduro-venezia",
+      "cj_sid": "hotel-a-dorsoduro-venezia",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-a-milano-porta-venezia-milano",
+      "cj_sid": "hotel-a-milano-porta-venezia-milano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-accademia-verona",
+      "cj_sid": "hotel-accademia-verona",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-acqui-acqui-terme",
+      "cj_sid": "hotel-acqui-acqui-terme",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-adria-adria",
+      "cj_sid": "hotel-adria-adria",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-adria-adria-4",
+      "cj_sid": "hotel-adria-adria-4",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-adria-beach-club-adria",
+      "cj_sid": "hotel-adria-beach-club-adria",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "hotel-agora-roma",
+      "cj_sid": "hotel-agora-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-akrabello-agrigento",
+      "cj_sid": "hotel-akrabello-agrigento",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "hotel-al-colosseo-roma",
+      "cj_sid": "hotel-al-colosseo-roma",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "hotel-albanuova-reggio-calabria-2",
+      "cj_sid": "hotel-albanuova-reggio-calabria-2",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-alpi-roma",
+      "cj_sid": "hotel-alpi-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "hotel-amalfi-coast-amalfi",
+      "cj_sid": "hotel-amalfi-coast-amalfi",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-amalfi-roma",
+      "cj_sid": "hotel-amalfi-roma",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "hotel-america-trento",
+      "cj_sid": "hotel-america-trento",
+      "host": "www.jdoqocy.com"
+    }
+  ],
+  "skipped": [],
+  "finished_at": "2026-12-24T21:57:26.298Z",
+  "remaining_after_batch": 262
+}

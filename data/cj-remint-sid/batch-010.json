@@ -1,0 +1,323 @@
+{
+  "batch": "batch-010",
+  "offset": 0,
+  "limit": 100,
+  "preflight": true,
+  "audit_file": null,
+  "started_at": "2026-12-24T22:08:26.065Z",
+  "slugs": [
+    {
+      "slug": "smart-hotel-milano",
+      "cj_sid": "smart-hotel-milano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "sole-hotel-verona-2",
+      "cj_sid": "sole-hotel-verona-2",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "spice-hotel-milano",
+      "cj_sid": "spice-hotel-milano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "splendido-mare-portofino",
+      "cj_sid": "splendido-mare-portofino",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "sport-village-hotel-spa-acquaviva-d-isernia",
+      "cj_sid": "sport-village-hotel-spa-acquaviva-d-isernia",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "stadthotel-citta-bolzano",
+      "cj_sid": "stadthotel-citta-bolzano",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "starhotels-majestic-torino",
+      "cj_sid": "starhotels-majestic-torino",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "starhotels-president-genova",
+      "cj_sid": "starhotels-president-genova",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "starhotels-rosa-grand-milano",
+      "cj_sid": "starhotels-rosa-grand-milano",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "stazzu-coiga-aggius",
+      "cj_sid": "stazzu-coiga-aggius",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "storchen-zurich",
+      "cj_sid": "storchen-zurich",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "storico-hotel-italia-affile",
+      "cj_sid": "storico-hotel-italia-affile",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "style-hotel-grifone-madonna-di-campiglio",
+      "cj_sid": "style-hotel-grifone-madonna-di-campiglio",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "suite-armony-firenze",
+      "cj_sid": "suite-armony-firenze",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "sunset-suites-reggio-calabria",
+      "cj_sid": "sunset-suites-reggio-calabria",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "supersonik-hotel-ristorante-pizzeria-acri",
+      "cj_sid": "supersonik-hotel-ristorante-pizzeria-acri",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "supriani-luxury-bed-breakfast-acquaviva-delle-fonti",
+      "cj_sid": "supriani-luxury-bed-breakfast-acquaviva-delle-fonti",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "syfar-palace-hotel-acquedolci",
+      "cj_sid": "syfar-palace-hotel-acquedolci",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "tenerife-holidays-playa-de-las-americas",
+      "cj_sid": "tenerife-holidays-playa-de-las-americas",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "tenuta-lanza-il-mulino-acquaviva-platani",
+      "cj_sid": "tenuta-lanza-il-mulino-acquaviva-platani",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "terme-di-acquasanta-hotel-italia-spa-accumoli",
+      "cj_sid": "terme-di-acquasanta-hotel-italia-spa-accumoli",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "terme-di-saturnia",
+      "cj_sid": "terme-di-saturnia",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "termeterna-longevity-spring-resort-abano-terme",
+      "cj_sid": "termeterna-longevity-spring-resort-abano-terme",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "terrazza-72-deluxe-room-breakfast-agerola",
+      "cj_sid": "terrazza-72-deluxe-room-breakfast-agerola",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "th-golf-hotel-madonna-di-campiglio",
+      "cj_sid": "th-golf-hotel-madonna-di-campiglio",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "the-best-hotel-milano",
+      "cj_sid": "the-best-hotel-milano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "the-charm-resort-phuket",
+      "cj_sid": "the-charm-resort-phuket",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "the-corner-duomo-hotel-milano",
+      "cj_sid": "the-corner-duomo-hotel-milano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "the-cross-hotel-roma",
+      "cj_sid": "the-cross-hotel-roma",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "the-liberty-boutique-hotel-roma",
+      "cj_sid": "the-liberty-boutique-hotel-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "the-nap-patong-phuket",
+      "cj_sid": "the-nap-patong-phuket",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "the-new-york-edition-new-york",
+      "cj_sid": "the-new-york-edition-new-york",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "the-oberoi-marrakech-marrakesh",
+      "cj_sid": "the-oberoi-marrakech-marrakesh",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "the-savoy-london",
+      "cj_sid": "the-savoy-london",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "the-st-regis-rome",
+      "cj_sid": "the-st-regis-rome",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "the-venice-venice-hotel-venezia",
+      "cj_sid": "the-venice-venice-hotel-venezia",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "the-venice-venice-hotel-venezia-2",
+      "cj_sid": "the-venice-venice-hotel-venezia-2",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "the-westin-palace-milan-milano",
+      "cj_sid": "the-westin-palace-milan-milano",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "thea-b-b-acquedolci",
+      "cj_sid": "thea-b-b-acquedolci",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "therme-meran-merano",
+      "cj_sid": "therme-meran-merano",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "town-house-cavour-reggio-calabria",
+      "cj_sid": "town-house-cavour-reggio-calabria",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "troms-camping-troms",
+      "cj_sid": "troms-camping-troms",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "turin-palace-hotel-true-stay-collection-torino",
+      "cj_sid": "turin-palace-hotel-true-stay-collection-torino",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "unahotels-deco-roma",
+      "cj_sid": "unahotels-deco-roma",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "val-di-luce-spa-resort-abetone-cutigliano",
+      "cj_sid": "val-di-luce-spa-resort-abetone-cutigliano",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "verdmont-acqui-terme",
+      "cj_sid": "verdmont-acqui-terme",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "via-marina-62-reggio-calabria",
+      "cj_sid": "via-marina-62-reggio-calabria",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "vienna-suites-vienna",
+      "cj_sid": "vienna-suites-vienna",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "villa-arianna-acireale-acireale",
+      "cj_sid": "villa-arianna-acireale-acireale",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "villa-brunella-capri",
+      "cj_sid": "villa-brunella-capri",
+      "host": "www.tkqlhce.com"
+    },
+    {
+      "slug": "villa-delle-palme-aci-castello",
+      "cj_sid": "villa-delle-palme-aci-castello",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "villa-eva-anacapri",
+      "cj_sid": "villa-eva-anacapri",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "villa-fontana-relais-suites-spa-agliano-terme",
+      "cj_sid": "villa-fontana-relais-suites-spa-agliano-terme",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "villa-gioia-country-house-acqui-terme",
+      "cj_sid": "villa-gioia-country-house-acqui-terme",
+      "host": "www.dpbolvw.net"
+    },
+    {
+      "slug": "villa-letizia-agrate-conturbia",
+      "cj_sid": "villa-letizia-agrate-conturbia",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "villa-patrizia-abetone-cutigliano",
+      "cj_sid": "villa-patrizia-abetone-cutigliano",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "villa-sarah-capri",
+      "cj_sid": "villa-sarah-capri",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "villamarina-aglientu",
+      "cj_sid": "villamarina-aglientu",
+      "host": "www.jdoqocy.com"
+    },
+    {
+      "slug": "villarte-agliana",
+      "cj_sid": "villarte-agliana",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "visaisa-taverna-foresteria-acceglio",
+      "cj_sid": "visaisa-taverna-foresteria-acceglio",
+      "host": "www.kqzyfj.com"
+    },
+    {
+      "slug": "zaffiro-lavico-rooms-etna-nature-sea-aci-sant-antonio",
+      "cj_sid": "zaffiro-lavico-rooms-etna-nature-sea-aci-sant-antonio",
+      "host": "www.anrdoezrs.net"
+    },
+    {
+      "slug": "zia-adele-agerola",
+      "cj_sid": "zia-adele-agerola",
+      "host": "www.tkqlhce.com"
+    }
+  ],
+  "skipped": [],
+  "finished_at": "2026-12-24T22:11:48.477Z",
+  "remaining_after_batch": 0
+}
