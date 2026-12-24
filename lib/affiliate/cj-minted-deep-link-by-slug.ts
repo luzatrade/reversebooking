@@ -2,7 +2,7 @@
  * Deep link CJ mintati uno per slug.
  * Ogni voce è il clickUrl restituito da CJ Link Search API
  * (advertiser Booking.com Italy, link 15734767, allow-deep-linking)
- * con url= della property e sid= per hotel (campo cj_sid nel dataset, default slug).
+ * con url= della property e sid=bookinghotelsdrop.
  * Il CTA legge questa mappa e usa l'href così com'è.
  */
 export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
@@ -1135,7 +1135,7 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
   "adria-bnb-nature-resort-adria":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fadria-bnb-nature-resort-adria.it.html&sid=adria-bnb-nature-resort-adria",
   "albergo-minuetto-adria":
-    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-minuetto-adria.it.html&sid=albergo-minuetto-adria",
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Falbergo-minuetto.it.html&sid=albergo-minuetto-adria",
   "b-b-ca-bianca-adria":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fb-b-ca-bianca-adria.it.html&sid=bookinghotelsdrop",
   "b-b-la-mandragola-adria":

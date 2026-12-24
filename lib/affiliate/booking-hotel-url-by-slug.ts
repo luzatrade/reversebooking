@@ -1011,7 +1011,7 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
   "albergo-la-bussola-agliana":
     "https://www.booking.com/hotel/it/albergo-la-bussola-agliana.it.html",
   "albergo-minuetto-adria":
-    "https://www.booking.com/hotel/it/albergo-minuetto-adria.it.html",
+    "https://www.booking.com/hotel/it/albergo-minuetto.it.html",
   "albergo-nuovo-gianduja-cassine":
     "https://www.booking.com/hotel/it/albergo-nuovo-gianduja-cassine.it.html",
   "albergo-pensione-2-angeli-agordo":
