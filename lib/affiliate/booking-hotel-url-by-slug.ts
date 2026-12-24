@@ -1886,6 +1886,20 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/ae/luxe-grand-formerly-abjar-grand.it.html",
   "meeru-maldives-resort-island-dhiffushi":
     "https://www.booking.com/hotel/mv/meeru-island-resort-amp-spa.it.html",
+  "the-new-york-edition-new-york":
+    "https://www.booking.com/hotel/us/the-new-york-edition-hotel-45.it.html",
+  "new-yorker-by-lotte-hotels-new-york":
+    "https://www.booking.com/hotel/us/the-new-yorker1.it.html",
+  "london":
+    "https://www.booking.com/hotel/gb/london-greater-london1.it.html",
+  "london-rooms-london":
+    "https://www.booking.com/hotel/gb/london-rooms-greater-london3.it.html",
+  "paris-france-hotel-paris":
+    "https://www.booking.com/hotel/fr/paris-france.it.html",
+  "le-parisis-paris-tour-eiffel-paris":
+    "https://www.booking.com/hotel/fr/ramada-paris-toureiffel.fr.html",
+  "paris-city-center-vibrant-paris":
+    "https://www.booking.com/hotel/fr/paris-city-center-vibrant.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -2348,4 +2362,11 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "dubai-luxury-suites-dubai",
   "luxe-grand-hotel-dubai",
   "meeru-maldives-resort-island-dhiffushi",
+  "the-new-york-edition-new-york",
+  "new-yorker-by-lotte-hotels-new-york",
+  "london",
+  "london-rooms-london",
+  "paris-france-hotel-paris",
+  "le-parisis-paris-tour-eiffel-paris",
+  "paris-city-center-vibrant-paris",
 ]);

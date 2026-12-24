@@ -117,6 +117,11 @@ function regionForCity(cityName) {
   const c = (cityName ?? "").toLowerCase();
   if (/phuket|patong|thailand/.test(c)) return { regionCode: "TH", suffix: "" };
   if (/dubai|abu dhabi/.test(c)) return { regionCode: "AE", suffix: "" };
+  if (/new york|manhattan|brooklyn/.test(c)) return { regionCode: "US", suffix: "" };
+  if (/^london$/.test(c.trim()) || /london/.test(c)) return { regionCode: "GB", suffix: "" };
+  if (/^paris$/.test(c.trim()) || /paris/.test(c)) return { regionCode: "FR", suffix: "" };
+  if (/monaco|monte carlo/.test(c)) return { regionCode: "MC", suffix: "" };
+  if (/maldives|dhiffushi/.test(c)) return { regionCode: "MV", suffix: "" };
   return { regionCode: "IT", suffix: " Italy" };
 }
 
