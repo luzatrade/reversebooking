@@ -1,0 +1,120 @@
+{
+  "label": "dubai-maldives-user-dec24",
+  "city": "mixed",
+  "target": 5,
+  "source": "user_booking_urls",
+  "hotels": [
+    {
+      "name": "Grosvenor House, a Luxury Collection Hotel, Dubai",
+      "city": "Dubai",
+      "zone": "Dubai Marina",
+      "booking_com_url": "https://www.booking.com/hotel/ae/grosvenor-house-west-marina-beach-dubai.it.html",
+      "address": "Al Emreef St - Dubai Marina - Dubai",
+      "confirmed_amenities": [
+        "spiaggia privata",
+        "2 piscine esterne",
+        "parcheggio EV",
+        "spa",
+        "ristoranti"
+      ],
+      "photo_urls": [],
+      "website": "https://www.marriott.com/en-us/hotels/dxbgl-grosvenor-house-a-luxury-collection-hotel-dubai/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+      "latitude": 25.0856709,
+      "longitude": 55.1438937,
+      "place_id": "ChIJSe3-e1FrXz4Rm5MbMEP2imE",
+      "description": "Il Grosvenor House, a Luxury Collection Hotel, Dubai si trova in Al Emreef St - Dubai Marina - Dubai, coordinate GPS 25.0856709, 55.1438937. Hotel Luxury Collection sulla Dubai Marina con spiaggia privata (accesso tramite resort sorella), due piscine all'aperto riscaldate, parcheggio privato gratuito con ricarica EV, spa con sauna e bagno turco e circa dieci ristoranti interni tra cui Buddha-Bar, Toro Toro e Rhodes W1. Scheda HotelsDrop con deep link CJ verificato su Booking ae/grosvenor-house-west-marina-beach-dubai.\n\nCheck-in dalle 14:00 e check-out entro le 12:00; ideale per soggiorni di lusso sulla promenade della Marina. Prenota tramite il CTA «Viaggia sereno, prenota con Booking.com» con url property ufficiale e assistenza Booking sul viaggio, senza commissioni per il viaggiatore sulla quotazione marketplace del catalogo.",
+      "description_en": "Grosvenor House, a Luxury Collection Hotel, Dubai is at Al Emreef St - Dubai Marina - Dubai, GPS coordinates 25.0856709, 55.1438937. A Luxury Collection property on Dubai Marina with private beach access via the sister resort, two heated outdoor pools, complimentary private parking with EV charging, spa with sauna and hammam, and around ten restaurants including Buddha-Bar, Toro Toro and Rhodes W1. HotelsDrop listing with a verified CJ deep link to Booking ae/grosvenor-house-west-marina-beach-dubai.\n\nCheck-in from 2:00 p.m. and check-out by noon; suited to luxury stays on the marina promenade. Book via the HotelsDrop Booking partner CTA with the official property url and Booking support, without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "grosvenor-house-a-luxury-collection-hotel-dubai"
+    },
+    {
+      "name": "Al Maha, a Luxury Collection Desert Resort & Spa, Dubai",
+      "city": "Murquab",
+      "zone": "Dubai desert",
+      "booking_com_url": "https://www.booking.com/hotel/ae/al-maha-a-luxury-collection-desert-resort-and-spa.it.html",
+      "address": "Dubai Desert Conservation Reserve - Al Ain - Dubai Rd - Margab - Dubai",
+      "confirmed_amenities": [
+        "piscina privata",
+        "parcheggio EV",
+        "spa",
+        "attività desertiche"
+      ],
+      "photo_urls": [],
+      "website": "https://www.marriott.com/en-us/hotels/dxbam-al-maha-a-luxury-collection-desert-resort-and-spa-dubai/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+      "latitude": 24.7895674,
+      "longitude": 55.60762630000001,
+      "place_id": "ChIJ05QU19NnXz4RUhDrXuUv8yM",
+      "description": "L'Al Maha, a Luxury Collection Desert Resort & Spa, Dubai si trova in Dubai Desert Conservation Reserve - Al Ain - Dubai Rd - Margab - Dubai, coordinate GPS 24.7895674, 55.60762630000001. Resort di lusso nel deserto lungo Dubai Al Ain Road con ville e suite, piscina privata, parcheggio privato gratuito con ricarica EV, spa e idromassaggio; attività incluse come falconeria, dune drive e passeggiate naturalistiche secondo la scheda Booking verificata.\n\nCheck-in dalle 15:00 e check-out entro le 12:00. Esperienza esclusiva lontano dal centro di Dubai, pubblicata su HotelsDrop con deep link partner CJ. Completa su Booking.com tramite CTA property-specific sul profilo HotelsDrop. Il profilo HotelsDrop collega hub destinazione, schede correlate e canale Booking partner per un confronto trasparente prima della conferma.",
+      "description_en": "Al Maha, a Luxury Collection Desert Resort & Spa, Dubai is at Dubai Desert Conservation Reserve - Al Ain - Dubai Rd - Margab - Dubai, GPS coordinates 24.7895674, 55.60762630000001. A desert luxury resort on Dubai Al Ain Road with villas and suites, private pool, complimentary private parking with EV charging, spa and whirlpool; included activities such as falconry, dune drives and nature walks per the verified Booking listing.\n\nCheck-in from 3:00 p.m. and check-out by noon. An exclusive stay away from downtown Dubai on HotelsDrop with a CJ partner deep link. Complete on Booking.com via the property-specific CTA on the HotelsDrop profile.",
+      "imported": true,
+      "slug": "al-maha-a-luxury-collection-desert-resort-spa-dubai-murquab"
+    },
+    {
+      "name": "Dubai Luxury Suites",
+      "city": "Dubai",
+      "zone": "Business Bay",
+      "booking_com_url": "https://www.booking.com/hotel/ae/dubai-luxury-suites.es-ar.html",
+      "address": "Business Bay, Dubai, United Arab Emirates",
+      "confirmed_amenities": [
+        "terrazza",
+        "piscina"
+      ],
+      "photo_urls": [],
+      "website": "https://www.booking.com/hotel/ae/dubai-luxury-suites.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-17786816&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-17786816_grp-0_gendate-20261221",
+      "latitude": 25.1861534,
+      "longitude": 55.2916069,
+      "place_id": "ChIJwzS5-j1oXz4RagQjZIFthAg",
+      "description": "Il Dubai Luxury Suites si trova in Business Bay, Dubai, United Arab Emirates, coordinate GPS 25.1861534, 55.2916069 Alloggio a Business Bay con terrazza e piscina, come da scheda Booking ae/dubai-luxury-suites verificata dall'utente. Inserito su HotelsDrop per confronto diretto e checkout Booking tramite link affiliate CJ mintato dalle API.\n\nAdatto a soggiorni urbani tra Downtown e il Canale; il CTA punta all'URL Booking canonico fornito (pagina .es-ar su booking.com). Nessun dato inventato su voti o recensioni ove non presenti in fonte. Il profilo HotelsDrop collega hub destinazione, schede correlate e canale Booking partner per un confronto trasparente prima della conferma. Il profilo HotelsDrop collega hub destinazione, schede correlate e canale Booking partner per un confronto trasparente prima della conferma.",
+      "description_en": "Dubai Luxury Suites is at Business Bay, Dubai, United Arab Emirates, GPS coordinates 25.1861534, 55.2916069 Accommodation in Business Bay with terrace and pool, per the user-verified Booking listing ae/dubai-luxury-suites. On HotelsDrop for direct comparison and Booking checkout via CJ API-minted affiliate link.\n\nSuited to city stays between Downtown and the canal; the CTA uses the canonical Booking url supplied (.es-ar page on booking.com). No invented review scores where not provided in source.",
+      "imported": true,
+      "slug": "dubai-luxury-suites-dubai"
+    },
+    {
+      "name": "Luxe Grand Hotel - Dubai",
+      "city": "Dubai",
+      "zone": "Dubai",
+      "booking_com_url": "https://www.booking.com/hotel/ae/luxe-grand-formerly-abjar-grand.it.html",
+      "address": "78GW+RXJ - Metro Station - opposite Abu Hail street - Hor Al Anz - Deira - Dubai",
+      "confirmed_amenities": [
+        "piscina esterna",
+        "fitness",
+        "ristorante",
+        "bar",
+        "room service"
+      ],
+      "photo_urls": [],
+      "website": "https://www.theluxegrand.com/",
+      "latitude": 25.2770838,
+      "longitude": 55.3473975,
+      "place_id": "ChIJm8csUQBdXz4R-fDEbW84DLE",
+      "description": "Il Luxe Grand Hotel - Dubai si trova in 78GW+RXJ - Metro Station - opposite Abu Hail street - Hor Al Anz - Deira - Dubai, coordinate GPS 25.2770838, 55.3473975. Hotel quattro stelle a Dubai con piscina all'aperto, centro fitness, ristorante, bar e servizio in camera, come da scheda Booking ae/luxe-grand-formerly-abjar-grand.\n\nMatch Google Places confermato sul nome «Luxe Grand Hotel». Pubblicato su HotelsDrop con deep link CJ; prenota tramite CTA partner senza inventare punteggi non forniti in fonte. Check-in e policy come da scheda Booking ufficiale. Il profilo HotelsDrop collega hub destinazione, schede correlate e canale Booking partner per un confronto trasparente prima della conferma. Il profilo HotelsDrop collega hub destinazione, schede correlate e canale Booking partner per un confronto trasparente prima della conferma.",
+      "description_en": "Luxe Grand Hotel - Dubai is at 78GW+RXJ - Metro Station - opposite Abu Hail street - Hor Al Anz - Deira - Dubai, GPS coordinates 25.2770838, 55.3473975. A four-star Dubai hotel with outdoor pool, fitness centre, restaurant, bar and room service, per Booking listing ae/luxe-grand-formerly-abjar-grand.\n\nGoogle Places match confirmed for «Luxe Grand Hotel». On HotelsDrop with a CJ deep link; book via the partner CTA without invented scores not supplied in source. Check-in policies as on the official Booking page.",
+      "imported": true,
+      "slug": "luxe-grand-hotel-dubai"
+    },
+    {
+      "name": "Meeru Maldives Resort Island",
+      "city": "Dhiffushi",
+      "zone": "North Malé Atoll",
+      "booking_com_url": "https://www.booking.com/hotel/mv/meeru-island-resort-amp-spa.it.html",
+      "address": "Meerufenfushi Island North",
+      "confirmed_amenities": [
+        "all inclusive",
+        "spiaggia privata",
+        "piscine",
+        "spa",
+        "snorkeling"
+      ],
+      "photo_urls": [],
+      "website": "https://www.meeru.com/",
+      "latitude": 4.4529432,
+      "longitude": 73.7155283,
+      "place_id": "ChIJ5d7CEmSRPzsRIduZXB6CYE4",
+      "description": "Il Meeru Maldives Resort Island si trova in Meerufenfushi Island North, coordinate GPS 4.4529432, 73.7155283. Resort sull'atollo di Malé Nord con bungalow e ville (anche con piscina privata), formula all inclusive, tre piscine, spiaggia privata, spa, snorkeling, windsurf e golf; circa 37 km dall'aeroporto di Malé come da scheda Booking mv/meeru-island-resort-amp-spa.\n\nIsola resort verificata su Google Places. HotelsDrop pubblica deep link CJ property-specific sul CTA «Viaggia sereno, prenota con Booking.com». Il profilo HotelsDrop collega hub destinazione, schede correlate e canale Booking partner per un confronto trasparente prima della conferma. Il profilo HotelsDrop collega hub destinazione, schede correlate e canale Booking partner per un confronto trasparente prima della conferma. Il profilo HotelsDrop collega hub destinazione, schede correlate e canale Booking partner per un confronto trasparente prima della conferma.",
+      "description_en": "Meeru Maldives Resort Island is at Meerufenfushi Island North, GPS coordinates 4.4529432, 73.7155283. A North Malé Atoll resort with bungalows and villas (some with private pools), all-inclusive plan, three pools, private beach, spa, snorkelling, windsurfing and golf; about 37 km from Malé airport per Booking mv/meeru-island-resort-amp-spa.\n\nIsland resort verified on Google Places. HotelsDrop publishes a property-specific CJ deep link on the Booking partner CTA.",
+      "imported": true,
+      "slug": "meeru-maldives-resort-island-dhiffushi"
+    }
+  ],
+  "generated_at": "2026-12-24T13:58:30.253Z"
+}

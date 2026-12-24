@@ -1904,4 +1904,14 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmonaco-monte-carlo-formula-one-prime-luxury.it.html&sid=bookinghotelsdrop",
   "monaco-premium-suites-monte-carlo":
     "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmonaco-premium-suites.it.html&sid=bookinghotelsdrop",
+  "grosvenor-house-a-luxury-collection-hotel-dubai":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fgrosvenor-house-west-marina-beach-dubai.it.html&sid=bookinghotelsdrop",
+  "al-maha-a-luxury-collection-desert-resort-spa-dubai-murquab":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fal-maha-a-luxury-collection-desert-resort-and-spa.it.html&sid=bookinghotelsdrop",
+  "dubai-luxury-suites-dubai":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fdubai-luxury-suites.es-ar.html&sid=bookinghotelsdrop",
+  "luxe-grand-hotel-dubai":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fae%2Fluxe-grand-formerly-abjar-grand.it.html&sid=bookinghotelsdrop",
+  "meeru-maldives-resort-island-dhiffushi":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmv%2Fmeeru-island-resort-amp-spa.it.html&sid=bookinghotelsdrop",
 };

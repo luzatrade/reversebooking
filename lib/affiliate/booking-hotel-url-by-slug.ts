@@ -1876,6 +1876,16 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/mc/monaco-monte-carlo-formula-one-prime-luxury.it.html",
   "monaco-premium-suites-monte-carlo":
     "https://www.booking.com/hotel/mc/monaco-premium-suites.it.html",
+  "grosvenor-house-a-luxury-collection-hotel-dubai":
+    "https://www.booking.com/hotel/ae/grosvenor-house-west-marina-beach-dubai.it.html",
+  "al-maha-a-luxury-collection-desert-resort-spa-dubai-murquab":
+    "https://www.booking.com/hotel/ae/al-maha-a-luxury-collection-desert-resort-and-spa.it.html",
+  "dubai-luxury-suites-dubai":
+    "https://www.booking.com/hotel/ae/dubai-luxury-suites.es-ar.html",
+  "luxe-grand-hotel-dubai":
+    "https://www.booking.com/hotel/ae/luxe-grand-formerly-abjar-grand.it.html",
+  "meeru-maldives-resort-island-dhiffushi":
+    "https://www.booking.com/hotel/mv/meeru-island-resort-amp-spa.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -2333,4 +2343,9 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "novotel-monte-carlo",
   "monaco-monte-carlo-formula-one-monte-carlo",
   "monaco-premium-suites-monte-carlo",
+  "grosvenor-house-a-luxury-collection-hotel-dubai",
+  "al-maha-a-luxury-collection-desert-resort-spa-dubai-murquab",
+  "dubai-luxury-suites-dubai",
+  "luxe-grand-hotel-dubai",
+  "meeru-maldives-resort-island-dhiffushi",
 ]);

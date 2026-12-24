@@ -26,6 +26,22 @@ function inferUsFromAddress(address: string | null | undefined): boolean {
   );
 }
 
+function inferUae(cityName: string, address: string | null | undefined): boolean {
+  const city = String(cityName ?? "").trim().toLowerCase();
+  const addr = String(address ?? "").trim().toLowerCase();
+  if (/^dubai$|^murquab$|^business bay$/.test(city)) return true;
+  if (/\bdubai\b|\buae\b|united arab emirates|dubai marina|business bay|murquab/i.test(addr)) return true;
+  return false;
+}
+
+function inferMaldives(cityName: string, address: string | null | undefined): boolean {
+  const city = String(cityName ?? "").trim().toLowerCase();
+  const addr = String(address ?? "").trim().toLowerCase();
+  if (/^dhiffushi$|malé|male atoll|north mal[eé]/i.test(city)) return true;
+  if (/\bmaldives\b|meeru island|north mal[eé] atoll/i.test(addr)) return true;
+  return false;
+}
+
 function inferMonaco(cityName: string, address: string | null | undefined): boolean {
   const city = String(cityName ?? "").trim().toLowerCase();
   const addr = String(address ?? "").trim().toLowerCase();
@@ -65,6 +81,22 @@ export function resolveOnboardingLocationMeta(
       cityId: cityId ?? "MC-monte-carlo",
       countryCode: "MC",
       countryName: "Monaco",
+    };
+  }
+
+  if (inferMaldives(trimmedCity, address)) {
+    return {
+      cityId: cityId ?? "MV-dhiffushi",
+      countryCode: "MV",
+      countryName: "Maldives",
+    };
+  }
+
+  if (inferUae(trimmedCity, address)) {
+    return {
+      cityId: cityId ?? (trimmedCity.toLowerCase() === "dubai" ? "AE-DXB" : `AE-${citySlug(trimmedCity)}`),
+      countryCode: "AE",
+      countryName: "United Arab Emirates",
     };
   }
 
