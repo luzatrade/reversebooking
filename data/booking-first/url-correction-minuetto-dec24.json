@@ -1,0 +1,10 @@
+{
+  "corrections": [
+    {
+      "slug": "albergo-minuetto-adria",
+      "booking_com_url": "https://www.booking.com/hotel/it/albergo-minuetto.it.html",
+      "cj_sid": "albergo-minuetto-adria",
+      "reason": "Catalogo aveva slug -adria inventato; property Booking è /hotel/it/albergo-minuetto.it.html (404 sulla vecchia URL)"
+    }
+  ]
+}
