@@ -1882,4 +1882,16 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fappartamento-jesolo-piazza-drago.it.html&sid=bookinghotelsdrop",
   "residence-al-mare-lido-di-jesolo":
     "https://www.dpbolvw.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fresidence-al-mare-lido-di-jesolo.it.html&sid=bookinghotelsdrop",
+  "hotel-de-paris-monte-carlo":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fha-tel-de-paris.it.html&sid=bookinghotelsdrop",
+  "hotel-hermitage-monte-carlo":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fha-tel-hermitage.it.html&sid=bookinghotelsdrop",
+  "hotel-metropole-monte-carlo-spa-guerlain-monte-carlo":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmetropole-monte-carlo.fr.html&sid=bookinghotelsdrop",
+  "fairmont-monte-carlo":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Ffairmont-monte-carlo.it.html&sid=bookinghotelsdrop",
+  "monte-carlo-bay-hotel-resort-monte-carlo":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Fmonte-carlo-bay.it.html&sid=bookinghotelsdrop",
+  "le-meridien-beach-plaza-monte-carlo":
+    "https://www.jdoqocy.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmc%2Flemeridienbeachplaza.it.html&sid=bookinghotelsdrop",
 };
