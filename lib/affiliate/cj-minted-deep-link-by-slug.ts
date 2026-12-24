@@ -2,7 +2,7 @@
  * Deep link CJ mintati uno per slug.
  * Ogni voce è il clickUrl restituito da CJ Link Search API
  * (advertiser Booking.com Italy, link 15734767, allow-deep-linking)
- * con url= della property e sid=bookinghotelsdrop.
+ * con url= della property e sid= per hotel (campo cj_sid nel dataset, default slug).
  * Il CTA legge questa mappa e usa l'href così com'è.
  */
 export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
@@ -1948,4 +1948,14 @@ export const CJ_MINTED_DEEP_LINK_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fnani-mocenigo-palace.it.html&sid=bookinghotelsdrop",
   "the-venice-venice-hotel-venezia":
     "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Fthe-venice-venice.it.html&sid=bookinghotelsdrop",
+  "hotel101-madrid":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fes%2Fhotel101-madrid.it.html&sid=hotel101-madrid",
+  "narita-tobu-hotel-airport-narita":
+    "https://www.kqzyfj.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fjp%2Fholiday-inn-tobu-narita.it.html&sid=narita-tobu-hotel-airport",
+  "toyoko-inn-narita-airport-honkan-narita":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fjp%2Ftoyoko-inn-narita-airport-honkan.it.html&sid=toyoko-inn-narita-airport-honkan",
+  "zedwell-hotel-piccadilly-circus-london":
+    "https://www.anrdoezrs.net/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fgb%2Fzedwell-trocadero.it.html&sid=zedwell-hotel-piccadilly-circus",
+  "address-jabal-omar-makkah":
+    "https://www.tkqlhce.com/click-101940249-15734767?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fsa%2Faddress-jabal-omar-makkah.it.html&sid=address-jabal-omar-makkah",
 };

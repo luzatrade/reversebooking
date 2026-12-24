@@ -1920,6 +1920,16 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/it/nani-mocenigo-palace.it.html",
   "the-venice-venice-hotel-venezia":
     "https://www.booking.com/hotel/it/the-venice-venice.it.html",
+  "hotel101-madrid":
+    "https://www.booking.com/hotel/es/hotel101-madrid.it.html",
+  "narita-tobu-hotel-airport-narita":
+    "https://www.booking.com/hotel/jp/holiday-inn-tobu-narita.it.html",
+  "toyoko-inn-narita-airport-honkan-narita":
+    "https://www.booking.com/hotel/jp/toyoko-inn-narita-airport-honkan.it.html",
+  "zedwell-hotel-piccadilly-circus-london":
+    "https://www.booking.com/hotel/gb/zedwell-trocadero.it.html",
+  "address-jabal-omar-makkah":
+    "https://www.booking.com/hotel/sa/address-jabal-omar-makkah.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -2396,4 +2406,9 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "radisson-collection-hotel-palazzo-nani-venice-venezia",
   "san-clemente-palace-venice-venezia",
   "ameron-zurich-bellerive-au-lac-zurich",
+  "hotel101-madrid",
+  "narita-tobu-hotel-airport-narita",
+  "toyoko-inn-narita-airport-honkan-narita",
+  "zedwell-hotel-piccadilly-circus-london",
+  "address-jabal-omar-makkah",
 ]);

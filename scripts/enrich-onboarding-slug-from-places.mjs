@@ -122,6 +122,9 @@ function regionForCity(cityName) {
   if (/^paris$/.test(c.trim()) || /paris/.test(c)) return { regionCode: "FR", suffix: "" };
   if (/monaco|monte carlo/.test(c)) return { regionCode: "MC", suffix: "" };
   if (/maldives|dhiffushi/.test(c)) return { regionCode: "MV", suffix: "" };
+  if (/madrid/.test(c)) return { regionCode: "ES", suffix: " Spain" };
+  if (/narita|tokyo/.test(c)) return { regionCode: "JP", suffix: " Japan" };
+  if (/makkah|mecca/.test(c)) return { regionCode: "SA", suffix: " Saudi Arabia" };
   return { regionCode: "IT", suffix: " Italy" };
 }
 

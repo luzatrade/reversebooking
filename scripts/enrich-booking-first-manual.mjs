@@ -107,6 +107,27 @@ function countryCodeFromBookingUrl(canonical) {
   return m ? m[1].toLowerCase() : "it";
 }
 
+function countryLabelForGeocode(cc) {
+  const map = {
+    es: "Spain",
+    jp: "Japan",
+    gb: "United Kingdom",
+    sa: "Saudi Arabia",
+    us: "United States",
+    fr: "France",
+    it: "Italy",
+    ch: "Switzerland",
+    ae: "United Arab Emirates",
+    mc: "Monaco",
+    mv: "Maldives",
+    at: "Austria",
+    de: "Germany",
+    pt: "Portugal",
+    th: "Thailand",
+  };
+  return map[cc] ?? cc.toUpperCase();
+}
+
 function loadMappedBookingUrls() {
   const mapped = new Set();
   try {
@@ -244,10 +265,11 @@ async function enrichOne(hotel, mappedUrls) {
   }
 
   if (latitude == null || longitude == null) {
+    const countryLabel = countryLabelForGeocode(cc);
     const attempts = [
-      address ? `${address}, ${hotel.city}, Italia` : null,
-      `${hotel.name}, ${hotel.city}, Italia`,
-      `${hotel.name} ${hotel.city}`,
+      address ? `${address}, ${hotel.city}, ${countryLabel}` : null,
+      `${hotel.name}, ${hotel.city}, ${countryLabel}`,
+      `${hotel.name} ${hotel.city}, ${countryLabel}`,
     ].filter(Boolean);
     for (const q of attempts) {
       const geo = await geocode(q, cc);
