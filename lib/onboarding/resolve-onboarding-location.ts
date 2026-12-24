@@ -26,6 +26,15 @@ function inferUsFromAddress(address: string | null | undefined): boolean {
   );
 }
 
+function inferMonaco(cityName: string, address: string | null | undefined): boolean {
+  const city = String(cityName ?? "").trim().toLowerCase();
+  const addr = String(address ?? "").trim().toLowerCase();
+  if (/^monte\s*carlo$|^monaco$/.test(city)) return true;
+  if (/\b98000\b/.test(addr) && /\bmonaco\b/.test(addr)) return true;
+  if (/\bmonaco\b/.test(addr) && !/\bitalia\b|\bitaly\b|\bfrance\b|\bfrancia\b/.test(addr)) return true;
+  return false;
+}
+
 /** Paese/città per righe onboarding_hotels (catalogo senza country_code in DB). */
 export function resolveOnboardingLocationMeta(
   cityName: string,
@@ -48,6 +57,14 @@ export function resolveOnboardingLocationMeta(
       cityId: cityId ?? `US-${slug}`,
       countryCode: "US",
       countryName: "United States",
+    };
+  }
+
+  if (inferMonaco(trimmedCity, address)) {
+    return {
+      cityId: cityId ?? "MC-monte-carlo",
+      countryCode: "MC",
+      countryName: "Monaco",
     };
   }
 
