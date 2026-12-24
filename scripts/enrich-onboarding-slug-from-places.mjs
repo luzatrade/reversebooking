@@ -125,6 +125,10 @@ function regionForCity(cityName) {
   if (/madrid/.test(c)) return { regionCode: "ES", suffix: " Spain" };
   if (/narita|tokyo/.test(c)) return { regionCode: "JP", suffix: " Japan" };
   if (/makkah|mecca/.test(c)) return { regionCode: "SA", suffix: " Saudi Arabia" };
+  if (/hong kong/.test(c)) return { regionCode: "HK", suffix: " Hong Kong" };
+  if (/warsaw|warszawa/.test(c)) return { regionCode: "PL", suffix: " Poland" };
+  if (/las vegas/.test(c)) return { regionCode: "US", suffix: " United States" };
+  if (/dresden/.test(c)) return { regionCode: "DE", suffix: " Germany" };
   return { regionCode: "IT", suffix: " Italy" };
 }
 

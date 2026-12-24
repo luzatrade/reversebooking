@@ -1944,6 +1944,12 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/ae/atlantis-the-palm.it.html",
   "bilderberg-bellevue-hotel-dresden":
     "https://www.booking.com/hotel/de/bilderberg-bellevue-hotel-dresden.it.html",
+  "five-jumeirah-village-dubai":
+    "https://www.booking.com/hotel/ae/five-jumeirah-village.it.html",
+  "renaissance-warsaw-airport-hotel-warsaw":
+    "https://www.booking.com/hotel/pl/renaissance-warsaw.it.html",
+  "disney-explorers-lodge-hong-kong":
+    "https://www.booking.com/hotel/hk/disney-explorers-lodge.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -2432,4 +2438,7 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "five-palm-jumeirah-dubai",
   "atlantis-the-palm-dubai",
   "bilderberg-bellevue-hotel-dresden",
+  "five-jumeirah-village-dubai",
+  "renaissance-warsaw-airport-hotel-warsaw",
+  "disney-explorers-lodge-hong-kong",
 ]);

@@ -124,6 +124,8 @@ function countryLabelForGeocode(cc) {
     de: "Germany",
     pt: "Portugal",
     th: "Thailand",
+    hk: "Hong Kong",
+    pl: "Poland",
   };
   return map[cc] ?? cc.toUpperCase();
 }

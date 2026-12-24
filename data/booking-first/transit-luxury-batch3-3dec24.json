@@ -1,0 +1,82 @@
+{
+  "label": "transit-luxury-batch3-3dec24",
+  "city": "mixed",
+  "target": 3,
+  "source": "user_booking_urls",
+  "hotels": [
+    {
+      "name": "FIVE Jumeirah Village",
+      "city": "Dubai",
+      "zone": "Jumeirah Village Circle",
+      "booking_com_url": "https://www.booking.com/hotel/ae/five-jumeirah-village.it.html",
+      "cj_sid": "five-jumeirah-village-dubai",
+      "confirmed_amenities": [
+        "2 piscine all'aperto con infinity pool sul tetto",
+        "spa sauna e idromassaggio",
+        "centro fitness",
+        "5 ristoranti e bar",
+        "parcheggio privato gratuito con ricarica EV",
+        "WiFi gratuito",
+        "certificazione LEED"
+      ],
+      "website": null,
+      "photo_urls": [],
+      "address": "Jumeirah Village Circle Dubai, Dubai, United Arab Emirates",
+      "latitude": 25.0543053,
+      "longitude": 55.2068816,
+      "description": "Il FIVE Jumeirah Village si trova in Jumeirah Village Circle Dubai, Dubai, United Arab Emirates, coordinate GPS 25.0543053, 55.2068816. La struttura è nel cuore di Dubai, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono 2 piscine all'aperto con infinity pool sul tetto, spa sauna e idromassaggio, centro fitness, 5 ristoranti e bar, parcheggio privato gratuito con ricarica EV, WiFi gratuito e certificazione LEED. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "FIVE Jumeirah Village is at Jumeirah Village Circle Dubai, Dubai, United Arab Emirates, GPS coordinates 25.0543053, 55.2068816. The property sits in Dubai, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include 2 piscine all'aperto con infinity pool sul tetto, spa sauna and idromassaggio, centro fitness, 5 ristoranti and bar, parcheggio privato gratuito con ricarica EV, WiFi gratuito and certificazione LEED. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Dubai: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "five-jumeirah-village-dubai"
+    },
+    {
+      "name": "Disney Explorers Lodge",
+      "city": "Hong Kong",
+      "zone": "Hong Kong Disneyland Resort, Lantau Island",
+      "booking_com_url": "https://www.booking.com/hotel/hk/disney-explorers-lodge.it.html",
+      "cj_sid": "disney-explorers-lodge-hong-kong",
+      "confirmed_amenities": [
+        "piscina all'aperto",
+        "4 ristoranti e bar",
+        "navetta verso Hong Kong Disneyland",
+        "WiFi gratuito",
+        "parcheggio valet con ricarica EV"
+      ],
+      "website": null,
+      "photo_urls": [],
+      "address": "Lantau Island, New Territories, Hong Kong",
+      "latitude": 22.308163399999998,
+      "longitude": 114.0386053,
+      "place_id": "ChIJTdlnmC78AzQRY_l5stTvuZg",
+      "description": "Il Disney Explorers Lodge si trova in Lantau Island, New Territories, Hong Kong, coordinate GPS 22.308163399999998, 114.0386053. La struttura è nel cuore di Hong Kong, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono piscina all'aperto, 4 ristoranti e bar, navetta verso Hong Kong Disneyland, WiFi gratuito e parcheggio valet con ricarica EV. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Disney Explorers Lodge is at Lantau Island, New Territories, Hong Kong, GPS coordinates 22.308163399999998, 114.0386053. The property sits in Hong Kong, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include piscina all'aperto, 4 ristoranti and bar, navetta verso Hong Kong Disneyland, WiFi gratuito and parcheggio valet con ricarica EV. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Hong Kong: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "disney-explorers-lodge-hong-kong"
+    },
+    {
+      "name": "Renaissance Warsaw Airport Hotel",
+      "city": "Warsaw",
+      "zone": "Warsaw Chopin Airport",
+      "booking_com_url": "https://www.booking.com/hotel/pl/renaissance-warsaw.it.html",
+      "cj_sid": "renaissance-warsaw-airport",
+      "confirmed_amenities": [
+        "piscina coperta riscaldata",
+        "sauna e centro fitness",
+        "ristorante Challenge '32 e bar nGin",
+        "WiFi gratuito",
+        "parcheggio privato con ricarica EV",
+        "pet-friendly"
+      ],
+      "website": null,
+      "photo_urls": [],
+      "address": "Ul. Żwirki i Wigury 1H, Włochy, 00-906 Warsaw, Poland",
+      "latitude": 52.1724214,
+      "longitude": 20.9736352,
+      "description": "Il Renaissance Warsaw Airport Hotel si trova in Ul. Żwirki i Wigury 1H, Włochy, 00-906 Warsaw, Poland, coordinate GPS 52.1724214, 20.9736352. La struttura è nel cuore di Warsaw, in posizione comoda per visitare la destinazione. Si rivolge a coppie, famiglie ed escursionisti che cercano un soggiorno diretto senza commissioni per il viaggiatore sulla prenotazione in catalogo HotelsDrop, con collegamenti pratici verso i luoghi simbolo della zona.\n\nLe camere offrono bagno privato e comfort essenziali per brevi vacanze o soste di lavoro leggero. Servizi confermati includono piscina coperta riscaldata, sauna e centro fitness, ristorante Challenge '32 e bar nGin, WiFi gratuito, parcheggio privato con ricarica EV e pet-friendly. Dove previsto, la colazione o la reception guidano l'arrivo con tono accogliente e informazioni utili su orari e dintorni. Il soggiorno unisce relax, passeggiate nei dintorni e gastronomia locale partendo da un indirizzo verificato su Booking.com e pubblicato su HotelsDrop come base per confrontare alternative nella stessa destinazione.",
+      "description_en": "Renaissance Warsaw Airport Hotel is at Ul. Żwirki i Wigury 1H, Włochy, 00-906 Warsaw, Poland, GPS coordinates 52.1724214, 20.9736352. The property sits in Warsaw, in a practical base for exploring the area. Couples, families and outdoor guests choose it as a verified listing with direct-booking intent on HotelsDrop without traveller commission on the marketplace quote.\n\nRooms provide a private bathroom and essential comforts for short stays. Confirmed services include piscina coperta riscaldata, sauna and centro fitness, ristorante Challenge '32 and bar nGin, WiFi gratuito, parcheggio privato con ricarica EV and pet-friendly. Where offered, breakfast or reception support arrival with a welcoming tone. The stay combines downtime, local walks and regional dining from a Booking.com-verified address.\n\nOn HotelsDrop the listing highlights direct-booking intent for Warsaw: compare this address with other properties in the same destination hub, then complete the stay on official channels without traveller commission on the marketplace quote.",
+      "imported": true,
+      "slug": "renaissance-warsaw-airport-hotel-warsaw"
+    }
+  ],
+  "generated_at": "2026-12-24T20:07:52.312Z"
+}
