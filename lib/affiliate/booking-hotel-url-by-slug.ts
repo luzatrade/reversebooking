@@ -1950,6 +1950,36 @@ export const BOOKING_HOTEL_URL_BY_SLUG: Readonly<Record<string, string>> = {
     "https://www.booking.com/hotel/pl/renaissance-warsaw.it.html",
   "disney-explorers-lodge-hong-kong":
     "https://www.booking.com/hotel/hk/disney-explorers-lodge.it.html",
+  "excalibur-hotel-casino-las-vegas":
+    "https://www.booking.com/hotel/us/excalibur-casino.it.html",
+  "luxor-hotel-casino-las-vegas":
+    "https://www.booking.com/hotel/us/luxor-casino.it.html",
+  "marina-bay-sands-singapore":
+    "https://www.booking.com/hotel/sg/marina-bay-sands.it.html",
+  "swissotel-the-stamford-singapore":
+    "https://www.booking.com/hotel/sg/swissotel-the-stamford.it.html",
+  "shinjuku-gracery-hotel-tokyo":
+    "https://www.booking.com/hotel/jp/gracery-shinjuku.it.html",
+  "shinagawa-prince-hotel-tokyo":
+    "https://www.booking.com/hotel/jp/shinagawa-prince.it.html",
+  "the-plaza-hotel-new-york":
+    "https://www.booking.com/hotel/us/the-plaza.it.html",
+  "w-barcelona":
+    "https://www.booking.com/hotel/es/w-barcelona.it.html",
+  "park-plaza-westminster-bridge-london":
+    "https://www.booking.com/hotel/gb/park-plaza-westminster-bridge.it.html",
+  "burj-al-arab-jumeirah-dubai":
+    "https://www.booking.com/hotel/ae/burj-al-arab.it.html",
+  "hotel-riu-plaza-espana-madrid":
+    "https://www.booking.com/hotel/es/riu-plaza-espana.it.html",
+  "bellagio-hotel-and-casino-las-vegas":
+    "https://www.booking.com/hotel/us/bellagio.it.html",
+  "the-venetian-resort-las-vegas":
+    "https://www.booking.com/hotel/us/the-venetian-resort-hotel-casino.it.html",
+  "yotel-new-york-times-square-new-york":
+    "https://www.booking.com/hotel/us/yotel-new-york-at-times-square.it.html",
+  "pullman-paris-tour-eiffel-paris":
+    "https://www.booking.com/hotel/fr/pullman-paris-tour-eiffel.it.html",
 };
 
 /** Slug con CTA Booking diretta (aid/label, senza date) — property IT verificate. */
@@ -2441,4 +2471,19 @@ export const BOOKING_CLEAN_IT_AFFILIATE_SLUGS: ReadonlySet<string> = new Set([
   "five-jumeirah-village-dubai",
   "renaissance-warsaw-airport-hotel-warsaw",
   "disney-explorers-lodge-hong-kong",
+  "excalibur-hotel-casino-las-vegas",
+  "luxor-hotel-casino-las-vegas",
+  "marina-bay-sands-singapore",
+  "swissotel-the-stamford-singapore",
+  "shinjuku-gracery-hotel-tokyo",
+  "shinagawa-prince-hotel-tokyo",
+  "the-plaza-hotel-new-york",
+  "w-barcelona",
+  "park-plaza-westminster-bridge-london",
+  "burj-al-arab-jumeirah-dubai",
+  "hotel-riu-plaza-espana-madrid",
+  "bellagio-hotel-and-casino-las-vegas",
+  "the-venetian-resort-las-vegas",
+  "yotel-new-york-times-square-new-york",
+  "pullman-paris-tour-eiffel-paris",
 ]);
