@@ -319,6 +319,14 @@ export const translations = {
         partnerDisclaimer:
           "Offerte su Booking.com, partner esterno. HotelsDrop non gestisce le prenotazioni su Booking.",
       },
+      expediaPromoBanner: {
+        partnerBadge: "Offerta partner",
+        promoHeadline: "Expedia — sconti a partire dal 25% sul viaggio dei tuoi sogni",
+        cta: "Scopri su Expedia",
+        asideLabel: "Promozione Expedia",
+        partnerDisclaimer:
+          "Offerte su Expedia, partner esterno. HotelsDrop non gestisce le prenotazioni Expedia.",
+      },
       daytripBanner: {
         partnerBadge: "Offerta partner",
         title: "Taxi privato e trasferimenti con conducente",
@@ -1766,6 +1774,14 @@ export const translations = {
         asideLabel: "Booking.com promotion",
         partnerDisclaimer:
           "Deals on Booking.com, an external partner. HotelsDrop does not manage Booking reservations.",
+      },
+      expediaPromoBanner: {
+        partnerBadge: "Partner offer",
+        promoHeadline: "Expedia — save from 25% on the trip you dream about",
+        cta: "Explore on Expedia",
+        asideLabel: "Expedia promotion",
+        partnerDisclaimer:
+          "Deals on Expedia, an external partner. HotelsDrop does not manage Expedia reservations.",
       },
       daytripBanner: {
         partnerBadge: "Partner offer",
