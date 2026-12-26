@@ -14,7 +14,7 @@
     "supabase:push": "supabase db push",
     "supabase:link": "supabase link",
     "seed:demo-drops": "node scripts/seed-demo-drops.mjs",
-    "seed:city-requests": "node scripts/seed-demo-drops.mjs --fill-all --min-per-city 7",
+    "seed:city-requests": "npx tsx scripts/seed-demo-drops.mjs --fill-all --min-per-city 10",
     "seed:showcase-1150": "node scripts/seed-showcase-requests-1150.mjs",
     "seed:showcase-1150:dry-run": "node scripts/seed-showcase-requests-1150.mjs --dry-run",
     "seed:italy-add": "node scripts/seed-demo-drops.mjs --add-italy 3",
