@@ -94,7 +94,7 @@ export const translations = {
       subscription: "Abbonamento",
     },
     site: {
-      bookingOffersNav: "Offerte Booking.com",
+      bookingOffersNav: "Offerte partner",
       contacts: "Contatti",
       registration: "Registrati",
       becomePartner: "Diventa partner",
@@ -1540,7 +1540,7 @@ export const translations = {
       subscription: "Subscription",
     },
     site: {
-      bookingOffersNav: "Booking.com offers",
+      bookingOffersNav: "Travel partners",
       contacts: "Contact",
       registration: "Sign up",
       becomePartner: "Become a partner",
