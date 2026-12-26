@@ -33,6 +33,7 @@ function buildLlmsTxtLocale(locale: Locale, stats: LlmsCatalogStats | null = nul
   const vsOta = canonicalUrl(localizedPath(locale, "/reverse-booking-vs-ota"));
   const forProperties = canonicalUrl(localizedPath(locale, "/per-le-strutture"));
   const bookingOffers = canonicalUrl(localizedPath(locale, "/offerte-booking"));
+  const expediaOffers = canonicalUrl(localizedPath(locale, "/offerte-expedia"));
   const destinations = canonicalUrl(localizedPath(locale, "/destinazioni"));
   const guides = canonicalUrl(localizedPath(locale, "/guide"));
   const contacts = canonicalUrl(localizedPath(locale, "/contatti"));
@@ -85,6 +86,7 @@ ${statsBlock(stats, locale)}
 - Reverse booking vs OTA: ${vsOta}
 - For properties (B2B): ${forProperties}
 - Booking.com offers (partner): ${bookingOffers}
+- Expedia offers (partner): ${expediaOffers}
 - All destinations: ${destinations}
 - Guides: ${guides}
 - Rome hotels hub: ${rome}
@@ -150,6 +152,7 @@ ${statsBlock(stats, locale)}
 - Reverse booking vs OTA: ${vsOta}
 - Per le strutture (B2B): ${forProperties}
 - Offerte Booking.com (partner): ${bookingOffers}
+- Offerte Expedia (partner): ${expediaOffers}
 - Destinazioni: ${destinations}
 - Guide: ${guides}
 - Hotel a Roma: ${rome}

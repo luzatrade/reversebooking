@@ -78,8 +78,8 @@ export function aeoEntityCanonicalAboutUrl(): string {
 /** Partner Booking.com — testo citabile (email + CitationBlock). */
 export function getAeoBookingPartnerText(locale: Locale): string {
   return locale === "en"
-    ? "We are also a Booking.com partner: besides direct reverse-booking offers you can book via our partner links (promotions where available) and rely on Booking.com customer support for your reservation, including solutions Booking provides for serious stay disruptions."
-    : "Siamo anche partner Booking.com: oltre alle offerte dirette del reverse booking puoi prenotare tramite i nostri link partner (promozioni ove disponibili) e affidarci all’assistenza Booking per la gestione della prenotazione e le soluzioni previste da Booking in caso di imprevisti gravi con il soggiorno.";
+    ? "We are also a Booking.com and Expedia partner: besides direct reverse-booking offers you can book via our sponsored partner links on the travel offers hub (Booking.com promotions where available; generic Expedia entry points) and rely on the OTA’s customer support for those reservations."
+    : "Siamo anche partner Booking.com ed Expedia: oltre alle offerte dirette del reverse booking puoi prenotare tramite i link partner sponsorizzati nell’hub offerte (promozioni Booking ove disponibili; link generici Expedia) e affidarti all’assistenza delle rispettive OTA per quelle prenotazioni.";
 }
 
 export function getStructuresPartnerPageCopy(locale: Locale): {

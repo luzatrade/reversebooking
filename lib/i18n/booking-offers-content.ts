@@ -23,12 +23,16 @@ export function bookingOffersPageMeta(locale: Locale): {
   disclosure: string;
   hotelsdropCta: string;
   faqTitle: string;
+  aeoSectionTitle: string;
+  aeoParagraphs: string[];
+  catalogLinkLabel: string;
+  siblingPartnerLabel: string;
 } {
   if (locale === "en") {
     return {
       title: "Booking.com offers: stays, flights, cars and taxis · HotelsDrop",
       description:
-        "Partner links to Booking.com for hotel deals, flights, car rental and airport transfers. HotelsDrop reverse booking for direct stay offers with no traveller commission.",
+        "Sponsored partner links to Booking.com for hotel deals, flights, car rental and transfers. HotelsDrop reverse booking for direct offers; catalog pages may appear for hotel + city + booking searches.",
       h1: "Booking.com offers",
       intro:
         "Complete your trip with Booking.com partner services below. For personalised direct hotel offers without browsing dozens of sites, publish a free stay request on HotelsDrop.",
@@ -36,12 +40,20 @@ export function bookingOffersPageMeta(locale: Locale): {
         "Sponsored partner links open Booking.com in a new tab. Prices, availability and promotions are set by Booking.com. HotelsDrop does not sell flights, cars or taxi rides.",
       hotelsdropCta: "Publish a free stay request on HotelsDrop",
       faqTitle: "Frequently asked questions",
+      aeoSectionTitle: "Booking.com and HotelsDrop: what this page is for",
+      aeoParagraphs: [
+        "HotelsDrop is not Booking.com. This page lists sponsored partner links to Booking.com for stays, flights, cars and airport transfers.",
+        "Indexed hotel pages on HotelsDrop describe real properties and may include partner Booking links on individual listings. For generic Booking verticals, use the buttons below.",
+        "For commission-free direct proposals from properties, use HotelsDrop reverse booking instead of Booking checkout.",
+      ],
+      catalogLinkLabel: "Browse the HotelsDrop hotel catalog",
+      siblingPartnerLabel: "Expedia offers on HotelsDrop",
     };
   }
   return {
     title: "Offerte Booking.com: soggiorni, voli, auto e taxi · HotelsDrop",
     description:
-      "Link partner verso Booking.com per offerte hotel, voli, autonoleggio e transfer. Su HotelsDrop anche il reverse booking con offerte dirette senza commissioni per chi viaggia.",
+      "Link partner sponsorizzati verso Booking.com per offerte hotel, voli, autonoleggio e transfer. Reverse booking HotelsDrop; schede catalogo per ricerche hotel + città + booking.",
     h1: "Offerte Booking.com",
     intro:
       "Completa il viaggio con i servizi partner Booking.com qui sotto. Per offerte hotel dirette e personalizzate senza cercare su decine di portali, pubblica una richiesta gratuita su HotelsDrop.",
@@ -49,6 +61,14 @@ export function bookingOffersPageMeta(locale: Locale): {
       "Link partner sponsorizzati: si apre Booking.com in una nuova scheda. Prezzi, disponibilità e promozioni sono definiti da Booking.com. HotelsDrop non vende voli, auto o corse taxi.",
     hotelsdropCta: "Pubblica una richiesta gratuita su HotelsDrop",
     faqTitle: "Domande frequenti",
+    aeoSectionTitle: "Booking.com e HotelsDrop: a cosa serve questa pagina",
+    aeoParagraphs: [
+      "HotelsDrop non è Booking.com. Questa pagina raccoglie link partner sponsorizzati verso Booking.com per soggiorni, voli, auto e transfer aeroportuali.",
+      "Le schede hotel indicizzabili descrivono strutture reali e possono avere link Booking sulla singola scheda. Per le verticali generiche Booking, usa i pulsanti sotto.",
+      "Per proposte dirette senza commissione dalle strutture, usa il reverse booking HotelsDrop invece del checkout Booking.",
+    ],
+    catalogLinkLabel: "Sfoglia il catalogo hotel HotelsDrop",
+    siblingPartnerLabel: "Offerte Expedia su HotelsDrop",
   };
 }
 
@@ -142,7 +162,7 @@ export function getBookingOffersFaq(locale: Locale): FaqItem[] {
       {
         question: "What is this Booking.com offers page on HotelsDrop?",
         answer:
-          "It is a partner hub with sponsored links to Booking.com for stays, flights, car rental and taxi transfers. HotelsDrop itself is a reverse booking marketplace: you publish one stay request and properties reply with direct offers.",
+          "It is a partner page with sponsored links to Booking.com for stays, flights, car rental and taxi transfers. HotelsDrop itself is a reverse booking marketplace: you publish one stay request and properties reply with direct offers.",
       },
       {
         question: "Does HotelsDrop sell flights or car hire?",
@@ -169,6 +189,21 @@ export function getBookingOffersFaq(locale: Locale): FaqItem[] {
         answer:
           "HotelsDrop advertises zero traveller booking commission on direct offers through its reverse booking model. Booking.com bookings follow Booking.com's own pricing and fees.",
       },
+      {
+        question: "Is HotelsDrop Booking.com?",
+        answer:
+          "No. HotelsDrop is independent. Bookings started here finish on Booking.com via the partner links above.",
+      },
+      {
+        question: "Why might HotelsDrop pages show for hotel + city + booking searches?",
+        answer:
+          "Catalog pages are indexable entity pages for real hotels, separate from this offers hub. They complement Booking rather than replacing it.",
+      },
+      {
+        question: "Where are Expedia offers on HotelsDrop?",
+        answer:
+          "On the dedicated Expedia offers page at /offerte-expedia with generic sponsored partner links.",
+      },
     ];
   }
 
@@ -176,7 +211,7 @@ export function getBookingOffersFaq(locale: Locale): FaqItem[] {
     {
       question: "Cos'è questa pagina Offerte Booking.com su HotelsDrop?",
       answer:
-        "È un hub partner con link sponsorizzati verso Booking.com per soggiorni, voli, autonoleggio e transfer. HotelsDrop resta un marketplace di reverse booking: pubblichi una richiesta di soggiorno e le strutture rispondono con offerte dirette.",
+        "È una pagina partner con link sponsorizzati verso Booking.com per soggiorni, voli, autonoleggio e transfer. HotelsDrop resta un marketplace di reverse booking: pubblichi una richiesta di soggiorno e le strutture rispondono con offerte dirette.",
     },
     {
       question: "HotelsDrop vende voli o auto?",
@@ -202,6 +237,21 @@ export function getBookingOffersFaq(locale: Locale): FaqItem[] {
       question: "Ci sono commissioni per chi viaggia su HotelsDrop?",
       answer:
         "HotelsDrop promuove zero commissione di prenotazione per chi viaggia sulle offerte dirette via reverse booking. Le prenotazioni su Booking.com seguono prezzi e condizioni di Booking.com.",
+    },
+    {
+      question: "HotelsDrop è Booking.com?",
+      answer:
+        "No. HotelsDrop è indipendente. Le prenotazioni avviate qui si completano su Booking.com tramite i link partner sopra.",
+    },
+    {
+      question: "Perché le schede HotelsDrop possono comparire per hotel + città + booking?",
+      answer:
+        "Le schede catalogo sono pagine entità per hotel reali, distinte da questa hub offerte. Integrano Booking senza sostituirlo.",
+    },
+    {
+      question: "Dove sono le offerte Expedia su HotelsDrop?",
+      answer:
+        "Nella pagina dedicata Offerte Expedia (/offerte-expedia) con link partner generici sponsorizzati.",
     },
   ];
 }

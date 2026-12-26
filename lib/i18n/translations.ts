@@ -94,7 +94,7 @@ export const translations = {
       subscription: "Abbonamento",
     },
     site: {
-      bookingOffersNav: "Offerte Booking.com",
+      bookingOffersNav: "Booking / Expedia",
       contacts: "Contatti",
       registration: "Registrati",
       becomePartner: "Diventa partner",
@@ -303,6 +303,11 @@ export const translations = {
       createRequest: "Crea richiesta",
       dropYourRequest: "Crea la tua richiesta",
       dropYourRequestHintCta: "Scopri come funziona HotelsDrop",
+      travelPartnerHomeCtas: {
+        groupLabel: "Offerte partner viaggio",
+        booking: "Offerte Booking.com",
+        expedia: "Offerte Expedia",
+      },
       bookingPromoBanner: {
         partnerBadge: "Offerta partner",
         promoHeadline: "15% o più di sconto sui soggiorni di fine anno",
@@ -1540,7 +1545,7 @@ export const translations = {
       subscription: "Subscription",
     },
     site: {
-      bookingOffersNav: "Booking.com offers",
+      bookingOffersNav: "Booking / Expedia",
       contacts: "Contact",
       registration: "Sign up",
       becomePartner: "Become a partner",
@@ -1746,6 +1751,11 @@ export const translations = {
       createRequest: "Create request",
       dropYourRequest: "Create your request",
       dropYourRequestHintCta: "See how HotelsDrop works",
+      travelPartnerHomeCtas: {
+        groupLabel: "Travel partner offers",
+        booking: "Booking.com offers",
+        expedia: "Expedia offers",
+      },
       bookingPromoBanner: {
         partnerBadge: "Partner offer",
         promoHeadline: "15% or more off end-of-year stays",

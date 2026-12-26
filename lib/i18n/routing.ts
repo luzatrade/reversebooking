@@ -80,6 +80,7 @@ const PUBLIC_SEO_PREFIXES = [
   "/guide",
   "/glossario",
   "/offerte-booking",
+  "/offerte-expedia",
 ] as const;
 
 const LOCALE_SKIP_PREFIXES = [

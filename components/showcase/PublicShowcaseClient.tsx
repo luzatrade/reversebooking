@@ -28,6 +28,7 @@ import { formatMessage } from "@/lib/i18n/format";
 import { catalogPublicPath, destinationPublicPath, localizedPath } from "@/lib/i18n/routing";
 import { POPULAR_DESTINATION_CITIES } from "@/lib/seo/popular-destinations";
 import { BookingPromoHomeBanner } from "@/components/partners/BookingPromoHomeBanner";
+import { TravelPartnerHomeCtas } from "@/components/partners/TravelPartnerHomeCtas";
 import { DaytripHomeBanner } from "@/components/partners/DaytripHomeBanner";
 import { BookingPartnerCta } from "@/components/affiliate/BookingPartnerCta";
 import { getCjBookingAffiliateHrefForStructureSlug } from "@/lib/affiliate/cj-booking";
@@ -930,6 +931,7 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
       ) : null}
 
       <div className="hd-home-bento relative z-10 mx-auto flex max-w-7xl flex-col gap-3 px-4 pb-2 sm:gap-4 sm:px-6 lg:px-8">
+        <TravelPartnerHomeCtas />
         <section className="hd-bento-card hd-bento-search p-3 sm:p-4">
           <div className="flex flex-col gap-2.5 sm:gap-3">
             <CityAutocomplete
