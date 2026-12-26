@@ -84,7 +84,7 @@ export function CitationBlock({ locale, compact = false, stats = null, showLastU
         </Link>
         {" · "}
         <Link href={localizedPath(locale, "/offerte-booking")} className={linkClass}>
-          {ui === "en" ? "Booking.com offers" : "Offerte Booking.com"}
+          {ui === "en" ? "Booking / Expedia offers" : "Offerte Booking / Expedia"}
         </Link>
         {!compact ? (
           <>

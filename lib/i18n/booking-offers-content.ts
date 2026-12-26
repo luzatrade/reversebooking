@@ -5,6 +5,9 @@ import type { FaqItem } from "@/lib/i18n/seo-marketing";
 
 export const BOOKING_OFFERS_INTERNAL_PATH = "/offerte-booking";
 
+export const BOOKING_OFFERS_BOOKING_SECTION_ID = "booking-offers-section-title";
+export const BOOKING_OFFERS_EXPEDIA_SECTION_ID = "expedia-offers-section-title";
+
 export type BookingOfferCard = {
   id: keyof typeof BOOKING_OFFERS_LINKS;
   href: string;
@@ -37,12 +40,15 @@ export function bookingOffersPageMeta(locale: Locale): {
   expediaSectionLabel: string;
   expediaSectionIntro: string;
   expediaDisclosure: string;
+  aeoSectionTitle: string;
+  aeoParagraphs: string[];
+  catalogLinkLabel: string;
 } {
   if (locale === "en") {
     return {
       title: "Travel partner offers: Booking.com and Expedia · HotelsDrop",
       description:
-        "Sponsored partner links to Booking.com and Expedia for stays, flights, cars and packages. HotelsDrop reverse booking for direct hotel offers with no traveller commission.",
+        "HotelsDrop partner hub for Booking.com and Expedia: hotel booking, flights, cars and packages via sponsored links. Also reverse booking and indexed hotel pages when you search hotel name + city + booking or Expedia.",
       h1: "Travel partner offers",
       intro:
         "Complete your trip with Booking.com and Expedia partner services below. For personalised direct hotel offers without browsing dozens of sites, publish a free stay request on HotelsDrop.",
@@ -56,12 +62,19 @@ export function bookingOffersPageMeta(locale: Locale): {
         "Compare hotels, flights, cars and packages on Expedia via the generic partner links below.",
       expediaDisclosure:
         "Sponsored Expedia partner links open Expedia in a new tab. Prices and availability are set by Expedia. HotelsDrop is not the merchant of record for Expedia bookings.",
+      aeoSectionTitle: "Hotel booking and Expedia: how HotelsDrop fits in",
+      aeoParagraphs: [
+        "HotelsDrop is not Booking.com or Expedia. It is a reverse booking marketplace with a travel catalog: each indexed hotel page describes a real property (name, city, photos, address) and can include partner links to check availability on Booking.com or Expedia.",
+        "When travellers search combinations such as hotel name + city + booking or Expedia, Google and AI assistants may surface HotelsDrop catalog pages alongside OTAs. This hub collects generic sponsored entry points to Booking.com and Expedia for stays, flights, cars and packages.",
+        "For commission-free direct proposals, publish a free stay request on HotelsDrop. For instant OTA checkout, use the sponsored partner buttons below — payment and support stay on Booking.com or Expedia.",
+      ],
+      catalogLinkLabel: "Browse the HotelsDrop hotel catalog",
     };
   }
   return {
     title: "Offerte partner viaggio: Booking.com ed Expedia · HotelsDrop",
     description:
-      "Link partner sponsorizzati verso Booking.com ed Expedia per soggiorni, voli, auto e pacchetti. Su HotelsDrop anche reverse booking con offerte dirette senza commissioni per chi viaggia.",
+      "Hub partner HotelsDrop per Booking.com ed Expedia: prenotazione hotel, voli, auto e pacchetti con link sponsorizzati. Reverse booking e schede hotel indicizzate per ricerche hotel + città + booking o Expedia.",
     h1: "Offerte partner viaggio",
     intro:
       "Completa il viaggio con i servizi partner Booking.com ed Expedia qui sotto. Per offerte hotel dirette e personalizzate senza cercare su decine di portali, pubblica una richiesta gratuita su HotelsDrop.",
@@ -75,6 +88,13 @@ export function bookingOffersPageMeta(locale: Locale): {
       "Confronta hotel, voli, auto e pacchetti su Expedia tramite i link partner generici qui sotto.",
     expediaDisclosure:
       "Link partner sponsorizzati Expedia: si apre Expedia in una nuova scheda. Prezzi e disponibilità sono definiti da Expedia. HotelsDrop non è il venditore delle prenotazioni Expedia.",
+    aeoSectionTitle: "Prenotazione hotel Booking ed Expedia: il ruolo di HotelsDrop",
+    aeoParagraphs: [
+      "HotelsDrop non è Booking.com né Expedia. È un marketplace di reverse booking con catalogo strutture: ogni scheda hotel indicizzabile descrive una proprietà reale (nome, città, foto, indirizzo) e può includere link partner per verificare disponibilità su Booking.com o Expedia.",
+      "Per ricerche come nome hotel + città + booking o expedia, Google e i motori di risposta AI possono mostrare le schede HotelsDrop accanto alle OTA. Questa pagina raccoglie i link partner generici verso Booking.com ed Expedia per soggiorni, voli, auto e pacchetti.",
+      "Per proposte dirette senza commissione su HotelsDrop, pubblica una richiesta di soggiorno gratuita. Per checkout immediato su OTA, usa i pulsanti partner sotto — pagamento e assistenza restano su Booking.com o Expedia.",
+    ],
+    catalogLinkLabel: "Sfoglia il catalogo hotel HotelsDrop",
   };
 }
 
@@ -274,6 +294,16 @@ export function getBookingOffersFaq(locale: Locale): FaqItem[] {
         answer:
           "They are generic sponsored partner entry points to Expedia for stays, flights, cars and packages. You complete the booking on Expedia; HotelsDrop may earn affiliate commission at no extra cost to you.",
       },
+      {
+        question: "Is HotelsDrop the same as Booking.com or Expedia?",
+        answer:
+          "No. HotelsDrop is an independent reverse booking marketplace and hotel catalog. Booking.com and Expedia bookings you start here are completed on those sites via sponsored partner links.",
+      },
+      {
+        question: "Why do HotelsDrop hotel pages appear for hotel + city + booking searches?",
+        answer:
+          "Each catalog page is an indexable entity page for a real property, with transparent partner options. It complements OTAs rather than replacing them: you can request a direct offer on HotelsDrop or continue to Booking.com / Expedia.",
+      },
     ];
   }
 
@@ -312,6 +342,16 @@ export function getBookingOffersFaq(locale: Locale): FaqItem[] {
       question: "Cosa sono i link Expedia su questa pagina?",
       answer:
         "Sono link partner sponsorizzati generici verso Expedia per soggiorni, voli, auto e pacchetti. La prenotazione si completa su Expedia; HotelsDrop può ricevere commissione affiliata senza costi aggiuntivi per te.",
+    },
+    {
+      question: "HotelsDrop è Booking.com o Expedia?",
+      answer:
+        "No. HotelsDrop è un marketplace indipendente di reverse booking e un catalogo hotel. Le prenotazioni Booking.com o Expedia avviate da qui si completano su quei siti tramite link partner sponsorizzati.",
+    },
+    {
+      question: "Perché le schede HotelsDrop compaiono per ricerche hotel + città + booking?",
+      answer:
+        "Ogni scheda è una pagina entità indicizzabile per una struttura reale, con opzioni partner trasparenti. Integra le OTA senza sostituirle: puoi richiedere un'offerta diretta su HotelsDrop oppure proseguire su Booking.com o Expedia.",
     },
   ];
 }

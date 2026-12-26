@@ -6,6 +6,7 @@ import {
 } from "@/lib/i18n/booking-offers-content";
 import { getServerLocale } from "@/lib/i18n/get-translations";
 import { buildLanguageAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo/metadata-helpers";
+import { travelPartnerOffersMetadataKeywords } from "@/lib/seo/travel-partner-offers-jsonld";
 import { BRAND_NAME } from "@/lib/legal/company";
 
 export const revalidate = 86400;
@@ -18,6 +19,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: { absolute },
     description: meta.description,
+    keywords: travelPartnerOffersMetadataKeywords(locale),
     alternates: buildLanguageAlternates(BOOKING_OFFERS_INTERNAL_PATH, locale),
     robots: { index: true, follow: true },
     openGraph: buildOpenGraph({

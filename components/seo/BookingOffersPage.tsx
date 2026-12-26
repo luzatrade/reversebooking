@@ -7,6 +7,8 @@ import { JsonLdScript } from "@/components/seo/JsonLdScript";
 import { SeoBreadcrumb } from "@/components/seo/SeoBreadcrumb";
 import { getServerLocale } from "@/lib/i18n/get-translations";
 import {
+  BOOKING_OFFERS_BOOKING_SECTION_ID,
+  BOOKING_OFFERS_EXPEDIA_SECTION_ID,
   BOOKING_OFFERS_INTERNAL_PATH,
   bookingOffersPageMeta,
   getBookingOfferCards,
@@ -14,8 +16,8 @@ import {
   getExpediaOfferCards,
 } from "@/lib/i18n/booking-offers-content";
 import { homePath, localizedPath } from "@/lib/i18n/routing";
-import { buildFaqPageJsonLd } from "@/lib/seo/faq-jsonld";
 import { canonicalUrl } from "@/lib/seo/canonical";
+import { buildTravelPartnerOffersPageJsonLd } from "@/lib/seo/travel-partner-offers-jsonld";
 
 const bookingCtaButtonClass =
   "group inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#0071c2] px-4 py-3 text-sm font-bold text-white shadow-sm ring-1 ring-[#003580]/25 transition hover:bg-[#0062a8] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0071c2] sm:text-base";
@@ -30,11 +32,19 @@ export async function BookingOffersPage() {
   const expediaCards = getExpediaOfferCards(locale);
   const faq = getBookingOffersFaq(locale);
   const pageUrl = canonicalUrl(localizedPath(locale, BOOKING_OFFERS_INTERNAL_PATH));
-  const faqJsonLd = buildFaqPageJsonLd(faq, pageUrl);
+  const structuredData = buildTravelPartnerOffersPageJsonLd({
+    locale,
+    pageUrl,
+    pageName: meta.h1,
+    pageDescription: meta.description,
+    bookingCards: cards,
+    expediaCards,
+    faq,
+  });
 
   return (
     <div className="mx-auto max-w-3xl space-y-8 px-4 py-10 sm:px-6 lg:px-8">
-      <JsonLdScript data={faqJsonLd} />
+      <JsonLdScript data={structuredData} />
       <SeoBreadcrumb
         items={[
           { label: locale === "en" ? "Home" : "Home", href: homePath(locale) },
@@ -56,8 +66,28 @@ export async function BookingOffersPage() {
         </Link>
       </header>
 
-      <section className="space-y-4" aria-labelledby="booking-offers-section-title">
-        <h2 id="booking-offers-section-title" className="text-xl font-semibold text-zinc-950">
+      <section
+        className="space-y-4 rounded-2xl border border-[#0f4c81]/15 bg-[#e8f0f8]/40 p-5 sm:p-6"
+        aria-labelledby="partner-hub-aeo-title"
+      >
+        <h2 id="partner-hub-aeo-title" className="text-lg font-semibold text-zinc-950 sm:text-xl">
+          {meta.aeoSectionTitle}
+        </h2>
+        {meta.aeoParagraphs.map((paragraph) => (
+          <p key={paragraph.slice(0, 48)} className="text-sm leading-relaxed text-zinc-700 sm:text-base">
+            {paragraph}
+          </p>
+        ))}
+        <Link
+          href={localizedPath(locale, "/catalogo")}
+          className="inline-flex text-sm font-semibold text-[#0f4c81] underline-offset-2 hover:underline"
+        >
+          {meta.catalogLinkLabel}
+        </Link>
+      </section>
+
+      <section className="space-y-4" aria-labelledby={BOOKING_OFFERS_BOOKING_SECTION_ID}>
+        <h2 id={BOOKING_OFFERS_BOOKING_SECTION_ID} className="text-xl font-semibold text-zinc-950">
           {meta.bookingSectionLabel}
         </h2>
       </section>
@@ -108,8 +138,8 @@ export async function BookingOffersPage() {
 
       <p className="text-xs leading-relaxed text-zinc-500">{meta.disclosure}</p>
 
-      <section className="space-y-4 pt-4" aria-labelledby="expedia-offers-section-title">
-        <h2 id="expedia-offers-section-title" className="text-xl font-semibold text-zinc-950">
+      <section className="space-y-4 pt-4" aria-labelledby={BOOKING_OFFERS_EXPEDIA_SECTION_ID}>
+        <h2 id={BOOKING_OFFERS_EXPEDIA_SECTION_ID} className="text-xl font-semibold text-zinc-950">
           {meta.expediaSectionLabel}
         </h2>
         <p className="text-sm leading-relaxed text-zinc-600 sm:text-base">{meta.expediaSectionIntro}</p>
