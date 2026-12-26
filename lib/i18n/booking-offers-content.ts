@@ -1,5 +1,6 @@
 import type { Locale } from "@/lib/i18n/translations";
 import { BOOKING_OFFERS_LINKS } from "@/lib/affiliate/booking-offers-links";
+import { EXPEDIA_OFFERS_LINKS } from "@/lib/affiliate/expedia-offers-links";
 import type { FaqItem } from "@/lib/i18n/seo-marketing";
 
 export const BOOKING_OFFERS_INTERNAL_PATH = "/offerte-booking";
@@ -15,6 +16,15 @@ export type BookingOfferCard = {
   promoBadge?: string;
 };
 
+export type ExpediaOfferCard = {
+  id: keyof typeof EXPEDIA_OFFERS_LINKS;
+  href: string;
+  title: string;
+  description: string;
+  ctaLabel: string;
+  bannerHeading: string;
+};
+
 export function bookingOffersPageMeta(locale: Locale): {
   title: string;
   description: string;
@@ -23,32 +33,48 @@ export function bookingOffersPageMeta(locale: Locale): {
   disclosure: string;
   hotelsdropCta: string;
   faqTitle: string;
+  bookingSectionLabel: string;
+  expediaSectionLabel: string;
+  expediaSectionIntro: string;
+  expediaDisclosure: string;
 } {
   if (locale === "en") {
     return {
-      title: "Booking.com offers: stays, flights, cars and taxis · HotelsDrop",
+      title: "Travel partner offers: Booking.com and Expedia · HotelsDrop",
       description:
-        "Partner links to Booking.com for hotel deals, flights, car rental and airport transfers. HotelsDrop reverse booking for direct stay offers with no traveller commission.",
-      h1: "Booking.com offers",
+        "Sponsored partner links to Booking.com and Expedia for stays, flights, cars and packages. HotelsDrop reverse booking for direct hotel offers with no traveller commission.",
+      h1: "Travel partner offers",
       intro:
-        "Complete your trip with Booking.com partner services below. For personalised direct hotel offers without browsing dozens of sites, publish a free stay request on HotelsDrop.",
+        "Complete your trip with Booking.com and Expedia partner services below. For personalised direct hotel offers without browsing dozens of sites, publish a free stay request on HotelsDrop.",
       disclosure:
         "Sponsored partner links open Booking.com in a new tab. Prices, availability and promotions are set by Booking.com. HotelsDrop does not sell flights, cars or taxi rides.",
       hotelsdropCta: "Publish a free stay request on HotelsDrop",
       faqTitle: "Frequently asked questions",
+      bookingSectionLabel: "Booking.com offers",
+      expediaSectionLabel: "Expedia offers",
+      expediaSectionIntro:
+        "Compare hotels, flights, cars and packages on Expedia via the generic partner links below.",
+      expediaDisclosure:
+        "Sponsored Expedia partner links open Expedia in a new tab. Prices and availability are set by Expedia. HotelsDrop is not the merchant of record for Expedia bookings.",
     };
   }
   return {
-    title: "Offerte Booking.com: soggiorni, voli, auto e taxi · HotelsDrop",
+    title: "Offerte partner viaggio: Booking.com ed Expedia · HotelsDrop",
     description:
-      "Link partner verso Booking.com per offerte hotel, voli, autonoleggio e transfer. Su HotelsDrop anche il reverse booking con offerte dirette senza commissioni per chi viaggia.",
-    h1: "Offerte Booking.com",
+      "Link partner sponsorizzati verso Booking.com ed Expedia per soggiorni, voli, auto e pacchetti. Su HotelsDrop anche reverse booking con offerte dirette senza commissioni per chi viaggia.",
+    h1: "Offerte partner viaggio",
     intro:
-      "Completa il viaggio con i servizi partner Booking.com qui sotto. Per offerte hotel dirette e personalizzate senza cercare su decine di portali, pubblica una richiesta gratuita su HotelsDrop.",
+      "Completa il viaggio con i servizi partner Booking.com ed Expedia qui sotto. Per offerte hotel dirette e personalizzate senza cercare su decine di portali, pubblica una richiesta gratuita su HotelsDrop.",
     disclosure:
       "Link partner sponsorizzati: si apre Booking.com in una nuova scheda. Prezzi, disponibilità e promozioni sono definiti da Booking.com. HotelsDrop non vende voli, auto o corse taxi.",
     hotelsdropCta: "Pubblica una richiesta gratuita su HotelsDrop",
     faqTitle: "Domande frequenti",
+    bookingSectionLabel: "Offerte Booking.com",
+    expediaSectionLabel: "Offerte Expedia",
+    expediaSectionIntro:
+      "Confronta hotel, voli, auto e pacchetti su Expedia tramite i link partner generici qui sotto.",
+    expediaDisclosure:
+      "Link partner sponsorizzati Expedia: si apre Expedia in una nuova scheda. Prezzi e disponibilità sono definiti da Expedia. HotelsDrop non è il venditore delle prenotazioni Expedia.",
   };
 }
 
@@ -136,6 +162,80 @@ export function getBookingOfferCards(locale: Locale): BookingOfferCard[] {
   ];
 }
 
+export function getExpediaOfferCards(locale: Locale): ExpediaOfferCard[] {
+  if (locale === "en") {
+    return [
+      {
+        id: "stays",
+        href: EXPEDIA_OFFERS_LINKS.stays,
+        bannerHeading: "Hotels & stays",
+        title: "Stays",
+        description: "Search hotels and vacation rentals for your next trip on Expedia.",
+        ctaLabel: "Search stays on Expedia",
+      },
+      {
+        id: "flights",
+        href: EXPEDIA_OFFERS_LINKS.flights,
+        bannerHeading: "Flights",
+        title: "Flights",
+        description: "Compare routes and airlines for departures worldwide.",
+        ctaLabel: "Search flights on Expedia",
+      },
+      {
+        id: "carRental",
+        href: EXPEDIA_OFFERS_LINKS.carRental,
+        bannerHeading: "Car rental",
+        title: "Car rental",
+        description: "Pick up a rental car for city breaks and road trips.",
+        ctaLabel: "Find cars on Expedia",
+      },
+      {
+        id: "packages",
+        href: EXPEDIA_OFFERS_LINKS.packages,
+        bannerHeading: "Flight + hotel",
+        title: "Packages",
+        description: "Bundle flight and hotel when it fits your itinerary.",
+        ctaLabel: "Explore packages on Expedia",
+      },
+    ];
+  }
+
+  return [
+    {
+      id: "stays",
+      href: EXPEDIA_OFFERS_LINKS.stays,
+      bannerHeading: "Hotel e soggiorni",
+      title: "Soggiorni",
+      description: "Cerca hotel e alloggi per il prossimo viaggio su Expedia.",
+      ctaLabel: "Cerca soggiorni su Expedia",
+    },
+    {
+      id: "flights",
+      href: EXPEDIA_OFFERS_LINKS.flights,
+      bannerHeading: "Voli",
+      title: "Voli",
+      description: "Confronta tratte e compagnie per partenze in tutto il mondo.",
+      ctaLabel: "Cerca voli su Expedia",
+    },
+    {
+      id: "carRental",
+      href: EXPEDIA_OFFERS_LINKS.carRental,
+      bannerHeading: "Noleggio auto",
+      title: "Autonoleggio",
+      description: "Noleggia un'auto per city break e viaggi on the road.",
+      ctaLabel: "Trova auto su Expedia",
+    },
+    {
+      id: "packages",
+      href: EXPEDIA_OFFERS_LINKS.packages,
+      bannerHeading: "Volo + hotel",
+      title: "Pacchetti",
+      description: "Abbina volo e hotel quando conviene al tuo itinerario.",
+      ctaLabel: "Scopri pacchetti su Expedia",
+    },
+  ];
+}
+
 export function getBookingOffersFaq(locale: Locale): FaqItem[] {
   if (locale === "en") {
     return [
@@ -168,6 +268,11 @@ export function getBookingOffersFaq(locale: Locale): FaqItem[] {
         question: "Is there a booking commission for travellers on HotelsDrop?",
         answer:
           "HotelsDrop advertises zero traveller booking commission on direct offers through its reverse booking model. Booking.com bookings follow Booking.com's own pricing and fees.",
+      },
+      {
+        question: "What are the Expedia links on this page?",
+        answer:
+          "They are generic sponsored partner entry points to Expedia for stays, flights, cars and packages. You complete the booking on Expedia; HotelsDrop may earn affiliate commission at no extra cost to you.",
       },
     ];
   }
@@ -202,6 +307,11 @@ export function getBookingOffersFaq(locale: Locale): FaqItem[] {
       question: "Ci sono commissioni per chi viaggia su HotelsDrop?",
       answer:
         "HotelsDrop promuove zero commissione di prenotazione per chi viaggia sulle offerte dirette via reverse booking. Le prenotazioni su Booking.com seguono prezzi e condizioni di Booking.com.",
+    },
+    {
+      question: "Cosa sono i link Expedia su questa pagina?",
+      answer:
+        "Sono link partner sponsorizzati generici verso Expedia per soggiorni, voli, auto e pacchetti. La prenotazione si completa su Expedia; HotelsDrop può ricevere commissione affiliata senza costi aggiuntivi per te.",
     },
   ];
 }
