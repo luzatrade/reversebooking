@@ -1,17 +1,21 @@
 import type { Locale } from "@/lib/i18n/translations";
-import type { BookingOfferCard, ExpediaOfferCard } from "@/lib/i18n/booking-offers-content";
 import type { FaqItem } from "@/lib/i18n/seo-marketing";
 import { BRAND_DISPLAY, BRAND_NAME } from "@/lib/legal/company";
 import { homePath } from "@/lib/i18n/routing";
 import { canonicalUrl } from "@/lib/seo/canonical";
+
+type PartnerListCard = {
+  href: string;
+  title: string;
+};
 
 type BuildTravelPartnerOffersJsonLdInput = {
   locale: Locale;
   pageUrl: string;
   pageName: string;
   pageDescription: string;
-  bookingCards: BookingOfferCard[];
-  expediaCards: ExpediaOfferCard[];
+  partnerOrganization: "Booking.com" | "Expedia";
+  cards: PartnerListCard[];
   faq: FaqItem[];
 };
 
@@ -20,25 +24,17 @@ export function buildTravelPartnerOffersPageJsonLd({
   pageUrl,
   pageName,
   pageDescription,
-  bookingCards,
-  expediaCards,
+  partnerOrganization,
+  cards,
   faq,
 }: BuildTravelPartnerOffersJsonLdInput) {
   const home = canonicalUrl(homePath(locale));
-  const itemListElement = [
-    ...bookingCards.map((card, index) => ({
-      "@type": "ListItem" as const,
-      position: index + 1,
-      name: `Booking.com — ${card.title}`,
-      url: card.href,
-    })),
-    ...expediaCards.map((card, index) => ({
-      "@type": "ListItem" as const,
-      position: bookingCards.length + index + 1,
-      name: `Expedia — ${card.title}`,
-      url: card.href,
-    })),
-  ];
+  const itemListElement = cards.map((card, index) => ({
+    "@type": "ListItem" as const,
+    position: index + 1,
+    name: `${partnerOrganization} — ${card.title}`,
+    url: card.href,
+  }));
 
   return {
     "@context": "https://schema.org",
@@ -51,8 +47,7 @@ export function buildTravelPartnerOffersPageJsonLd({
         description: pageDescription,
         inLanguage: locale === "en" ? "en-GB" : "it-IT",
         about: [
-          { "@type": "Organization", name: "Booking.com" },
-          { "@type": "Organization", name: "Expedia" },
+          { "@type": "Organization", name: partnerOrganization },
           { "@type": "Organization", name: BRAND_NAME, alternateName: BRAND_DISPLAY },
         ],
         mainEntity: { "@id": `${pageUrl}#collection` },
@@ -93,26 +88,44 @@ export function buildTravelPartnerOffersPageJsonLd({
   };
 }
 
-export function travelPartnerOffersMetadataKeywords(locale: Locale): string[] {
+export function bookingPartnerOffersMetadataKeywords(locale: Locale): string[] {
   if (locale === "en") {
     return [
       "Booking.com offers",
-      "Expedia offers",
       "hotel booking partner",
       "HotelsDrop",
       "reverse booking",
-      "travel affiliate",
+      "Booking flights",
       "hotel deals",
     ];
   }
   return [
     "offerte Booking.com",
-    "offerte Expedia",
     "prenotazione hotel booking",
+    "HotelsDrop",
+    "reverse booking",
+    "voli Booking",
+    "offerte hotel",
+  ];
+}
+
+export function expediaPartnerOffersMetadataKeywords(locale: Locale): string[] {
+  if (locale === "en") {
+    return [
+      "Expedia offers",
+      "hotel Expedia partner",
+      "HotelsDrop",
+      "reverse booking",
+      "Expedia flights",
+      "travel deals",
+    ];
+  }
+  return [
+    "offerte Expedia",
     "hotel expedia",
     "HotelsDrop",
     "reverse booking",
-    "link partner viaggio",
-    "offerte hotel",
+    "voli Expedia",
+    "pacchetti viaggio",
   ];
 }

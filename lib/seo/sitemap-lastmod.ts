@@ -79,6 +79,7 @@ export function staticPageLastmod(path: string): Date {
     "/per-le-strutture": "2026-12-22",
     "/glossario": "2026-12-22",
     "/offerte-booking": "2026-12-26",
+    "/offerte-expedia": "2026-12-26",
     "/contatti": "2026-05-17",
     "/note-legali": "2026-05-17",
     "/privacy-policy": "2026-05-17",

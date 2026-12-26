@@ -8,6 +8,7 @@ const INTERNAL_PATHS = [
   "/reverse-booking-vs-ota",
   "/per-le-strutture",
   "/offerte-booking",
+  "/offerte-expedia",
   "/glossario",
   "/guide/reverse-booking",
   "/guide/viaggi-di-gruppo",

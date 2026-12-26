@@ -30,6 +30,7 @@ const staticInternalPaths = [
   "/per-le-strutture",
   "/glossario",
   "/offerte-booking",
+  "/offerte-expedia",
   "/struttura",
 ];
 
