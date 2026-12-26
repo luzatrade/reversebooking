@@ -30,6 +30,7 @@ import { POPULAR_DESTINATION_CITIES } from "@/lib/seo/popular-destinations";
 import { BookingPromoHomeBanner } from "@/components/partners/BookingPromoHomeBanner";
 import { TravelPartnerHomeCtas } from "@/components/partners/TravelPartnerHomeCtas";
 import { DaytripHomeBanner } from "@/components/partners/DaytripHomeBanner";
+import { ExpediaPromoHomeBanner } from "@/components/partners/ExpediaPromoHomeBanner";
 import { BookingPartnerCta } from "@/components/affiliate/BookingPartnerCta";
 import { getCjBookingAffiliateHrefForStructureSlug } from "@/lib/affiliate/cj-booking";
 import { defaultDestinationCities } from "@/data/defaultDestinationCities";
@@ -988,6 +989,7 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
 
         <BookingPromoHomeBanner />
         <DaytripHomeBanner />
+        <ExpediaPromoHomeBanner />
 
         <section className="hd-bento-card overflow-hidden p-0">
           <CityHeroSlider selectedCity={selectedCity} onSelectCity={setSelectedCity} />

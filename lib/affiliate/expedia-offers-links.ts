@@ -3,7 +3,7 @@
  * Generic evergreen link — use as-is on outbound links (rel="sponsored").
  */
 export const EXPEDIA_OFFERS_GENERIC_HREF =
-  "https://www.anrdoezrs.net/hq105uoxuowBDCDLGCEHDBDFKHEGIH";
+  "https://www.kqzyfj.com/6266efolfn2434C7357C248939CB6?sid=25%25expediahotelsdrop";
 
 /** Vertical CTAs currently share the same generic Expedia affiliate entry point. */
 export const EXPEDIA_OFFERS_LINKS = {
