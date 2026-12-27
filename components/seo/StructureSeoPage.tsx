@@ -27,6 +27,7 @@ import {
   type StructureSeoRecord,
 } from "@/lib/seo/structure-queries";
 import { BookingPartnerCta } from "@/components/affiliate/BookingPartnerCta";
+import { StructureTravelPartnerOffersBlurb } from "@/components/seo/StructureTravelPartnerOffersBlurb";
 import { getCjBookingAffiliateHrefForStructureSlugAsync } from "@/lib/affiliate/cj-booking";
 
 type Props = {
@@ -112,6 +113,13 @@ export async function StructureSeoPage({ record }: Props) {
                 <p className="mt-1 text-sm font-medium text-[#0f4c81]">{geoSubtitle}</p>
               ) : null}
               <p className="mt-1 text-sm text-zinc-500">{addressLine}</p>
+
+              <StructureTravelPartnerOffersBlurb
+                locale={locale}
+                propertyName={record.name}
+                cityName={record.cityName}
+                bookingHref={bookingAffiliateHref}
+              />
 
               <HotelReverseBookingCta
                 locale={locale}
