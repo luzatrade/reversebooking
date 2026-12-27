@@ -1,7 +1,9 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import { FrontendTopbar } from "@/components/navigation/FrontendTopbar";
 import { SiteHeader } from "@/components/legal/SiteHeader";
+import { usesPublicFrontendTopbar } from "@/lib/navigation/public-frontend-topbar-paths";
 import { isLocaleHomePath, stripLocalePrefix } from "@/lib/i18n/routing";
 
 function shouldShowSiteHeader(pathname: string) {
@@ -29,5 +31,8 @@ function shouldShowSiteHeader(pathname: string) {
 export function SiteHeaderGate() {
   const pathname = usePathname() || "/";
   if (!shouldShowSiteHeader(pathname)) return null;
+  if (usesPublicFrontendTopbar(pathname)) {
+    return <FrontendTopbar variant="page" />;
+  }
   return <SiteHeader />;
 }

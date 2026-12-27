@@ -5,8 +5,6 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Briefcase, Building2, CalendarDays, CheckCircle, Euro, MapPin, Users } from "lucide-react";
 import { getCityHeroImage } from "@/lib/destination-slider/cityPhotos";
-import { CurrencySwitcher } from "@/components/currency/CurrencySwitcher";
-import { LanguageSwitcher } from "@/components/i18n/LanguageSwitcher";
 import { useLanguage } from "@/components/i18n/LanguageProvider";
 import { pickLocalizedDescription } from "@/lib/i18n/localized-description";
 import { CityAutocomplete } from "@/components/location/CityAutocomplete";
@@ -17,12 +15,8 @@ import { LastMinuteOffersButton, LAST_MINUTE_SECTION_ID, scrollToLastMinuteOffer
 import { HotelsExploreMapModal } from "@/components/showcase/HotelsExploreMapModal";
 import { CatalogOfferCard } from "@/components/catalog-offers/CatalogOfferCard";
 import { company } from "@/lib/legal/company";
-import { LogoutButton } from "@/components/auth/LogoutButton";
-import { BrandLogo } from "@/components/navigation/BrandLogo";
-import { BookingOffersNavLink } from "@/components/navigation/BookingOffersNavLink";
-import { TopbarControlsMenu } from "@/components/navigation/TopbarControlsMenu";
+import { FrontendTopbar } from "@/components/navigation/FrontendTopbar";
 import { RoleAlertBells } from "@/components/notifications/RoleAlertBells";
-import { topbarAuthLinkClass, topbarAuthPrimaryClass } from "@/components/navigation/topbarStyles";
 import { formatAdvertiserPublicName, oneAdvertiserProfile } from "@/lib/advertiser/publicName";
 import { formatMessage } from "@/lib/i18n/format";
 import { catalogPublicPath, destinationPublicPath, localizedPath } from "@/lib/i18n/routing";
@@ -176,13 +170,6 @@ function contactWhatsAppHref(hotel: HotelAccount, template: string) {
   const name = hotel.property_name || "";
   const msg = formatMessage(template, { name, brand: company.companyName });
   return `https://wa.me/${phone}?text=${encodeURIComponent(msg)}`;
-}
-function dashboardHref(viewer: Viewer) {
-  if (viewer.role === "hotel") return "/struttura/dashboard";
-  if (viewer.role === "agency") return "/agenzia/dashboard";
-  if (viewer.role === "advertiser") return "/inserzionista/dashboard";
-  if (viewer.role === "admin") return "/admin";
-  return "/login";
 }
 function createOfferHref(requestId: string, viewer: Viewer) {
   const path = `/struttura/annunci/${requestId}`;
@@ -875,45 +862,7 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
     <main className="hd-home-main min-h-screen overflow-x-hidden">
       {viewer.userId ? <RoleAlertBells role={viewer.role === "hotel" ? "hotel" : viewer.role === "advertiser" ? "advertiser" : undefined} /> : null}
       <div className="hd-home-hero">
-      <header className="hd-home-topbar relative z-50 overflow-visible">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 pb-0 pt-3 safe-top sm:px-6 sm:pt-4 lg:px-8">
-          <BrandLogo size="homeTopbar" className="shrink-0" accent="white" />
-          <TopbarControlsMenu collapseBelow="sm">
-            <LanguageSwitcher compact />
-            <BookingOffersNavLink placement="desktop" collapseBelow="sm" />
-            <BookingOffersNavLink placement="mobile" collapseBelow="sm" />
-            <CurrencySwitcher compact />
-            {viewer.userId ? (
-              <>
-                <Link href={dashboardHref(viewer)} className={topbarAuthLinkClass}>
-                  {t.common.dashboard}
-                  {viewer.role === "advertiser" && advertiserOfferCount > 0 ? (
-                    <span className="ml-1 rounded-full bg-red-600 px-1.5 py-px text-[10px] font-bold text-white sm:text-[11px]">
-                      {advertiserOfferCount}
-                    </span>
-                  ) : null}
-                </Link>
-                <LogoutButton variant="topbar" />
-              </>
-            ) : (
-              <>
-                <Link href="/login" className={topbarAuthLinkClass}>
-                  {t.common.login}
-                </Link>
-                <Link href="/registrazione?mode=partner" className={topbarAuthLinkClass}>
-                  {t.site.becomePartner}
-                </Link>
-                <Link href="/registrazione" className={topbarAuthPrimaryClass}>
-                  {t.site.registration}
-                </Link>
-              </>
-            )}
-            <Link href="/contatti" className={topbarAuthLinkClass}>
-              {t.site.contacts}
-            </Link>
-          </TopbarControlsMenu>
-        </div>
-      </header>
+      <FrontendTopbar variant="hero" />
 
       <div className="hd-home-tagline font-brand">
         {heroHeadings ?? (
