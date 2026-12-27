@@ -14,11 +14,10 @@ import {
   buildWhatsAppHref,
   normalizeWebsiteUrl,
 } from "@/lib/hotels/publicContactLinks";
-import { buildDestinationSlug } from "@/lib/seo/city-canonical";
 import { destinationPublicPath, localizedPath } from "@/lib/i18n/routing";
 import { buildStructurePageParagraphs } from "@/lib/seo/structure-description";
 import { buildStructureGeoSubtitle } from "@/lib/seo/geo-context";
-import { fetchDestinationHubBySlug, fetchDestinationStructures } from "@/lib/seo/destination-queries";
+import { fetchDestinationContextForStructureCity } from "@/lib/seo/destination-queries";
 import { getHotelFaq, getMarketingLabels } from "@/lib/i18n/seo-marketing";
 import { buildFaqPageJsonLd } from "@/lib/seo/faq-jsonld";
 import { canonicalUrl } from "@/lib/seo/canonical";
@@ -38,10 +37,9 @@ export async function StructureSeoPage({ record }: Props) {
   const t = await getServerTranslations();
   const locale = await getServerLocale();
   const labels = getMarketingLabels(locale);
-  const destinationHub = await fetchDestinationHubBySlug(buildDestinationSlug(record.cityName));
-  const destinationStructures = destinationHub
-    ? (await fetchDestinationStructures(destinationHub.slug, 1))?.items ?? []
-    : [];
+  const destinationContext = await fetchDestinationContextForStructureCity(record.cityName);
+  const destinationHub = destinationContext?.hub ?? null;
+  const destinationStructures = destinationContext?.items ?? [];
   const websiteUrl = normalizeWebsiteUrl(record.website);
   const whatsAppHref = record.phone ? buildWhatsAppHref(record.name, record.phone) : null;
   const addressLine = record.address?.trim() || record.cityName || t.hotel.addressUnavailable;

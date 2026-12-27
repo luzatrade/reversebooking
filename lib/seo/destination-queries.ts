@@ -1,3 +1,4 @@
+import { unstable_cache } from "next/cache";
 import { createServiceRoleClient, withSupabaseFallback } from "@/lib/supabase/admin";
 import { cityHeroImages } from "@/data/cityHeroImages";
 import { majorWorldCities } from "@/lib/constants/world-cities";
@@ -50,6 +51,26 @@ type DestinationIndex = {
 
 let cachedIndex: { value: DestinationIndex; expiresAt: number } | null = null;
 const INDEX_TTL_MS = 60 * 60 * 1000;
+const DESTINATION_INDEX_REVALIDATE_SECONDS = 3600;
+
+type SerializedDestinationIndex = {
+  hubs: [string, DestinationHub][];
+  structuresBySlug: [string, DestinationStructureItem[]][];
+};
+
+function deserializeDestinationIndex(serialized: SerializedDestinationIndex): DestinationIndex {
+  return {
+    hubs: new Map(serialized.hubs),
+    structuresBySlug: new Map(serialized.structuresBySlug),
+  };
+}
+
+function serializeDestinationIndex(index: DestinationIndex): SerializedDestinationIndex {
+  return {
+    hubs: [...index.hubs.entries()],
+    structuresBySlug: [...index.structuresBySlug.entries()],
+  };
+}
 
 function pickDisplayName(current: string, candidate: string) {
   if (!current) return candidate;
@@ -57,10 +78,7 @@ function pickDisplayName(current: string, candidate: string) {
   return current;
 }
 
-async function loadDestinationIndex(): Promise<DestinationIndex> {
-  const now = Date.now();
-  if (cachedIndex && cachedIndex.expiresAt > now) return cachedIndex.value;
-
+async function rebuildDestinationIndexFromDatabase(): Promise<DestinationIndex> {
   const admin = createServiceRoleClient();
   if (!admin) return { hubs: new Map(), structuresBySlug: new Map() };
 
@@ -154,8 +172,7 @@ async function loadDestinationIndex(): Promise<DestinationIndex> {
   }
 
   try {
-    await ingestOnboarding();
-    await ingestHotels();
+    await Promise.all([ingestOnboarding(), ingestHotels()]);
   } catch (error) {
     console.error(
       "[destination] index load failed:",
@@ -188,9 +205,39 @@ async function loadDestinationIndex(): Promise<DestinationIndex> {
     structuresBySlug.set(bucket.slug, items);
   }
 
-  const value = { hubs, structuresBySlug };
+  return { hubs, structuresBySlug };
+}
+
+const getCachedSerializedDestinationIndex = unstable_cache(
+  async () => serializeDestinationIndex(await rebuildDestinationIndexFromDatabase()),
+  ["destination-index-v4"],
+  { revalidate: DESTINATION_INDEX_REVALIDATE_SECONDS },
+);
+
+async function loadDestinationIndex(): Promise<DestinationIndex> {
+  const now = Date.now();
+  if (cachedIndex && cachedIndex.expiresAt > now) return cachedIndex.value;
+
+  const value = deserializeDestinationIndex(await getCachedSerializedDestinationIndex());
   cachedIndex = { value, expiresAt: now + INDEX_TTL_MS };
   return value;
+}
+
+const getCachedSoftDestinationHub = unstable_cache(
+  async (slug: string) => loadSoftDestinationHub(slug),
+  ["destination-soft-hub-v2"],
+  { revalidate: DESTINATION_INDEX_REVALIDATE_SECONDS },
+);
+
+/** Hub + strutture nella stessa città per schede hotel — query mirata (no scan catalogo completo). */
+export async function fetchDestinationContextForStructureCity(cityName: string): Promise<{
+  hub: DestinationHub;
+  items: DestinationStructureItem[];
+} | null> {
+  const trimmed = cityName.trim();
+  if (!trimmed) return null;
+  const slug = destinationHubSlugForCityName(trimmed);
+  return getCachedSoftDestinationHub(slug);
 }
 
 export async function listDestinationHubSlugs(): Promise<string[]> {

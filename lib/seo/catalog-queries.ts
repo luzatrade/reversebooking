@@ -1,3 +1,4 @@
+import { unstable_cache } from "next/cache";
 import { createServiceRoleClient, withSupabaseFallback } from "@/lib/supabase/admin";
 import type { DestinationStructureItem } from "@/lib/seo/destination-queries";
 import { filterCatalogStructureItems, type CatalogListFilter } from "@/lib/seo/catalog-filter";
@@ -21,6 +22,7 @@ type CatalogIndex = {
 
 let cachedIndex: CatalogIndex | null = null;
 const INDEX_TTL_MS = 60 * 60 * 1000;
+const CATALOG_INDEX_REVALIDATE_SECONDS = 3600;
 
 function upsertCatalogItem(
   bySlug: Map<string, CatalogStructureListItem>,
@@ -32,10 +34,7 @@ function upsertCatalogItem(
   }
 }
 
-async function loadCatalogIndex(): Promise<CatalogStructureListItem[]> {
-  const now = Date.now();
-  if (cachedIndex && cachedIndex.expiresAt > now) return cachedIndex.items;
-
+async function rebuildCatalogIndexFromDatabase(): Promise<CatalogStructureListItem[]> {
   const admin = createServiceRoleClient();
   if (!admin) return [];
 
@@ -110,10 +109,22 @@ async function loadCatalogIndex(): Promise<CatalogStructureListItem[]> {
     }
   }
 
-  await ingestOnboarding();
-  await ingestRegistered();
+  await Promise.all([ingestOnboarding(), ingestRegistered()]);
 
-  const items = [...bySlug.values()].sort(compareStructuresNewestFirst);
+  return [...bySlug.values()].sort(compareStructuresNewestFirst);
+}
+
+const getCachedCatalogIndexItems = unstable_cache(
+  async () => rebuildCatalogIndexFromDatabase(),
+  ["catalog-structure-index-v2"],
+  { revalidate: CATALOG_INDEX_REVALIDATE_SECONDS },
+);
+
+async function loadCatalogIndex(): Promise<CatalogStructureListItem[]> {
+  const now = Date.now();
+  if (cachedIndex && cachedIndex.expiresAt > now) return cachedIndex.items;
+
+  const items = await getCachedCatalogIndexItems();
   cachedIndex = { items, expiresAt: now + INDEX_TTL_MS };
   return items;
 }

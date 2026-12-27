@@ -1,5 +1,9 @@
+import { unstable_cache } from "next/cache";
+import { cache } from "react";
 import { resolveOnboardingLocationMeta } from "@/lib/onboarding/resolve-onboarding-location";
 import { createServiceRoleClient, withSupabaseFallback } from "@/lib/supabase/admin";
+
+const STRUCTURE_RECORD_REVALIDATE_SECONDS = 3600;
 
 export type StructureSeoRecord = {
   source: "onboarding" | "hotel";
@@ -93,7 +97,7 @@ function mapHotel(row: Record<string, unknown>): StructureSeoRecord {
   };
 }
 
-async function fetchStructureRowBySlug(
+async function fetchStructureRowBySlugUncached(
   slug: string,
   options?: { indexableOnly?: boolean },
 ): Promise<StructureSeoRecord | null> {
@@ -104,27 +108,45 @@ async function fetchStructureRowBySlug(
   return withSupabaseFallback(`structure slug ${slug}`, null, async () => {
     let hotelQuery = admin.from("hotel_accounts").select(HOTEL_SELECT).eq("slug", slug);
     if (indexableOnly) hotelQuery = hotelQuery.eq("seo_indexable", true);
-    const { data: hotel } = await hotelQuery.maybeSingle();
-    if (hotel?.slug) return mapHotel(hotel as Record<string, unknown>);
-
     let onboardingQuery = admin.from("onboarding_hotels").select(ONBOARDING_SELECT).eq("slug", slug);
     if (indexableOnly) onboardingQuery = onboardingQuery.eq("seo_indexable", true);
-    const { data: onboarding } = await onboardingQuery.maybeSingle();
+
+    const [{ data: hotel }, { data: onboarding }] = await Promise.all([
+      hotelQuery.maybeSingle(),
+      onboardingQuery.maybeSingle(),
+    ]);
+
+    if (hotel?.slug) return mapHotel(hotel as Record<string, unknown>);
     if (onboarding?.slug) return mapOnboarding(onboarding as Record<string, unknown>);
 
     return null;
   });
 }
 
-/** Indexable structures only — used for live SEO pages and sitemap. */
-export async function fetchStructureBySlug(slug: string): Promise<StructureSeoRecord | null> {
-  return fetchStructureRowBySlug(slug, { indexableOnly: true });
+const getCachedStructureRowBySlug = unstable_cache(
+  async (slug: string, indexableOnly: boolean) =>
+    fetchStructureRowBySlugUncached(slug, { indexableOnly }),
+  ["structure-seo-record-v1"],
+  { revalidate: STRUCTURE_RECORD_REVALIDATE_SECONDS },
+);
+
+async function fetchStructureRowBySlug(
+  slug: string,
+  options?: { indexableOnly?: boolean },
+): Promise<StructureSeoRecord | null> {
+  const indexableOnly = options?.indexableOnly ?? false;
+  return getCachedStructureRowBySlug(slug, indexableOnly);
 }
 
+/** Indexable structures only — used for live SEO pages and sitemap. */
+export const fetchStructureBySlug = cache(async (slug: string): Promise<StructureSeoRecord | null> =>
+  fetchStructureRowBySlug(slug, { indexableOnly: true }),
+);
+
 /** Any structure with this slug, including de-indexed rows (for redirects). */
-export async function fetchStructureBySlugAny(slug: string): Promise<StructureSeoRecord | null> {
-  return fetchStructureRowBySlug(slug, { indexableOnly: false });
-}
+export const fetchStructureBySlugAny = cache(async (slug: string): Promise<StructureSeoRecord | null> =>
+  fetchStructureRowBySlug(slug, { indexableOnly: false }),
+);
 
 export function buildStructureTravelRequestHref(
   record: Pick<StructureSeoRecord, "id" | "cityName" | "onboardingId" | "hotelAccountId">,
@@ -163,9 +185,9 @@ async function resolveSlugRowByUuid(
   });
 }
 
-export async function resolveSlugByUuid(identifier: string): Promise<string | null> {
-  return resolveSlugRowByUuid(identifier, { indexableOnly: true });
-}
+export const resolveSlugByUuid = cache(async (identifier: string): Promise<string | null> =>
+  resolveSlugRowByUuid(identifier, { indexableOnly: true }),
+);
 
 export async function resolveSlugByUuidAny(identifier: string): Promise<string | null> {
   return resolveSlugRowByUuid(identifier, { indexableOnly: false });

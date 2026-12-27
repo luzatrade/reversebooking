@@ -20,7 +20,8 @@ import { buildHomepageSeoCopy } from "@/lib/seo/homepage-metadata";
 import { fetchLlmsCatalogStats } from "@/lib/seo/llms-stats";
 import { fetchShowcaseHomeInitialData } from "@/lib/showcase/homeData";
 
-export const dynamic = "force-dynamic";
+/** Showcase counts/offerte possono essere leggermente in ritardo; evita SSR dinamico su ogni hit. */
+export const revalidate = 600;
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getServerTranslations();
