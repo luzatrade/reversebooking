@@ -4,6 +4,7 @@ import { StructureJsonLd } from "@/components/seo/StructureJsonLd";
 import { StructureSeoPage } from "@/components/seo/StructureSeoPage";
 import { getServerLocale } from "@/lib/i18n/get-translations";
 import { destinationPublicPath, structurePublicPath } from "@/lib/i18n/routing";
+import { resolveHubSlugForOrphanStructureSlug } from "@/lib/seo/dead-structure-hub-redirect";
 import { resolveStructureSlugAlias } from "@/lib/seo/structure-slug-aliases";
 import {
   fetchStructureBySlug,
@@ -62,7 +63,11 @@ export default async function Page({ params }: PageProps) {
     }
   }
 
-  if (!record) notFound();
+  if (!record) {
+    const hubSlug = await resolveHubSlugForOrphanStructureSlug(id);
+    if (hubSlug) permanentRedirect(destinationPublicPath(hubSlug, locale));
+    notFound();
+  }
 
   return (
     <>
