@@ -33,6 +33,15 @@ npm run booking-first:batch -- --file data/booking-first/manual-user-2026-12-14.
 | `lib/affiliate/booking-hotel-url-by-slug.ts` | URL property per slug |
 | `lib/affiliate/cj-minted-deep-link-by-slug.ts` | **CTA commissioni** (1 API CJ per slug) |
 
+## Prova Apify + CJ (catalogo esistente)
+
+Dopo scrape Apify (`automation_craft/booking-scraper`), dataset es. `apify-roma-4star-proof-2026-12-30.json`:
+
+```bash
+npm run booking-first:apify-proof -- --file data/booking-first/apify-roma-4star-proof-2026-12-30.json --live
+node scripts/verify-booking-first-dataset.mjs --file data/booking-first/apify-roma-4star-proof-2026-12-30.json
+```
+
 ## Regole che non si saltano
 
 1. **Mai** `import-urban-hotels.mjs --skip-cj-deep-link` su batch utente.
