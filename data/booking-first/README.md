@@ -33,6 +33,22 @@ npm run booking-first:batch -- --file data/booking-first/manual-user-2026-12-14.
 | `lib/affiliate/booking-hotel-url-by-slug.ts` | URL property per slug |
 | `lib/affiliate/cj-minted-deep-link-by-slug.ts` | **CTA commissioni** (1 API CJ per slug) |
 
+## Discovery Roma (Apify search + anti-doppioni)
+
+1. Run Apify `automation_craft/booking-scraper` con `search: ["Roma"]` (vedi run id nel JSON).
+2. Dedupe vs `BOOKING_HOTEL_URL_BY_SLUG` (alias `.html` / `.it.html`):
+
+```bash
+npm run booking-first:apify-dedupe -- \
+  --file /path/apify-raw.json \
+  --city Roma \
+  --run-id <RUN_ID> \
+  --dataset-id <DATASET_ID> \
+  --out data/booking-first/apify-roma-discovery-YYYY-MM-DD.json
+```
+
+Output: `stats`, array `hotels` (solo **nuovi**), `already_catalog` (match URL mappa).
+
 ## Prova Apify + CJ (catalogo esistente)
 
 Dopo scrape Apify (`automation_craft/booking-scraper`), dataset es. `apify-roma-4star-proof-2026-12-30.json`:

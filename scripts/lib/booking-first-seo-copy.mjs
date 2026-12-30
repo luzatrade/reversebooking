@@ -22,6 +22,10 @@ const DEST_CONTEXT_IT = {
     "sulla costa dello Stretto presso Villa San Giovanni, tra porto, traghettamento e le rive dell'Aspromonte: comodo per Messina e le Calabrie costiere",
   Phuket:
     "a Patong e sulla costa di Phuket, tra spiagge dell'Andamman, vie del resort e collegamenti verso il centro dell'isola: base per mare, immersioni e vita serale a Patong",
+  Roma:
+    "nel cuore di Roma, tra Colosseo, Termini e i quartieri storici del centro: base comoda per musei, passeggiate e collegamenti metro",
+  Rome:
+    "in central Rome between the Colosseum, Termini station and historic districts, handy for museums, walks and metro links",
 };
 
 const DEST_CONTEXT_EN = {
@@ -43,6 +47,10 @@ const DEST_CONTEXT_EN = {
     "on the Strait coast at Villa San Giovanni near the ferry port and Aspromonte slopes, practical for Sicily crossings and coastal Calabria",
   Phuket:
     "on Phuket's Patong coast along Andaman beaches, resort streets and links toward the island centre, suited to beach stays, diving and Patong nightlife",
+  Roma:
+    "in central Rome between the Colosseum, Termini and historic centre quarters, suited to museum visits, walks and metro access",
+  Rome:
+    "in central Rome between the Colosseum, Termini station and historic districts, handy for museums, walks and metro links",
 };
 
 function words(t) {
