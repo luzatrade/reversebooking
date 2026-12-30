@@ -32,6 +32,7 @@
     "import:campiglio-batch2": "node scripts/import-campiglio-hotels.mjs --file data/madonna-di-campiglio-hotels-batch2.json",
     "import:campiglio": "node scripts/import-campiglio-hotels.mjs",
     "booking-first:batch": "node scripts/run-booking-first-user-batch.mjs",
+    "booking-first:apify-proof": "node scripts/apify-booking-first-proof.mjs",
     "booking-first:urls-to-dataset": "node scripts/booking-urls-to-dataset.mjs",
     "photos:main-only-miami": "node scripts/enforce-google-main-photo-only.mjs --miami",
     "photos:main-only-us-pilot": "node scripts/enforce-google-main-photo-only.mjs --us-pilot",

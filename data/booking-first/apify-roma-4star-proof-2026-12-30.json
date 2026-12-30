@@ -1,0 +1,59 @@
+{
+  "label": "apify-roma-4star-proof",
+  "city": "Roma",
+  "apify_actor": "automation_craft/booking-scraper",
+  "generated_at": "2026-12-30T20:56:00.000Z",
+  "hotels": [
+    {
+      "slug": "river-palace-hotel-roma",
+      "name": "River Palace Hotel",
+      "city": "Roma",
+      "stars_apify": 4,
+      "booking_com_url": "https://www.booking.com/hotel/it/riverpalacehotel.it.html",
+      "address": "Via Flaminia 33, Villa Borghese/Parioli, 00196 Roma, Italia",
+      "latitude": 41.9133427259194,
+      "longitude": 12.4751546233892,
+      "description": "Sito a pochi passi dal parco di Villa Borghese, il River Palace Hotel propone interni eleganti e mobili d'epoca. A disposizione la connessione internet gratuita e camere dotate di aria condizionata e di TV satellitare.",
+      "photo_urls": [
+        "https://cf.bstatic.com/xdata/images/hotel/square600/320348453.jpg?k=993286d620749025daaadc1c442074f9712232d5b0a694c19ed6a25b1471a966&o="
+      ],
+      "apify_run_id": "ytW3usctacDa9arQm",
+      "imported": true,
+      "cj_sid": "river-palace-hotel-roma"
+    },
+    {
+      "slug": "unahotels-deco-roma",
+      "name": "UNA Hotels Decò Roma",
+      "city": "Roma",
+      "stars_apify": 4,
+      "booking_com_url": "https://www.booking.com/hotel/it/una-roma.it.html",
+      "address": "Via Giovanni Amendola 57, Stazione Termini, 00185 Roma, Italia",
+      "latitude": 41.8999117921799,
+      "longitude": 12.4997982381592,
+      "description": "Situato a soli 100 metri dalla stazione ferroviaria Termini, l’UNA Hotels Decò Roma offre un arredamento contemporaneo, interni luminosi, un garage privato e camere climatizzate con pavimenti in legno.",
+      "photo_urls": [
+        "https://cf.bstatic.com/xdata/images/hotel/square600/173392837.jpg?k=a207ffdb9ae64d850c3293dc64ad54170809f3c809e4f71777d348f0db83ae06&o="
+      ],
+      "apify_run_id": "ytW3usctacDa9arQm",
+      "imported": true,
+      "cj_sid": "unahotels-deco-roma"
+    },
+    {
+      "slug": "bettoja-hotel-massimo-d-azeglio-roma",
+      "name": "Bettoja Hotel Massimo d'Azeglio",
+      "city": "Roma",
+      "stars_apify": 4,
+      "booking_com_url": "https://www.booking.com/hotel/it/hotelmassimodazeglioroma.it.html",
+      "address": "Via Cavour 18, Stazione Termini, 00184 Roma, Italia",
+      "latitude": 41.8999093521196,
+      "longitude": 12.4993354082108,
+      "description": "Ospitato in un edificio elegante risalente al 1875, il Bettoja Hotel Massimo d’Azeglio dista soli 100 metri dalla Stazione Ferroviaria di Roma Termini e 15 minuti a piedi dal Colosseo.",
+      "photo_urls": [
+        "https://cf.bstatic.com/xdata/images/hotel/square600/210474005.jpg?k=0d68ca40194c0d822d9ed7797ea232cb400194b8741daddb9ae7fab81391818b&o="
+      ],
+      "apify_run_id": "tM4KCZb7omQbFhu4T",
+      "imported": true,
+      "cj_sid": "bettoja-hotel-massimo-d-azeglio-roma"
+    }
+  ]
+}
