@@ -83,6 +83,11 @@ const RECOMMENDED = [
     why: "PID sito HotelsDrop su CJ — linkCode(pid) → clickUrl affiliato",
     optional: true,
   },
+  {
+    key: "APIFY_API_TOKEN",
+    why: "Ricerca prezzi Booking/Expedia (home Confronta i prezzi → /api/stay-search/compare)",
+    optional: true,
+  },
 ];
 
 function hasKey(key) {

@@ -32,7 +32,7 @@ function dayAfterInputValue(value: string) {
   return addDaysInputValue(value, 1);
 }
 
-const STAY_SEARCH_INTERNAL_PATH = "/ricerca-soggiorno";
+/** Risultati sulla home (`compare=1`); `/ricerca-soggiorno` resta alias con gli stessi parametri. */
 
 type HomeStaySearchFieldsProps = {
   locale: Locale;
@@ -167,6 +167,7 @@ export function HomeStaySearchFields({
 
   const searchQuery = useMemo(() => {
     const params = new URLSearchParams();
+    params.set("compare", "1");
     if (cityId) params.set("city_id", cityId);
     if (cityName.trim()) params.set("city", cityName.trim());
     params.set("checkIn", checkIn);
@@ -182,7 +183,7 @@ export function HomeStaySearchFields({
     onStayQueryChange?.(searchQuery);
   }, [onStayQueryChange, searchQuery]);
 
-  const searchHref = `${localizedPath(locale, STAY_SEARCH_INTERNAL_PATH)}?${searchQuery.toString()}`;
+  const searchHref = `${localizedPath(locale, "/")}?${searchQuery.toString()}#confronto-prezzi-soggiorno`;
 
   return (
     <div className="flex flex-col gap-2.5 sm:gap-3">

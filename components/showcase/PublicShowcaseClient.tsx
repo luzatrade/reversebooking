@@ -26,6 +26,7 @@ import { TravelPartnerHomeCtas } from "@/components/partners/TravelPartnerHomeCt
 import { DaytripHomeBanner } from "@/components/partners/DaytripHomeBanner";
 import { ExpediaPromoHomeBanner } from "@/components/partners/ExpediaPromoHomeBanner";
 import { HomeStaySearchFields } from "@/components/showcase/HomeStaySearchFields";
+import { HomeStayCompareResults } from "@/components/showcase/HomeStayCompareResults";
 import { BookingPartnerCta } from "@/components/affiliate/BookingPartnerCta";
 import { getCjBookingAffiliateHrefForStructureSlug } from "@/lib/affiliate/cj-booking";
 import { defaultDestinationCities } from "@/data/defaultDestinationCities";
@@ -909,6 +910,7 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
               disabled={!hasSelectedCity}
               onStayQueryChange={setStaySearchQuery}
             />
+            <HomeStayCompareResults />
             <Link
               href={createRequestHref}
               className="w-full rounded-full border-2 border-[#0f4c81] bg-white px-4 py-2.5 text-center text-sm font-bold text-[#0f4c81] transition hover:bg-[#0f4c81]/5"
