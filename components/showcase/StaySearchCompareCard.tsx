@@ -76,6 +76,10 @@ export function StaySearchCompareCard({ item }: Props) {
                 </p>
               ) : null}
             </div>
+          ) : item.booking ? (
+            <p className="rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2 text-center text-[11px] leading-snug text-zinc-600">
+              {copy.expediaUnavailableForProperty}
+            </p>
           ) : null}
         </div>
       </div>

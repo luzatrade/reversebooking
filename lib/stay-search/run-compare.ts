@@ -2,6 +2,10 @@ import { createCjDeepLinkForCleanBookingPropertyUrl } from "@/lib/affiliate/cj-b
 import { createCjDeepLinkForCleanExpediaPropertyUrl } from "@/lib/affiliate/cj-expedia";
 import { hotelNamesMatch, normalizeHotelNameForMatch } from "@/lib/stay-search/normalize-hotel-name";
 import { fetchStaySearchApifyProperties } from "@/lib/stay-search/apify";
+import {
+  expediaPropertyMatchesSearchCity,
+  expediaPropertyUrlWithStay,
+} from "@/lib/stay-search/expedia-property-url";
 import type {
   StaySearchCompareItem,
   StaySearchCompareResponse,
@@ -44,7 +48,7 @@ function cheapestSide(
 export async function runStaySearchCompare(
   query: StaySearchQuery,
 ): Promise<StaySearchCompareResponse> {
-  const { booking, expedia, runIds } = await fetchStaySearchApifyProperties({
+  const { booking, expedia: expediaRaw, runIds } = await fetchStaySearchApifyProperties({
     city: query.city,
     countryHint: countryHintFromCityId(query.cityId),
     checkIn: query.checkIn,
@@ -54,6 +58,10 @@ export async function runStaySearchCompare(
     childrenAges: query.childrenAges,
     maxItems: 40,
   });
+
+  const expedia = expediaRaw.filter((row) =>
+    expediaPropertyMatchesSearchCity(row.url, query.city, row.distanceFromSearchKm),
+  );
 
   const slots: MergeSlot[] = [];
 
@@ -121,10 +129,10 @@ export async function runStaySearchCompare(
       };
     }
     if (slot.expedia) {
-      const affiliateHref = await createCjDeepLinkForCleanExpediaPropertyUrl(
-        slot.expedia.propertyUrl,
-        { sid },
-      );
+      const destinationUrl = expediaPropertyUrlWithStay(slot.expedia.propertyUrl, query);
+      const affiliateHref = await createCjDeepLinkForCleanExpediaPropertyUrl(destinationUrl, {
+        sid,
+      });
       expediaOffer = {
         priceEur: slot.expedia.priceEur,
         propertyUrl: slot.expedia.propertyUrl,
@@ -150,6 +158,7 @@ export async function runStaySearchCompare(
     meta: {
       bookingCount: booking.length,
       expediaCount: expedia.length,
+      expediaRowsBeforeCityFilter: expediaRaw.length,
       mergedCount: items.length,
       apifyBookingRunId: runIds.booking,
       apifyExpediaRunId: runIds.expedia,

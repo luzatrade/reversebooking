@@ -31,6 +31,7 @@ export type StaySearchCompareResponse = {
   meta: {
     bookingCount: number;
     expediaCount: number;
+    expediaRowsBeforeCityFilter?: number;
     mergedCount: number;
     apifyBookingRunId?: string;
     apifyExpediaRunId?: string;
