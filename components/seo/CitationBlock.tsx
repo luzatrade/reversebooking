@@ -18,9 +18,17 @@ type Props = {
   stats?: LlmsCatalogStats | null;
   /** Mostra data ultimo aggiornamento entity copy. */
   showLastUpdated?: boolean;
+  /** Nasconde l’intestazione «Su HotelsDrop» (es. accordion con CTA nel summary). */
+  hideLabel?: boolean;
 };
 
-export function CitationBlock({ locale, compact = false, stats = null, showLastUpdated = false }: Props) {
+export function CitationBlock({
+  locale,
+  compact = false,
+  stats = null,
+  showLastUpdated = false,
+  hideLabel = false,
+}: Props) {
   const ui = uiLocale(locale);
   const text = getAeoOneLineAnswer(locale);
   const booking = getAeoBookingPartnerText(locale);
@@ -38,20 +46,26 @@ export function CitationBlock({ locale, compact = false, stats = null, showLastU
           : "mt-8 rounded-2xl border border-[#0f4c81]/20 bg-[#e8f0f8]/60 p-5 sm:p-6"
       }
     >
+      {hideLabel ? null : (
+        <p
+          className={
+            compact
+              ? "text-[10px] font-semibold uppercase tracking-wide text-[#0f4c81] sm:text-[11px]"
+              : "text-sm font-medium uppercase tracking-wide text-[#0f4c81] sm:text-xs"
+          }
+        >
+          {ui === "en" ? "About HotelsDrop" : "Su HotelsDrop"}
+        </p>
+      )}
       <p
         className={
           compact
-            ? "text-[10px] font-semibold uppercase tracking-wide text-[#0f4c81] sm:text-[11px]"
-            : "text-sm font-medium uppercase tracking-wide text-[#0f4c81] sm:text-xs"
-        }
-      >
-        {ui === "en" ? "About HotelsDrop" : "Su HotelsDrop"}
-      </p>
-      <p
-        className={
-          compact
-            ? "mt-1.5 text-xs leading-snug text-zinc-700 sm:text-[13px] sm:leading-5"
-            : "mt-3 text-base leading-relaxed text-zinc-800 sm:text-lg sm:leading-8"
+            ? hideLabel
+              ? "text-xs leading-snug text-zinc-700 sm:text-[13px] sm:leading-5"
+              : "mt-1.5 text-xs leading-snug text-zinc-700 sm:text-[13px] sm:leading-5"
+            : hideLabel
+              ? "text-base leading-relaxed text-zinc-800 sm:text-lg sm:leading-8"
+              : "mt-3 text-base leading-relaxed text-zinc-800 sm:text-lg sm:leading-8"
         }
       >
         {text}
