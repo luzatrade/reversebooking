@@ -5,8 +5,13 @@ import { Building2, MapPin, Search } from "lucide-react";
 import { useLanguage } from "@/components/i18n/LanguageProvider";
 import type { CatalogStructureHit } from "@/lib/catalog/searchStructures";
 import { majorWorldCities, type WorldCity } from "@/lib/constants/world-cities";
-import { cityFromInput, createWorldCity, findCityById } from "@/lib/constants/world-city-helpers";
-import { resolveCanonicalCityId } from "@/lib/constants/world-city-helpers";
+import {
+  cityFromInput,
+  createWorldCity,
+  findCityById,
+  resolveCanonicalCityId,
+  worldCityForLocale,
+} from "@/lib/constants/world-city-helpers";
 
 type CityAutocompleteProps = {
   value: WorldCity;
@@ -115,7 +120,7 @@ export function CityAutocomplete({
   includeCatalogStructures = false,
   onPickStructure,
 }: CityAutocompleteProps) {
-  const { t } = useLanguage();
+  const { locale, t } = useLanguage();
   const resolvedLabel = label ?? t.common.destination;
   const resolvedPlaceholder = placeholder ?? t.location.cityPlaceholder;
   const defaultCountryCode = restrictCountryCode || value.country_code || "IT";
@@ -239,7 +244,7 @@ export function CityAutocomplete({
   const suggestions = uniqueSuggestions([...localSuggestions, ...remoteSuggestions]).slice(0, 8);
 
   function selectCity(city: Suggestion) {
-    const resolved = normalizeCitySelection(city);
+    const resolved = worldCityForLocale(normalizeCitySelection(city), locale);
     setQuery(resolved.label);
     setOpen(false);
     onChange(resolved);
@@ -273,12 +278,29 @@ export function CityAutocomplete({
       return;
     }
 
-    const exactCity = suggestions.find(
-      (city) => normalizeText(city.city_name) === normalizeText(text) || normalizeText(city.label) === normalizeText(text),
-    );
+    const currentSelection = worldCityForLocale(normalizeCitySelection(value), locale);
+    if (value.city_id && normalizeText(query) === normalizeText(currentSelection.label)) {
+      return;
+    }
+
+    const exactCity =
+      suggestions.find((city) => {
+        const localized = worldCityForLocale(city, locale);
+        return (
+          normalizeText(city.city_name) === normalizeText(text) ||
+          normalizeText(city.label) === normalizeText(text) ||
+          normalizeText(localized.label) === normalizeText(text) ||
+          normalizeText(localized.city_name) === normalizeText(text)
+        );
+      }) ??
+      majorWorldCities.find((city) => {
+        const localized = worldCityForLocale(normalizeCitySelection(city), locale);
+        return normalizeText(localized.label) === normalizeText(text);
+      });
     if (exactCity) {
-      setQuery(exactCity.label);
-      onChange(exactCity);
+      const resolved = worldCityForLocale(normalizeCitySelection(exactCity), locale);
+      setQuery(resolved.label);
+      onChange(resolved);
       return;
     }
 
@@ -292,7 +314,7 @@ export function CityAutocomplete({
       }
     }
 
-    const manualCity = cityFromInput(defaultCountryCode, text);
+    const manualCity = worldCityForLocale(normalizeCitySelection(cityFromInput(defaultCountryCode, text)), locale);
     setQuery(manualCity.label);
     onChange(manualCity);
   }
@@ -339,7 +361,9 @@ export function CityAutocomplete({
               <p className="px-4 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-wide text-zinc-500">
                 {t.location.catalogCities}
               </p>
-              {suggestions.map((city) => (
+              {suggestions.map((city) => {
+                const display = worldCityForLocale(city, locale);
+                return (
                 <button
                   key={`${city.source}-${city.city_id}`}
                   type="button"
@@ -350,11 +374,12 @@ export function CityAutocomplete({
                 >
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#4285F4]" />
                   <span>
-                    <span className="block text-sm font-semibold text-zinc-950">{city.city_name}</span>
+                    <span className="block text-sm font-semibold text-zinc-950">{display.city_name}</span>
                     <span className="block text-xs font-medium text-zinc-600">{city.country_name}</span>
                   </span>
                 </button>
-              ))}
+                );
+              })}
             </>
           ) : null}
           {hasStructureResults ? (

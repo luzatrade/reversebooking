@@ -25,6 +25,7 @@ import { BookingPromoHomeBanner } from "@/components/partners/BookingPromoHomeBa
 import { TravelPartnerHomeCtas } from "@/components/partners/TravelPartnerHomeCtas";
 import { DaytripHomeBanner } from "@/components/partners/DaytripHomeBanner";
 import { ExpediaPromoHomeBanner } from "@/components/partners/ExpediaPromoHomeBanner";
+import { HomeStaySearchFields } from "@/components/showcase/HomeStaySearchFields";
 import { BookingPartnerCta } from "@/components/affiliate/BookingPartnerCta";
 import { getCjBookingAffiliateHrefForStructureSlug } from "@/lib/affiliate/cj-booking";
 import { defaultDestinationCities } from "@/data/defaultDestinationCities";
@@ -253,8 +254,14 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
   const mapHotelId = searchParams.get("map_hotel")?.trim() || null;
 
   const hasSelectedCity = Boolean(selectedCity.city_name.trim());
+  const [staySearchQuery, setStaySearchQuery] = useState<URLSearchParams>(() => new URLSearchParams());
   const createRequestBase = hasSelectedCity ? `/inserzionista/crea-annuncio?city_id=${encodeURIComponent(selectedCity.city_id)}&city=${encodeURIComponent(selectedCity.city_name)}` : "/inserzionista/crea-annuncio";
-  const createRequestHref = createRequestBase;
+  const createRequestHref = useMemo(() => {
+    const stay = staySearchQuery.toString();
+    if (!stay) return createRequestBase;
+    const join = createRequestBase.includes("?") ? "&" : "?";
+    return `${createRequestBase}${join}${stay}`;
+  }, [createRequestBase, staySearchQuery]);
   const selectedCityLabel = (() => {
     const popular = POPULAR_DESTINATION_CITIES.find((city) => city.cityId === selectedCity.city_id);
     if (popular) return locale === "en" ? popular.displayNameEn : popular.displayName;
@@ -882,7 +889,7 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
 
       <div className="hd-home-bento relative z-10 mx-auto flex max-w-7xl flex-col gap-3 px-4 pb-2 sm:gap-4 sm:px-6 lg:px-8">
         <TravelPartnerHomeCtas />
-        <section className="hd-bento-card hd-bento-search p-3 sm:p-4">
+        <section className="hd-bento-card hd-bento-search overflow-visible p-3 sm:p-4">
           <div className="flex flex-col gap-2.5 sm:gap-3">
             <CityAutocomplete
               value={selectedCity}
@@ -895,7 +902,17 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
               onPickStructure={handlePickStructure}
             />
             {afterSearch ? <div className="mt-1">{afterSearch}</div> : null}
-            <Link href={createRequestHref} className="hd-cta-orange hd-cta-drop-main w-full text-center">
+            <HomeStaySearchFields
+              locale={locale}
+              cityId={selectedCity.city_id}
+              cityName={selectedCity.city_name}
+              disabled={!hasSelectedCity}
+              onStayQueryChange={setStaySearchQuery}
+            />
+            <Link
+              href={createRequestHref}
+              className="w-full rounded-full border-2 border-[#0f4c81] bg-white px-4 py-2.5 text-center text-sm font-bold text-[#0f4c81] transition hover:bg-[#0f4c81]/5"
+            >
               {t.showcase.dropYourRequest}
             </Link>
             {hasSelectedCity ? (
