@@ -90,7 +90,9 @@ export type BookingApifyProperty = {
   photoUrl: string | null;
 };
 
-export type ExpediaApifyProperty = BookingApifyProperty;
+export type ExpediaApifyProperty = BookingApifyProperty & {
+  distanceFromSearchKm: number | null;
+};
 
 function cleanBookingUrl(raw: string): string {
   const u = new URL(raw);
@@ -154,12 +156,15 @@ export function parseExpediaApifyRows(rows: unknown[]): ExpediaApifyProperty[] {
     if (total == null || !Number.isFinite(total)) continue;
     const photo = typeof r.photo === "string" ? r.photo : null;
     const stars = typeof r.starRating === "number" ? r.starRating : null;
+    const distanceFromSearchKm =
+      typeof r.distanceFromSearchKm === "number" ? r.distanceFromSearchKm : null;
     out.push({
       name,
       url: cleanExpediaUrl(url),
       priceEur: Math.round(total * 100) / 100,
       stars,
       photoUrl: photo,
+      distanceFromSearchKm,
     });
   }
   return out;

@@ -2,6 +2,14 @@ import { createCjDeepLinkForCleanBookingPropertyUrl } from "@/lib/affiliate/cj-b
 import { createCjDeepLinkForCleanExpediaPropertyUrl } from "@/lib/affiliate/cj-expedia";
 import { hotelNamesMatch, normalizeHotelNameForMatch } from "@/lib/stay-search/normalize-hotel-name";
 import { fetchStaySearchApifyProperties } from "@/lib/stay-search/apify";
+import {
+  expediaPropertyMatchesSearchCity,
+  expediaPropertyUrlWithStay,
+} from "@/lib/stay-search/expedia-property-url";
+import {
+  validateBookingPropertyUrlForMint,
+  validateExpediaPropertyUrlForMint,
+} from "@/lib/stay-search/validate-property-url-for-mint";
 import type {
   StaySearchCompareItem,
   StaySearchCompareResponse,
@@ -44,7 +52,7 @@ function cheapestSide(
 export async function runStaySearchCompare(
   query: StaySearchQuery,
 ): Promise<StaySearchCompareResponse> {
-  const { booking, expedia, runIds } = await fetchStaySearchApifyProperties({
+  const { booking, expedia: expediaRaw, runIds } = await fetchStaySearchApifyProperties({
     city: query.city,
     countryHint: countryHintFromCityId(query.cityId),
     checkIn: query.checkIn,
@@ -54,6 +62,10 @@ export async function runStaySearchCompare(
     childrenAges: query.childrenAges,
     maxItems: 40,
   });
+
+  const expedia = expediaRaw.filter((row) =>
+    expediaPropertyMatchesSearchCity(row.url, query.city, row.distanceFromSearchKm),
+  );
 
   const slots: MergeSlot[] = [];
 
@@ -104,16 +116,23 @@ export async function runStaySearchCompare(
   });
 
   const items: StaySearchCompareItem[] = [];
+  let mintRejectedBooking = 0;
+  let mintRejectedExpedia = 0;
   for (const slot of slots) {
     const sid = sidForHotel(slot.name);
     let bookingOffer: StaySearchCompareItem["booking"] = null;
     let expediaOffer: StaySearchCompareItem["expedia"] = null;
 
     if (slot.booking) {
-      const affiliateHref = await createCjDeepLinkForCleanBookingPropertyUrl(
-        slot.booking.propertyUrl,
-        { sid },
-      );
+      const bookingMint = validateBookingPropertyUrlForMint(slot.booking.propertyUrl);
+      let affiliateHref: string | null = null;
+      if (bookingMint.ok) {
+        affiliateHref = await createCjDeepLinkForCleanBookingPropertyUrl(bookingMint.cleanUrl, {
+          sid,
+        });
+      } else {
+        mintRejectedBooking += 1;
+      }
       bookingOffer = {
         priceEur: slot.booking.priceEur,
         propertyUrl: slot.booking.propertyUrl,
@@ -121,10 +140,16 @@ export async function runStaySearchCompare(
       };
     }
     if (slot.expedia) {
-      const affiliateHref = await createCjDeepLinkForCleanExpediaPropertyUrl(
-        slot.expedia.propertyUrl,
-        { sid },
-      );
+      const expediaMint = validateExpediaPropertyUrlForMint(slot.expedia.propertyUrl);
+      let affiliateHref: string | null = null;
+      if (expediaMint.ok) {
+        const destinationUrl = expediaPropertyUrlWithStay(expediaMint.cleanUrl, query);
+        affiliateHref = await createCjDeepLinkForCleanExpediaPropertyUrl(destinationUrl, {
+          sid,
+        });
+      } else {
+        mintRejectedExpedia += 1;
+      }
       expediaOffer = {
         priceEur: slot.expedia.priceEur,
         propertyUrl: slot.expedia.propertyUrl,
@@ -150,9 +175,12 @@ export async function runStaySearchCompare(
     meta: {
       bookingCount: booking.length,
       expediaCount: expedia.length,
+      expediaRowsBeforeCityFilter: expediaRaw.length,
       mergedCount: items.length,
       apifyBookingRunId: runIds.booking,
       apifyExpediaRunId: runIds.expedia,
+      mintRejectedBooking,
+      mintRejectedExpedia,
     },
   };
 }

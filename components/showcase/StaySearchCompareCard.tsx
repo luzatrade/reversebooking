@@ -55,7 +55,17 @@ export function StaySearchCompareCard({ item }: Props) {
         <div className="mt-auto space-y-2">
           {item.booking ? (
             <div className="space-y-1">
-              <BookingPartnerCta href={item.booking.affiliateHref} locale={locale} variant="card" />
+              {item.booking.affiliateHref ? (
+                <BookingPartnerCta
+                  href={item.booking.affiliateHref}
+                  locale={locale}
+                  variant="card"
+                />
+              ) : (
+                <p className="rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-center text-[11px] leading-snug text-amber-900">
+                  {copy.affiliateLinkUnavailable}
+                </p>
+              )}
               {bookingPrice ? (
                 <p className="text-center text-[11px] font-semibold text-zinc-600">
                   {formatMessage(copy.channelTotalLine, { price: bookingPrice })}
@@ -65,17 +75,27 @@ export function StaySearchCompareCard({ item }: Props) {
           ) : null}
           {item.expedia ? (
             <div className="space-y-1">
-              <ExpediaPartnerCta
-                href={item.expedia.affiliateHref}
-                locale={locale}
-                priceLabel={expediaPrice ?? undefined}
-              />
+              {item.expedia.affiliateHref ? (
+                <ExpediaPartnerCta
+                  href={item.expedia.affiliateHref}
+                  locale={locale}
+                  priceLabel={expediaPrice ?? undefined}
+                />
+              ) : (
+                <p className="rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-center text-[11px] leading-snug text-amber-900">
+                  {copy.affiliateLinkUnavailable}
+                </p>
+              )}
               {expediaPrice && !item.booking ? (
                 <p className="text-center text-[11px] font-semibold text-zinc-600">
                   {formatMessage(copy.channelTotalLine, { price: expediaPrice })}
                 </p>
               ) : null}
             </div>
+          ) : item.booking ? (
+            <p className="rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2 text-center text-[11px] leading-snug text-zinc-600">
+              {copy.expediaUnavailableForProperty}
+            </p>
           ) : null}
         </div>
       </div>

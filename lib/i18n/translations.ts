@@ -334,6 +334,10 @@ export const translations = {
         channelTotalLine: "Totale soggiorno: {price}",
         bestPriceBookingBadge: "Miglior su Booking",
         bestPriceExpediaBadge: "Miglior su Expedia",
+        expediaUnavailableForProperty:
+          "Su Expedia non compare in ricerca per queste date: usa Booking o cambia date.",
+        affiliateLinkUnavailable:
+          "Link partner non disponibile per questa scheda: prezzo indicativo senza redirect affiliato.",
       },
       createRequest: "Crea richiesta",
       dropYourRequest: "Crea la tua richiesta",
@@ -1824,6 +1828,10 @@ export const translations = {
         channelTotalLine: "Stay total: {price}",
         bestPriceBookingBadge: "Best on Booking",
         bestPriceExpediaBadge: "Best on Expedia",
+        expediaUnavailableForProperty:
+          "Not listed on Expedia for these dates — use Booking or try other dates.",
+        affiliateLinkUnavailable:
+          "Partner link unavailable for this listing — indicative price only.",
       },
       createRequest: "Create request",
       dropYourRequest: "Create your request",

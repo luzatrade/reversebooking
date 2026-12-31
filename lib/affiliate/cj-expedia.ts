@@ -98,13 +98,20 @@ export function cleanExpediaPropertyUrl(url: string): string {
   return parsed.toString();
 }
 
+/** URL destinazione CJ: mantiene query stay (chkin/chkout) se presenti. */
+function expediaDestinationForAffiliate(url: string): string {
+  const parsed = new URL(url.trim());
+  parsed.hash = "";
+  return parsed.toString();
+}
+
 export function buildCjExpediaDeepLink(
   expediaPropertyUrl: string,
   options?: { sid?: string; clickBase?: string },
 ): string {
   const base = (options?.clickBase ?? fallbackExpediaClickBase()).trim();
   const u = new URL(base);
-  u.searchParams.set("url", cleanExpediaPropertyUrl(expediaPropertyUrl));
+  u.searchParams.set("url", expediaDestinationForAffiliate(expediaPropertyUrl));
   const sid = options?.sid?.trim() || "expediahotelsdrop";
   u.searchParams.set("sid", sid);
   return u.toString();

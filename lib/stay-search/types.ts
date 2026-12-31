@@ -11,7 +11,8 @@ export type StaySearchQuery = {
 export type StaySearchChannelOffer = {
   priceEur: number;
   propertyUrl: string;
-  affiliateHref: string;
+  /** Null se l’URL property non supera il gate mint (nessun CTA affiliate). */
+  affiliateHref: string | null;
 };
 
 export type StaySearchCompareItem = {
@@ -31,9 +32,12 @@ export type StaySearchCompareResponse = {
   meta: {
     bookingCount: number;
     expediaCount: number;
+    expediaRowsBeforeCityFilter?: number;
     mergedCount: number;
     apifyBookingRunId?: string;
     apifyExpediaRunId?: string;
+    mintRejectedBooking?: number;
+    mintRejectedExpedia?: number;
   };
 };
 
