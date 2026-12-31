@@ -1,3 +1,5 @@
+import type { Locale } from "@/lib/i18n/translations";
+import { POPULAR_DESTINATION_CITIES } from "@/lib/seo/popular-destinations";
 import { majorWorldCities, type WorldCity } from "@/lib/constants/world-cities";
 
 export type WorldCountry = { country_code: string; country_name: string };
@@ -263,4 +265,26 @@ export function cityNameVariantsForCanonicalId(cityId: string): string[] {
   }
 
   return [...names];
+}
+
+/** Nome città e label coerenti con lingua UI (es. Roma su /it, Rome su /en). */
+export function worldCityForLocale(city: WorldCity, locale: Locale): WorldCity {
+  const canonicalId =
+    resolveCanonicalCityId({
+      cityName: city.city_name,
+      countryCode: city.country_code,
+      cityId: city.city_id,
+    }) ?? city.city_id;
+  if (!canonicalId) return city;
+
+  const popular = POPULAR_DESTINATION_CITIES.find((entry) => entry.cityId === canonicalId);
+  if (!popular) return city;
+
+  const cityName = locale === "en" ? popular.displayNameEn : popular.displayName;
+  return {
+    ...city,
+    city_id: canonicalId,
+    city_name: cityName,
+    label: city.country_name ? `${cityName}, ${city.country_name}` : cityName,
+  };
 }

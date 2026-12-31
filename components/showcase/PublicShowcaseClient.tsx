@@ -889,7 +889,7 @@ export function PublicShowcaseClient({ initialData = null, heroHeadings, afterHe
 
       <div className="hd-home-bento relative z-10 mx-auto flex max-w-7xl flex-col gap-3 px-4 pb-2 sm:gap-4 sm:px-6 lg:px-8">
         <TravelPartnerHomeCtas />
-        <section className="hd-bento-card hd-bento-search p-3 sm:p-4">
+        <section className="hd-bento-card hd-bento-search overflow-visible p-3 sm:p-4">
           <div className="flex flex-col gap-2.5 sm:gap-3">
             <CityAutocomplete
               value={selectedCity}

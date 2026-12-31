@@ -120,8 +120,17 @@ export function HomeStaySearchFields({
     function onPointerDown(event: MouseEvent) {
       if (!guestsRef.current?.contains(event.target as Node)) setGuestsOpen(false);
     }
-    if (guestsOpen) document.addEventListener("mousedown", onPointerDown);
-    return () => document.removeEventListener("mousedown", onPointerDown);
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") setGuestsOpen(false);
+    }
+    if (guestsOpen) {
+      document.addEventListener("mousedown", onPointerDown);
+      document.addEventListener("keydown", onKeyDown);
+    }
+    return () => {
+      document.removeEventListener("mousedown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
   }, [guestsOpen]);
 
   const guestsSummary = useMemo(() => {
@@ -194,7 +203,7 @@ export function HomeStaySearchFields({
         />
       </div>
 
-      <div className="relative" ref={guestsRef}>
+      <div className={`relative ${guestsOpen ? "z-[60]" : "z-0"}`} ref={guestsRef}>
         <label className="mb-1 block text-xs font-semibold leading-none text-zinc-600">{copy.guestsLabel}</label>
         <button
           type="button"
@@ -209,7 +218,10 @@ export function HomeStaySearchFields({
         {guestsOpen ? (
           <div
             id={panelId}
-            className="absolute left-0 right-0 z-30 mt-1 rounded-2xl border border-zinc-200 bg-white p-4 shadow-lg sm:left-auto sm:right-0 sm:w-[min(100vw-2rem,22rem)]"
+            role="dialog"
+            aria-modal="false"
+            aria-label={copy.guestsLabel}
+            className="absolute bottom-full left-0 right-0 z-[70] mb-2 max-h-[min(70vh,22rem)] overflow-y-auto rounded-2xl border border-zinc-200 bg-white p-4 shadow-xl sm:left-auto sm:right-0 sm:w-[min(100vw-2rem,22rem)]"
           >
             <Stepper label={copy.roomsLabel} value={rooms} min={1} max={8} onChange={setRooms} />
             <Stepper label={copy.adultsLabel} value={adults} min={1} max={30} onChange={setAdults} />
@@ -251,14 +263,19 @@ export function HomeStaySearchFields({
 
       <Link
         href={searchHref}
-        className={`hd-cta-orange hd-cta-drop-main w-full text-center ${disabled ? "pointer-events-none opacity-50" : ""}`}
+        className={
+          disabled
+            ? "flex min-h-[3rem] w-full cursor-not-allowed items-center justify-center rounded-full bg-zinc-300 text-center text-sm font-bold text-zinc-600 shadow-none hover:bg-zinc-300"
+            : "hd-cta-orange hd-cta-drop-main w-full text-center"
+        }
         aria-disabled={disabled}
+        title={disabled ? copy.selectCityHint : undefined}
         tabIndex={disabled ? -1 : undefined}
         onClick={(event) => {
           if (disabled) event.preventDefault();
         }}
       >
-        {copy.searchCta}
+        {copy.comparePricesCta}
       </Link>
       <p className="text-center text-[11px] leading-snug text-zinc-500">{copy.previewNote}</p>
     </div>
