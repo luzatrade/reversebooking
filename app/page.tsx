@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { HomeAdvertiserAlerts } from "@/components/showcase/HomeAdvertiserAlerts";
 import { HomeHotelAlerts } from "@/components/showcase/HomeHotelAlerts";
 import { PublicShowcaseClient } from "@/components/showcase/PublicShowcaseClient";
-import { CitationBlock } from "@/components/seo/CitationBlock";
+import { HomeHotelsDropCitationAccordion } from "@/components/seo/HomeHotelsDropCitationAccordion";
 import { HomeBottomSections } from "@/components/seo/HomeBottomSections";
 import { HomeComparisonSection } from "@/components/seo/HomeComparisonSection";
 import { HomeHeroHeadings } from "@/components/seo/HomeHeroHeadings";
@@ -78,7 +78,7 @@ export default async function HomePage() {
       <PublicShowcaseClient
         initialData={initialData}
         heroHeadings={<HomeHeroHeadings />}
-        afterSearch={<CitationBlock locale={locale} compact stats={catalogStats} />}
+        afterSearch={<HomeHotelsDropCitationAccordion locale={locale} stats={catalogStats} />}
       />
       <HomeMarketingSections />
       <HomeComparisonSection />
