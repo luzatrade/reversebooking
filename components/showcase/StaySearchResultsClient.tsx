@@ -9,7 +9,7 @@ import { StaySearchCompareCard } from "@/components/showcase/StaySearchCompareCa
 import type { StaySearchCompareError, StaySearchCompareResponse } from "@/lib/stay-search/types";
 
 const BROWSER_CACHE_KEY = "hd-stay-search-compare-v1";
-const BROWSER_CACHE_MS = 5 * 60 * 1000;
+const BROWSER_CACHE_MS = 6 * 60 * 60 * 1000;
 
 function readBrowserCompareCache(
   queryString: string,

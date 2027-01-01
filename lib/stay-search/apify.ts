@@ -2,7 +2,7 @@
  * Avvio sincrono actor Apify (Booking + Expedia) per ricerca soggiorno.
  * Richiede APIFY_API_TOKEN server-side (Vercel / Cloud Agent secrets).
  *
- * Cost control: `STAY_SEARCH_APIFY_CACHE_SECONDS` (default 1800), `STAY_SEARCH_APIFY_MAX_ITEMS` (default 28).
+ * Cost control: `STAY_SEARCH_APIFY_CACHE_SECONDS` (default 6h), `STAY_SEARCH_APIFY_MAX_ITEMS` (default 28).
  */
 
 import { unstable_cache } from "next/cache";
@@ -174,11 +174,14 @@ export function parseExpediaApifyRows(rows: unknown[]): ExpediaApifyProperty[] {
   return out;
 }
 
+/** 6 ore — stessa ricerca non riavvia gli actor Booking+Expedia prima di questo TTL. */
+export const STAY_SEARCH_APIFY_DEFAULT_CACHE_SECONDS = 6 * 60 * 60;
+
 export function staySearchApifyCacheSeconds(): number {
   const raw = process.env.STAY_SEARCH_APIFY_CACHE_SECONDS?.trim();
   if (raw === "0") return 0;
-  const n = Number(raw ?? 1800);
-  if (!Number.isFinite(n) || n < 0) return 1800;
+  const n = Number(raw ?? STAY_SEARCH_APIFY_DEFAULT_CACHE_SECONDS);
+  if (!Number.isFinite(n) || n < 0) return STAY_SEARCH_APIFY_DEFAULT_CACHE_SECONDS;
   return n;
 }
 

@@ -30,7 +30,7 @@ export async function GET(request: NextRequest) {
   try {
     const result = await runStaySearchCompare(query);
     const apifyTtl = staySearchApifyCacheSeconds();
-    const edgeTtl = apifyTtl > 0 ? Math.min(apifyTtl, 600) : 0;
+    const edgeTtl = apifyTtl > 0 ? apifyTtl : 0;
     return NextResponse.json(result, {
       headers:
         edgeTtl > 0
