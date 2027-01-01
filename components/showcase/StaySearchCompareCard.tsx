@@ -60,17 +60,20 @@ export function StaySearchCompareCard({ item }: Props) {
                   href={item.booking.affiliateHref}
                   locale={locale}
                   variant="card"
+                  priceLabel={bookingPrice ?? undefined}
                 />
               ) : (
-                <p className="rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-center text-[11px] leading-snug text-amber-900">
-                  {copy.affiliateLinkUnavailable}
-                </p>
+                <>
+                  <p className="rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-center text-[11px] leading-snug text-amber-900">
+                    {copy.affiliateLinkUnavailable}
+                  </p>
+                  {bookingPrice ? (
+                    <p className="text-center text-[11px] font-semibold text-zinc-600">
+                      {formatMessage(copy.channelTotalLine, { price: bookingPrice })}
+                    </p>
+                  ) : null}
+                </>
               )}
-              {bookingPrice ? (
-                <p className="text-center text-[11px] font-semibold text-zinc-600">
-                  {formatMessage(copy.channelTotalLine, { price: bookingPrice })}
-                </p>
-              ) : null}
             </div>
           ) : null}
           {item.expedia ? (
@@ -82,15 +85,17 @@ export function StaySearchCompareCard({ item }: Props) {
                   priceLabel={expediaPrice ?? undefined}
                 />
               ) : (
-                <p className="rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-center text-[11px] leading-snug text-amber-900">
-                  {copy.affiliateLinkUnavailable}
-                </p>
+                <>
+                  <p className="rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-center text-[11px] leading-snug text-amber-900">
+                    {copy.affiliateLinkUnavailable}
+                  </p>
+                  {expediaPrice ? (
+                    <p className="text-center text-[11px] font-semibold text-zinc-600">
+                      {formatMessage(copy.channelTotalLine, { price: expediaPrice })}
+                    </p>
+                  ) : null}
+                </>
               )}
-              {expediaPrice && !item.booking ? (
-                <p className="text-center text-[11px] font-semibold text-zinc-600">
-                  {formatMessage(copy.channelTotalLine, { price: expediaPrice })}
-                </p>
-              ) : null}
             </div>
           ) : item.booking ? (
             <p className="rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2 text-center text-[11px] leading-snug text-zinc-600">
