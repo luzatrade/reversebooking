@@ -28,7 +28,7 @@ Tipo: **Environment Variable** (runtime), scope repo `luzatrade/reversebooking`.
 | `GOOGLE_PLACES_API_KEY` | Import completi (foto, telefono, sito, coordinate) |
 | `GEMINI_API_KEY` | Generazione automatica descrizioni SEO (blocchi 35) |
 
-Opzionali: `GOOGLE_PLACES_PHOTOS_KEY`, `RESEND_API_KEY`, `CRON_SECRET`, `GEMINI_MODEL` (default `gemini-2.0-flash`).
+Opzionali: `GOOGLE_PLACES_PHOTOS_KEY`, `RESEND_API_KEY`, `CRON_SECRET`, `GEMINI_MODEL` (default `gemini-2.0-flash`), `APIFY_API_TOKEN` (discovery Booking via Apify MCP / `scripts/apify-booking-discovery-dedupe.mjs`).
 
 **CTA «Viaggia sereno, prenota su Booking.com» (commissioni CJ):** ogni href property-specific deve essere un **deep link CJ** (`clickUrl` Link Search + `url=` property Booking), mai solo `booking.com?aid=` sul CTA.
 

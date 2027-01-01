@@ -69,6 +69,11 @@ const RECOMMENDED = [
     optional: true,
   },
   {
+    key: "APIFY_API_TOKEN",
+    why: "Apify API — discovery Booking (automation_craft/booking-scraper), dedupe Roma",
+    optional: true,
+  },
+  {
     key: "CJ_ACCESS_TOKEN",
     why: "CJ Affiliate API — probe catalogo Booking (scripts/cj-booking-probe.mjs)",
     optional: true,

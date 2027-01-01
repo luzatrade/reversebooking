@@ -119,5 +119,6 @@ Config batch urbano: `data/urban-3star-centro-30-config.json` · dataset: `data/
 | `SERPER_API_KEY` | Discover (opzionale) |
 | `GEMINI_API_KEY` | Altri flussi descrizioni |
 | `GOOGLE_PLACES_API_KEY` | Solo foto Places (opzionale) |
+| `APIFY_API_TOKEN` | Discovery Booking (`automation_craft/booking-scraper`) + dedupe |
 
 Verifica agente: `node scripts/check-agent-secrets.mjs`
