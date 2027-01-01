@@ -52,7 +52,7 @@ function cheapestSide(
 export async function runStaySearchCompare(
   query: StaySearchQuery,
 ): Promise<StaySearchCompareResponse> {
-  const { booking, expedia: expediaRaw, runIds } = await fetchStaySearchApifyProperties({
+  const apify = await fetchStaySearchApifyProperties({
     city: query.city,
     countryHint: countryHintFromCityId(query.cityId),
     checkIn: query.checkIn,
@@ -60,8 +60,8 @@ export async function runStaySearchCompare(
     adults: query.adults,
     rooms: query.rooms,
     childrenAges: query.childrenAges,
-    maxItems: 40,
   });
+  const { booking, expedia: expediaRaw, runIds } = apify;
 
   const expedia = expediaRaw.filter((row) =>
     expediaPropertyMatchesSearchCity(row.url, query.city, row.distanceFromSearchKm),
@@ -181,6 +181,8 @@ export async function runStaySearchCompare(
       apifyExpediaRunId: runIds.expedia,
       mintRejectedBooking,
       mintRejectedExpedia,
+      apifyFromServerCache: apify.fromServerCache,
+      apifyCacheRevalidateSeconds: apify.cacheRevalidateSeconds,
     },
   };
 }

@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { parseStaySearchQueryFromSearchParams } from "@/lib/stay-search/parse-query";
+import { staySearchApifyCacheSeconds } from "@/lib/stay-search/apify";
 import { runStaySearchCompare } from "@/lib/stay-search/run-compare";
 import type { StaySearchCompareError } from "@/lib/stay-search/types";
 
@@ -28,7 +29,16 @@ export async function GET(request: NextRequest) {
 
   try {
     const result = await runStaySearchCompare(query);
-    return NextResponse.json(result);
+    const apifyTtl = staySearchApifyCacheSeconds();
+    const edgeTtl = apifyTtl > 0 ? Math.min(apifyTtl, 600) : 0;
+    return NextResponse.json(result, {
+      headers:
+        edgeTtl > 0
+          ? {
+              "Cache-Control": `private, max-age=0, s-maxage=${edgeTtl}, stale-while-revalidate=60`,
+            }
+          : undefined,
+    });
   } catch (err) {
     console.error("[stay-search/compare]", err);
     const body: StaySearchCompareError = {

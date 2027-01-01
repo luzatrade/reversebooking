@@ -1,7 +1,11 @@
 /**
  * Avvio sincrono actor Apify (Booking + Expedia) per ricerca soggiorno.
  * Richiede APIFY_API_TOKEN server-side (Vercel / Cloud Agent secrets).
+ *
+ * Cost control: `STAY_SEARCH_APIFY_CACHE_SECONDS` (default 1800), `STAY_SEARCH_APIFY_MAX_ITEMS` (default 28).
  */
+
+import { unstable_cache } from "next/cache";
 
 const BOOKING_ACTOR = "automation_craft/booking-scraper";
 const EXPEDIA_ACTOR = "automation_craft/expedia-scraper";
@@ -170,6 +174,47 @@ export function parseExpediaApifyRows(rows: unknown[]): ExpediaApifyProperty[] {
   return out;
 }
 
+export function staySearchApifyCacheSeconds(): number {
+  const raw = process.env.STAY_SEARCH_APIFY_CACHE_SECONDS?.trim();
+  if (raw === "0") return 0;
+  const n = Number(raw ?? 1800);
+  if (!Number.isFinite(n) || n < 0) return 1800;
+  return n;
+}
+
+export function staySearchApifyMaxItems(): number {
+  const raw = process.env.STAY_SEARCH_APIFY_MAX_ITEMS?.trim();
+  const n = Number(raw ?? 28);
+  if (!Number.isFinite(n)) return 28;
+  return Math.min(60, Math.max(10, Math.floor(n)));
+}
+
+export function staySearchApifyOptionsKey(
+  options: {
+    city: string;
+    countryHint?: string | null;
+    checkIn: string;
+    checkOut: string;
+    adults: number;
+    rooms: number;
+    childrenAges: number[];
+    maxItems: number;
+  },
+): string {
+  const ages = [...options.childrenAges].sort((a, b) => a - b).join(",");
+  const hint = (options.countryHint ?? "").trim().toLowerCase();
+  return [
+    options.city.trim().toLowerCase(),
+    hint,
+    options.checkIn,
+    options.checkOut,
+    String(options.adults),
+    String(options.rooms),
+    ages,
+    String(options.maxItems),
+  ].join("|");
+}
+
 export function expediaLocationLabel(city: string, countryHint?: string | null): string {
   const c = city.trim();
   if (!c) return "Italia";
@@ -184,7 +229,7 @@ export function expediaLocationLabel(city: string, countryHint?: string | null):
   return `${c}, ${hint}`;
 }
 
-export async function fetchStaySearchApifyProperties(options: {
+export async function fetchStaySearchApifyPropertiesRaw(options: {
   city: string;
   countryHint?: string | null;
   checkIn: string;
@@ -192,13 +237,13 @@ export async function fetchStaySearchApifyProperties(options: {
   adults: number;
   rooms: number;
   childrenAges: number[];
-  maxItems?: number;
+  maxItems: number;
 }): Promise<{
   booking: BookingApifyProperty[];
   expedia: ExpediaApifyProperty[];
   runIds: { booking?: string; expedia?: string };
 }> {
-  const maxItems = options.maxItems ?? 40;
+  const { maxItems } = options;
   const childrenAges = options.childrenAges;
 
   const bookingInput: Record<string, unknown> = {
@@ -245,4 +290,44 @@ export async function fetchStaySearchApifyProperties(options: {
     expedia: parseExpediaApifyRows(expediaRaw),
     runIds: { booking: bookingRun.runId, expedia: expediaRun.runId },
   };
+}
+
+/** Apify con cache server (stessa ricerca → nessun doppio run actor). */
+export async function fetchStaySearchApifyProperties(options: {
+  city: string;
+  countryHint?: string | null;
+  checkIn: string;
+  checkOut: string;
+  adults: number;
+  rooms: number;
+  childrenAges: number[];
+  maxItems?: number;
+}): Promise<{
+  booking: BookingApifyProperty[];
+  expedia: ExpediaApifyProperty[];
+  runIds: { booking?: string; expedia?: string };
+  cacheRevalidateSeconds: number;
+  fromServerCache: boolean;
+}> {
+  const maxItems = options.maxItems ?? staySearchApifyMaxItems();
+  const normalized = { ...options, maxItems };
+  const ttl = staySearchApifyCacheSeconds();
+  if (ttl <= 0) {
+    const data = await fetchStaySearchApifyPropertiesRaw(normalized);
+    return { ...data, cacheRevalidateSeconds: 0, fromServerCache: false };
+  }
+
+  const key = staySearchApifyOptionsKey(normalized);
+  let fromServerCache = true;
+  const load = unstable_cache(
+    async () => {
+      fromServerCache = false;
+      return fetchStaySearchApifyPropertiesRaw(normalized);
+    },
+    ["stay-search-apify-v2", key],
+    { revalidate: ttl },
+  );
+
+  const data = await load();
+  return { ...data, cacheRevalidateSeconds: ttl, fromServerCache };
 }
