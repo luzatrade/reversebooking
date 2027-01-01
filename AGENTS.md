@@ -30,6 +30,17 @@ Tipo: **Environment Variable** (runtime), scope repo `luzatrade/reversebooking`.
 
 Opzionali: `GOOGLE_PLACES_PHOTOS_KEY`, `RESEND_API_KEY`, `CRON_SECRET`, `GEMINI_MODEL` (default `gemini-2.0-flash`).
 
+**Home — «Confronta i prezzi» (Booking + Expedia via Apify):** non esiste un prodotto Vercel «stay search»; è il flusso `/api/stay-search/compare` + form in homepage.
+
+| Variabile | Dove | Perché |
+|-----------|------|--------|
+| `APIFY_API_TOKEN` | **Vercel Production** (obbligatorio per il confronto) | 2 actor/run (Booking + Expedia). Senza token → HTTP 503. |
+| `STAY_SEARCH_APIFY_CACHE_SECONDS` | Vercel opz. | Default codice **21600** (6h). Non serve crearla se va bene il default. |
+| `STAY_SEARCH_APIFY_MAX_ITEMS` | Vercel opz. | Default **28** hotel per canale. |
+| CJ (tabella sopra) + Expedia click base | Vercel | Deep link mintati sui CTA in griglia confronto. |
+
+Cloud Agent: aggiungere `APIFY_API_TOKEN` nei Secrets solo se l’agente deve testare il confronto da VM. Verifica prod: `curl -sS "https://www.hotelsdrop.com/api/stay-search/compare?city=Reggio%20Calabria&checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&adults=2&rooms=1"` (date ≥ oggi Italia).
+
 **CTA «Viaggia sereno, prenota su Booking.com» (commissioni CJ):** ogni href property-specific deve essere un **deep link CJ** (`clickUrl` Link Search + `url=` property Booking), mai solo `booking.com?aid=` sul CTA.
 
 | Variabile | Perché |

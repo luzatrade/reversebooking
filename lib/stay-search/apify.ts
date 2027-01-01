@@ -321,16 +321,27 @@ export async function fetchStaySearchApifyProperties(options: {
   }
 
   const key = staySearchApifyOptionsKey(normalized);
+  const EMPTY_MARKER = "STAY_SEARCH_APIFY_EMPTY";
   let fromServerCache = true;
   const load = unstable_cache(
     async () => {
       fromServerCache = false;
-      return fetchStaySearchApifyPropertiesRaw(normalized);
+      const raw = await fetchStaySearchApifyPropertiesRaw(normalized);
+      if (raw.booking.length === 0 && raw.expedia.length === 0) {
+        throw new Error(EMPTY_MARKER);
+      }
+      return raw;
     },
-    ["stay-search-apify-v2", key],
+    ["stay-search-apify-v3", key],
     { revalidate: ttl },
   );
 
-  const data = await load();
-  return { ...data, cacheRevalidateSeconds: ttl, fromServerCache };
+  try {
+    const data = await load();
+    return { ...data, cacheRevalidateSeconds: ttl, fromServerCache };
+  } catch (err) {
+    if (!(err instanceof Error) || err.message !== EMPTY_MARKER) throw err;
+    const fresh = await fetchStaySearchApifyPropertiesRaw(normalized);
+    return { ...fresh, cacheRevalidateSeconds: 0, fromServerCache: false };
+  }
 }

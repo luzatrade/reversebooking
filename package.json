@@ -43,6 +43,7 @@
     "storage:prune-safe": "node scripts/prune-storage-safe.mjs",
     "agent:check-secrets": "node scripts/check-agent-secrets.mjs",
     "stay-search:validate-url-gate": "npx tsx scripts/stay-search-validate-property-url.test.ts",
+    "stay-search:parse-query": "npx tsx scripts/stay-search-parse-query.test.ts",
     "stay-search:probe-cj": "npx tsx scripts/stay-search-probe-cj-deep-link-sample.ts",
     "cron:supabase-ping": "node scripts/cron-supabase-ping.mjs",
     "gemini:probe": "node scripts/generate-block-descriptions-gemini.mjs --probe",
