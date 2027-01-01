@@ -8,6 +8,36 @@ import { formatMessage } from "@/lib/i18n/format";
 import { StaySearchCompareCard } from "@/components/showcase/StaySearchCompareCard";
 import type { StaySearchCompareError, StaySearchCompareResponse } from "@/lib/stay-search/types";
 
+const BROWSER_CACHE_KEY = "hd-stay-search-compare-v1";
+const BROWSER_CACHE_MS = 5 * 60 * 1000;
+
+function readBrowserCompareCache(
+  queryString: string,
+): StaySearchCompareResponse | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = sessionStorage.getItem(`${BROWSER_CACHE_KEY}:${queryString}`);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as { savedAt: number; data: StaySearchCompareResponse };
+    if (!parsed?.data?.ok || Date.now() - parsed.savedAt > BROWSER_CACHE_MS) return null;
+    return parsed.data;
+  } catch {
+    return null;
+  }
+}
+
+function writeBrowserCompareCache(queryString: string, data: StaySearchCompareResponse) {
+  if (typeof window === "undefined") return;
+  try {
+    sessionStorage.setItem(
+      `${BROWSER_CACHE_KEY}:${queryString}`,
+      JSON.stringify({ savedAt: Date.now(), data }),
+    );
+  } catch {
+    /* quota piena — ignora */
+  }
+}
+
 function formatStayRange(checkIn: string, checkOut: string, locale: string) {
   const fmt = new Intl.DateTimeFormat(locale === "en" ? "en-GB" : "it-IT", {
     day: "numeric",
@@ -37,6 +67,11 @@ export function StaySearchResultsClient() {
     }
 
     const controller = new AbortController();
+    const cached = readBrowserCompareCache(queryString);
+    if (cached) {
+      setState({ status: "ok", data: cached });
+      return () => controller.abort();
+    }
     setState({ status: "loading" });
 
     (async () => {
@@ -51,6 +86,7 @@ export function StaySearchResultsClient() {
           setState({ status: "error", message: msg });
           return;
         }
+        writeBrowserCompareCache(queryString, json);
         setState({ status: "ok", data: json });
       } catch (err) {
         if (controller.signal.aborted) return;

@@ -38,6 +38,9 @@ export type StaySearchCompareResponse = {
     apifyExpediaRunId?: string;
     mintRejectedBooking?: number;
     mintRejectedExpedia?: number;
+    /** True se i risultati Apify arrivano da cache Next (nessun nuovo actor run). */
+    apifyFromServerCache?: boolean;
+    apifyCacheRevalidateSeconds?: number;
   };
 };
 
